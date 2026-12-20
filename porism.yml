@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: dickson-linear-groups-1901
+scan: {provider: internet-archive, provider_id: "lineargroupswith00dickrich", sha256: 06f10c52659ed3ecadc27eb20dd92121b9ef528d57d11b5f6093190360f2b894}
