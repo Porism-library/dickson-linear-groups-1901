@@ -1,7 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="symbols" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Definition of symbols</title>
+    <title>Definition of Symbols</title>
+    <!-- page x (PDF 16) -->
+    <!-- The original sets the list in two columns, read down the left column and then
+         down the right; each number is the printed page where the symbol is defined.
+         Each page number points to the article (or exercise) on that page where the
+         symbol is introduced. -->
     <p>
-        Not yet transcribed (printed pages x).
+        <ul cols="2">
+            <li><m>\Phi(t)</m>, 12<!-- XREF: page 12 (PDF 28), ch1 -->, <xref ref="ch2-ex-2" text="custom">19</xref>.</li>
+            <li><m>A(2m, p^n)</m>, <xref ref="ch7-art-119" text="custom">100</xref>.</li>
+            <li><m>FH(2m, 2^n)</m>, <xref ref="ch13-art-209" text="custom">216</xref>.</li>
+            <li><m>FO(m, p^n)</m>, <xref ref="ch12-art-194" text="custom">191</xref>.</li>
+            <li><m>GA(2m, p^n)</m>, <xref ref="ch7-art-110" text="custom">89</xref>.</li>
+            <li><m>GLH(m, p^n)</m>, <xref ref="ch6-art-97" text="custom">76</xref>.</li>
+            <li><m>G(m, q, p^n)</m>, <xref ref="ch8-art-124" text="custom">110</xref>.</li>
+            <!-- The subscripts m, p, s are printed nearly full size, only slightly lowered. -->
+            <li><m>G_{m, p, s}</m>, <xref ref="ch10-art-143" text="custom">131</xref>.</li>
+            <li><m>G^{s+1}_{M(s)}</m>, <xref ref="ch17-art-239" text="custom">261</xref>.</li>
+            <li><m>G_\lambda</m>, <xref ref="ch13-art-201" text="custom">201</xref>.</li>
+            <li><m>GF[p^n]</m>, 14.<!-- XREF: page 14 (PDF 30), ch1 (the closing theorem of Chapter I) --></li>
+            <li><m>H(2m, p^{2n})</m>, <xref ref="ch9-art-129" text="custom">115</xref>.</li>
+            <li><m>HA(2m, p^{2n})</m>, <xref ref="ch9-art-132" text="custom">120</xref>.</li>
+            <li><m>HO(m, p^{2s})</m>, <xref ref="ch10-art-148" text="custom">138</xref>.</li>
+            <li><m>IQ[m, p^n]</m>, <xref ref="ch2-art-26" text="custom">16</xref>.</li>
+            <li><m>J_\lambda</m>, <xref ref="ch13-art-205" text="custom">206</xref>.</li>
+            <li><m>L_{s, p^n}</m>, <xref ref="ch12-art-195" text="custom">191</xref>.</li>
+            <li><m>LF(m, p^n)</m>, <xref ref="ch6-art-108" text="custom">87</xref>.</li>
+            <!-- As printed: closing parenthesis with no opening one. Note 1) is the
+                 footnote ch12-fn-ns of § 194. -->
+            <li><m>NS(m, p^n)</m>, <xref ref="ch12-art-194" text="custom">191</xref>, Note 1).</li>
+            <li><m>O_\mu(m, p^n)</m>, <xref ref="ch12-art-171" text="custom">159</xref>.</li>
+            <li><m>PIQ[m, p^n]</m>, <xref ref="ch3-art-32" text="custom">21</xref>.</li>
+            <li><m>SA(2m, p^n)</m>, <xref ref="ch7-art-110" text="custom">89</xref>.</li>
+            <li><m>SH(2m, 2^n)</m>, <xref ref="ch13-art-209" text="custom">216</xref>.</li>
+            <li><m>SLH(m, p^n)</m>, <xref ref="ch6-art-103" text="custom">82</xref>.</li>
+            <li><m>SO(m, p^n)</m>, <xref ref="ch12-art-194" text="custom">191</xref>.</li>
+            <li><m>SQ[k, p^n]</m>, <xref ref="ch5-art-76" text="custom">55</xref>.</li>
+        </ul>
     </p>
 </preface>

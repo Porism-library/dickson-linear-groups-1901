@@ -1,0 +1,22 @@
+entry: symbols
+decisions:
+  - pdf_page: 16
+    where: "whole list: page numbers"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: >-
+      The page numbers match the scan. Every number that points into a transcribed chapter
+      is now an xref, with the printed number as its text, to the article where the symbol
+      is introduced on that page. I found each target by the chapter's page markers and the
+      symbol's first appearance: 19 -> ch2-ex-2 (Phi(m) in Ex. 2), 100 -> ch7-art-119,
+      216 -> ch13-art-209, 191 -> ch12-art-194 (FO, NS, SO) and ch12-art-195 (L_{s,p^n}),
+      89 -> ch7-art-110, 76 -> ch6-art-97, 110 -> ch8-art-124, 131 -> ch10-art-143,
+      261 -> ch17-art-239, 201 -> ch13-art-201, 115 -> ch9-art-129, 120 -> ch9-art-132,
+      138 -> ch10-art-148, 16 -> ch2-art-26, 206 -> ch13-art-205, 87 -> ch6-art-108,
+      159 -> ch12-art-171, 21 -> ch3-art-32, 82 -> ch6-art-103, 55 -> ch5-art-76.
+      Pages 12 (Phi) and 14 (GF[p^n]) fall in ch1, which is still a placeholder. The scan of
+      p. 14 (PDF 30) shows GF[p^n] defined in Chapter I's closing theorem, above the start
+      of Chapter II. These two stay plain numbers with XREF comments. The unmatched ")" in
+      "191, Note 1)" is kept as printed.
+summary: "The transcription matches the scan in every symbol and number. I made the one real finding: page references into transcribed chapters are now xrefs to the defining articles. The two references into the placeholder ch1 (pages 12 and 14) stay plain numbers with XREF comments."
