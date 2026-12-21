@@ -1,0 +1,47 @@
+entry: ch12
+decisions:
+  - pdf_page: 172
+    pdf_pages: [172, 180]
+    where: "Chapter-heading footnote (§ 166) and § 177 footnote 1): Jordan, Traité"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Traité is a book title cited in prose (printed in roman here); marked as pubtitle in both footnotes, as Amer. Journal already is."
+  - pdf_page: 173
+    where: "§ 168, 'while that of ξ₁² remains β₁₁ ≠ 0'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'while that ξ₁² remains'; the supplied 'of' was removed and the misprint kept with a comment."
+  - pdf_page: 181
+    pdf_pages: [181, 188, 190, 195, 197, 199, 200]
+    where: "References to ch10 § 144 and ch11 §§ 161-164 (14 places)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch10 and ch11 are transcribed, and ch10-art-144 and ch11-art-161…164 exist. The XREF comments were replaced by xref elements that keep the printed text."
+  - pdf_page: 182
+    where: "§ 179, display 1 + β² = τ² (β ≠ 0, τ ≠ 0)."
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already ends the mrow with the period after the closing parenthesis, as printed."
+  - pdf_page: 185
+    where: "Italic heading 'The structure of the first and second orthogonal groups, §§ 181—198'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The chapter's divisions are the §-sections. PreTeXt allows no free heading between sections, and grouping §§ 181-198 into a new division would change the structure of every one of them. The heading text is kept as the first paragraph of § 181, with a comment saying where the page prints it."
+  - pdf_page: 188
+    where: "§ 187, display 154), end of first row"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already has 'Y_{14} \\equiv \\xi_5 + i \\xi_6,' with the comma (zoom z188eq confirms that the page has it)."
+  - pdf_page: 209
+    where: "§ 196, 'Those of these, substitutions which satisfy 185)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "At 300 dpi (z209e) the mark after 'these' is a faint grey speck, much paler than the period after 'alone', and not a comma. It was removed, with a comment saying what the page shows."
+summary: "Four decisions are fixes: a supplied 'of' (kept as the misprint 'that ξ₁²'), Traité marked as a pubtitle, 14 references to ch10/ch11 made into xrefs, and a spurious comma on p. 193. Three findings are rejected: the period on p. 166 and the comma in display 154) are already in the transcription, and the § 181 group heading cannot be expressed as a division in PreTeXt."
