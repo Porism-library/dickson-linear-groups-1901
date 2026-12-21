@@ -1,8 +1,491 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: II. Proof of the existence of the GF[p^n] for every prime p and integer m -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Proof of the existence of the GF[p^n] for every prime p and integer m</title>
-    <p>
-        Not yet transcribed (printed pages 14-19).
-    </p>
+    <!-- page 14 (PDF 30): the chapter begins below the end of Chapter I -->
+    <!-- As printed: GF[p^n] in the heading. Errata (p. 312, PDF 328): "Page 14, line 12, read GF[p^m] for GF[p^n]." -->
+    <title>Proof of the existence of the <m>GF[p^n]</m> for every prime <m>p</m> and integer <m>m</m></title>
+    <!-- The running head prints "PROOF OF THE EXISTENCE OF THE GF[p^n], etc." -->
+    <shorttitle>Proof of the existence of the GF[p^n], etc.</shorttitle>
+
+    <!-- Original: § 19 -->
+    <section xml:id="ch2-art-19">
+        <title/>
+        <p>
+            The next step is to prove the existence, for every prime number <m>p</m>
+            and positive integer <m>m</m>, of a congruence of degree <m>m</m>
+            irreducible modulo <m>p</m>, from which will follow the existence of the
+            <m>GF[p^m]</m>. We will, however, make a more general investigation, taking
+            as our basis a fixed <m>GF[p^n]</m> (in its abstract form), whose existence
+            is supposed known. We will prove that functions belonging to and irreducible
+            in the <m>GF[p^n]</m> exist for every integer <m>m</m> and will determine
+            their number. Since the <m>GF[p]</m>, the field of integers taken modulo
+            <m>p</m>, is known to exist, we shall have proven (taking <m>n = 1</m>) the
+            existence, for every value of <m>m</m>, of functions belonging to and
+            irreducible in the <m>GF[p]</m>, i. e., irreducible modulo <m>p</m>.
+        </p>
+        <p>
+            At the same time, we shall have deduced some important properties of the
+            <m>GF[p^{nm}]</m> with respect to the included field, the <m>GF[p^n]</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 20 -->
+    <section xml:id="ch2-art-20">
+        <title/>
+        <!-- Original: Theorem (§ 20) -->
+        <theorem xml:id="ch2-thm-20">
+            <statement>
+                <p>
+                    If two functions <m>F(x)</m> and <m>P(x)</m> belonging to the
+                    <m>GF[p^n]</m> have in the field no common divisor containing
+                    <m>x</m>, we can determine two functions <m>F'(x)</m> and
+                    <m>P'(x)</m>, belonging to the <m>GF[p^n]</m> such that
+                    <md>
+                        <mrow>F'(x) \cdot F(x) - P'(x) \cdot P(x) = 1.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The proof is quite analogous to that of § 7<!-- XREF: ch1, § 7 -->.
+        </p>
+    </section>
+
+    <!-- Original: § 21 -->
+    <section xml:id="ch2-art-21">
+        <title/>
+        <!-- Original: Theorem (§ 21) -->
+        <theorem xml:id="ch2-thm-21">
+            <statement>
+                <!-- As printed: "P[x]" with square brackets -->
+                <p>
+                    If, in the <m>GF[p^n]</m>, <m>P[x]</m> has no factor involving
+                    <m>x</m> in common with <m>F(x)</m> but divides the product
+                    <m>E(x) \cdot F(x)</m>, then <m>P(x)</m> divides <m>E(x)</m> in the
+                    <m>GF[p^n]</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Indeed, by multiplying the given equation
+            <md>
+                <mrow>E(x) \cdot F(x) = P(x) \cdot S(x)</mrow>
+            </md>
+            by <m>F'(x)</m>, determined as in <xref ref="ch2-art-20" text="custom">§ 20</xref>, we find
+            <md>
+                <mrow>E(x) = P(x)[S(x) \cdot F'(x) - E(x) \cdot P'(x)].</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 15 (PDF 31) -->
+    <!-- Original: § 22 -->
+    <section xml:id="ch2-art-22">
+        <title/>
+        <!-- Original: Theorem (§ 22) -->
+        <theorem xml:id="ch2-thm-22">
+            <statement>
+                <p>
+                    A function <m>E(x)</m> belonging to the <m>GF[p^n]</m> can be
+                    decomposed into factors belonging to and irreducible in the
+                    <m>GF[p^n]</m> in a single way.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For if
+            <md>
+                <mrow>E(x) = f_1 f_2 \dots f_h = F_1 F_2 \dots F_k,</mrow>
+            </md>
+            where <m>f_i(x)</m> and <m>F_i(x)</m> are irreducible, <m>F_1</m> must by
+            <xref ref="ch2-art-21" text="custom">§ 21</xref> divide one of the factors
+            <m>f_i</m>, and, since the latter are irreducible, be identical (apart from a
+            factor independent of <m>x</m>) with one of them, say <m>f_1</m>. Proceeding
+            similarly with the equality
+            <md>
+                <mrow>f_2 f_3 \dots f_h = F_2 F_3 \dots F_k,</mrow>
+            </md>
+            we may suppose <m>f_2 = F_2</m>, etc. In particular, <m>h = k</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 23 -->
+    <section xml:id="ch2-art-23">
+        <title/>
+        <!-- Original: Theorem (§ 23) -->
+        <theorem xml:id="ch2-thm-23">
+            <statement>
+                <p>
+                    Every function <m>F(x)</m> of degree <m>m</m> belonging to and
+                    irreducible in the <m>GF[p^n]</m> divides
+                    <md>
+                        <mrow>x^{p^{nm}} - x.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Upon dividing any function <m>E(x)</m> belonging to the <m>GF[p^n]</m> by
+            <m>F(x)</m>, we obtain a residue of the form
+            <md>
+                <mrow>a_0 + a_1 x + a_2 x^2 + \cdots + a_{m-1} x^{m-1},</mrow>
+            </md>
+            the <m>a</m>'s being marks of the <m>GF[p^n]</m>. We denote the
+            <m>p^{nm}</m> distinct residues of the above form by
+            <!-- Original: 5) -->
+            <md>
+                <mrow xml:id="ch2-eq-5" number="yes">X_i \qquad (i = 0, 1, \dots, p^{nm} - 1),</mrow>
+            </md>
+            and, in particular, by <m>X_0</m> the residue zero. Consider the products
+            by a fixed residue <m>X_j \neq X_0</m>,
+            <!-- Original: 6) -->
+            <md>
+                <mrow xml:id="ch2-eq-6" number="yes">X_j X_i \qquad (i = 0, 1, \dots, p^{nm} - 1).</mrow>
+            </md>
+            By the theorem of <xref ref="ch2-art-21" text="custom">§ 21</xref>, the
+            products <xref ref="ch2-eq-6" text="custom">6)</xref> are all distinct and
+            different from <m>X_0</m>. Hence the residues obtained on dividing them by
+            <m>F(x)</m> must coincide apart from their order with the residues
+            <xref ref="ch2-eq-5" text="custom">5)</xref>. Forming the products of the
+            residues not zero in each series,
+            <md>
+                <mrow>\prod_{i=1}^{p^{nm}-1} (X_j X_i) \equiv \prod_{i=1}^{p^{nm}-1} X_i \quad [\operatorname{mod} F(x)].</mrow>
+            </md>
+            Since <m>\prod X_i \not\equiv 0</m>, we have by
+            <xref ref="ch2-art-21" text="custom">§ 21</xref>,
+            <md>
+                <mrow>X_j^{p^{nm}-1} - 1 \equiv 0 \quad [\operatorname{mod} F(x)].</mrow>
+            </md>
+            Taking for <m>X_j</m> the particular residue <m>x</m>, the proof of the
+            theorem follows.
+        </p>
+    </section>
+
+    <!-- Original: § 24 -->
+    <section xml:id="ch2-art-24">
+        <title/>
+        <!-- Original: Theorem (§ 24) -->
+        <theorem xml:id="ch2-thm-24">
+            <statement>
+                <p>
+                    If <m>f(x)</m> belongs to the <m>GF[p^n]</m>, we have, for every
+                    integer <m>t</m>, the following identity in the field:
+                    <md>
+                        <mrow>f(x^{p^{nt}}) = [f(x)]^{p^{nt}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 16 (PDF 32) -->
+        <p>
+            Let
+            <md>
+                <mrow>f(x) = c_0 + c_1 x + c_2 x^2 + \cdots + c_k x^k,</mrow>
+            </md>
+            where the <m>c</m>'s belong to the <m>GF[p^n]</m>, so that
+            <!-- Original: 7) -->
+            <md>
+                <mrow xml:id="ch2-eq-7" number="yes">c_i^{p^n} = c_i \qquad (i = 0, 1, \dots, k).</mrow>
+            </md>
+            Raising <m>f(x)</m> to the power <m>p</m> and noting that the multinomial
+            coefficients of the product terms (viz., those not <m>p^{\text{th}}</m>
+            powers) are multiples of <m>p</m>, we have the algebraic identity,
+            <md>
+                <mrow>[f(x)]^p = c_0^p + c_1^p x^p + \cdots + c_k^p x^{kp} + p \cdot Q_1(x).</mrow>
+            </md>
+            We obtain by induction the formula
+            <md>
+                <mrow>[f(x)]^{p^s} = c_0^{p^s} + c_1^{p^s} x^{p^s} + \cdots + c_k^{p^s} x^{kp^s} + p \cdot Q_s(x).</mrow>
+            </md>
+            Applying <xref ref="ch2-eq-7" text="custom">7)</xref>, we obtain in the
+            <m>GF[p^n]</m> the identity:
+            <md>
+                <mrow>[f(x)]^{p^n} = c_0 + c_1 x^{p^n} + \cdots + c_k x^{kp^n} = f(x^{p^n}).</mrow>
+            </md>
+            Our theorem now follows by a simple induction.
+        </p>
+    </section>
+
+    <!-- Original: § 25 -->
+    <section xml:id="ch2-art-25">
+        <title/>
+        <!-- Original: Theorem (§ 25) -->
+        <theorem xml:id="ch2-thm-25">
+            <statement>
+                <p>
+                    A function <m>F(x)</m> of degree <m>m</m> belonging to and
+                    irreducible in the <m>GF[p^n]</m> divides (in the field) the function
+                    <md>
+                        <mrow>x^{p^{nt}} - x</mrow>
+                    </md>
+                    only when the integer <m>t</m> is a multiple of <m>m</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- The page sets "=" above "<" here (0 ≦ r); written \leqq -->
+            Let <m>t = sm + r</m>, where <m>0 \leqq r \lt m</m>. By the theorem of
+            <xref ref="ch2-art-23" text="custom">§ 23</xref>, we have
+            <md>
+                <mrow>x^{p^{nt}} - x = (x^{p^{nsm}})^{p^{nr}} - x \equiv x^{p^{nr}} - x \quad [\operatorname{mod} F(x)].</mrow>
+            </md>
+            Hence, if <m>x^{p^{nt}} - x</m> be divisible by <m>F(x)</m> in the
+            <m>GF[p^n]</m>, we have
+            <!-- Original: 8) -->
+            <md>
+                <mrow xml:id="ch2-eq-8" number="yes">x^{p^{nr}} \equiv x \quad [\operatorname{mod} F(x)].</mrow>
+            </md>
+            Denote by <m>f(x)</m> any one of the <m>p^{nm}</m> expressions
+            <md>
+                <mrow>c_0 + c_1 x + c_2 x^2 + \cdots + c_{m-1} x^{m-1}</mrow>
+            </md>
+            in which the <m>c</m>'s are marks of the <m>GF[p^n]</m>. By
+            <xref ref="ch2-art-24" text="custom">§ 24</xref>, we derive from
+            <xref ref="ch2-eq-8" text="custom">8)</xref>
+            <md>
+                <mrow>[f(x)]^{p^{nr}} = f(x^{p^{nr}}) \equiv f(x) \quad [\operatorname{mod} F(x)].</mrow>
+            </md>
+            Hence the congruence
+            <md>
+                <mrow>\xi^{p^{nr}} \equiv \xi \quad [\operatorname{mod} F(x)]</mrow>
+            </md>
+            is satisfied by the <m>p^{nm}</m> expressions <m>f(x)</m>, which are
+            distinct modulo <m>F(x)</m>, the latter being an irreducible function of
+            degree <m>m</m>. Since <m>r \lt m</m>, it follows from § 15<!-- XREF: ch1, § 15 -->
+            that the congruence must be an identity, whence <m>r = 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 26 -->
+    <section xml:id="ch2-art-26">
+        <title/>
+        <p>
+            The number <m>N_{m,p^n}</m> of functions <m>F(x)</m> of degree <m>m</m>
+            belonging to and irreducible in the <m>GF[p^n]</m> may now be readily
+            determined. For brevity, such an irreducible quantic will be designated an
+            <m>IQ[m, p^n]</m>.
+        </p>
+        <!-- page 17 (PDF 33) -->
+        <p>
+            It is to be understood throughout the investigation that all our operations
+            upon quantics are performed in the <m>GF[p^n]</m>. We may therefore state
+            the results of <xref ref="ch2-art-23" text="custom">§§ 23</xref> and
+            <xref ref="ch2-art-25" text="custom">25</xref> as follows:
+        </p>
+        <!-- Original: unheaded statement in italics, page 17 -->
+        <theorem xml:id="ch2-thm-26">
+            <statement>
+                <p>
+                    An <m>IQ[m_1, p^n]</m> is a divisor of <m>x^{p^{nm}} - x</m> if, and
+                    only if, <m>m_1</m> be a divisor of <m>m</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            It follows that an irreducible factor of <m>x^{p^{nm}} - x</m> will be of
+            degree <m>m</m> if, and only if, it is a factor of none of the functions
+            <!-- Original: 9) -->
+            <md>
+                <mrow xml:id="ch2-eq-9" number="yes">x^{p^{nm_1}} - x \quad (m_1 \lt m,\ m_1 \text{ a divisor of } m).</mrow>
+            </md>
+            After showing that the irreducible factors of any such function are all
+            distinct, it will follow that, if we divide <m>x^{p^{nm}} - x</m> by the
+            product of all the distinct irreducible factors of the expressions
+            <xref ref="ch2-eq-9" text="custom">9)</xref>, we obtain a quotient
+            <m>V_{m,p^n}</m> which equals the product of all the <m>IQ[m, p^n]</m>.
+        </p>
+        <p>
+            For example, if <m>m</m> be prime, the irreducible factors of
+            <m>x^{p^{nm}} - x</m> are of degree <m>m</m> or 1. By
+            § 13<!-- XREF: ch1, § 13 -->, the product of the distinct linear factors is
+            <m>x^{p^n} - x</m>. Hence, if <m>m</m> be prime,
+            <!-- As printed: in the fraction for V the letter p stands on the line after x ("xp^{nm}", "xp^n"), not as an exponent of x as elsewhere (checked at 600 dpi, PDF 33) -->
+            <md>
+                <mrow>V_{m,p^n} = \frac{xp^{nm} - x}{xp^n - x}, \quad N_{m,p^n} = \frac{p^{nm} - p^n}{m}.</mrow>
+            </md>
+        </p>
+        <p>
+            We next prove that the irreducible factors of <m>x^{p^{nm}} - x</m> are all
+            distinct. If such a factor be of degree <m>m</m>, it can be used to define
+            the <m>GF[p^{nm}]</m><!-- Original: footnote 1) --><fn xml:id="ch2-fn-1">See <xref ref="ch2-art-28" text="custom">§ 28</xref>.</fn>.
+            In this field the equation
+            <md>
+                <mrow>x^{p^{nm}} - x = 0</mrow>
+            </md>
+            has <m>p^{nm}</m> distinct roots; viz., the marks of the field. Hence no
+            factor can be a multiple factor in this field and therefore not in the
+            included field the <m>GF[p^n]</m>. If an irreducible factor <m>f</m> be of
+            degree <m>m_1 \lt m</m>, it cannot be a multiple factor. Indeed,
+            <m>m_1</m> must be a divisor of <m>m</m>, and <m>f</m> must divide
+            <m>x^{p^{nm_1}} - x</m> in the <m>GF[p^n]</m>. By the former case, <m>f</m>
+            is a simple factor of the expression just given. It remains to prove that
+            <m>f</m> cannot divide the quotient
+            <md>
+                <mrow>Q \equiv (x^{p^{nm}} - x)/(x^{p^{nm_1}} - x).</mrow>
+            </md>
+            It suffices to show that <m>Q</m> and <m>x^{p^{nm_1}} - x</m> have no
+            common factor in the <m>GF[p^n]</m>. Setting
+            <!-- As printed: y ≡ x^{p^{nm_1}} - 1. Errata (p. 312, PDF 328): "17, line 31, read y = x^{p^{nm_1}-1} for y = x^{p^{nm_1}} - 1." The scan has a reader's pen mark over the "-1". -->
+            <md>
+                <mrow>y \equiv x^{p^{nm_1}} - 1, \quad r \equiv \frac{p^{nm} - 1}{p^{nm_1} - 1},</mrow>
+            </md>
+            it suffices to prove that <m>y - 1</m> and
+            <md>
+                <mrow>\frac{y^r - 1}{y - 1} \equiv y^{r-1} + \cdots + y + 1</mrow>
+            </md>
+            have no common factor. The condition for a common divisor is that <m>r</m>
+            be the mark zero in the field. But <m>r \equiv 1 \pmod{p}</m>.
+        </p>
+    </section>
+
+    <!-- page 18 (PDF 34) -->
+    <!-- Original: § 27 -->
+    <section xml:id="ch2-art-27">
+        <title/>
+        <p>
+            Continuing the investigation, let
+            <md>
+                <mrow>m \equiv q_1^{r_1} q_2^{r_2} \dots q_s^{r_s},</mrow>
+            </md>
+            <m>q_1, q_2, \dots, q_s</m> being the distinct prime factors of <m>m</m>. For
+            brevity, we use the symbol
+            <md>
+                <mrow>[t] \equiv x^{p^{nt}} - x.</mrow>
+            </md>
+        </p>
+        <p>
+            We proceed to prove the formula, due to Dedekind for <m>n = 1</m>,
+            <md>
+                <mrow>V_{m,p^n} = \frac{[m] \prod \left[\frac{m}{q_i q_j}\right] \prod \left[\frac{m}{q_i q_j q_k q_l}\right] \cdots}{\prod \left[\frac{m}{q_i}\right] \prod \left[\frac{m}{q_i q_j q_k}\right] \cdots}</mrow>
+            </md>
+            In this expression, the term
+            <md>
+                <mrow>\Pi_k \equiv \prod \left[\frac{m}{q_{i_1} q_{i_2} \dots q_{i_k}}\right],</mrow>
+            </md>
+            in which the product extends over the <m>C_{s,k}</m> combinations
+            <m>q_{i_1}, \dots, q_{i_k}</m> of the integers <m>q_1, \dots, q_s</m> taken
+            <m>k</m> together, occurs in the numerator or in the denominator according as
+            <m>k</m> is even or odd. Each <m>IQ[m,p^n]</m> occurs once as a factor in
+            <m>\Pi_0 \equiv [m]</m> but divides no other <m>\Pi_k</m>; it is therefore
+            a simple factor of the fraction. If there be any factor of the fraction
+            having the degree <m>m_1 \lt m</m>, we denote it by <m>F(x)</m>. By
+            <xref ref="ch2-art-25" text="custom">§ 25</xref>, <m>m_1</m> must be a
+            divisor of <m>m</m>. Denote by <m>q_1, q_2, \dots, q_{s_1}</m> the prime
+            factors entering in <m>m</m> to a higher power than in <m>m_1</m>. Then
+            <m>m_1</m> divides <m>\dfrac{m}{q_1 q_2 \dots q_{s_1}}</m> but not
+            <m>\dfrac{m}{q_j}</m> <m>(j = s_1 + 1,\ s_1 + 2, \dots, s)</m>. It follows
+            that, if <m>k \gt s_1</m>, <m>\Pi_k</m> does not contain <m>F(x)</m> of
+            degree <m>m_1</m>; while, for <m>k \leqq s_1</m>, <m>\Pi_k</m> contains
+            <m>F(x)</m> as often as <m>k</m> integers can be selected from
+            <m>q_1, q_2, \dots, q_{s_1}</m>; viz., <m>C_{s_1,k}</m> times. Hence
+            <m>F(x)</m> occurs in the numerator and denominator of our fraction to the
+            respective degrees,
+            <md>
+                <mrow>1 + C_{s_1,2} + C_{s_1,4} + \cdots, \quad C_{s_1,1} + C_{s_1,3} + C_{s_1,5} + \cdots</mrow>
+            </md>
+            These numbers are equal, since their difference equals
+            <m>(1 - 1)^{s_1} \equiv 0</m>. It follows that every irreducible factor of
+            our expression is an <m>IQ[m,p^n]</m>. The number of the latter multiplied
+            by the degree <m>m</m> of must equal the degree of the fraction, so that
+            <!-- As printed: "the degree m of must equal" -->
+            <md>
+                <mrow>N_{m,p^n} = \frac{1}{m} \left[p^{nm} - \sum p^{\frac{nm}{q_1}} + \sum p^{\frac{nm}{q_1 q_2}} - \cdots + (-1)^s p^{\frac{nm}{q_1 q_2 \cdots q_s}}\right].</mrow>
+            </md>
+        </p>
+        <p>
+            This number cannot be zero; for, upon dividing by the last term, which is
+            the lowest power of <m>p</m> entering into the expression, we would then
+            obtain unity expressed as the algebraic sum of a series of powers of the
+            prime number <m>p</m> with exponents <m>\geqq 1</m>. It follows that the
+            number of <m>IQ[m,p^n]</m> is <m>\geqq 1</m>. [See
+            <xref ref="ch2-ex-2" text="custom">Ex. 2</xref> below].
+        </p>
+    </section>
+
+    <!-- Original: § 28 -->
+    <section xml:id="ch2-art-28">
+        <title/>
+        <p>
+            Let <m>F(x)</m> be an <m>IQ[m,p^n]</m>. As in § 6<!-- XREF: ch1, § 6 -->,
+            the totality of rational functions of <m>x</m> belonging to the
+            <m>GF[p^n]</m> can be separated into <m>p^{nm}</m>
+            <!-- page 19 (PDF 35) -->
+            distinct classes of residues modulo <m>F(x)</m>, each being represented by
+            one of the <m>p^{nm}</m> residues
+            <md>
+                <mrow>a_0 + a_1 x + a_2 x^2 + \cdots + a_{m-1} x^{m-1} \quad (a\text{'s in the } GF[p^n]).</mrow>
+            </md>
+        </p>
+        <p>
+            Proceeding as in § 6<!-- XREF: ch1, § 6 -->, we find that these classes of
+            residues form the <m>GF[p^{nm}]</m>. We can therefore construct the
+            <m>GF[p^r]</m> in as many ways as we can express <m>r</m> as the product of
+            two positive integers <m>n</m>, <m>m</m>; viz., by using an
+            <m>IQ[m,p^n]</m>. From the theorem at the beginning of
+            <xref ref="ch2-art-26" text="custom">§ 26</xref> it follows that the
+            <m>GF[p^{nm_1}]</m> is contained in the <m>GF[p^{nm}]</m> if, and only if,
+            <m>m_1</m> divides <m>m</m>.
+        </p>
+    </section>
+
+    <!-- Original: EXERCISES. -->
+    <exercises xml:id="ch2-exercises">
+        <title>Exercises</title>
+        <!-- Original: Ex. 1. -->
+        <exercise xml:id="ch2-ex-1">
+            <statement>
+                <p>
+                    Granting the existence of the <m>GF[p^n]</m>, the existence of the
+                    <m>GF[p^{nq}]</m>, <m>q</m> being prime, follows by
+                    <xref ref="ch2-art-26" text="custom">§ 26</xref>. By induction, the
+                    <m>GF[p^r]</m> exists for <m>r</m> arbitrary.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 2. -->
+        <exercise xml:id="ch2-ex-2">
+            <statement>
+                <p>
+                    Obtain for the number of <m>IQ[m,p^n]</m> given in
+                    <xref ref="ch2-art-27" text="custom">§ 27</xref> the following limits:
+                    <!-- The page sets "=" above ">" in both signs; written \geqq -->
+                    <md>
+                        <mrow>\frac{p^{nm} - p^n}{m} \geqq N_{m,p^n} \geqq \frac{\Phi(m)}{m-1} \cdot \frac{p^{nm} - p^n}{m}.</mrow>
+                    </md>
+                </p>
+            </statement>
+            <!-- Original: "Hint:" -->
+            <hint>
+                <p>
+                    Expand each power of <m>p^n</m> into a series in <m>\log p^n</m> and
+                    apply
+                    <md>
+                        <mrow>\Phi(m) \equiv m \left(1 - \frac{1}{q_1}\right) \left(1 - \frac{1}{q_2}\right) \cdots \left(1 - \frac{1}{q_s}\right).</mrow>
+                    </md>
+                </p>
+            </hint>
+        </exercise>
+        <!-- Original: Ex. 3. -->
+        <exercise xml:id="ch2-ex-3">
+            <statement>
+                <p>
+                    By decomposing modulo 2 the expression
+                    <m>(x^{2^4} - x)/(x^{2^2} - x)</m>, obtain the three <m>IQ[4, 2]</m>
+                    given in the left members below. Defining the <m>GF[2^2]</m> by means
+                    of the irreducible congruence
+                    <md>
+                        <mrow>i^2 + i + 1 \equiv 0 \pmod{2},</mrow>
+                    </md>
+                    obtain the six <m>IQ[2, 2^2]</m> by means of the following
+                    decompositions:
+                    <md>
+                        <!-- The page sets the three lines flush left, not aligned at the signs -->
+                        <mrow>\amp x^4 + x + 1 \equiv (x^2 + x + i)(x^2 + x + i^2),</mrow>
+                        <mrow>\amp x^4 + x^3 + 1 \equiv (x^2 + ix + i)(x^2 + i^2 x + i^2),</mrow>
+                        <mrow>\amp x^4 + x^3 + x^2 + x + 1 \equiv (x^2 + ix + 1)(x^2 + i^2 x + 1).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
