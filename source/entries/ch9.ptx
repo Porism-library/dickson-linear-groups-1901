@@ -1,8 +1,845 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IV. The hyperabelian group -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 115 (PDF 131); the chapter begins below the last lines of § 128 (ch8) -->
+    <!-- The heading prints "CHAPTER IV." and "THE HYPERABELIAN GROUP." -->
     <title>The hyperabelian group</title>
-    <p>
-        Not yet transcribed (printed pages 115-126).
-    </p>
+
+    <!-- Original: § 129 -->
+    <section xml:id="ch9-art-129">
+        <title/>
+        <p>
+            The totality of linear homogeneous substitutions in the <m>GF[p^{2n}]</m>
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{2m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, 2m)</mrow>
+            </md>
+            which leave absolutely invariant the function
+            <md>
+                <mrow>\Psi \equiv \sum_{l=1}^{m} \begin{vmatrix} \xi_{2l-1} \amp \xi_{2l} \\ \xi^{p^n}_{2l-1} \amp \xi^{p^n}_{2l} \end{vmatrix}</mrow>
+            </md>
+            forms the <em>hyperabelian group</em><!-- Original: footnote 1) --><fn xml:id="ch9-fn-hyperabelian">Introduced by the author, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 31, pp. 30<ndash/>68. It will hardly be confused with Picard's hyperabelian group of infinite order.</fn>
+            <m>H(2m, p^{2n})</m>. Its name is derived from the fact that the totality of
+            its substitutions whose coefficients belong to the included field
+            <m>GF[p^n]</m> constitutes the Abelian group <m>SA(2m, p^n)</m>, which is
+            therefore a subgroup of the hyperabelian group.
+        </p>
+        <p>
+            A general substitution <m>S</m> transforms <m>\Psi</m> into
+            <md>
+                <mrow>\sum_{l=1}^{m} \left\{ \sum_{j=1}^{2m} \begin{vmatrix} \alpha_{2l-1\,j} \amp \alpha_{2l\,j} \\ \alpha^{p^n}_{2l-1\,j} \amp \alpha^{p^n}_{2l\,j} \end{vmatrix} \xi_j^{p^n+1} + \sum_{j \neq k}^{j, k = 1, \dots, 2m} \begin{vmatrix} \alpha_{2l-1\,j} \amp \alpha_{2l\,j} \\ \alpha^{p^n}_{2l-1\,k} \amp \alpha^{p^n}_{2l\,k} \end{vmatrix} \xi_j \xi_k^{p^n} \right\}.</mrow>
+            </md>
+            The conditions upon <m>S</m> for the absolute invariance of <m>\Psi</m> are
+            thus
+            <!-- Original: 97) -->
+            <md>
+                <mrow xml:id="ch9-eq-97" number="yes">\sum_{l=1}^{m} \begin{vmatrix} \alpha_{2l-1\,j} \amp \alpha_{2l\,j} \\ \alpha^{p^n}_{2l-1\,k} \amp \alpha^{p^n}_{2l\,k} \end{vmatrix} = \varepsilon_{jk} \qquad (j, k = 1, \dots, 2m)</mrow>
+            </md>
+            where <m>\varepsilon_{jk} = 0</m>, unless <m>j</m> and <m>k</m> differ by
+            unity, when
+            <md>
+                <mrow>\varepsilon_{2i-1\,2i} = 1, \quad \varepsilon_{2i\,2i-1} = -1 \qquad (i = 1, \dots, m).</mrow>
+            </md>
+        </p>
+        <!-- page 116 (PDF 132) -->
+        <p>
+            The reciprocal of the hyperabelian substitution <m>S</m> is
+            <md>
+                <mrow>S^{-1}\colon \quad \left\{ \begin{aligned} \xi'_{2l-1} \amp = \sum_{j=1}^{m} \left( \alpha^{p^n}_{2j\,2l} \xi_{2j-1} - \alpha^{p^n}_{2j-1\,2l} \xi_{2j} \right) \\ \xi'_{2l} \amp = \sum_{j=1}^{m} \left( - \alpha^{p^n}_{2j\,2l-1} \xi_{2j-1} + \alpha^{p^n}_{2j-1\,2l-1} \xi_{2j} \right) \end{aligned} \right.</mrow>
+                <mrow>\qquad\qquad\qquad\qquad (l = 1, \dots, m).</mrow>
+            </md>
+            Indeed, the product <m>SS^{-1}</m> replaces <m>\xi_{2l-1}</m> by
+            <md>
+                <mrow>\sum_{j, k}^{1, \dots, m} \begin{vmatrix} \alpha_{2j-1\,2k-1} \amp \alpha_{2j\,2k-1} \\ \alpha^{p^n}_{2j-1\,2l} \amp \alpha^{p^n}_{2j\,2l} \end{vmatrix} \xi_{2k-1} + \sum_{j, k}^{1, \dots, m} \begin{vmatrix} \alpha_{2j-1\,2k} \amp \alpha_{2j\,2k} \\ \alpha^{p^n}_{2j-1\,2l} \amp \alpha^{p^n}_{2j\,2l} \end{vmatrix} \xi_{2k}</mrow>
+                <mrow>\equiv \sum_{k=1}^{m} (\varepsilon_{2k-1\,2l} \xi_{2k-1} + \varepsilon_{2k\,2l} \xi_{2k}) \equiv \xi_{2l-1}.</mrow>
+            </md>
+            Similarly, <m>SS^{-1}</m> replaces <m>\xi_{2l}</m> by
+            <!-- A speck like a centred dot stands before the minus sign; not a mark of the text -->
+            <md>
+                <mrow>-\sum_{k=1}^{m} (\varepsilon_{2k-1\,2l-1} \xi_{2k-1} + \varepsilon_{2k\,2l-1} \xi_{2k}) \equiv \xi_{2l}.</mrow>
+            </md>
+        </p>
+        <p>
+            The relations <xref ref="ch9-eq-97" text="custom">97)</xref> in which
+            <m>j \gt k</m> are derived from those in which <m>j \lt k</m> by raising the
+            latter to the power <m>p^n</m>. We may therefore express the hyperabelian
+            conditions in the convenient form
+            <!-- Original: 98) -->
+            <!-- The page sets "=" above "<" in the range; written \leqq (as ch8) -->
+            <md>
+                <mrow xml:id="ch9-eq-98" number="yes">\sum_{l=1}^{m} \begin{vmatrix} \alpha_{2l-1\,j} \amp \alpha_{2l\,j} \\ \alpha^{p^n}_{2l-1\,k} \amp \alpha^{p^n}_{2l\,k} \end{vmatrix} = \begin{cases} 1 \amp (\text{if } k = j + 1 = \text{even}) \\ 0 \amp (\text{unless } k = j + 1 = \text{even}) \end{cases}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad (j, k = 1, \dots, 2m;\ j \leqq k).</mrow>
+            </md>
+            The corresponding relations for <m>S^{-1}</m> are found by replacing
+            <md>
+                <mrow>\alpha_{2l-1\,2j-1}, \quad \alpha_{2l-1\,2j}, \quad \alpha_{2l\,2j-1}, \quad \alpha_{2l\,2j}</mrow>
+            </md>
+            by respectively
+            <md>
+                <mrow>\alpha^{p^n}_{2j\,2l}, \quad - \alpha^{p^n}_{2j-1\,2l}, \quad - \alpha^{p^n}_{2j\,2l-1}, \quad \alpha^{p^n}_{2j-1\,2l-1}.</mrow>
+            </md>
+            Writing out the four sets of relations
+            <xref ref="ch9-eq-98" text="custom">98)</xref> according to the evenness or
+            oddness of <m>j</m> and <m>k</m>, and making the replacement just indicated,
+            we obtain four sets of relations for the invariance of <m>\Psi</m> by the
+            substitution <m>S^{-1}</m> and therefore together equivalent to the relations
+            <xref ref="ch9-eq-98" text="custom">98)</xref>. We may combine the four sets
+            into the single formula
+            <!-- Original: 99) -->
+            <!-- The page sets "=" above "<" in the range; written \leqq (as ch8) -->
+            <md>
+                <mrow xml:id="ch9-eq-99" number="yes">\sum_{l=1}^{m} \begin{vmatrix} \alpha^{p^n}_{j\,2l-1} \amp \alpha^{p^n}_{j\,2l} \\ \alpha_{k\,2l-1} \amp \alpha_{k\,2l} \end{vmatrix} = \begin{cases} 1 \amp (\text{if } k = j + 1 = \text{even}) \\ 0 \amp (\text{unless } k = j + 1 = \text{even}) \end{cases}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad (j, k = 1, \dots, 2m;\ j \leqq k).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 130 -->
+    <section xml:id="ch9-art-130">
+        <title/>
+        <!-- Original: unnumbered italic statement (§ 130), no heading -->
+        <theorem xml:id="ch9-thm-130">
+            <statement>
+                <p>
+                    The determinant <m>\Delta</m> of the hyperabelian substitution <m>S</m>
+                    must satisfy the relation
+                    <!-- Original: 100) -->
+                    <md>
+                        <mrow xml:id="ch9-eq-100" number="yes">\Delta^{p^n+1} = 1.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 117 (PDF 133) -->
+        <p>
+            For proof, we reflect on its main diagonal the determinant of
+            <m>S^{-1}</m>, then change the signs of the <m>2l - 1^{\text{st}}</m> row and
+            column for <m>l = 1, \dots, m</m>, and finally interchange the
+            <m>2l - 1^{\text{st}}</m> row with the <m>2l^{\text{th}}</m> row for
+            <m>l = 1, \dots, m</m>, and likewise interchange the corresponding columns. We
+            obtain the determinant
+            <md>
+                <mrow>\left| \alpha^{p^n}_{ij} \right| \equiv \left| \alpha_{ij} \right|^{p^n} \equiv \Delta^{p^n}.</mrow>
+            </md>
+            Hence <m>\Delta \Delta^{p^n} = 1</m>, being the determinant of the product
+            <m>SS^{-1}</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 131 -->
+    <section xml:id="ch9-art-131">
+        <title/>
+        <!-- Original: Theorem (§ 131), run-in "Theorem. —" -->
+        <theorem xml:id="ch9-thm-131">
+            <statement>
+                <p>
+                    The maximal subgroup <m>M</m> of the hyperabelian group
+                    <m>H(2m, p^{2n})</m> which transforms into itself the Abelian group
+                    <m>SA(2m, p^n)</m> is given by the extension of the latter by the
+                    substitution
+                    <md>
+                        <mrow>V_{\rho}\colon \qquad \xi'_{2l-1} = \rho \xi_{2l-1}, \quad \xi'_{2l} = \rho^{-p^n} \xi_{2l} \qquad (l = 1, \dots, m),</mrow>
+                    </md>
+                    where <m>\rho</m> is a primitive root in the <m>GF[p^{2n}]</m>. The index
+                    of <m>SA(2m, p^n)</m> under <m>M</m> is <m>p^n + 1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We determine all hyperabelian substitutions
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{2m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, 2m)</mrow>
+            </md>
+            which transform the Abelian group into itself. Now <m>S</m> transforms the
+            Abelian substitution, affecting a single index,
+            <md>
+                <mrow>\xi'_{2r-1} = \xi_{2r-1} + \xi_{2r}</mrow>
+            </md>
+            into the substitution
+            <md>
+                <mrow>\xi'_i = \xi_i + \alpha_{i\,2r-1} \sum_{j=1}^{m} \left( - \alpha^{p^n}_{2j\,2r-1} \xi_{2j-1} + \alpha^{p^n}_{2j-1\,2r-1} \xi_{2j} \right)</mrow>
+                <mrow>\qquad\qquad\qquad\qquad (i = 1, \dots, 2m),</mrow>
+            </md>
+            whose coefficients must therefore belong to the <m>GF[p^n]</m>, viz.,
+            <md>
+                <mrow>\alpha_{i\,2r-1} \alpha^{p^n}_{j\,2r-1} \quad (i, j = 1, \dots, 2m;\ r = 1, \dots, m).</mrow>
+            </md>
+            Likewise, <m>S</m> must transform the Abelian substitution
+            <md>
+                <mrow>\xi'_{2r} = \xi_{2r} + \xi_{2r-1}</mrow>
+            </md>
+            into a substitution belonging to the <m>GF[p^n]</m>. Hence the products
+            <md>
+                <mrow>\alpha_{i\,2r} \alpha^{p^n}_{j\,2r} \quad (i, j = 1, \dots, 2m;\ r = 1, \dots, m)</mrow>
+            </md>
+            must belong to the <m>GF[p^n]</m>. The reciprocal <m>S^{-1}</m> must transform
+            the Abelian group into itself. From the above results, it follows therefore
+            that the products
+            <md>
+                <mrow>\alpha_{2r\,s} \alpha^{p^n}_{2r\,t}, \quad \alpha_{2r-1\,s} \alpha^{p^n}_{2r-1\,t} \quad (s, t = 1, \dots, 2m;\ r = 1, \dots, m)</mrow>
+            </md>
+            must belong to the <m>GF[p^n]</m>. Combining our results, every product
+            <!-- page 118 (PDF 134) -->
+            <!-- Original: 101) -->
+            <md>
+                <mrow xml:id="ch9-eq-101" number="yes">\alpha_{ir} \alpha^{p^n}_{jr}, \quad \alpha_{ri} \alpha^{p^n}_{rj} \qquad (i, j, r = 1, \dots, 2m)</mrow>
+            </md>
+            must belong to the <m>GF[p^n]</m>.
+        </p>
+        <p>
+            But, if <m>\beta</m>, <m>\gamma</m> be marks of the <m>GF[p^{2n}]</m> such that
+            <md>
+                <mrow>\beta \gamma^{p^n} = \mu = \text{mark of } GF[p^n],</mrow>
+            </md>
+            then, if <m>\gamma \neq 0</m>, <m>\beta / \gamma \equiv \mu \gamma^{-p^n-1}</m>
+            is a mark of the <m>GF[p^n]</m>. Hence by
+            <xref ref="ch9-eq-101" text="custom">101)</xref>, the ratios of the
+            non-vanishing coefficients in any row or any column of the matrix of
+            <m>S</m> must all belong to the <m>GF[p^n]</m>.
+        </p>
+        <p>
+            Suppose first that <m>m = 1</m>. If <m>\alpha_{11} \neq 0</m>, we have
+            <md>
+                <mrow>\alpha_{21} = \lambda \alpha_{11}, \quad \alpha_{12} = \mu \alpha_{11} \quad (\lambda, \mu \text{ in the } GF[p^n]).</mrow>
+            </md>
+            Then if <m>\lambda</m> and <m>\mu</m> be not both zero,
+            <m>\alpha_{22} = \nu \alpha_{11}</m>, <m>\nu</m> being in the
+            <m>GF[p^n]</m>. For <m>\lambda = \mu = 0</m>, the hyperabelian condition
+            gives <m>\alpha_{11} \alpha^{p^n}_{22} = 1</m>, whence
+            <m>\alpha_{22} = \nu \alpha_{11}</m>. If, however, <m>\alpha_{11} = 0</m>,
+            both <m>\alpha_{12}</m> and <m>\alpha_{21}</m> are not zero. Hence
+            <m>\alpha_{22} = \rho \alpha_{12}</m>, <m>\rho</m> in the <m>GF[p^n]</m>. By
+            the hyperabelian condition, <m>- \alpha_{12} \alpha^{p^n}_{21} = 1</m>, whence
+            <m>\alpha_{21} = \sigma \alpha_{12}</m>, <m>\sigma</m> in the
+            <m>GF[p^n]</m>. In either case, we have reached a substitution of the form
+            <xref ref="ch9-eq-103" text="custom">103)</xref> below.
+        </p>
+        <p>
+            For <m>m \gt 1</m>, <m>S</m> transforms the Abelian substitution
+            <md>
+                <mrow>\xi'_{2r-1} = \xi_{2r-1} + \xi_{2s}, \quad \xi'_{2s-1} = \xi_{2s-1} + \xi_{2r} \quad (r \neq s)</mrow>
+            </md>
+            into
+            <md>
+                <mrow>\xi'_i = \xi_i + \alpha_{i\,2r-1} \sum_{j=1}^{m} \left( - \alpha^{p^n}_{2j\,2s-1} \xi_{2j-1} + \alpha^{p^n}_{2j-1\,2s-1} \xi_{2j} \right)</mrow>
+                <mrow>\qquad + \alpha_{i\,2s-1} \sum_{j=1}^{m} \left( - \alpha^{p^n}_{2j\,2r-1} \xi_{2j-1} + \alpha^{p^n}_{2j-1\,2r-1} \xi_{2j} \right).</mrow>
+            </md>
+            Hence the sums
+            <md>
+                <mrow>\alpha_{i\,2r-1} \alpha^{p^n}_{j\,2s-1} + \alpha_{i\,2s-1} \alpha^{p^n}_{j\,2r-1} \quad (i, j = 1, \dots, 2m;\ r, s = 1, \dots, m)</mrow>
+            </md>
+            must all belong to the <m>GF[p^n]</m>. In like manner, if <m>S</m> transform
+            each of the following three Abelian substitutions (in which
+            <!-- The r of "r =|= s" is printed upright -->
+            <m>r \neq s</m>),
+            <md>
+                <mrow>\begin{array}{ll} \xi'_{2r-1} = \xi_{2r-1} + \xi_{2s-1}, \amp \xi'_{2s} = \xi_{2s} - \xi_{2r}; \\ \xi'_{2r} = \xi_{2r} + \xi_{2s}, \amp \xi'_{2s-1} = \xi_{2s-1} - \xi_{2r-1}; \\ \xi'_{2r} = \xi_{2r} + \xi_{2s-1}, \amp \xi'_{2s} = \xi_{2s} + \xi_{2r-1} \end{array}</mrow>
+            </md>
+            into substitutions belonging to the <m>GF[p^n]</m>, then must the respective
+            sums
+            <md>
+                <mrow>\left\{ \begin{array}{l} \alpha_{i\,2r-1} \alpha^{p^n}_{j\,2s} + \alpha_{i\,2s} \alpha^{p^n}_{j\,2r-1} \\ \alpha_{i\,2r} \alpha^{p^n}_{j\,2s-1} + \alpha_{i\,2s-1} \alpha^{p^n}_{j\,2r} \\ \alpha_{i\,2r} \alpha^{p^n}_{j\,2s} + \alpha_{i\,2s} \alpha^{p^n}_{j\,2r} \end{array} \right\} \quad \left( \begin{array}{l} i, j = 1, \dots, 2m \\ r, s = 1, \dots, m \end{array} \right)</mrow>
+            </md>
+            belong to the <m>GF[p^n]</m>. Combining our results, every sum
+            <!-- Original: 102) -->
+            <md>
+                <mrow xml:id="ch9-eq-102" number="yes">\alpha_{ir} \alpha^{p^n}_{js} + \alpha_{is} \alpha^{p^n}_{jr} \quad (i, j, r, s = 1, \dots, 2m;\ r \neq s)</mrow>
+            </md>
+            belongs to the <m>GF[p^n]</m>.
+        </p>
+        <!-- page 119 (PDF 135) -->
+        <p>
+            Of the coefficients in the <m>i^{\text{th}}</m> row of the matrix of <m>S</m>,
+            we may suppose that <m>\alpha_{ir} \neq 0</m>, for example. If, then,
+            <m>\alpha_{jr} \neq 0</m>, the ratios of the coefficients in the
+            <m>i^{\text{th}}</m> and <m>j^{\text{th}}</m> rows must all belong to the
+            <m>GF[p^n]</m> [by the result following from
+            <xref ref="ch9-eq-101" text="custom">101)</xref>]. If, however,
+            <m>\alpha_{jr} = 0</m>, we may suppose that, for example,
+            <m>\alpha_{js} \neq 0</m> <m>(s \neq r)</m>. Then, by
+            <xref ref="ch9-eq-102" text="custom">102)</xref>, the products
+            <m>\alpha_{ir} \alpha^{p^n}_{js}</m> belong to the <m>GF[p^n]</m>. We have in
+            either case the result that the ratios of the coefficients in the
+            <m>i^{\text{th}}</m> and <m>j^{\text{th}}</m> rows belong to the
+            <m>GF[p^n]</m>. Hence the ratios of all the coefficients in <m>S</m> to any one
+            non-vanishing coefficient belong to the <m>GF[p^n]</m>, so that <m>S</m> may be
+            written
+            <!-- Original: 103) -->
+            <md>
+                <mrow xml:id="ch9-eq-103" number="yes">\xi'_i = \alpha \sum_{j=1}^{2m} \lambda_{ij} \xi_j \qquad (i = 1, \dots, 2m),</mrow>
+            </md>
+            where the <m>\lambda_{ij}</m> belong to the <m>GF[p^n]</m>.
+        </p>
+        <p>
+            Inversely, every hyperabelian substitution of the form
+            <xref ref="ch9-eq-103" text="custom">103)</xref> transforms into itself the
+            Abelian group defined for the <m>GF[p^n]</m>.
+        </p>
+        <p>
+            The conditions that <xref ref="ch9-eq-103" text="custom">103)</xref> shall be
+            hyperabelian are
+            <!-- Original: 104) -->
+            <!-- The range prints "i, j" and "i" with "=" above "<", though the relation is in j and k; kept as printed; \leqq (as ch8) -->
+            <md>
+                <mrow xml:id="ch9-eq-104" number="yes">\sum_{l=1}^{m} \begin{vmatrix} \lambda_{2l-1\,j} \amp \lambda_{2l\,j} \\ \lambda_{2l-1\,k} \amp \lambda_{2l\,k} \end{vmatrix} = \begin{cases} \alpha^{-p^n-1} \amp (\text{if } k = j + 1 = \text{even}) \\ 0 \amp (\text{unless } k = j + 1 = \text{even}) \end{cases}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad (i, j = 1, \dots, 2m;\ i \leqq j).</mrow>
+            </md>
+            The substitution <m>(\lambda_{ij})</m>, or
+            <xref ref="ch9-eq-103" text="custom">103)</xref> with the factor
+            <m>\alpha</m> deleted, therefore belongs to the general Abelian group
+            <m>GA(2m, p^n)</m> and multiplies <m>\Psi</m> by the mark
+            <m>\alpha^{-p^n-1}</m> of the <m>GF[p^n]</m>. If then we set
+            <!-- Original: 105) -->
+            <md>
+                <mrow xml:id="ch9-eq-105" number="yes">\mu_{2l-1\,j} \equiv \lambda_{2l-1\,j}, \quad \mu_{2l\,j} \equiv \alpha^{p^n+1} \lambda_{2l\,j} \qquad \left( \begin{array}{l} l = 1, \dots, m \\ j = 1, \dots, 2m \end{array} \right)</mrow>
+            </md>
+            we find that <m>S = U V_{\alpha}</m>, where
+            <md>
+                <mrow>U\colon \qquad \xi'_i = \sum_{j=1}^{2m} \mu_{ij} \xi_j \qquad (i = 1, \dots, 2m),</mrow>
+            </md>
+            <md>
+                <mrow>V_{\alpha}\colon \qquad \xi'_{2l-1} = \alpha \xi_{2l-1}, \quad \xi'_{2l} = \alpha^{-p^n} \xi_{2l} \quad (l = 1, \dots, m),</mrow>
+            </md>
+            so that <m>V_{\alpha}</m>, and therefore also <m>U</m>, is a hyperabelian
+            substitution. Moreover, in virtue of the relations
+            <xref ref="ch9-eq-104" text="custom">104)</xref> and
+            <xref ref="ch9-eq-105" text="custom">105)</xref>, <m>U</m> belongs to the
+            special Abelian group <m>SA(2m, p^n)</m> and is therefore of determinant unity.
+            The first part of our theorem is therefore proven.
+        </p>
+        <p>
+            If we form a rectangular array of the marks <m>\neq 0</m> of the
+            <m>GF[p^{2n}]</m> with those belonging to the <m>GF[p^n]</m> as first row, the
+            <md>
+                <mrow>p^n + 1 \equiv (p^{2n} - 1) / (p^n - 1)</mrow>
+            </md>
+            <q>multipliers</q> form a set of marks
+            <m>\alpha_1, \alpha_2, \dots, \alpha_{p^n+1}</m> such that none of their ratios
+            belong to the <m>GF[p^n]</m>, while every mark of the <m>GF[p^{2n}]</m> not of
+            this set has with some mark of the set a ratio belonging to the
+            <m>GF[p^n]</m>. Furthermore, the product
+            <!-- page 120 (PDF 136) -->
+            <md>
+                <mrow>V_{\alpha'} V_{\alpha}^{-1}\colon \quad \xi'_{2l-1} = \alpha^{-1} \alpha' \xi_{2l-1}, \quad \xi'_{2l} = \alpha^{p^n} \alpha'^{-p^n} \xi_{2l} \quad (l = 1, \dots, m)</mrow>
+            </md>
+            belongs to <m>SA(2m, p^n)</m> if and only if <m>\alpha^{-1} \alpha'</m> belongs
+            to the <m>GF[p^n]</m>. It follows that the substitutions <m>V_{\alpha_i}</m>
+            <m>(i = 1, 2, \dots, p^n + 1)</m> give the totality of substitutions
+            <m>V_{\alpha}</m> such that <m>V_{\alpha'} V_{\alpha}^{-1}</m> does not belong
+            to <m>SA(2m, p^n)</m>. Hence an identity of the form
+            <!-- The page sets "=" above "<"; written \leqq (as ch8) -->
+            <md>
+                <mrow>U V_{\alpha_i} \equiv U' V_{\alpha_j} \quad (i \text{ and } j \leqq p^n + 1;\ i \neq j)</mrow>
+            </md>
+            is impossible when <m>U</m> and <m>U'</m> both belong to <m>SA(2m, p^n)</m>.
+            Every hyperabelian substitution <xref ref="ch9-eq-103" text="custom">103)</xref>
+            is therefore of the form <m>U V_{\alpha_i}</m>, <m>i</m> being chosen from the
+            series <m>1, 2, \dots, p^n + 1</m>, while an identity
+            <m>U V_{\alpha_i} = U' V_{\alpha_j}</m> requires <m>i = j</m>, <m>U = U'</m>.
+            Hence the number of distinct substitutions
+            <xref ref="ch9-eq-103" text="custom">103)</xref> is
+            <m>(p^n + 1) SA[2m, p^n]</m>. The second part of our theorem is therefore
+            proven.
+        </p>
+    </section>
+
+    <!-- Original: § 132 -->
+    <section xml:id="ch9-art-132">
+        <title/>
+        <p>
+            Those substitutions of the hyperabelian group <m>H(2m, p^{2n})</m> which have
+            determinant unity form a self-conjugate subgroup <m>H'</m> of index
+            <m>p^n + 1</m>. In fact, for <m>\sigma</m> any mark <m>\neq 0</m> of the
+            <m>GF[p^{2n}]</m>, the substitution
+            <md>
+                <mrow>\xi'_1 = \sigma \xi_1, \quad \xi'_2 = \sigma^{-p^n} \xi_2, \quad \xi'_i = \xi_i \quad (i = 3, \dots, 2m)</mrow>
+            </md>
+            belongs to <m>H(2m, p^{2n})</m>. Its determinant <m>\sigma^{-(p^n-1)}</m> can,
+            by choice of <m>\sigma</m>, be made equal to any one of the <m>p^n + 1</m> roots
+            of <m>\Delta^{p^n+1} = 1</m>. Hence there exist hyperabelian substitutions whose
+            determinant <m>\Delta</m> is any root of this equation. By
+            <xref ref="ch9-art-130" text="custom">§ 130</xref>, there are no other values
+            of <m>\Delta</m>.
+        </p>
+        <p>
+            The group <m>H'</m> contains a self-conjugate subgroup formed by the
+            substitutions
+            <!-- Original: 106) -->
+            <md>
+                <mrow xml:id="ch9-eq-106" number="yes">T_{\kappa}\colon \qquad \xi'_i = \kappa \xi_i \quad (i = 1, \dots, 2m) \quad [\kappa^{2m} = 1,\ \kappa^{p^n+1} = 1].</mrow>
+            </md>
+        </p>
+        <p>
+            The quotient-group will be denoted by the symbol <m>HA(2m, p^{2n})</m>. It will
+            be proven <em>simple</em> except in the special cases <m>m = 1</m>,
+            <m>p^n = 2</m> or <m>3</m> (<xref ref="ch9-art-138" text="custom">§§ 138</xref>,
+            145, 148<!-- XREF: §§ 145, 148 (ch10-art-145, ch10-art-148), in Chapter V -->).
+            By the same references its order <m>HA[2m, p^{2n}]</m> is
+            <md>
+                <mrow>\frac{1}{q} (p^{2mn} - 1) p^{n(2m-1)} (p^{n(2m-1)} + 1) p^{n(2m-2)} \dots (p^{2n} - 1) p^n,</mrow>
+            </md>
+            where <m>q</m> denotes the greatest common divisor of <m>2m</m> and
+            <m>p^n + 1</m>. The order of <m>H(2m, p^{2n})</m> is
+            <md>
+                <mrow>(p^{2mn} - 1) p^{n(2m-1)} (p^{n(2m-1)} + 1) p^{n(2m-2)} \dots (p^{2n} - 1) p^n (p^n + 1).</mrow>
+            </md>
+        </p>
+        <p>
+            The Abelian group <m>SA(2m, p^n)</m> has an invariant subgroup formed by the
+            identity and <m>T_{-1}</m>. The quotient-group <m>A(2m, p^n)</m> is simple
+            except in the three cases <m>m = 1</m>, <m>p^n = 2</m>; <m>m = 1</m>,
+            <m>p^n = 3</m>; <m>m = 2</m>, <m>p^n = 2</m>
+            (§ 119<!-- XREF: § 119 (ch7-art-119), in Chapter II -->). But
+            <m>H(2m, p^{2n})</m> contains <m>SA(2m, p^n)</m> as a subgroup. In order that
+            <m>T_{\kappa}</m> shall belong to the latter, the coefficient <m>\kappa</m>
+            must belong to the <m>GF[p^n]</m>. But <m>\kappa^{p^n} = \kappa</m> and
+            <m>\kappa^{p^n+1} = 1</m> require <m>\kappa^2 = 1</m>. Hence
+            <!-- page 121 (PDF 137) -->
+            would <m>T_{\kappa}</m> be the identity or <m>T_{-1}</m>. It follows that
+            <!-- As printed: HA(2m, p^n), not p^{2n} (zoom p137ha) -->
+            <m>A(2m, p^n)</m> is a subgroup of <m>HA(2m, p^n)</m>. We proceed to determine
+            the number of conjugates to the former group within the latter group, using
+            the result of <xref ref="ch9-art-131" text="custom">§ 131</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 133 -->
+    <section xml:id="ch9-art-133">
+        <title/>
+        <!-- Original: Theorem (§ 133), run-in "Theorem. —" -->
+        <theorem xml:id="ch9-thm-133">
+            <statement>
+                <p>
+                    The largest subgroup <m>M'</m> of <m>HA(2m, p^{2n})</m> which transforms
+                    <m>A(2m, p^n)</m> into itself is identical with <m>A(2m, p^n)</m> if
+                    <m>p = 2</m> or if <m>p \gt 2</m> and <m>p^n + 1</m> contains a higher
+                    power of <m>2</m> than <m>m</m> contains; in the remaining case, the
+                    order of <m>M'</m> is double the order of <m>A(2m, p^n)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The determinant of <m>S \equiv U V_{\alpha}</m> being supposed to be unity and
+            that of <m>U</m> being unity, it follows that <m>V_{\alpha}</m> has
+            determinant
+            <!-- Original: 107) -->
+            <md>
+                <mrow xml:id="ch9-eq-107" number="yes">\alpha^{-m(p^n-1)} = 1.</mrow>
+            </md>
+            Now <m>V_{\alpha}</m> and <m>T_{\kappa} V_{\alpha}</m> correspond in the
+            quotient-group <m>HA(2m, p^{2n})</m> to the same operator. We investigate the
+            conditions under which <m>T_{\kappa} V_{\alpha}</m> has its coefficients in the
+            <m>GF[p^n]</m>. The necessary and sufficient condition is seen to be
+            <md>
+                <mrow>(\kappa \alpha)^{p^n-1} = 1.</mrow>
+            </md>
+            Hence must <m>\kappa^2 = \alpha^{p^n-1}</m> and therefore
+            <md>
+                <mrow>\alpha^{\frac{1}{2} (p^{2n}-1)} = \kappa^{p^n+1} = 1,</mrow>
+            </md>
+            or <m>\alpha</m> must be a square in the <m>GF[p^{2n}]</m>. The remaining
+            condition <m>\kappa^{2m} = 1</m> becomes an identity in virtue of
+            <xref ref="ch9-eq-107" text="custom">107)</xref>. Hence, if the solutions of
+            <xref ref="ch9-eq-107" text="custom">107)</xref> are all squares in the
+            <m>GF[p^{2n}]</m>, the substitution <m>S = U V_{\alpha}</m> will correspond in
+            the quotient-group to an operator belonging to <m>A(2m, p^n)</m>. But, if there
+            occur not-squares as solutions of
+            <xref ref="ch9-eq-107" text="custom">107)</xref>, the resulting substitutions
+            <m>V_{\alpha}</m> may be expressed as products <m>V_{\nu} V_{\beta^2}</m>,
+            <m>\nu</m> being a particular not-square. Then <m>V_{\beta^2}</m> corresponds
+            in the quotient-group to an operator of <m>A(2m, p^n)</m>, while
+            <m>V_{\nu}</m> does not. In this case the group <m>A(2m, p^n)</m> is
+            transformed into itself by a subgroup of <m>HA(2m, p^{2n})</m> of double the
+            order of <m>A(2m, p^n)</m>.
+        </p>
+        <p>
+            For <m>p = 2</m>, the theorem follows at once since every mark of the
+            <m>GF[2^{2n}]</m> is a square. For <m>p \gt 2</m>, we are to determine in what
+            cases <xref ref="ch9-eq-107" text="custom">107)</xref> has as its solutions in
+            the <m>GF[p^{2n}]</m> only squares. A common solution of the pair of equations
+            <!-- Original: 108) -->
+            <md>
+                <mrow xml:id="ch9-eq-108" number="yes">\alpha^{m(p^n-1)} = 1, \quad \alpha^{p^{2n}-1} = 1</mrow>
+            </md>
+            is required to be a solution of <m>\alpha^{\frac{1}{2} (p^{2n}-1)} = 1</m>. A
+            common solution of <xref ref="ch9-eq-108" text="custom">108)</xref> satisfies
+            <m>\alpha^{d(p^n-1)} = 1</m>, where <m>d</m> is the greatest common divisor of
+            <m>m</m> and <m>p^n + 1</m>. The condition is therefore that <m>d</m> shall
+            divide <m>\frac{1}{2} (p^n + 1)</m>. It is satisfied if, and only if,
+            <m>p^n + 1</m> contains <m>2</m> to a higher power than <m>m</m> does.
+        </p>
+        <!-- page 122 (PDF 138) -->
+        <!-- Original: Corollary (§ 133), run-in "Corollary. —" -->
+        <corollary xml:id="ch9-cor-133">
+            <statement>
+                <p>
+                    If <m>g = 1</m> or <m>2</m> according as the order of <m>M'</m> is equal
+                    or is double the order of <m>A(2m, p^n)</m>, the number of subgroups of
+                    <m>HA(2m, p^{2n})</m> conjugate with <m>A(2m, p^n)</m> is
+                    <!-- The sign at the end of the first line is faint; its three bars show at 900 dpi (zoom p138sign) -->
+                    <md>
+                        <mrow>HA[2m, p^{2n}] \div g \cdot A[2m, p^n] \equiv</mrow>
+                        <mrow>\frac{a}{gq} (p^{n(2m-1)} + 1) p^{n(2m-2)} (p^{n(2m-3)} + 1) p^{n(2m-4)} \dots (p^{3n} + 1) p^{2n},</mrow>
+                    </md>
+                    where <m>a = 1</m> if <m>p = 2</m>, <m>a = 2</m> if <m>p \gt 2</m>, and
+                    <m>q</m> denotes the greatest common divisor of <m>2m</m> and
+                    <m>p^n + 1</m>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 134 -->
+    <section xml:id="ch9-art-134">
+        <title/>
+        <p>
+            The conditions that the quaternary substitution in the <m>GF[p^{2n}]</m>
+            <!-- Original: 109) -->
+            <md>
+                <mrow xml:id="ch9-eq-109" number="yes">\begin{array}{ll} \xi'_1 = \alpha_{11} \xi_1 + \alpha_{13} \xi_3, \amp \xi'_2 = \alpha_{22} \xi_2 + \alpha_{24} \xi_4, \\ \xi'_3 = \alpha_{31} \xi_1 + \alpha_{33} \xi_3, \amp \xi'_4 = \alpha_{42} \xi_2 + \alpha_{44} \xi_4, \end{array}</mrow>
+            </md>
+            shall be hyperabelian include the following:
+            <md>
+                <mrow>\alpha_{11} \alpha^{p^n}_{22} + \alpha_{31} \alpha^{p^n}_{42} = 1, \quad \alpha_{11} \alpha^{p^n}_{24} + \alpha_{31} \alpha^{p^n}_{44} = 0,</mrow>
+                <mrow>\alpha_{13} \alpha^{p^n}_{22} + \alpha_{33} \alpha^{p^n}_{42} = 0, \quad \alpha_{13} \alpha^{p^n}_{24} + \alpha_{33} \alpha^{p^n}_{44} = 1.</mrow>
+            </md>
+            Setting <m>\Delta \equiv \alpha_{22} \alpha_{44} - \alpha_{24} \alpha_{42}</m>, we
+            find from these conditions that
+            <md>
+                <mrow>\alpha_{11} \Delta^{p^n} = \alpha^{p^n}_{44}, \quad \alpha_{31} \Delta^{p^n} = - \alpha^{p^n}_{24}, \quad \alpha_{13} \Delta^{p^n} = - \alpha^{p^n}_{42}, \quad \alpha_{33} \Delta^{p^n} = \alpha^{p^n}_{22}.</mrow>
+            </md>
+            The above substitution then takes the form
+            <md>
+                <mrow>T\colon \quad \left\{ \begin{array}{ll} \xi'_1 = \left( \dfrac{\alpha_{44}}{\Delta} \right)^{p^n} \xi_1 - \left( \dfrac{\alpha_{42}}{\Delta} \right)^{p^n} \xi_3, \amp \xi'_2 = \alpha_{22} \xi_2 + \alpha_{24} \xi_4, \\ \xi'_3 = - \left( \dfrac{\alpha_{24}}{\Delta} \right)^{p^n} \xi_1 + \left( \dfrac{\alpha_{22}}{\Delta} \right)^{p^n} \xi_3, \amp \xi'_4 = \alpha_{42} \xi_2 + \alpha_{44} \xi_4. \end{array} \right.</mrow>
+            </md>
+            Inversely, the substitution <m>T</m> is seen to leave absolutely invariant
+            <md>
+                <mrow>\xi_1 \xi_2^{p^n} - \xi_2 \xi_1^{p^n} + \xi_3 \xi_4^{p^n} - \xi_4 \xi_3^{p^n}</mrow>
+            </md>
+            if <m>\alpha_{22}</m>, <m>\alpha_{24}</m>, <m>\alpha_{42}</m>,
+            <m>\alpha_{44}</m> belong to the <m>GF[p^{2n}]</m>, so that <m>T</m> belongs to
+            <m>H(4, p^{2n})</m>. The totality of the substitutions <m>T</m> forms a group
+            <m>G</m> holoedrically isomorphic with the general binary linear group
+            <m>GLH(2, p^{2n})</m>. Among the substitutions <m>T</m> occur the simple ones of
+            the form
+            <md>
+                <mrow>T_1\colon \quad \begin{array}{ll} \xi'_1 = A^{-p^n} \xi_1, \amp \xi'_3 = - B^{p^n} \xi_1 + A^{p^n} \xi_3, \\ \xi'_2 = A \xi_2 + B \xi_4, \amp \xi'_4 = A^{-1} \xi_4, \end{array}</mrow>
+            </md>
+            where <m>A</m> and <m>B</m> are arbitrary marks of the <m>GF[p^{2n}]</m> such
+            that <m>A \neq 0</m>.
+        </p>
+        <p>
+            We proceed to determine every hyperabelian substitution
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{4} \alpha_{ij} \xi_j \qquad (i = 1, \dots, 4)</mrow>
+            </md>
+            which transforms the subgroup <m>G</m> into itself. The product
+            <m>S^{-1} T_1 S</m>,
+            <!-- page 123 (PDF 139) -->
+            <md>
+                <mrow>\xi'_i = (\alpha_{i1} A^{-p^n} - \alpha_{i3} B^{p^n}) \sum_{j=1,2} \left( \alpha^{p^n}_{2j\,2} \xi_{2j-1} - \alpha^{p^n}_{2j-1\,2} \xi_{2j} \right)</mrow>
+                <mrow>\quad + \alpha_{i2} A \sum_{j} \left( - \alpha^{p^n}_{2j\,1} \xi_{2j-1} + \alpha^{p^n}_{2j-1\,1} \xi_{2j} \right) + \alpha_{i3} A^{p^n} \sum_{j} \left( \alpha^{p^n}_{2j\,4} \xi_{2j-1} - \alpha^{p^n}_{2j-1\,4} \xi_{2j} \right)</mrow>
+                <mrow>\quad + (\alpha_{i2} B + \alpha_{i4} A^{-1}) \sum_{j} \left( - \alpha^{p^n}_{2j\,3} \xi_{2j-1} + \alpha^{p^n}_{2j-1\,3} \xi_{2j} \right),</mrow>
+            </md>
+            must belong to <m>G</m>. Hence the coefficient of <m>\xi_{2j-1}</m> must vanish
+            if <m>i</m> be even and that of <m>\xi_{2j}</m> if <m>i</m> be odd. Taking
+            first <m>B = 0</m>, we find, after dropping the common factor
+            <m>(-1)^k</m>,
+            <md>
+                <mrow>\alpha_{i1} \alpha^{p^n}_{k2} A^{-p^n} - \alpha_{i2} \alpha^{p^n}_{k1} A + \alpha_{i3} \alpha^{p^n}_{k4} A^{p^n} - \alpha_{i4} \alpha^{p^n}_{k3} A^{-1} = 0,</mrow>
+            </md>
+            where <m>i</m> and <m>k</m> are both even or both odd.
+        </p>
+        <p>
+            If <m>p^n \gt 2</m>, this leads to an equation in <m>A</m> of degree
+            <m>2p^n \lt p^{2n} - 1</m>. Being true for every <m>A \neq 0</m>, it is
+            therefore an identity, so that
+            <!-- Original: 110) -->
+            <md>
+                <mrow xml:id="ch9-eq-110" number="yes">\alpha_{i1} \alpha_{k2} = 0, \quad \alpha_{i3} \alpha_{k4} = 0 \quad (i, k \text{ both even or both odd}).</mrow>
+            </md>
+        </p>
+        <p>
+            Taking next the terms in <m>B</m>, which can have two values <m>\neq 0</m>, we
+            find
+            <!-- Original: 111) -->
+            <md>
+                <mrow xml:id="ch9-eq-111" number="yes">\alpha_{i3} \alpha_{k2} = 0 \quad (i, k \text{ both even or both odd}).</mrow>
+            </md>
+        </p>
+        <p>
+            Similarly, if <m>S</m> transform the following substitution of the form
+            <m>T</m>,
+            <md>
+                <mrow>T_2\colon \quad \begin{array}{ll} \xi'_1 = D^{p^n} \xi_1 - C^{p^n} \xi_3, \amp \xi'_3 = D^{-p^n} \xi_3, \\ \xi'_2 = D^{-1} \xi_2, \amp \xi'_4 = C \xi_2 + D \xi_4, \end{array}</mrow>
+            </md>
+            into a substitution of <m>G</m>, we find from the terms in <m>C</m> that
+            <!-- Original: 112) -->
+            <md>
+                <mrow xml:id="ch9-eq-112" number="yes">\alpha_{i1} \alpha_{k4} = 0 \quad (i, k \text{ both even or both odd}).</mrow>
+            </md>
+        </p>
+        <p>
+            If any <m>\alpha_{ij} \neq 0</m>, <m>i</m> and <m>j</m> being both even or both
+            odd, the substitution <m>S</m> reduces to the form
+            <xref ref="ch9-eq-109" text="custom">109)</xref> and must therefore belong to
+            <m>G</m>. In fact, the relations <xref ref="ch9-eq-110" text="custom">110)</xref>,
+            <xref ref="ch9-eq-111" text="custom">111)</xref> and
+            <xref ref="ch9-eq-112" text="custom">112)</xref>, holding if
+            <m>p^n \gt 2</m>, may be combined as follows:
+            <!-- Original: 113) -->
+            <md>
+                <mrow xml:id="ch9-eq-113" number="yes">\alpha_{2i-1\,2l-1} \alpha_{2k-1\,2\lambda} = 0, \quad \alpha_{2i\,2l-1} \alpha_{2k\,2\lambda} = 0 \quad (i, l, k, \lambda = 1, 2).</mrow>
+            </md>
+            Hence, if <m>\alpha_{2i_1-1\,2l_1-1} \neq 0</m>, we get
+            <m>\alpha_{2k-1\,2\lambda} = 0</m> <m>(k, \lambda = 1, 2)</m>. Then, for fixed
+            <m>\lambda</m>, <m>\alpha_{2k\,2\lambda}</m> is not zero for both <m>k = 1</m>
+            and <m>k = 2</m>, since otherwise all the coefficients in the
+            <m>2\lambda^{\text{th}}</m> column would be zero and therefore the determinant
+            of <m>S</m> would vanish. It follows therefore from the second set of relations
+            <xref ref="ch9-eq-113" text="custom">113)</xref> that
+            <m>\alpha_{2i\,2l-1} = 0</m> <m>(i, l = 1, 2)</m>. Hence <m>S</m> has the form
+            <xref ref="ch9-eq-109" text="custom">109)</xref>. Similarly, the hypothesis
+            <m>\alpha_{2k_1\,2\lambda_1} \neq 0</m> requires, successively,
+            <md>
+                <mrow>\alpha_{2i\,2l-1} = 0 \quad (i, l = 1, 2); \qquad \alpha_{2k-1\,2\lambda} = 0 \quad (k, \lambda = 1, 2).</mrow>
+            </md>
+        </p>
+        <!-- page 124 (PDF 140) -->
+        <p>
+            If every <m>\alpha_{ij} = 0</m>, when <m>i</m> and <m>j</m> are both even or both
+            odd, for <m>p^n \gt 2</m>, <m>S</m> reduces at once to the form
+            <md>
+                <mrow>\xi'_1 = \alpha_{12} \xi_2 + \alpha_{14} \xi_4, \quad \xi'_2 = \alpha_{21} \xi_1 + \alpha_{23} \xi_3,</mrow>
+                <mrow>\xi'_3 = \alpha_{32} \xi_2 + \alpha_{34} \xi_4, \quad \xi'_4 = \alpha_{41} \xi_1 + \alpha_{43} \xi_3.</mrow>
+            </md>
+            This is of the form <m>Vg</m>, where <m>g</m> is of the form
+            <xref ref="ch9-eq-109" text="custom">109)</xref> and <m>V</m> denotes the
+            hyperabelian substitution not in <m>G</m>,
+            <md>
+                <mrow>V\colon \quad \xi'_1 = - \xi_2, \quad \xi'_2 = \xi_1, \quad \xi'_3 = - \xi_4, \quad \xi'_4 = \xi_3.</mrow>
+            </md>
+            The theorem stated below has thus been proven for <m>p^n \gt 2</m>.
+        </p>
+        <p>
+            <!-- The page sets "=" above ">" (zoom p140geq); written \geqq, as \leqq for "=" above "<" -->
+            For <m>p^n \geqq 2</m>, we consider the reciprocal of <m>S</m> and find the
+            conditions corresponding to <xref ref="ch9-eq-111" text="custom">111)</xref> and
+            <xref ref="ch9-eq-112" text="custom">112)</xref> that <m>S^{-1}</m> shall
+            transform <m>T_1</m> and <m>T_2</m> into substitutions belonging to <m>G</m>,
+            viz.,
+            <!-- Original: 114) -->
+            <md>
+                <mrow xml:id="ch9-eq-114" number="yes">\alpha_{1i} \alpha_{4k} = 0, \quad \alpha_{2i} \alpha_{3k} = 0 \quad (i, k \text{ both even or both odd}).</mrow>
+            </md>
+        </p>
+        <p>
+            By <xref ref="ch9-eq-111" text="custom">111)</xref>,
+            <xref ref="ch9-eq-112" text="custom">112)</xref>,
+            <xref ref="ch9-eq-114" text="custom">114)</xref>, <m>S</m> must be of the form
+            <m>g</m> or <m>Vg</m>, <m>g</m> being of the type
+            <xref ref="ch9-eq-109" text="custom">109)</xref>. To illustrate the method of
+            proof, let <m>\alpha_{13} \neq 0</m>. Then <m>\alpha_{41} = \alpha_{43} = 0</m>
+            by <xref ref="ch9-eq-114" text="custom">114)</xref>. Since <m>\alpha_{42}</m>
+            and <m>\alpha_{44}</m> can therefore not both vanish,
+            <m>\alpha_{12} = \alpha_{14} = 0</m> by
+            <xref ref="ch9-eq-114" text="custom">114)</xref>. Likewise from
+            <xref ref="ch9-eq-111" text="custom">111)</xref>
+            <m>\alpha_{12} = \alpha_{32} = 0</m>, <m>\alpha_{23} = \alpha_{43} = 0</m>. The
+            hyperabelian condition involving the coefficients of the first and third rows
+            then gives <m>\alpha_{13} \alpha^{p^n}_{34} = 0</m>, whence
+            <m>\alpha_{34} = 0</m>. Then <m>\alpha_{31}</m> and <m>\alpha_{33}</m> can not
+            both vanish, so that <m>\alpha_{21} = 0</m> by
+            <xref ref="ch9-eq-114" text="custom">114)</xref>. Hence <m>S</m> has the form
+            <xref ref="ch9-eq-109" text="custom">109)</xref>.
+        </p>
+        <p>
+            The order of <m>G</m> is <m>(p^{4n} - 1)(p^{4n} - p^{2n})</m> by
+            § 99<!-- XREF: § 99 (ch6-art-99), in Chapter I -->. The order of
+            <m>H(4, p^{2n})</m> is
+            <m>(p^{4n} - 1) p^{3n} (p^{3n} + 1) p^{2n} (p^{2n} - 1) p^n (p^n + 1)</m> by
+            <xref ref="ch9-art-132" text="custom">§ 132</xref>.
+        </p>
+        <!-- Original: Theorem (§ 134), run-in "Theorem. —" -->
+        <theorem xml:id="ch9-thm-134">
+            <statement>
+                <p>
+                    The quaternary hyperabelian substitutions <m>T</m> with coefficients in
+                    the <m>GF[p^{2n}]</m> form a group <m>G</m> holoedrically isomorphic
+                    with <m>GLH(2, p^{2n})</m>. The only substitutions of
+                    <m>H(4, p^{2n})</m> which transform the subgroup <m>G</m> into itself are
+                    of the form <m>T</m> or <m>VT</m>.
+                    <!-- As printed: H(4, p^n), not p^{2n} (zoom p140thm) -->
+                    <m>H(4, p^n)</m> contains exactly
+                    <!-- The sign after N is faint; three bars show at 900 dpi (zoom p140N) -->
+                    <m>N \equiv \frac{1}{2} (p^{3n} + 1) p^{3n} (p^n + 1) p^n</m> subgroups
+                    conjugate with <m>G</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 135 -->
+    <section xml:id="ch9-art-135">
+        <title/>
+        <p>
+            Consider the subgroup <m>H'</m> formed of the substitutions of
+            <m>H(4, p^{2n})</m> of determinant unity. By
+            <xref ref="ch9-art-132" text="custom">§ 132</xref>, its index is
+            <m>p^n + 1</m>. The determinant of the substitution <m>T</m> is seen to equal
+            <m>\Delta^{-p^n+1}</m>. Those substitutions <m>T</m> in the
+            <m>GF[p^{2n}]</m> whose determinant is unity form a group <m>G'</m> of order
+            <m>(p^{4n} - 1) p^{2n} (p^n - 1)</m>. Since <m>T_1</m> and <m>T_2</m> are of
+            determinant unity, the proof in <xref ref="ch9-art-134" text="custom">§ 134</xref>
+            leads to the following theorem:
+        </p>
+        <!-- Original: unnumbered italic statement (§ 135), no heading -->
+        <theorem xml:id="ch9-thm-135">
+            <statement>
+                <p>
+                    Within the group <m>H'</m> of quaternary hyperabelian substitutions in
+                    the <m>GF[p^{2n}]</m> of determinant unity, the subgroup <m>G'</m> of the
+                    substitutions <m>T</m> of determinant unity forms one of a complete set
+                    of <m>N</m> conjugate subgroups, each being holoedrically isomorphic with
+                    the group of binary
+                    <!-- page 125 (PDF 141) -->
+                    linear substitutions in the <m>GF[p^{2n}]</m> with determinant in the
+                    <!-- As printed: "GF]p^n]", the first bracket reversed (zoom p141br) -->
+                    <m>GF]p^n]</m>. The only substitutions of <m>H'</m> which transform
+                    <m>G'</m> into itself are the substitutions <m>g'</m> of <m>G'</m> and the
+                    products <m>Vg'</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 136 -->
+    <section xml:id="ch9-art-136">
+        <title/>
+        <p>
+            The substitutions <m>T</m> for which <m>\Delta = 1</m> form a group
+            <m>G_1</m> holoedrically isomorphic with the group of binary linear homogeneous
+            substitutions of determinant unity in the <m>GF[p^{2n}]</m>. Since <m>G_1</m>
+            contains <m>T_1</m> and <m>T_2</m>, it follows from
+            <xref ref="ch9-art-134" text="custom">§ 134</xref> that <m>g'</m> and
+            <m>Vg'</m> (<m>g'</m> in <m>G'</m>) are the only substitutions of <m>H'</m>
+            which transform <m>G_1</m> into itself. Hence <m>G_1</m> is one of a complete
+            set of <m>N</m> conjugate subgroups of <m>H'</m>.
+        </p>
+        <p>
+            For <m>p = 2</m>, <m>H'</m> is the simple group <m>HA(4, 2^{2n})</m> and
+            <m>G_1</m> is the simple group <m>LF(2, 2^{2n})</m>. For <m>p \gt 2</m>, we
+            pass from <m>H'</m> to the simple quotient-group <m>HA(4, p^{2n})</m> by making
+            the substitutions <m>T_{\kappa}</m>
+            <xref ref="ch9-eq-106" text="custom">106)</xref> correspond to the identity. In
+            particular, <m>T_{-1}</m> corresponds to the identity, so that <m>G_1</m>
+            becomes <m>LF(2, p^{2n})</m>. The only <m>T_{\kappa}</m> belonging to
+            <m>G_1</m> are <m>T_{-1}</m> and the identity. We have therefore proven the
+        </p>
+        <!-- Original: Theorem (§ 136), run-in "Theorem. —" -->
+        <theorem xml:id="ch9-thm-136">
+            <statement>
+                <p>
+                    The simple group <m>HA(4, p^{2n})</m> contains a complete set of
+                    <m>\frac{1}{2} (p^{3n} + 1) p^{3n} (p^n + 1) p^n</m> simple conjugate
+                    subgroups <m>LF(2, p^{2n})</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 137 -->
+    <section xml:id="ch9-art-137">
+        <title/>
+        <!-- Original: Theorem (§ 137), run-in "Theorem. —" -->
+        <theorem xml:id="ch9-thm-137">
+            <statement>
+                <p>
+                    The group of hyperabelian substitutions <m>S</m> of determinant unity on
+                    <m>2</m> indices with coefficients in the <m>GF[p^{2n}]</m> is identical
+                    with the group of binary linear substitutions of determinant unity with
+                    coefficients in the <m>GF[p^n]</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For <m>m = 1</m>, the conditions <xref ref="ch9-eq-98" text="custom">98)</xref>
+            and <xref ref="ch9-eq-99" text="custom">99)</xref> that <m>S</m> shall be
+            hyperabelian are
+            <md>
+                <mrow>\alpha_{11} \alpha^{p^n}_{22} - \alpha_{21} \alpha^{p^n}_{12} = 1, \quad \alpha_{11} \alpha^{p^n}_{21} - \alpha_{21} \alpha^{p^n}_{11} = 0, \quad \alpha_{12} \alpha^{p^n}_{22} - \alpha_{22} \alpha^{p^n}_{12} = 0,</mrow>
+                <mrow>\alpha^{p^n}_{11} \alpha_{22} - \alpha^{p^n}_{12} \alpha_{21} = 1, \quad \alpha^{p^n}_{11} \alpha_{12} - \alpha^{p^n}_{12} \alpha_{11} = 0, \quad \alpha^{p^n}_{21} \alpha_{22} - \alpha^{p^n}_{22} \alpha_{21} = 0.</mrow>
+            </md>
+            Hence the products <m>\alpha_{11} \alpha^{p^n}_{22}</m>,
+            <m>\alpha_{11} \alpha^{p^n}_{21}</m>, <m>\alpha_{11} \alpha^{p^n}_{12}</m> belong
+            to the <m>GF[p^n]</m>, being equal to their own <m>(p^n)^{\text{th}}</m> powers.
+            Hence if <m>\alpha_{11} \neq 0</m>, the ratios of <m>\alpha_{22}</m>,
+            <m>\alpha_{21}</m>, <m>\alpha_{12}</m> to <m>\alpha_{11}</m> all belong to the
+            <m>GF[p^n]</m>. Similarly, the products <m>\alpha_{22} \alpha^{p^n}_{11}</m>,
+            <m>\alpha_{22} \alpha^{p^n}_{12}</m>, <m>\alpha_{22} \alpha^{p^n}_{21}</m> all
+            belong to the <m>GF[p^n]</m> and therefore, if <m>\alpha_{22} \neq 0</m>, the
+            ratios of <m>\alpha_{21}</m>, <m>\alpha_{12}</m>, <m>\alpha_{11}</m> to
+            <m>\alpha_{22}</m> all belong to the <m>GF[p^n]</m>. Finally, if
+            <m>\alpha_{11} = \alpha_{22} = 0</m>, we have
+            <m>\alpha_{21} \alpha^{p^n}_{12} = -1</m>, so that the ratio of
+            <m>\alpha_{21}</m> to <m>\alpha_{12}</m> belongs to the <m>GF[p^n]</m>. In every
+            case, <m>S</m> has the form
+            <md>
+                <mrow>\xi'_1 = \alpha (a_{11} \xi_1 + a_{12} \xi_2), \quad \xi'_2 = \alpha (a_{21} \xi_1 + a_{22} \xi_2)</mrow>
+            </md>
+            where the <m>a_{ij}</m> belong to the <m>GF[p^n]</m>. Since it is to be
+            hyperabelian and since it is to have determinant unity, we have the respective
+            relations
+            <md>
+                <mrow>\alpha^{p^n+1} (a_{11} a_{22} - a_{12} a_{21}) = 1, \quad \alpha^2 (a_{11} a_{22} - a_{12} a_{21}) = 1.</mrow>
+            </md>
+            Hence, by division, <m>\alpha^{p^n-1} = 1</m>, or <m>\alpha</m> belongs to the
+            <m>GF[p^n]</m>.
+        </p>
+        <!-- page 126 (PDF 142) -->
+        <!-- Original: Corollary I (§ 137), run-in "Corollary I. —" -->
+        <corollary xml:id="ch9-cor-137-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    <m>HA(2, p^{2n}) \equiv A(2, p^n) \equiv LF(2, p^n)</m>.
+                </p>
+            </statement>
+        </corollary>
+        <!-- Original: Corollary II (§ 137), run-in "Corollary II. —" -->
+        <corollary xml:id="ch9-cor-137-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    The group of all binary hyperabelian substitutions in the
+                    <m>GF[p^{2n}]</m> taken fractionally is the group of all linear
+                    fractional substitutions in the <m>GF[p^n]</m>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 138 -->
+    <section xml:id="ch9-art-138">
+        <title/>
+        <p>
+            In virtue of the transformation of indices,
+            <md>
+                <mrow>\eta_1 \equiv J \xi_1 + \xi_2, \quad \eta_2 \equiv \rho J^{p^n} \xi_1 + \rho \xi_2,</mrow>
+            </md>
+            where <m>J</m> and <m>\rho</m> are primitive roots of the respective equations
+            <md>
+                <mrow>J^{p^n+1} = 1, \quad \rho^{p^n+1} = -1,</mrow>
+            </md>
+            we have the following identity
+            <md>
+                <mrow>\eta_1^{p^n+1} + \eta_2^{p^n+1} \equiv \left( J - J^{p^n} \right) \left( \xi_1 \xi_2^{p^n} - \xi_2 \xi_1^{p^n} \right).</mrow>
+            </md>
+            Hence the hyperabelian group on <m>2m</m> indices with coefficients in the
+            <m>GF[p^{2n}]</m> is holoedrically isomorphic with the group on <m>2m</m>
+            indices in the <m>GF[p^{2n}]</m> defined by the invariant
+            <md>
+                <mrow>\eta_1^{p^n+1} + \eta_2^{p^n+1} + \dots + \eta_{2m}^{p^n+1}.</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
