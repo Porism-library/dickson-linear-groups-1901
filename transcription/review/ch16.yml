@@ -1,0 +1,39 @@
+entry: ch16
+decisions:
+  - pdf_page: 259
+    where: "§ 225, τ ≡ σ^{1+p^n+p^{2n}} after the type A display"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints the last exponent as p^{n2} (n, then a 2 of the same size beside it, not n^2), a misprint for p^{2n}. Kept as printed, p^{n 2}, with an 'As printed' comment."
+  - pdf_page: 259
+    where: "§ 225, last line: \"such that T is the transformed of S\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The glyph is this font's italic T with its thin, curved crossbar, the same shape as in \"transforms S into T\" higher on the page. The transcription's T is right."
+  - pdf_page: 262
+    where: "§ 226, closing theorem, \"(1/d)(p^{2n}+p^n+1).\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "On the page the expression stands centred on its own line, not wrapped to the left margin, so it is a display, as transcribed."
+  - pdf_page: 262
+    where: "§ 227, \"a substitution T whose ...\" and \"The canonical form of T is then B\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed, both are the italic T with a light crossbar (still visible at the top left). The same substitution is called T in the next sentence."
+  - pdf_page: 266
+    where: "§ 229, after the display for V: \"Let M_i be a mark ≠ 0 ...\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The line is indented on the page, so a new paragraph begins there. The p is closed after the display and a new p opened."
+  - pdf_page: 270
+    where: "§ 232, products \"T, (xyz)T, (xzy)T\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The middle glyph is the same italic T as the other two. T is right."
+summary: "Two fixes: the misprinted exponent p^{n2} on p. 243 is now kept as printed with a comment, and a missed paragraph break on p. 250 is restored. The four supposed 'I for T' readings are this font's italic T, and the § 226 expression really is a centred display."

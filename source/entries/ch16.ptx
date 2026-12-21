@@ -1,8 +1,1451 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XI. Operators and cyclic subgroups of the simple group LF(3, p^n) -->
 <chapter xml:id="ch16" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Operators and cyclic subgroups of the simple group LF(3, p^n)</title>
-    <p>
-        Not yet transcribed (printed pages 242-260).
-    </p>
+    <!-- page 242 (PDF 258) -->
+    <!-- The heading prints "OPERATORS AND CYCLIC SUBGROUPS OF THE SIMPLE GROUP LF(3, p^n).1)"; its footnote hangs on the first words of § 224, since a title can hold no footnote -->
+    <title>Operators and cyclic subgroups of the simple group <m>LF(3, p^n)</m></title>
+    <!-- The running head prints "OPERATORS AND CYCLIC SUBGROUPS etc." (p. 243) -->
+    <shorttitle>Operators and cyclic subgroups etc.</shorttitle>
+
+    <!-- Original: § 224 -->
+    <section xml:id="ch16-art-224">
+        <title/>
+        <p>
+            <!-- The page prints a broken opening parenthesis in "LF(3, p^n)" -->
+            By<!-- Original: footnote 1) on the chapter heading --><fn xml:id="ch16-fn-heading">For <m>n = 1</m>, Burnside, <pubtitle>Proceed. Lond. Math. Soc.</pubtitle>, vol. 26, pp. 58<mdash/>106; for general <m>n</m>, Dickson, <pubtitle>Amer. Journ.</pubtitle>, vol. 22, pp. 231<mdash/>252, where certain errors in Burnside's paper are pointed out.</fn>
+            § 108<!-- XREF: ch6, § 108 --> the group <m>G \equiv LF(3, p^n)</m> of all
+            substitutions of determinant 1,
+            <md>
+                <mrow>S\colon \quad x' = \frac{\alpha_{11} x + \alpha_{12} y + \alpha_{13}}{\alpha_{31} x + \alpha_{32} y + \alpha_{33}}, \quad y' = \frac{\alpha_{21} x + \alpha_{22} y + \alpha_{23}}{\alpha_{31} x + \alpha_{32} y + \alpha_{33}}, \quad | \alpha_{ij} | = 1,</mrow>
+            </md>
+            in which the coefficients <m>\alpha_{ij}</m> belong to the <m>GF[p^n]</m>, is a
+            simple group of order
+            <md>
+                <mrow>N \equiv \frac{1}{d} (p^{3n} - 1)(p^{2n} - 1) p^{3n},</mrow>
+            </md>
+            where <m>d</m> is the greatest common divisor of 3 and <m>p^n - 1</m>, so that
+            <md>
+                <mrow>d = 1, \text{ if } p^n = 3^n \text{ or } 3l - 1; \quad d = 3, \text{ if } p^n = 3l + 1.</mrow>
+            </md>
+            The equation <m>\tau^3 = 1</m> has in the <m>GF[p^n]</m> a single root
+            <m>\theta = 1</m>, if <m>d = 1</m>; but has three roots <m>\theta, \theta^2,
+            \theta^3 \equiv 1</m>, if <m>d = 3</m>. Hence, if <m>d = 1</m>, there is a single
+            homogeneous substitution of determinant unity
+            <md>
+                <mrow>\Sigma\colon \qquad \xi'_i = \alpha_{i1} \xi_1 + \alpha_{i2} \xi_2 + \alpha_{i3} \xi_3 \qquad (i = 1, 2, 3)</mrow>
+            </md>
+            which, when taken fractionally, leads to the non-homogeneous substitution
+            <m>S</m>. If <m>d = 3</m>, let <m>\Theta</m> denote the homogeneous substitution
+            of determinant unity which multiplies each index by <m>\theta</m>. Then there are
+            exactly the three homogeneous substitutions of determinant unity,
+            <m>\Sigma, \Theta \Sigma \equiv \Sigma \Theta, \Theta^2 \Sigma \equiv \Sigma \Theta^2</m>:
+            <md>
+                <mrow>\Theta^r \Sigma\colon \qquad \xi'_i = \theta^r (\alpha_{i1} \xi_1 + \alpha_{i2} \xi_2 + \alpha_{i3} \xi_3) \qquad (i = 1, 2, 3),</mrow>
+            </md>
+            which, when taken fractionally, lead to the non-homogeneous substitution
+            <m>S</m>. Combining the two cases, we may employ the group of ternary linear
+            homogeneous substitutions of determinant unity in place of the group <m>G</m>
+            provided we consider to be identical the <m>d</m> substitutions
+            <m>\Sigma</m>, <m>\Theta \Sigma</m> and <m>\Theta^2 \Sigma</m>. Under this
+            convention concerning the homogeneous substitutions, we employ henceforth the
+            homogeneous notation for the substitutions of the group <m>G</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 225 -->
+    <section xml:id="ch16-art-225">
+        <title/>
+        <p>
+            Any substitution of <m>G</m> can be reduced by a linear ternary transformation of
+            indices (not necessarily in the <m>GF[p^n]</m> and not necessarily of determinant
+            unity) to one of the canonical forms <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>,
+            <m>E</m> of § 222<!-- XREF: ch15, § 222 -->. In the present case, the determinants
+            of <m>A, \dots, E</m> must be unity.
+        </p>
+        <!-- page 243 (PDF 259) -->
+        <p>
+            If two substitutions <m>S</m> and <m>T</m> of the group <m>G</m> have the same
+            canonical form, there exists (§ 216<!-- XREF: ch15, § 216 -->) a ternary
+            homogeneous substitution <m>W</m> belonging to the <m>GF[p^n]</m> such that
+            <m>T = W^{-1} S W</m>. It remains to consider whether or not there exists a
+            ternary homogeneous substitution <m>W_1</m> belonging to the <m>GF[p^n]</m>
+            <em>and having determinant unity</em> such that <m>W_1</m> transforms <m>S</m>
+            into <m>T</m>. If the canonical form be <m>A</m>, <m>B</m>, <m>C</m> or
+            <m>D</m>, such a <m>W_1</m> will be shown to exist; while for the canonical form
+            <m>E</m> such a <m>W_1</m> does not always exist.
+        </p>
+        <p>
+            It is first shown that any one of the types <m>A</m>, <m>B</m>, <m>C</m>,
+            <m>D</m> can be transformed into itself by a substitution <m>V</m> of determinant
+            equal to an arbitrary mark <m>\neq 0</m> of the <m>GF[p^n]</m> and obeying the
+            same laws in regard to the conjugacy of its indices as does the canonical form in
+            question. For type <m>A</m> we may take as <m>V</m> the substitution
+            <md>
+                <mrow>x' = \sigma^r x, \quad y' = \sigma^{r p^n} y, \quad z' = \sigma^{r p^{2n}} z,</mrow>
+            </md>
+            where <m>\sigma</m> is a primitive root of the <m>GF[p^{3n}]</m> so that
+            <!-- As printed: last exponent p^{n2}, a misprint for p^{2n} -->
+            <m>\tau \equiv \sigma^{1 + p^n + p^{n 2}}</m> is a primitive root of the
+            <m>GF[p^n]</m>. The determinant of <m>V</m> is thus <m>\tau^r</m>, which by
+            suitable choice of <m>r</m> may be made equal to an arbitrary mark
+            <m>\neq 0</m> of the <m>GF[p^n]</m>. For types <m>B</m> and <m>C</m> we may take
+            <m>V</m> to be
+            <md>
+                <mrow>x' = x, \quad y' = y, \quad z' = \tau^r z.</mrow>
+            </md>
+            For type <m>D</m> we may take as <m>V</m> the substitution
+            <md>
+                <mrow>x' = \tau^r x, \quad y' = y, \quad z' = z.</mrow>
+            </md>
+        </p>
+        <p>
+            Let <m>W</m> have the determinant <m>w</m> and choose <m>V</m> so that its
+            determinant is <m>w^{-1}</m>. We may take as the required substitution
+            <m>W_1</m> the product <m>V_1 W</m>, where <m>V_1</m> is the form taken by
+            <m>V</m> when expressed in the initial indices. In fact <m>V_1</m> and <m>W</m>
+            have their coefficients in the <m>GF[p^n]</m>, while the product <m>V_1 W</m>
+            transforms <m>S</m> into <m>T</m> and has the determinant
+            <m>w^{-1} \cdot w = 1</m>. Hence, if two substitutions of <m>G</m> have the same
+            canonical form <m>A</m>, <m>B</m>, <m>C</m>, or <m>D</m>, they are conjugate
+            within the group <m>G</m>.
+        </p>
+        <p>
+            For type <m>E</m> there arise two cases. If <m>d = 1</m>, so that 3 is prime to
+            <m>p^n - 1</m>, every mark of the <m>GF[p^n]</m> is a cube
+            (§ 63<!-- XREF: ch4, § 63 -->, Corollary). Hence an integer <m>r</m> may be
+            determined so that <m>\tau^{3r}</m> shall be an arbitrary mark <m>\neq 0</m> in
+            the field. Hence the above argument holds if we choose as <m>V</m> the
+            substitution
+            <md>
+                <mrow>x' = \tau^r x, \quad y' = \tau^r y, \quad z' = \tau^r z.</mrow>
+            </md>
+        </p>
+        <p>
+            For <m>d = 3</m>, only <m>\frac{1}{3}(p^n - 1)</m> of the marks <m>\neq 0</m> of
+            the <m>GF[p^n]</m> are cubes. Their products by <m>\beta</m> and
+            <m>\beta^2</m> will be not-cubes, if <m>\beta</m> be any particular not-cube. We
+            can therefore determine <m>V'</m>, of determinant a cube, such that <m>T</m> is
+            the transformed of <m>S</m> by the substitution
+            <!-- page 244 (PDF 260) -->
+            <!-- The subscript of the second W' is a worn blot on the page; read 1, as V'_1 before it -->
+            <m>V'_1 W \equiv W'_1</m> belonging to the <m>GF[p^n]</m> and having as
+            determinant one of the three marks <m>1, \beta, \beta^2</m>. Consider the three
+            substitutions of <m>G</m>
+            <md>
+                <mrow>E_r\colon \qquad x' = x, \quad y' = y + \beta^r x, \quad z' = z + y \qquad (r = 0, 1, 2).</mrow>
+            </md>
+            The following substitution of determinant <m>\beta</m>:
+            <md>
+                <mrow>R\colon \qquad x' = \beta x, \quad y' = y, \quad z' = z</mrow>
+            </md>
+            transforms <m>E_1</m> into <m>E_0</m> and <m>E_2</m> into <m>E_1</m>. If
+            <m>E</m> has determinant unity, it is identical with <m>E_0</m> in the group
+            <m>G</m>. It follows from the proof above that any substitution <m>T</m> of
+            <m>G</m>, which can be transformed into <m>E_0</m> by a linear substitution
+            <m>W</m> belonging to the <m>GF[p^n]</m>, can be transformed into <m>E_0</m> by a
+            similar substitution <m>W'</m> of determinant <m>\beta^t</m>
+            <m>(t = 0, 1 \text{ or } 2)</m>. Also <m>R^{-t}</m> transforms <m>E_0</m> into
+            <m>E_t</m>. Hence <m>T</m> is transformed into <m>E_t</m> by the product
+            <m>W' R^{-t}</m> which belongs to the <m>GF[p^n]</m> and has determinant unity.
+            Hence every substitution of <m>G</m> of canonical form <m>E</m> is conjugate
+            within <m>G</m> to one of the types <m>E_0, E_1, E_2</m>.
+        </p>
+        <p>
+            We next prove that no two of the types <m>E_0, E_1, E_2</m> are conjugate within
+            <m>G</m>, i.<nbsp/>e., by means of a substitution of determinant unity. The most
+            general ternary homogeneous substitution which transforms <m>E_0</m> into
+            <m>E_1</m> is seen to be
+            <md>
+                <mrow>x' = \beta^{-1} c x, \quad y' = c y + b x, \quad z' = c z + b y + a x,</mrow>
+            </md>
+            of determinant <m>\beta^{-1} c^3</m>, which can not be made unity. Transforming
+            the latter by <m>R^{-1}</m>, we obtain the most general substitution which
+            transforms <m>E_1</m> into <m>E_2</m>, viz.,
+            <md>
+                <mrow>x' = \beta^{-1} c x, \quad y' = c y + \beta b x, \quad z' = c z + b y + \beta a x,</mrow>
+            </md>
+            of determinant <m>\beta^{-1} c^3 \neq 1</m>. Finally, by
+            § 102<!-- XREF: ch6, § 102 -->, <m>E_0</m> can not be transformed into
+            <m>\Theta E_1</m>, nor <m>E_1</m> into <m>\Theta E_2</m>, by a linear
+            substitution. The results now proven may be stated in the explicit form:
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 225), pages 244-245 -->
+        <theorem xml:id="ch16-thm-225">
+            <statement>
+                <p>
+                    Every substitution of <m>G</m> can be reduced by a ternary linear
+                    homogeneous transformation to one of the canonical forms
+                    <md>
+                        <mrow>A\colon \quad \amp x' = \lambda x, \quad y' = \lambda^{p^n} y, \quad z' = \lambda^{p^{2n}} z \qquad \left(\lambda^{p^{2n} + p^n + 1} = 1\right)</mrow>
+                        <mrow>B\colon \quad \amp x' = \mu x, \quad y' = \mu^{p^n} y, \quad z' = \mu^{-p^n - 1} z</mrow>
+                        <mrow>C\colon \quad \amp x' = \alpha x, \quad y' = \beta y, \quad z' = \gamma z \qquad (\alpha \beta \gamma = 1)</mrow>
+                        <mrow>D\colon \quad \amp x' = \alpha^{-2} x, \quad y' = \alpha y, \quad z' = \alpha (z + y)</mrow>
+                        <mrow>E_0\colon \quad \amp x' = x, \quad y' = y + x, \quad z' = z + y</mrow>
+                        <mrow>E_1\colon \quad \amp x' = x, \quad y' = y + \beta x, \quad z' = z + y \qquad (\beta \textit{ not-cube in } GF[p^n])</mrow>
+                        <mrow>E_2\colon \quad \amp x' = x, \quad y' = y + \beta^2 x, \quad z' = z + y,</mrow>
+                    </md>
+                    in which <m>\lambda</m> satisfies a cubic and <m>\mu</m> a quadratic
+                    equation each belonging to and irreducible in the <m>GF[p^n]</m>, while
+                    <m>\alpha, \beta, \gamma</m> belong to the <m>GF[p^n]</m>.
+                </p>
+                <!-- page 245 (PDF 261) -->
+                <p>
+                    Of the substitutions of <m>G</m> reducible to the forms <m>A</m> and
+                    <m>B</m>, those and only those are conjugate within <m>G</m> which are
+                    reducible to the same form <m>A</m> or to the same form <m>B</m>. Every
+                    other substitution of <m>G</m> is conjugate within <m>G</m> to one of the
+                    types <m>C</m>, <m>D</m>, <m>E_0</m>, <m>E_1</m>, <m>E_2</m> and no two
+                    of the latter types are conjugate within <m>G</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 226 -->
+    <section xml:id="ch16-art-226">
+        <title/>
+        <p>
+            Type <m>A</m>. The substitution of determinant unity
+            <md>
+                <mrow>x' = \alpha_1 x + \alpha_2 y + z, \quad y' = x, \quad z' = y</mrow>
+            </md>
+            has the characteristic determinant
+            <md>
+                <mrow>\Delta(\lambda) \equiv - \lambda^3 + \alpha_1 \lambda^2 + \alpha_2 \lambda + 1.</mrow>
+            </md>
+            Hence <m>\alpha_1</m> and <m>\alpha_2</m> may be chosen in the <m>GF[p^n]</m> so
+            that a root <m>\lambda</m> of <m>\Delta(\lambda) = 0</m> is a primitive root of
+            the equation
+            <md>
+                <!-- Original: 235) -->
+                <mrow xml:id="ch16-eq-235" number="yes">\lambda^{p^{2n} + p^n + 1} = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            The order of the corresponding substitution <m>A</m> is the least integer
+            <m>m</m> for which
+            <md>
+                <mrow>\lambda^m = \lambda^{m p^n} = \lambda^{m p^{2n}},</mrow>
+            </md>
+            i.<nbsp/>e., for which <m>m (p^n - 1)</m> is a multiple of
+            <m>p^{2n} + p^n + 1</m>. But the greatest common divisor of <m>p^n - 1</m> and
+            <m>p^{2n} + p^n + 1</m> is also that of <m>p^n - 1</m> and 3 and therefore equals
+            <m>d</m>. The order <m>m</m> is consequently
+            <m>\frac{1}{d} (p^{2n} + p^n + 1)</m>.
+        </p>
+        <p>
+            Moreover, the roots of any irreducible cubic of the form <m>\Delta(\lambda) = 0</m>
+            may be written <m>\lambda^s, \lambda^{s p^n}, \lambda^{s p^{2n}}</m>, so that the
+            corresponding substitution is the <m>s^{\text{th}}</m> power of the substitution
+            just considered. Hence the orders of all substitutions having irreducible
+            characteristic determinants are factors of <m>\frac{1}{d} (p^{2n} + p^n + 1)</m>.
+        </p>
+        <p>
+            Consider a substitution <m>S</m> of <m>G</m> of canonical form <m>A</m> for which
+            <m>\lambda</m> is a primitive root of equation
+            <xref ref="ch16-eq-235" text="custom">235)</xref>. By
+            § 220<!-- XREF: ch15, § 220 -->, the only substitutions of <m>G</m> which are
+            commutative with <m>S</m> have, simultaneously with the canonical form <m>A</m> of
+            <m>S</m>, the canonical form
+            <md>
+                <mrow>x' = \sigma^r x, \quad y' = \sigma^{r p^n} y, \quad z' = \sigma^{r p^{2n}} z \qquad \left(\sigma^{r (1 + p^n + p^{2n})} = 1\right)</mrow>
+            </md>
+            where <m>\sigma</m> is a primitive root of the <m>GF[p^{3n}]</m>. Hence
+            <m>r (1 + p^n + p^{2n})</m> must be divisible by <m>p^{3n} - 1</m> and therefore
+            <m>r</m> divisible by <m>p^n - 1</m>. Setting <m>r = \rho (p^n - 1)</m>,
+            <md>
+                <mrow>\sigma^r = (\sigma^{p^n - 1})^{\rho} = \lambda^{t \rho},</mrow>
+            </md>
+            since <m>\sigma^{p^n - 1}</m> is a primitive root of
+            <xref ref="ch16-eq-235" text="custom">235)</xref> and hence equal to some power
+            <m>t</m> of <m>\lambda</m>. The only substitutions of <m>G</m> which are
+            commutative with <m>S</m> are therefore the powers of <m>S</m>. It follows that
+            <m>S</m> is one of a set of
+            <!-- page 246 (PDF 262) -->
+            <md>
+                <mrow>s \equiv \frac{N}{1/d \, (p^{2n} + p^n + 1)}</mrow>
+            </md>
+            distinct conjugate substitutions, <m>N</m> being the order of <m>G</m>.
+        </p>
+        <p>
+            The only distinct powers of <m>S</m> which have the same characteristic
+            determinant as <m>S</m> are evidently <m>S</m>, <m>S^{p^n}</m> and
+            <m>S^{p^{2n}}</m>. To each set of three substitutions such as <m>S^r</m>,
+            <m>S^{r p^n}</m>, <m>S^{r p^{2n}}</m> contained in the cyclic group generated by
+            <m>S</m> and all belonging to the same characteristic determinant, there
+            corresponds a set of <m>s</m> distinct conjugate substitutions. Hence there exist
+            in <m>G</m>
+            <md>
+                <mrow>\frac{1}{3} \left[ \frac{1}{d} (p^{2n} + p^n + 1) - 1 \right]</mrow>
+            </md>
+            such sets of <m>s</m> conjugate substitutions. It follows that <m>G</m> contains
+            in all
+            <md>
+                <!-- Original: 236) -->
+                <mrow xml:id="ch16-eq-236" number="yes">\frac{d N}{3 (p^{2n} + p^n + 1)} \left[ \frac{1}{d} (p^{2n} + p^n + 1) - 1 \right]</mrow>
+            </md>
+            substitutions not the identity whose orders are factors of
+            <md>
+                <mrow>\frac{1}{d} (p^{2n} + p^n + 1).</mrow>
+            </md>
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 226), set as a sentence of the text -->
+        <theorem xml:id="ch16-thm-226">
+            <statement>
+                <p>
+                    Hence <m>G</m> contains <m>\frac{d N}{3 (p^{2n} + p^n + 1)}</m> distinct
+                    conjugate cyclic subgroups of order
+                    <md>
+                        <mrow>\frac{1}{d} (p^{2n} + p^n + 1).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 227 -->
+    <section xml:id="ch16-art-227">
+        <title/>
+        <p>
+            Type <m>B</m>. Since <m>G</m> contains substitutions in whose characteristic
+            determinant <m>- \lambda^3 + \alpha_1 \lambda^2 + \alpha_2 \lambda + 1</m> both
+            <m>\alpha_1</m> and <m>\alpha_2</m> are arbitrary in the <m>GF[p^n]</m>, we can
+            choose
+            <md>
+                <mrow>\alpha_1 \equiv \gamma + 1/\delta, \quad - \alpha_2 \equiv \delta + \gamma/\delta,</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>\Delta(\lambda) \equiv - (\lambda - 1/\delta)(\lambda^2 - \gamma \lambda + \delta),</mrow>
+            </md>
+            where <m>\gamma</m> and <m>\delta</m> are arbitrary in the <m>GF[p^n]</m>. In
+            particular, <m>G</m> contains a substitution <m>T</m> whose characteristic
+            determinant has an irreducible quadratic factor which vanishes for a primitive
+            root <m>\mu</m> of the <m>GF[p^{2n}]</m>. The canonical form of <m>T</m> is then
+            <m>B</m>. The order of <m>T</m> is therefore the least integer <m>t</m> for which
+            <md>
+                <mrow>\mu^t = \mu^{t p^n} = \mu^{-t (p^n + 1)}</mrow>
+            </md>
+            i.<nbsp/>e., for which both <m>t (p^n - 1)</m> and <m>t (p^n + 2)</m> are
+            divisible by <m>p^{2n} - 1</m>. But <m>3t</m> and <m>t (p^n - 1)</m> are both
+            divisible by <m>p^{2n} - 1</m>, for <m>t</m> a minimum, if and only if
+            <md>
+                <mrow>t = p^{2n} - 1, \text{ when } p^n = 3^n \text{ or } 3l - 1; \quad t = \frac{1}{3} (p^{2n} - 1), \text{ when } p^n = 3l + 1.</mrow>
+            </md>
+            Hence the order of <m>T</m> is <m>\frac{1}{d} (p^{2n} - 1)</m>.
+        </p>
+        <!-- page 247 (PDF 263) -->
+        <p>
+            By § 220<!-- XREF: ch15, § 220 -->, the most general substitution of <m>G</m>
+            commutative with <m>T</m> has the canonical form
+            <md>
+                <mrow>x' = \mu^r x, \quad y' = \mu^{r p^n} y, \quad z' = \mu^{-r (p^n + 1)} z</mrow>
+            </md>
+            and hence is <m>T^r</m>. Hence <m>T</m> is one of a set of
+            <m>d N \div (p^{2n} - 1)</m> distinct conjugate substitutions. The only distinct
+            powers of <!-- As printed: S, where T is meant -->
+            <m>S</m> which have the same multipliers as <m>S</m> are <m>S</m> and
+            <m>S^{p^n}</m>.
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 227), set as a sentence of the text -->
+        <theorem xml:id="ch16-thm-227">
+            <statement>
+                <p>
+                    Hence <m>G</m> contains <m>\frac{1}{2} \frac{d N}{p^{2n} - 1}</m> distinct
+                    conjugate cyclic subgroups of order <m>\frac{1}{d} (p^{2n} - 1)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The number of substitutions of <m>G</m> whose orders are factors of
+            <m>\frac{1}{d} (p^{2n} - 1)</m> without being factors of
+            <m>\frac{1}{d} (p^n - 1)</m>, and hence not of <m>p^n - 1</m>, is
+            <md>
+                <!-- Original: 237) -->
+                <mrow xml:id="ch16-eq-237" number="yes">\frac{1}{2} N p^n / (p^n + 1).</mrow>
+            </md>
+            In fact, such substitutions form in all
+            <md>
+                <mrow>\frac{1}{2d} [(p^{2n} - 1) - (p^n - 1)] \equiv \frac{1}{2d} (p^n - 1) p^n</mrow>
+            </md>
+            different sets, those in each set having the same characteristic determinant.
+            Each set contains <m>d N \div (p^{2n} - 1)</m> distinct conjugate substitutions.
+            The product of the two numbers gives formula
+            <xref ref="ch16-eq-237" text="custom">237)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 228 -->
+    <section xml:id="ch16-art-228">
+        <title/>
+        <p>
+            We can exhibit <m>G</m> as a permutation-group on <m>p^{2n} + p^n + 1</m>
+            letters. Every linear function <m>A \xi_1 + B \xi_2 + C \xi_3</m>, in which
+            <m>A</m>, <m>B</m>, <m>C</m> are marks not all zero of the <m>GF[p^n]</m>, can be
+            put into one of the forms,
+            <md>
+                <mrow>\mu (\xi_3 + \rho \xi_2 + \sigma \xi_1), \quad \mu (\xi_2 + \rho \xi_1), \quad \mu \xi_1,</mrow>
+            </md>
+            where <m>\mu, \rho, \sigma</m> are marks of the <m>GF[p^n]</m> and
+            <m>\mu \neq 0</m>. Combining into one system
+            <m>\{A \xi_1 + B \xi_2 + C \xi_3\}</m> the <m>p^n - 1</m> linear functions
+            <md>
+                <mrow>\mu (A \xi_1 + B \xi_2 + C \xi_3),</mrow>
+            </md>
+            <m>\mu</m> denoting in succession the <m>p^n - 1</m> marks <m>\neq 0</m> of the
+            field, we obtain <m>p^{2n} + p^n + 1</m> distinct systems,
+            <md>
+                <mrow>\{\xi_3 + \rho \xi_2 + \sigma \xi_1\}, \quad \{\xi_2 + \rho \xi_1\}, \quad \{\xi_1\} \qquad [\rho, \sigma \text{ arbitrary marks}].</mrow>
+            </md>
+        </p>
+        <p>
+            Any ternary homogeneous linear substitution replaces the functions
+            <m>\mu (A \xi_1 + B \xi_2 + C \xi_3)</m>, comprising one system, by linear
+            functions
+            <md>
+                <mrow>\mu (A \xi'_1 + B \xi'_2 + C \xi'_3) \equiv \mu (\alpha \xi_1 + \beta \xi_2 + \gamma \xi_3)</mrow>
+            </md>
+            all belonging to a single system. Hence it permutes the above
+            <m>p^{2n} + p^n + 1</m> symbols amongst themselves. It follows that <m>G</m> is
+            isomorphic with a permutation-group <m>G'</m> on these symbols. But a homogeneous
+            substitution altering none of the symbols must have the form
+            <md>
+                <mrow>\xi'_1 = \alpha \xi_1, \quad \xi'_2 = \alpha \xi_2, \quad \xi'_3 = \alpha \xi_3.</mrow>
+            </md>
+            <!-- page 248 (PDF 264) -->
+            If it have determinant unity, it corresponds in <m>G</m> to the identity. Hence
+            <m>G</m> is <em>simply</em> isomorphic with <m>G'</m>.
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 228) -->
+        <theorem xml:id="ch16-thm-228">
+            <statement>
+                <p>
+                    The permutation-group <m>G'</m> is doubly-transitive.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We need only prove that <m>G'</m> contains a permutation converting
+            <m>\{\xi_1\}</m>, <m>\{\xi_2 + \xi_1\}</m> into respectively
+            <md>
+                <mrow>\{A \xi_1 + B \xi_2 + C \xi_3\}, \quad \{A' \xi_1 + B' \xi_2 + C' \xi_3\}</mrow>
+            </md>
+            the latter being any two distinct symbols, viz.,
+            <md>
+                <mrow>A : B : C \neq A' : B' : C'.</mrow>
+            </md>
+            For the corresponding homogeneous substitution, we may take
+            <md>
+                <mrow>\xi'_1 = A \xi_1 + B \xi_2 + C \xi_3, \quad \xi'_2 = (A' - A) \xi_1 + (B' - B) \xi_2 + (C' - C) \xi_3,</mrow>
+                <mrow>\xi'_3 = \alpha \xi_1 + \beta \xi_2 + \gamma \xi_3,</mrow>
+            </md>
+            where <m>\alpha, \beta, \gamma</m> are chosen in any manner such that the
+            determinant of the substitution is unity, viz.,
+            <md>
+                <mrow>\alpha \begin{vmatrix} B \amp C \\ B' \amp C' \end{vmatrix} + \beta \begin{vmatrix} C \amp A \\ C' \amp A' \end{vmatrix} + \gamma \begin{vmatrix} A \amp B \\ A' \amp B' \end{vmatrix} = 1.</mrow>
+            </md>
+            By hypothesis the determinants are not all zero, so that solutions
+            <m>\alpha, \beta, \gamma</m> in the <m>GF[p^n]</m> certainly exist.
+        </p>
+    </section>
+
+    <!-- Original: § 229 -->
+    <section xml:id="ch16-art-229">
+        <title/>
+        <p>
+            Type <m>D</m> for <m>\alpha^3 \neq 1</m>. Let <m>\alpha</m> be a primitive root
+            in the <m>GF[p^n]</m>, the cases <m>p^n = 2</m> and <m>p^n = 2^2</m> being
+            necessarily excluded. For such an <m>\alpha</m>, substitution <m>D</m> generates
+            a cyclic group of order <m>\frac{1}{d} p (p^n - 1)</m>.
+        </p>
+        <p>
+            Considered as an operation of the isomorphic permutation-group, <m>D</m> belongs
+            to a subgroup of <m>G</m> which leaves fixed the symbols <m>\{x\}</m> and
+            <m>\{y\}</m>. The general substitution of <m>G</m> possessing this property has
+            the form
+            <md>
+                <mrow>R\colon \quad x' = \gamma x, \quad y' = \beta y, \quad z' = \alpha z + \alpha' y + \alpha'' x \qquad (\alpha \beta \gamma = 1).</mrow>
+            </md>
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 229), called "the theorem just proved" below -->
+        <theorem xml:id="ch16-thm-229-order">
+            <statement>
+                <p>
+                    In order that <m>R</m> shall have the order
+                    <m>\frac{1}{d} p (p^n - 1)</m>, it is necessary and sufficient that
+                    <m>\alpha</m> be a primitive root in the <m>GF[p^n]</m> and that either
+                    <md>
+                        <mrow>(i) \quad \alpha' \neq 0, \quad \alpha = \beta \neq \gamma; \quad \textit{or} \quad (ii) \quad \alpha'' \neq 0, \quad \alpha = \gamma \neq \beta.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In fact, if both <m>\beta</m> and <m>\gamma</m> differ from <m>\alpha</m>,
+            <m>R</m> may be given the form
+            <md>
+                <mrow>x' = \gamma x, \quad y' = \beta y, \quad Z' = \alpha Z,</mrow>
+            </md>
+            whose <m>(p^n - 1)^{\text{st}}</m> power is unity, by introducing in place of
+            <m>z</m> the index
+            <md>
+                <mrow>Z \equiv z + \frac{\alpha'}{\alpha - \beta} y + \frac{\alpha''}{\alpha - \gamma} x.</mrow>
+            </md>
+            Hence, if <m>\alpha \neq \beta</m>, we may take <m>\alpha = \gamma</m>. Then
+            <m>\alpha'' \neq 0</m>; for, if <m>\alpha'' = 0</m>, <m>R</m> multiplies
+            <m>z + \frac{\alpha'}{\alpha - \beta} y</m> by <m>\alpha</m>, so that <m>R</m>
+            would have as order a factor
+            <!-- page 249 (PDF 265) -->
+            of <m>p^n - 1</m>. Similarly, if <m>\alpha \neq \gamma</m>, then must
+            <m>\alpha = \beta</m>, <m>\alpha' \neq 0</m>. Finally, if
+            <m>\alpha = \beta = \gamma</m>, each may be taken equal to unity. Then, by
+            induction,
+            <md>
+                <mrow>R^r\colon \quad x' = x, \quad y' = y, \quad z' = z + r \alpha' y + r \alpha'' x,</mrow>
+            </md>
+            so that <m>R</m> would have the period <m>p</m>. Hence either (<em>i</em>) or
+            (<em>ii</em>) must be satisfied.
+        </p>
+        <p>
+            Suppose, inversely, that relations (<em>i</em>) are satisfied. Setting
+            <md>
+                <mrow>Y \equiv \frac{\alpha'}{\alpha} y, \quad Z \equiv z + \frac{\alpha'' x}{\beta - \gamma},</mrow>
+            </md>
+            <m>R</m> takes the form
+            <md>
+                <mrow>x' = \alpha^{-2} x, \quad Y' = \alpha Y, \quad Z' = \alpha (Z + Y),</mrow>
+            </md>
+            and is thus of period <m>\frac{1}{d} p (p^n - 1)</m> if, and only if,
+            <m>\alpha</m> be a primitive root of the <m>GF[p^n]</m>. Interchanging <m>x</m>
+            with <m>y</m>, the proof follows for case (<em>ii</em>).
+        </p>
+        <p>
+            Using the theorem just proved, we proceed to determine the number and conjugacy
+            of the cyclic subgroups of order <m>\frac{1}{d} p (p^n - 1)</m> which leave the
+            symbols <m>\{x\}</m> and <m>\{y\}</m> fixed. For case (<em>i</em>),
+            <md>
+                <mrow>R\colon \quad x' = \alpha^{-2} x, \quad y' = \alpha y, \quad z' = \alpha z + \alpha' y + \alpha'' x \qquad (\alpha' \neq 0, \ \alpha^3 \neq 1),</mrow>
+            </md>
+            where <m>\alpha</m> is a primitive root of the <m>GF[p^n]</m>. By induction we
+            find
+            <md>
+                <mrow>R^t\colon \quad x' = \alpha^{-2t} x, \quad y' = \alpha^t y, \quad z' = \alpha^t z + t \alpha' \alpha^{t-1} y + \alpha'' \alpha^{t-1} \left( \frac{\alpha^{-3t} - 1}{\alpha^{-3} - 1} \right) x.</mrow>
+            </md>
+            In order that <m>\Theta^r R^t</m> shall be identical with the substitution
+            <md>
+                <!-- As printed: the last term ends in z, where x is meant -->
+                <mrow>x' = \alpha^{-2} x, \quad y' = \alpha y, \quad z' = \alpha z + \rho' y + \rho'' z,</mrow>
+            </md>
+            it is necessary and sufficient that
+            <md>
+                <mrow>\theta^r \alpha^{t-1} = 1, \quad t \alpha' = \rho', \quad \alpha'' = \rho''.</mrow>
+            </md>
+            Let <m>M_i</m> denote any one of the <m>(p^n - 1)/(p - 1)</m> distinct marks
+            <m>M_1, M_2, \dots</m> such that no two have as their ratio an integral
+            mark<!-- Original: footnote 1) --><fn xml:id="ch16-fn-marks">The marks <m>M_1, M_2, \dots</m> are evidently the multipliers in a rectangular array of the marks <m>\neq 0</m> of the <m>GF[p^n]</m>, the first row being formed by the integral marks <m>1, 2, \dots, p - 1</m>.</fn>.
+            If <m>\alpha</m> be a fixed mark <m>\neq 0</m> and <m>M</m> an arbitrary mark,
+            the <m>p^n (p^n - 1)/(p - 1)</m> substitutions
+            <md>
+                <!-- Original: 238) -->
+                <mrow xml:id="ch16-eq-238" number="yes">x' = \alpha^{-2} x, \quad y' = \alpha y, \quad z' = \alpha z + M_i y + M x</mrow>
+            </md>
+            have the property that no power of any one of them reduces to one of the set. We
+            therefore obtain that number of cyclic subgroups of order
+            <m>\frac{1}{d} p (p^n - 1)</m>.
+        </p>
+        <p>
+            Furthermore, every substitution <m>V</m> of the subgroup leaving <m>\{x\}</m> and
+            <m>\{y\}</m> fixed, and having <m>\alpha = \beta</m>, and of order a divisor of
+            <m>\frac{1}{d} p (p^n - 1)</m>
+            <!-- page 250 (PDF 266) -->
+            without being a factor of <m>p</m> or <m>p^n - 1</m>, is contained in one of the
+            above cyclic subgroups. In fact, by the earlier argument, we may set
+            <md>
+                <mrow>V\colon \quad x' = \alpha^{-2s} x, \quad y' = \alpha^s y, \quad z' = \alpha^s z + \alpha' y + \alpha'' x \quad (\alpha' \neq 0, \ \alpha^{3s} \neq 1).</mrow>
+            </md>
+        </p>
+        <p>
+            Let <m>M_i</m> be a mark <m>\neq 0</m> such that its ratio to
+            <m>\alpha' \alpha^{1-s}</m> is an integral mark. The power
+            <m>s + k (p^n - 1)</m> of <xref ref="ch16-eq-238" text="custom">238)</xref> gives
+            <md>
+                <mrow>x' = \alpha^{-2s} x, \quad y' = \alpha^s y,</mrow>
+                <mrow>z' = \alpha^s z + [s + k (p^n - 1)] \alpha^{s-1} M_i y + M \alpha^{s-1} \left( \frac{\alpha^{-3s} - 1}{\alpha^{-3} - 1} \right) x.</mrow>
+            </md>
+            By choice of <m>k</m> and <m>M</m>, we can make the coefficient of <m>y</m> in
+            <m>z'</m> equal <m>\alpha'</m> and that of <m>x</m> equal <m>\alpha''</m>.
+        </p>
+        <p>
+            Hence there are <m>p^n (p^n - 1)/(p - 1)</m> cyclic subgroups of <m>G</m> of order
+            <m>\frac{1}{d} p (p^n - 1)</m> for which <m>\alpha = \beta</m>, and as many more
+            for which <m>\alpha = \gamma</m>, each leaving the symbols <m>\{x\}</m> and
+            <m>\{y\}</m> fixed, and together containing all substitutions having the last
+            property and having an order not <m>p</m> nor a factor of <m>p^n - 1</m>.
+        </p>
+        <p>
+            These cyclic subgroups are all conjugate within <m>G</m> and, indeed, within the
+            subgroup which leaves fixed <m>\{x\}</m> and <m>\{y\}</m> or merely permutes
+            them. First, the substitution
+            <md>
+                <mrow>x' = x, \quad y' = y, \quad z' = z + \frac{M' - M}{\alpha^{-2} - \alpha} x</mrow>
+            </md>
+            transforms <xref ref="ch16-eq-238" text="custom">238)</xref> into a like
+            substitution with <m>M'</m> in place of <m>M</m>. Also
+            <md>
+                <mrow>x' = \lambda^{-1} \rho^{-2} x, \quad y' = \rho y, \quad z' = \lambda \rho z</mrow>
+            </md>
+            transforms <xref ref="ch16-eq-238" text="custom">238)</xref> into the
+            substitution
+            <md>
+                <mrow>x' = \alpha^{-2} x, \quad y' = \alpha y, \quad z' = \alpha z + \lambda M_i y + \lambda^2 \rho^3 M x.</mrow>
+            </md>
+            Hence the cyclic subgroups given by <m>\alpha = \beta</m> are all conjugate within
+            the group leaving fixed <m>\{x\}</m> and <m>\{y\}</m>. These symbols are
+            interchanged by
+            <md>
+                <mrow>x' = y, \quad y' = - x, \quad z' = z,</mrow>
+            </md>
+            which transforms <xref ref="ch16-eq-238" text="custom">238)</xref> into the
+            substitution
+            <md>
+                <mrow>x' = \alpha x, \quad y' = \alpha^{-2} y, \quad z' = \alpha z - M y + M_i x.</mrow>
+            </md>
+            Hence the set of cyclic subgroups given by <m>\alpha = \beta</m> are conjugate to
+            the set given by <m>\alpha = \gamma</m> within the group leaving fixed the symbols
+            <m>\{x\}</m> and <m>\{y\}</m> or permuting them. The latter group consequently
+            contains <m>2 p^n (p^n - 1)/(p - 1)</m> conjugate cyclic groups of order
+            <m>\frac{1}{d} p (p^n - 1)</m> and those substitutions of these groups whose
+            orders are not divisors of <m>p</m> or <m>p^n - 1</m> are all distinct. Since the
+            permutation-group isomorphic with <m>G</m> is doubly transitive, it contains
+            <!-- page 251 (PDF 267) -->
+            <md>
+                <mrow>\frac{1}{2} (p^{2n} + p^n + 1)(p^{2n} + p^n)</mrow>
+            </md>
+            conjugate subgroups leaving fixed or permuting the two symbols.
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 229), set as a sentence of the text -->
+        <theorem xml:id="ch16-thm-229-number">
+            <statement>
+                <p>
+                    Hence there are altogether
+                    <md>
+                        <mrow>2 p^n \left( \frac{p^n - 1}{p - 1} \right) \cdot \frac{1}{2} (p^{2n} + p^n + 1)(p^{2n} + p^n) \equiv \frac{d N}{p^n (p^n - 1)(p - 1)}</mrow>
+                    </md>
+                    conjugate cyclic subgroups of order <m>\frac{1}{d} p (p^n - 1)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Each contains <m>p + \frac{1}{d} (p^n - 1) - 1</m> substitutions of period
+            <m>p</m> or a divisor of <m>\frac{1}{d} (p^n - 1)</m>. There remain in each cyclic
+            group <m>(p - 1) \left[ \frac{1}{d} (p^n - 1) - 1 \right]</m> substitutions. Hence
+            <m>G</m> contains
+            <md>
+                <!-- Original: 239) -->
+                <mrow xml:id="ch16-eq-239" number="yes">N (p^n - 1 - d) \div p^n (p^n - 1)</mrow>
+            </md>
+            substitutions whose orders divide <m>\frac{1}{d} p (p^n - 1)</m> but not
+            <m>p</m> or <m>p^n - 1</m>.
+        </p>
+        <p>
+            For the cases <m>p^n = 2</m> and <m>p^n = 2^2</m> above excluded, formula
+            <xref ref="ch16-eq-239" text="custom">239)</xref> reduces to zero. Hence the
+            result is always true.
+        </p>
+    </section>
+
+    <!-- Original: § 230 -->
+    <section xml:id="ch16-art-230">
+        <title/>
+        <p>
+            Type <m>D</m> when <m>\alpha^3 = 1</m>. We are to consider substitutions of
+            period <m>p</m> having the canonical form:
+            <md>
+                <mrow>D'\colon \qquad x' = x, \quad y' = y, \quad z' = z + y.</mrow>
+            </md>
+            From the investigation at the beginning of
+            <xref ref="ch16-art-229" text="custom">§ 229</xref> it follows that the only
+            substitutions of period <m>p</m> which leave fixed the symbols <m>\{x\}</m> and
+            <m>\{y\}</m> have the form
+            <md>
+                <!-- Original: 240) -->
+                <mrow xml:id="ch16-eq-240" number="yes">x' = x, \quad y' = y, \quad z' = z + \alpha x + \beta y \qquad (\alpha \text{ and } \beta \text{ not both zero}).</mrow>
+            </md>
+            There are <m>p^{2n} - 1</m> distinct substitutions of this form. They are all
+            conjugate to <m>D'</m> within <m>G</m>. In fact, if <m>\beta \neq 0</m>, the
+            substitution
+            <md>
+                <mrow>x' = x, \quad y' = y + \rho x, \quad z' = z</mrow>
+            </md>
+            transforms <xref ref="ch16-eq-240" text="custom">240)</xref> into
+            <md>
+                <mrow>x' = x, \quad y' = y, \quad z' = z + (\alpha - \beta \rho) x + \beta y.</mrow>
+            </md>
+            By choice of <m>\rho</m>, we can make <m>\alpha - \beta \rho = 0</m>. If
+            <m>\beta = 0</m>, we transform <xref ref="ch16-eq-240" text="custom">240)</xref>
+            by
+            <md>
+                <mrow>x' = y, \quad y' = x, \quad z' = - z,</mrow>
+            </md>
+            and get
+            <md>
+                <mrow>x' = x, \quad y' = y, \quad z' = z - \alpha y.</mrow>
+            </md>
+            <!-- As printed: "230)", where 240) is meant (also at the start of p. 252) -->
+            In either case we reach a substitution of the form 230) but having
+            <m>\alpha = 0</m>, <m>\beta \neq 0</m>. It is transformed into <m>D'</m> by the
+            substitution of <m>G</m>
+            <md>
+                <mrow>x' = \beta^{-1} x, \quad y' = \beta y, \quad z' = z.</mrow>
+            </md>
+        </p>
+        <!-- page 252 (PDF 268) -->
+        <p>
+            <!-- As printed: "230)", where 240) is meant -->
+            The <m>p^{2n} - 1</m> substitutions 230) determine
+            <m>(p^{2n} - 1)/(p - 1)</m> conjugate cyclic subgroups of order <m>p</m>
+            contained in the subgroup of <m>G</m> which leaves fixed the symbols
+            <m>\{x\}</m> and <m>\{y\}</m> and hence also <m>\{x + \rho y\}</m>, <m>\rho</m>
+            being an arbitrary mark of the <m>GF[p^n]</m>.
+        </p>
+        <p>
+            Each such group therefore leaves fixed <m>p^n + 1</m> (and no more) symbols. But
+            the <m>p^{2n} + p^n + 1</m> symbols furnish
+            <md>
+                <mrow>\frac{\frac{1}{2} (p^{2n} + p^n + 1)(p^{2n} + p^n)}{\frac{1}{2} (p^n + 1) p^n} \equiv p^{2n} + p^n + 1</mrow>
+            </md>
+            such sets of symbols.
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 230), set as a sentence of the text; the closing clause "all of whose substitutions are conjugate under G" is upright in the original -->
+        <theorem xml:id="ch16-thm-230">
+            <statement>
+                <p>
+                    Hence <m>G</m> contains
+                    <md>
+                        <mrow>(p^{2n} + p^n + 1) \frac{(p^{2n} - 1)}{(p - 1)} \equiv \frac{d N}{p^{3n} (p^n - 1)(p - 1)}</mrow>
+                    </md>
+                    such conjugate cyclic subgroups, all of whose substitutions are conjugate
+                    under <m>G</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Each such subgroup is therefore contained self-conjugately within a subgroup of
+            order <m>\frac{1}{d} p^{3n} (p^n - 1)(p - 1)</m>. The total number of distinct
+            substitutions of <m>G</m> of order <m>p</m> of the type considered has thus been
+            shown to be
+            <md>
+                <!-- Original: 241) -->
+                <mrow xml:id="ch16-eq-241" number="yes">\frac{d N}{p^{3n} (p^n - 1)}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 231 -->
+    <section xml:id="ch16-art-231">
+        <title/>
+        <p>
+            Types <m>E_i</m>. By induction we find that
+            <md>
+                <mrow>E_0^t\colon \quad x' = x, \quad y' = y + t x, \quad z' = z + t y + \frac{1}{2} t (t - 1) x.</mrow>
+            </md>
+            Hence <m>E_0</m> is of period <m>p</m> or 4 according as <m>p \gt 2</m> or
+            <m>p = 2</m>. The most general substitution of <m>G</m> transforming <m>E_0</m>
+            into itself is
+            <md>
+                <mrow>x' = a x, \quad y' = a y + b x, \quad z' = a z + b y + c x \qquad (a^3 = 1).</mrow>
+            </md>
+            Exactly <m>p^{2n}</m> of these substitutions are distinct in the group <m>G</m>.
+        </p>
+        <p>
+            Suppose first that <m>p \gt 2</m>. For any positive integer <m>t \lt p</m>, the
+            substitution
+            <md>
+                <!-- Original: 242) -->
+                <mrow xml:id="ch16-eq-242" number="yes">x' = \frac{1}{t} x, \quad y' = y - \frac{t - 1}{2t} x, \quad z' = t z</mrow>
+            </md>
+            is of determinant unity and transforms <m>E_0</m> into <m>E_0^t</m>. Taking
+            <md>
+                <mrow>t = 1, 2, \dots, p - 1,</mrow>
+            </md>
+            we see that <m>G</m> contains exactly <m>p^{2n} (p - 1)</m> distinct substitutions
+            which transform into itself the cyclic group generated by <m>E_0</m>.
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 231), set as a sentence of the text -->
+        <theorem xml:id="ch16-thm-231-odd">
+            <statement>
+                <p>
+                    The cyclic group <m>\{E_0\}</m> is, for <m>p \gt 2</m>, one of
+                    <m>N/p^{2n} (p - 1)</m> distinct conjugate subgroups of <m>G</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In particular, <m>G</m> contains <m>N/p^{2n}</m> distinct conjugate substitutions
+            of the type <m>E_0</m>.
+        </p>
+        <p>
+            Suppose next that <m>p = 2</m>. Then <m>E_0</m> is of period 4. Since
+            <md>
+                <mrow>E_0^2\colon \qquad x' = x, \quad y' = y, \quad z' = z + x</mrow>
+            </md>
+            leaves fixed the <m>2^n + 1</m> symbols <m>\{x\}</m>, <m>\{y + \lambda x\}</m>,
+            <m>\lambda</m> any mark of the <m>GF[2^n]</m>, while <m>E_0</m> leaves fixed but
+            one symbol <m>\{x\}</m>, the two substitutions
+            <!-- page 253 (PDF 269) -->
+            are not conjugate under <m>G</m>. But <m>E_0</m> is transformed into
+            <m>E_0^3</m> by the substitution
+            <xref ref="ch16-eq-242" text="custom">242)</xref> for <m>t = 3</m>, viz.,
+            <md>
+                <mrow>x' = x, \quad y' = y + x, \quad z' = z.</mrow>
+            </md>
+            The cyclic group generated by <m>E_0</m> is therefore transformed into itself by
+            exactly <m>2 \cdot 2^{2n}</m> substitutions of <m>G</m>.
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 231), set as a sentence of the text -->
+        <theorem xml:id="ch16-thm-231-even">
+            <statement>
+                <p>
+                    For <m>p = 2</m>, <m>\{E_0\}</m> is one of a complete set of
+                    <m>N/2^{2n+1}</m> conjugate cyclic subgroups of <m>G</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Just two of the four substitutions of every such cyclic group are of type
+            <m>E_0</m>, while the remaining one not the identity is of type <m>D</m> with
+            <m>\alpha^3 = 1</m>. Hence, for <m>p = 2</m>, <m>G</m> contains <m>N/2^{2n}</m>
+            distinct substitutions conjugate with <m>E_0</m>.
+        </p>
+        <p>
+            Since <m>E_1</m> and <m>E_2</m> are conjugate to <m>E_0</m> within the general
+            ternary linear homogeneous group in the <m>GF[p^n]</m>, the number of
+            substitutions of <m>G</m> conjugate to <m>E_0</m> within <m>G</m> equals the
+            number conjugate to <m>E_1</m> or the number conjugate to <m>E_2</m>. Hence
+            <m>G</m> contains altogether
+            <md>
+                <!-- Original: 243) -->
+                <mrow xml:id="ch16-eq-243" number="yes">3 N / p^{2n}</mrow>
+            </md>
+            distinct substitutions of the canonical forms <m>E_i</m>; they form three distinct
+            sets of conjugate substitutions under <m>G</m>.
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 231), set as a sentence of the text; its opening word "Also," is upright -->
+        <theorem xml:id="ch16-thm-231-types">
+            <statement>
+                <p>
+                    Also, <m>E_0</m>, <m>E_1</m>, <m>E_2</m> each lead to the same number of
+                    conjugate cyclic subgroups of <m>G</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 232 -->
+    <section xml:id="ch16-art-232">
+        <title/>
+        <p>
+            Type <m>C</m>. The substitutions of canonical form <m>C</m> are of order a divisor
+            of <m>p^n - 1</m>. Of the <m>(p^n - 1)^2</m> sets of solutions in the
+            <m>GF[p^n]</m> of <m>\alpha \beta \gamma = 1</m>, <m>d</m> sets have
+            <m>\alpha = \beta = \gamma</m> and hence each equal to <m>\theta^r</m>
+            <m>(r = 0, 1, \text{ or } 2)</m>. If <m>\alpha</m> be any mark different from
+            <m>0, 1, \theta, \theta^2</m>, and if <m>\beta = \alpha</m>, then
+            <m>\gamma = \alpha^{-2} \neq \alpha</m>. Hence there are
+            <m>3 (p^n - d - 1)</m> sets of solutions in which two and only two of the
+            quantities <m>\alpha, \beta, \gamma</m> are equal. There remain
+            <md>
+                <mrow>(p^n - 1)^2 - 3 (p^n - d - 1) - d \equiv p^{2n} - 5 p^n + 4 + 2d</mrow>
+            </md>
+            sets of solutions in which <m>\alpha, \beta, \gamma</m> are all distinct.
+            Dividing this number by 6 to allow for permutations, we obtain the number of
+            distinct sets of unequal multipliers of ternary homogeneous substitutions
+            <m>C</m>.
+        </p>
+        <p>
+            If, for <m>d = 3</m>, <m>\alpha, \beta, \gamma</m> do not form a permutation of
+            <m>1, \theta, \theta^2</m>, the three sets
+            <md>
+                <mrow>\alpha, \beta, \gamma; \quad \theta \alpha, \theta \beta, \theta \gamma; \quad \theta^2 \alpha, \theta^2 \beta, \theta^2 \gamma,</mrow>
+            </md>
+            are not equivalent sets of multipliers in the homogeneous group, but are
+            equivalent in the non-homogeneous group <m>G</m>. The number of sets of unequal
+            multipliers in <m>G</m> is therefore
+            <md>
+                <mrow>1 + \frac{1}{3} \left( \frac{p^{2n} - 5 p^n + 4 + 2d}{6} - 1 \right), \text{ for } d = 3; \quad \frac{p^{2n} - 5 p^n + 4 + 2d}{6}, \text{ for } d = 1.</mrow>
+            </md>
+        </p>
+        <!-- page 254 (PDF 270) -->
+        <p>
+            We proceed to prove that the total number of substitutions of <m>G</m> of
+            canonical form <m>C</m> with <m>\alpha, \beta, \gamma</m> distinct is, for
+            <m>d = 1</m> or 3,
+            <md>
+                <!-- Original: 244) -->
+                <mrow xml:id="ch16-eq-244" number="yes">\frac{N}{(p^n - 1)^2} \cdot \frac{p^{2n} - 5 p^n + 4 + 2d}{6}.</mrow>
+            </md>
+            By § 220<!-- XREF: ch15, § 220 -->, the only ternary homogeneous substitutions
+            commutative with <m>C</m> with <m>\alpha, \beta, \gamma</m> distinct are the
+            <m>(p^n - 1)^2</m> substitutions
+            <md>
+                <mrow>T\colon \qquad x' = a x, \quad y' = b y, \quad z' = c z \qquad (a b c = 1).</mrow>
+            </md>
+            For <m>d = 1</m>, each set of unequal multipliers therefore leads to
+            <m>N/(p^n - 1)^2</m> conjugate substitutions, so that we obtain the number
+            <xref ref="ch16-eq-244" text="custom">244)</xref>. For <m>d = 3</m>, the
+            substitutions <m>T</m> give only <m>\frac{1}{d} (p^n - 1)^2</m> distinct
+            substitutions in <m>G</m>. Furthermore, by § 102<!-- XREF: ch6, § 102 -->,
+            <m>C</m> can be transformed into <m>\Theta C</m> if, and only if, the multipliers
+            <m>\alpha, \beta, \gamma</m> form a permutation of <m>1, \theta, \theta^2</m>.
+            The special substitution <m>C</m>,
+            <md>
+                <mrow>x' = x, \quad y' = \theta y, \quad z' = \theta^2 z</mrow>
+            </md>
+            is transformed into <m>C</m>, <m>\Theta C</m> or <m>\Theta^2 C</m> by exactly the
+            <m>3 (p^n - 1)^2</m> products <m>T</m>, <m>(x y z) T</m>, <m>(x z y) T</m>. The
+            corresponding substitution is therefore one of <m>N/(p^n - 1)^2</m> distinct
+            conjugate substitutions under <m>G</m>. Each of the remaining substitutions
+            <m>C</m> with unequal multipliers is one of a set of
+            <m>N \div \frac{1}{3} (p^n - 1)^2</m> conjugate substitutions under <m>G</m>.
+        </p>
+        <p>
+            Corresponding to the <m>p^n - d - 1</m> sets of multipliers
+            <m>\alpha, \beta, \gamma</m> of which two are equal, there are
+            <m>\frac{1}{d} (p^n - d - 1)</m> substitutions <m>C'</m> of <m>G</m>, no two of
+            which are conjugate. Such a substitution
+            <md>
+                <mrow>C'\colon \qquad x' = \alpha x, \quad y' = \alpha y, \quad z' = \gamma z \qquad (\alpha^2 \gamma = 1, \ \gamma \neq \alpha)</mrow>
+            </md>
+            cannot be transformed into <m>\Theta C'</m>. By
+            § 218<!-- XREF: ch15, § 218 -->, the most general ternary linear homogeneous
+            substitution which transforms <m>C'</m> into itself is
+            <md>
+                <mrow>x' = a x + b y, \quad y' = a' x + b' y, \quad z' = c'' z.</mrow>
+            </md>
+            The number of such substitutions in the <m>GF[p^n]</m> of determinant unity is
+            <md>
+                <mrow>(p^{2n} - 1)(p^{2n} - p^n).</mrow>
+            </md>
+            Hence the total number of substitutions in <m>G</m> of the canonical form
+            <m>C'</m> is
+            <md>
+                <!-- Original: 245) -->
+                <mrow xml:id="ch16-eq-245" number="yes">\frac{1}{d} (p^n - d - 1) \cdot \frac{N}{\frac{1}{d} (p^{2n} - 1)(p^{2n} - p^n)}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 233 -->
+    <section xml:id="ch16-art-233">
+        <title/>
+        <p>
+            As a check upon the accuracy of our enumeration of the substitutions of
+            <m>G</m>, we may verify that the numbers given by the formulae
+            <xref ref="ch16-eq-236" text="custom">236)</xref>,
+            <xref ref="ch16-eq-237" text="custom">237)</xref>,
+            <xref ref="ch16-eq-239" text="custom">239)</xref>,
+            <xref ref="ch16-eq-241" text="custom">241)</xref>,
+            <xref ref="ch16-eq-243" text="custom">243)</xref>,
+            <xref ref="ch16-eq-244" text="custom">244)</xref> and
+            <xref ref="ch16-eq-245" text="custom">245)</xref>, together with unity, to count
+            the identical substitution, give as total sum the order <m>N</m> of the group
+            <m>G</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 234 -->
+    <section xml:id="ch16-art-234">
+        <title/>
+        <!-- page 255 (PDF 271) -->
+        <p>
+            To complete the enumeration of the cyclic subgroups of <m>G</m>, it remains to
+            determine those generated by substitutions of the canonical forms <m>C</m>. The
+            method will be sufficiently illustrated if we confine the investigation to the
+            case <m>d = 1</m>.<!-- Original: footnote 1) --><fn xml:id="ch16-fn-case-d3">The case <m>d = 3</m> is more intricate and the results quite complicated. The results are given in the <pubtitle>Amer. Journ.</pubtitle>, vol. XXII, p. 251; the proofs in vol. XXIV.</fn>
+            If <m>\alpha</m> be a primitive root of the <m>GF[p^n]</m>, we may set
+            <md>
+                <mrow>C\colon \qquad x' = \alpha^r x, \quad y' = \alpha^s y, \quad z' = \alpha^{-r-s} z,</mrow>
+            </md>
+            where <m>r</m> and <m>s</m> are integers chosen from the series
+            <m>0, 1, \dots, p^n - 2</m>. Let <m>g</m> denote the greatest common divisor of
+            <m>r</m> and <m>s</m>. The period of <m>C</m> is the least positive integer
+            <m>l</m> for which <m>l r</m> and <m>l s</m>, and therefore also <m>l g</m>, are
+            multiples of <m>p^n - 1</m>. Hence <m>C</m> is of period <m>p^n - 1</m> if, and
+            only if, <m>g</m> be relatively prime to <m>p^n - 1</m>. In general, <m>C</m> is
+            the <m>g^{\text{th}}</m> power of a similar substitution with the multipliers
+            <m>\alpha^{r/g}</m>, <m>\alpha^{s/g}</m>, <m>\alpha^{(-r-s)/g}</m>, the latter of
+            period <m>p^n - 1</m>. Hence, for <m>d = 1</m>, the substitutions of type
+            <m>C</m> are all included in the cyclic groups generated by those substitutions
+            of type <m>C</m> which have the period <m>p^n - 1</m>. We may therefore confine
+            our attention to these largest cyclic groups. The exponents <m>r</m>, <m>s</m> in
+            the expression of any substitution <m>C</m> of period <m>p^n - 1</m> must occur
+            among the sets of two positive integers less than <m>p^n - 1</m> and having their
+            greatest common divisor prime to <m>p^n - 1</m>. Denote by <m>F(p^n - 1)</m> the
+            number of such sets. A similar remark holds for the couples <m>s, r</m>;
+            <m>r, -r-s</m>; <m>-r-s, r</m>; <m>s, -r-s</m>; <m>-r-s, s</m>; provided
+            <m>-r-s</m> be replaced by its least positive residue modulo <m>p^n - 1</m>. If
+            <m>r, s, -r-s</m> be distinct, the above couples form six of the
+            <m>F(p^n - 1)</m> sets, but lead to the same set of three multipliers in
+            <m>C</m>. If two of the exponents be equal and therefore different from the
+            third, we may take them to be <m>r, r, -2r</m>. Then the couples <m>r, r</m>;
+            <m>r, -2r</m>; <m>-2r, r</m> form three of the <m>F(p^n - 1)</m> sets, but lead
+            to the same set of multipliers in <m>C</m>. Here <m>r</m> may be any one of the
+            <m>\Phi(p^n - 1)</m> integers less than and prime to <m>p^n - 1</m>. Hence there
+            are <m>3 \Phi(p^n - 1)</m> sets leading to <m>\Phi(p^n - 1)</m> distinct sets of
+            multipliers two of which are equal, while the remaining sets lead to
+            <m>\frac{1}{6} [F(p^n - 1) - 3 \Phi(p^n - 1)]</m> distinct sets of three unequal
+            multipliers, together yielding all the substitutions <m>C</m> of period
+            <m>p^n - 1</m>. The value of <m>F(p^n - 1)</m> is given by the following
+            theorem.<!-- Original: footnote 2) --><fn xml:id="ch16-fn-jordan">Jordan, <pubtitle>Traité</pubtitle>, p. 96.</fn>
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 234) -->
+        <theorem xml:id="ch16-thm-234">
+            <statement>
+                <p>
+                    The number of sets of two integers, not both zero, chosen from the series
+                    <m>0, 1, \dots, k - 1</m> so that their greatest common divisor is prime to
+                    <m>k</m> is
+                    <!-- The upper limit and the subscript are a kappa of the open form (ϰ); written \kappa -->
+                    <md>
+                        <mrow>F(k) \equiv k^2 - \sum_{i=1}^{\kappa} \frac{k^2}{q_i^2} + \sum_{i, j}^{1, \dots, \kappa} \frac{k^2}{q_i^2 q_j^2} - \cdots \equiv k^2 \left( 1 - \frac{1}{q_1^2} \right) \left( 1 - \frac{1}{q_2^2} \right) \cdots \left( 1 - \frac{1}{q_\kappa^2} \right)</mrow>
+                    </md>
+                    where <m>q_1, q_2, \dots, q_\kappa</m> are the distinct prime factors of
+                    <m>k</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 256 (PDF 272) -->
+        <p>
+            Of the <m>k^2</m> sets of two integers each <m>\lt k</m>, <m>k^2/q_i^2</m> have
+            their integers chosen from the <m>k/q_i</m> multiples of <m>q_i</m> and are to be
+            excluded. We thereby exclude, in particular, the sets of integers each of which is
+            one of the <m>k/q_i q_j</m> multiples of <m>q_i q_j</m>. Hence, in afterwards
+            excluding the sets of integers each of which is a multiple of <m>q_j</m>, we
+            subtract the number <m>k^2/q_j^2 - k^2/q_i^2 q_j^2</m>. After the required
+            exclusions have all been made, there evidently remains the number of sets
+            indicated by <m>F(k)</m>. Among the latter sets, the couple 0, 0 does not occur
+            since
+            <md>
+                <mrow>1 - \kappa + \frac{\kappa (\kappa - 1)}{1 \cdot 2} - \frac{\kappa (\kappa - 1)(\kappa - 2)}{1 \cdot 2 \cdot 3} + \cdots \equiv (1 - 1)^{\kappa} = 0.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 235 -->
+    <section xml:id="ch16-art-235">
+        <title/>
+        <p>
+            A cyclic group generated by a substitution <m>C</m> of period <m>p^n - 1</m> will
+            be called <em>special</em> if two of its substitutions <m>C^a</m>, <m>C^b</m> of
+            period <m>p^n - 1</m> are conjugate within <m>G</m>, i.<nbsp/>e., have the same
+            set of multipliers. Since <m>a</m> and <m>b</m> must be prime to
+            <m>p^n - 1</m>, the condition requires that <m>C</m> and <m>C^{b a_1}</m> shall
+            have the same set of multipliers, where <m>a_1</m> is determined from
+            <m>a a_1 \equiv 1 \pmod{p^n - 1}</m>. It thus suffices to investigate when
+            <m>C</m> and <m>C^m</m> have the same multipliers, <m>m</m> being prime to
+            <m>p^n - 1</m> and <m>1 \lt m \lt p^n - 1</m>. The three distinct ways in which
+            the two sets
+            <md>
+                <mrow>\alpha^r, \alpha^s, \alpha^t; \quad \alpha^{m r}, \alpha^{m s}, \alpha^{m t} \qquad r + s + t \equiv 0 \pmod{p^n - 1}</mrow>
+            </md>
+            may be identical in some order will be considered in turn.
+        </p>
+        <p>
+            i) If <m>\alpha^{m r} = \alpha^r</m>, <m>\alpha^{m s} = \alpha^s</m>,
+            <m>\alpha^{m t} = \alpha^t</m>, then <m>r (m - 1)</m>, <m>s (m - 1)</m>, and
+            therefore also <m>g (m - 1)</m>, are divisible by <m>p^n - 1</m>. Since <m>g</m>
+            is prime to <m>p^n - 1</m>, <m>m - 1</m> must be divisible by <m>p^n - 1</m>,
+            contrary to hypothesis.
+        </p>
+        <p>
+            ii) If <m>\alpha^{m r} = \alpha^s</m>, <m>\alpha^{m s} = \alpha^r</m>,
+            <m>\alpha^{m t} = \alpha^t</m>, then must
+            <md>
+                <mrow>m r \equiv s, \quad m s \equiv r, \quad m^2 r \equiv r \pmod{p^n - 1}.</mrow>
+            </md>
+            Then <m>r</m> must be prime to <m>p^n - 1</m>; for a common factor would divide
+            <m>s</m> in virtue of the first congruence, whereas the greatest common divisor of
+            <m>r</m> and <m>s</m> is prime to <m>p^n - 1</m>. Hence, by the last congruence,
+            <md>
+                <!-- Original: 246) -->
+                <mrow xml:id="ch16-eq-246" number="yes">m^2 \equiv 1 \pmod{p^n - 1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Inversely, if <m>m</m> be any solution of
+            <xref ref="ch16-eq-246" text="custom">246)</xref> and if <m>r</m> be any integer
+            less than and prime to <m>p^n - 1</m> and if <m>s</m> be determined by
+            <md>
+                <mrow>s \equiv m r \pmod{p^n - 1},</mrow>
+            </md>
+            then <m>C</m> and <m>C^m</m> have the same multipliers. Moreover, <m>C</m> is the
+            <m>r^{\text{th}}</m> power of a substitution with the multipliers
+            <m>\alpha, \alpha^m, \alpha^{-m-1}</m>, which may therefore be taken in place of
+            <m>C</m> as generator of the special cyclic group.
+        </p>
+        <p>
+            <!-- The page sets "=" above ">" in "k ≧ 3" -->
+            If <m>2^k</m> be the highest power of 2 contained in <m>p^n - 1</m> and if
+            <m>\kappa = 0</m> when <m>k = 0</m> or 1, <m>\kappa = 1</m> when <m>k = 2</m>,
+            <m>\kappa = 2</m> when <m>k \geqq 3</m>, and if <m>\mu</m> be
+            <!-- page 257 (PDF 273) -->
+            the number of distinct odd prime factors of <m>p^n - 1</m>, then the congruence
+            <xref ref="ch16-eq-246" text="custom">246)</xref> has exactly
+            <m>2^{\kappa + \mu}</m> solutions
+            <m>m</m>.<!-- Original: footnote 1) --><fn xml:id="ch16-fn-dirichlet">Dirichlet, <pubtitle>Zahlentheorie</pubtitle>, § 37.</fn>
+            The solution <m>m \equiv 1</m> is to be excluded. Consider the
+            <m>2^{\kappa + \mu} - 1</m> substitutions with the multipliers
+            <m>\alpha, \alpha^m, \alpha^{-m-1}</m>, <m>m \gt 1</m>. They generate as many
+            cyclic groups. In fact, <m>(\alpha^m)^x = \alpha</m> requires
+            <m>x \equiv m \pmod{p^n - 1}</m>; while <m>(\alpha^{-m-1})^y = \alpha</m> is
+            impossible since <m>m + 1</m> has a factor <m>\gt 1</m> in common with
+            <m>p^n - 1</m>. Moreover, the sets of multipliers of the substitutions of period
+            <m>p^n - 1</m> in each cyclic group are the same in pairs. Hence these special
+            cyclic groups contain altogether
+            <m>\frac{1}{2} \Phi(p^n - 1)(2^{\kappa + \mu} - 1)</m> distinct sets of unequal
+            multipliers.
+        </p>
+        <p>
+            (iii) If <m>\alpha^{m r} = \alpha^s</m>, <m>\alpha^{m s} = \alpha^t</m>,
+            <m>\alpha^{m t} = \alpha^r</m>, we find that
+            <md>
+                <mrow>r (m^2 + m + 1) \equiv t + s + r \equiv 0, \quad s (m^2 + m + 1) \equiv r + t + s \equiv 0 \pmod{p^n - 1}.</mrow>
+            </md>
+            Hence <m>M \equiv m^2 + m + 1</m> must be divisible by <m>p^n - 1</m>. Since
+            <m>m (m + 1)</m> is even, <m>M</m> is an odd number. Hence <m>p^n - 1</m> must be
+            odd and therefore <m>p^n = 2^n</m>. Since <m>d = 1</m>, 3 is not a factor of
+            <m>p^n - 1</m>. Hence each prime factor <m>q</m> of <m>p^n - 1</m> is of one of the
+            forms <m>6k + 5</m>, <m>6k + 1</m>. Now <m>M</m> and hence also <m>m^3 - 1</m>
+            must be divisible by <m>q</m>. If <m>q = 6k + 5</m>, Fermat's theorem gives
+            <m>m^{6k+4} \equiv 1 \pmod{q}</m>. Since <m>m^3 \equiv 1</m>, we have
+            <m>m \equiv 1 \pmod{q}</m> and therefore <m>M \equiv 3 \equiv 0 \pmod{q}</m>,
+            which is impossible. Hence must <m>q = 6k + 1</m>. Inversely, if
+            <m>q = 6k + 1</m>, <m>m^{6k} - 1 \equiv 0 \pmod{q}</m> has <m>6k</m> distinct
+            integral solutions. But the left member is divisible by <m>m^3 - 1</m> and
+            therefore by <m>M</m>. Hence <m>M \equiv 0 \pmod{q}</m> has two distinct
+            solutions. Each of these solutions leads to one, and but one, solution of
+            <m>M \equiv 0 \pmod{q^\tau}</m>. To give a proof by induction from
+            <m>\tau = e</m> to <m>\tau = e + 1</m>, let <m>m^3 - 1 = Q q^e</m>. Then
+            <md>
+                <mrow>(m + x q^e)^3 - 1 \equiv Q q^e + 3 m^2 x q^e \pmod{q^{2e}}</mrow>
+            </md>
+            and will therefore be divisible by <m>q^{e+1}</m> if, and only if,
+            <md>
+                <mrow>Q + 3 m^2 x \equiv 0 \pmod{q}.</mrow>
+            </md>
+            Since 3 and <m>m</m> are prime to <m>q</m>, <m>x</m> is uniquely determined mod
+            <m>q</m>. Hence each <m>m</m> determines one solution
+            <m>y \equiv m + x q^e</m> of
+            <md>
+                <mrow>y^3 - 1 \equiv 0 \pmod{q^{e+1}}.</mrow>
+            </md>
+            Hence, if <m>m^2 + m + 1</m> be divisible by <m>q^e</m>, <m>y - 1</m> will be prime
+            to <m>q</m> and hence <m>y^2 + y + 1</m> will be divisible by <m>q^{e+1}</m>.
+            Supposing that the prime factors of <m>2^n - 1</m> are all of the form
+            <m>6k + 1</m> and that the number of distinct ones is <m>\gamma</m>, it follows
+            that <m>M \equiv 0 \pmod{2^n - 1}</m> has <m>2^\gamma</m> solutions <m>m</m>. But,
+            if <m>m</m> be a solution, then <m>-m-1</m> will be
+            <!-- page 258 (PDF 274) -->
+            a second solution. Hence <m>C</m> is the <m>r^{\text{th}}</m> power of one of the
+            <m>2^{\gamma - 1}</m> substitutions with the multipliers
+            <m>\alpha, \alpha^m, \alpha^{-m-1}</m>. These generate distinct cyclic groups,
+            since <m>(\alpha^m)^x = \alpha</m> requires <m>x = - m - 1</m>. Hence there are
+            <m>2^{\gamma - 1}</m> of these special cyclic groups and the substitutions of
+            period <m>p^n - 1</m> in each give just <m>\frac{1}{3} \Phi(p^n - 1)</m> distinct
+            sets of multipliers.
+        </p>
+        <p>
+            Excluding the special sets of multipliers of types (ii) and (iii), there remain
+            <md>
+                <mrow>\frac{1}{6} [F(p^n - 1) - 3 \Phi(p^n - 1)] - \frac{1}{2} \Phi(p^n - 1)(2^{\kappa + \mu} - 1) - \frac{1}{3} \Phi(p^n - 1) 2^{\gamma - 1}</mrow>
+            </md>
+            sets of unequal multipliers, the last term occurring only for certain values of
+            <m>p^n</m>. The corresponding substitutions <m>C</m> lie in sets of
+            <m>\Phi(p^n - 1)</m> in cyclic subgroups not conjugate under <m>G</m>. Noting
+            that <m>F(p^n - 1)</m> is divisible by <m>\Phi(p^n - 1)</m>, giving the quotient
+            <md>
+                <mrow>\Psi(p^n - 1) \equiv (p^n - 1) \left( 1 + \frac{1}{q_1} \right) \left( 1 + \frac{1}{q_2} \right) \cdots \left( 1 + \frac{1}{q_\gamma} \right),</mrow>
+            </md>
+            where <m>q_1, q_2, \dots, q_\gamma</m> are the distinct prime factors of
+            <m>p^n - 1</m>, we may combine our results in the theorem:
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 235), with items a) to d) -->
+        <theorem xml:id="ch16-thm-235">
+            <statement>
+                <p>
+                    If <m>p^n - 1</m> be not divisible by 3, the substitutions <m>C</m> generate
+                    the following types of cyclic groups of order <m>p^n - 1</m> not conjugate
+                    under <m>G</m>:
+                    <ol marker="a)">
+                        <li xml:id="ch16-li-type-a">
+                            one group generated by the substitution with multipliers
+                            <m>\alpha, \alpha, \alpha^{-2}</m>;
+                        </li>
+                        <li xml:id="ch16-li-type-b">
+                            <m>2^{\kappa + \mu} - 1</m> generated by substitutions with
+                            multipliers <m>\alpha, \alpha^m, \alpha^{-m-1}</m>, where
+                            <m>m^2 \equiv 1 \pmod{p^n - 1}</m>, <m>\kappa</m> and <m>\mu</m>
+                            defined in (ii);
+                        </li>
+                        <li xml:id="ch16-li-type-c">
+                            <p>
+                                <m>2^{\gamma - 1}</m> generated by similar substitutions with
+                                <md>
+                                    <mrow>m^2 + m + 1 \equiv 0 \pmod{p^n - 1},</mrow>
+                                </md>
+                                occurring only when <m>p^n - 1 \equiv 2^n - 1</m> has only prime
+                                factors (<m>\gamma</m> distinct ones) of the form
+                                <m>6j + 1</m>;
+                            </p>
+                        </li>
+                        <li xml:id="ch16-li-type-d">
+                            <m>\frac{1}{6} [\Psi(p^n - 1) - 3] - \frac{1}{2} (2^{\kappa + \mu} - 1) - \frac{1}{3} \cdot 2^{\gamma - 1}</m>
+                            further groups.
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 236 -->
+    <section xml:id="ch16-art-236">
+        <title/>
+        <p>
+            As a first example, let <m>p^n = 8</m>, so that <m>\mu = 1</m>,
+            <m>\kappa = 0</m>, <m>\gamma = 1</m>. There is just one cyclic group of each of the
+            first three types. The generators have the sets of multipliers
+            <m>\alpha, \alpha, \alpha^{-2}</m>; <m>\alpha, \alpha^{-1}, 1</m>;
+            <m>\alpha, \alpha^2, \alpha^{-3}</m> respectively.
+        </p>
+        <p>
+            As second example, let <m>p^n = 17</m>, so that <m>\mu = 0</m>,
+            <m>\kappa = 2</m>, while the third type of group does not occur. There are three
+            cyclic groups of the second type determined by the sets of multipliers
+            <m>\alpha, \alpha^{-1}, 1</m>; <m>\alpha, \alpha^7, \alpha^8</m>;
+            <m>\alpha, \alpha^9, \alpha^6</m>. The two cyclic groups of the fourth type may be
+            determined by the sets of multipliers <m>\alpha, \alpha^2, \alpha^{13}</m>;
+            <m>\alpha, \alpha^3, \alpha^{12}</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 237 -->
+    <section xml:id="ch16-art-237">
+        <title/>
+        <!-- page 259 (PDF 275) -->
+        <p>
+            It remains to determine the number of cyclic subgroups of <m>G</m> conjugate with
+            each group of the types <xref ref="ch16-li-type-a" text="custom">a)</xref>,
+            <xref ref="ch16-li-type-b" text="custom">b)</xref>,
+            <xref ref="ch16-li-type-c" text="custom">c)</xref>,
+            <xref ref="ch16-li-type-d" text="custom">d)</xref>. Type
+            <xref ref="ch16-li-type-a" text="custom">a)</xref> is generated by the
+            substitution
+            <md>
+                <mrow>x' = \alpha x, \quad y' = \alpha y, \quad z' = \alpha^{-2} z \qquad (\alpha^{-2} \neq \alpha)</mrow>
+            </md>
+            and is commutative with exactly <m>(p^{2n} - 1)(p^{2n} - p^n)</m> substitutions
+            of <m>G</m>, viz.,
+            <md>
+                <mrow>x' = a x + b y, \quad y' = c x + d y, \quad z' = e z.</mrow>
+            </md>
+            The cyclic group of order <m>p^n - 1</m> generated by the substitution
+            <md>
+                <mrow>x' = \alpha x, \quad y' = \alpha^m y, \quad z' = \alpha^{-m-1} z, \qquad m^2 \equiv 1 \pmod{p^n - 1}</mrow>
+            </md>
+            is transformed into itself by <m>2 (p^n - 1)^2</m> substitutions, viz.,
+            <md>
+                <mrow>S\colon \qquad x' = a x, \quad y' = b y, \quad z' = c z \qquad (a b c = 1)</mrow>
+            </md>
+            and the products <m>T S</m>, where <m>T</m> replaces <m>x</m> by <m>y</m> and
+            <m>y</m> by <m>- x</m>. When cyclic groups of the third type exist, each is
+            transformed into itself by the <m>3 (p^n - 1)^2</m> substitutions <m>S</m>,
+            <m>(x y z) S</m>, <m>(x z y) S</m>. Each cyclic group of the fourth type is
+            transformed into itself by exactly the <m>(p^n - 1)^2</m> substitutions
+            <m>S</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 238 -->
+    <section xml:id="ch16-art-238">
+        <title/>
+        <p>
+            For <m>p^n = 2^2</m>, the simple group <m>G</m> has the order
+            <m>N \equiv 20160</m>. There is, by
+            <xref ref="ch16-eq-244" text="custom">244)</xref>, a single canonical form
+            <m>C</m>, not the identity, its multipliers being <m>1, \theta, \theta^2</m>. The
+            <m>N/(p^n - 1)^2 \equiv 2240</m> substitutions of <m>G</m> of period 3 are
+            therefore all conjugate and generate a single set of conjugate cyclic groups.
+            Applying the results of
+            §§ <xref ref="ch16-art-226" text="custom">226</xref><mdash/><xref ref="ch16-art-231" text="custom">231</xref>
+            to the case <m>p^n = 2^2</m>, we see that <m>G</m> contains
+        </p>
+        <!-- The table is set without rules or heading; the original repeats the words of the first row with ditto marks („) -->
+        <tabular halign="center">
+            <row>
+                <cell halign="right">960</cell>
+                <cell>conjugate</cell>
+                <cell>cyclic</cell>
+                <cell>groups</cell>
+                <cell>of</cell>
+                <cell>order</cell>
+                <cell>7</cell>
+                <cell>with</cell>
+                <cell halign="right">5760</cell>
+                <cell>substitutions</cell>
+                <cell>of</cell>
+                <cell>period</cell>
+                <cell>7</cell>
+            </row>
+            <row>
+                <cell halign="right">2016</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>5</cell>
+                <cell>„</cell>
+                <cell halign="right">8064</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>5</cell>
+            </row>
+            <row>
+                <cell halign="right">630</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>4</cell>
+                <cell>„</cell>
+                <cell halign="right">1260</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>4</cell>
+            </row>
+            <row>
+                <cell halign="right">630</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>4</cell>
+                <cell>„</cell>
+                <cell halign="right">1260</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>4</cell>
+            </row>
+            <row>
+                <cell halign="right">630</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>4</cell>
+                <cell>„</cell>
+                <cell halign="right">1260</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>4</cell>
+            </row>
+            <row>
+                <cell halign="right">1120</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>3</cell>
+                <cell>„</cell>
+                <cell halign="right">2240</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>3</cell>
+            </row>
+            <row>
+                <cell halign="right">315</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>2</cell>
+                <cell>„</cell>
+                <cell halign="right">315</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>2</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell halign="right" bottom="minor">1</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>„</cell>
+                <cell>1</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell halign="right">20160</cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+        </tabular>
+        <p>
+            The substitutions of period 2 are all contained in the cyclic groups of order 4.
+        </p>
+        <p>
+            The group <m>G</m> differs in structure from the alternating group on 8 letters,
+            likewise of order 20,160. Indeed, the latter contains 5760 substitutions of type
+            <m>(1234567)</m>, 3360 of type <m>(123456)(78)</m>, 1344 of type
+            <m>(12345)</m>, 2688 of type <m>(12345)(678)</m>, 2520 of type
+            <m>(1234)(56)</m>, 1260 of type <m>(1234)(5678)</m>, 112 of type <m>(123)</m>,
+            1120 of type <m>(123)(456)</m>,
+            <!-- page 260 (PDF 276) -->
+            1680 of type <m>(123)(45)(67)</m>, 210 of type <m>(12)(34)</m>, 105 of type
+            <m>(12)(34)(56)(78)</m>, and the identity. The alternating group has
+            substitutions of periods 6 and 15, while <m>G</m> does not. Both groups contain the
+            same number of substitutions of period 7, the same number of period 4, the same
+            number of period 2. But the distribution into sets of conjugates of the
+            substitutions of period 2, or of period 3, or of period 4, differs in the two
+            groups.
+        </p>
+        <!-- Original: unnumbered theorem in italics (§ 238), set as a sentence of the text; its opening words "In particular," are upright -->
+        <theorem xml:id="ch16-thm-238">
+            <statement>
+                <p>
+                    In particular, <m>G</m> is not isomorphic with the alternating group on 8
+                    letters, each group being simple and of order
+                    20160.<!-- Original: footnote 1) --><fn xml:id="ch16-fn-schottenfels">Miss Schottenfels established this theorem by direct calculations, <pubtitle>Annals of Mathematics</pubtitle>, (2) vol. 1, pp. 147<mdash/>152.</fn>
+                </p>
+            </statement>
+        </theorem>
+    </section>
 </chapter>
