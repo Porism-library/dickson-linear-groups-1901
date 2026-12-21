@@ -1,8 +1,412 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XV. Summary of the known systems of simple groups -->
 <chapter xml:id="ch20" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 307 (PDF 323): the chapter begins below the end of Chapter XIV -->
+    <!-- The heading prints "CHAPTER XV. SUMMARY OF THE KNOWN SYSTEMS OF SIMPLE GROUPS." -->
     <title>Summary of the known systems of simple groups</title>
-    <p>
-        Not yet transcribed (printed pages 307-310).
-    </p>
+
+    <!-- Original: § 287 -->
+    <section xml:id="ch20-art-287">
+        <title/>
+        <p>
+            In the preceding chapters were derived the following systems of simple groups,
+            with the specified restrictions upon the prime number <m>p</m> and the positive
+            integers <m>m</m> and <m>n</m><!-- Original: footnote 3) --><fn xml:id="ch20-fn-notations">The notations were introduced in §§ 108<!-- XREF: ch6, § 108 -->, 119<!-- XREF: ch7, § 119 -->, 148<!-- XREF: ch10, § 148 -->, 194<!-- XREF: ch12, § 194 --> and end of 209<!-- XREF: ch13, end of § 209 -->.</fn>:
+            <md>
+                <mrow>LF(m, p^n)\colon \frac{1}{d} (p^{nm} - 1) p^{n(m-1)} (p^{n(m-1)} - 1) p^{n(m-2)} \dots (p^{2n} - 1) p^n</mrow>
+            </md>
+            where <m>p^n \gt 3</m> if <m>m = 2</m>, and <m>d</m> is the greatest common
+            divisor of <m>m</m> and <m>p^n - 1</m>.
+            <md>
+                <mrow>HO(m, p^{2n})\colon \frac{1}{g} [p^{nm} - (-1)^m] p^{n(m-1)} [p^{n(m-1)} - (-1)^{m-1}] p^{n(m-2)} \dots</mrow>
+                <mrow>[p^{2n} - 1] p^n</mrow>
+            </md>
+            where <m>p^n \gt 3</m> if <m>m = 2</m>, <m>p^n \gt 2</m> if <m>m = 3</m>, and
+            <m>g</m> is the greatest common divisor of <m>m</m> and <m>p^n + 1</m>.
+            <!-- page 308 (PDF 324) -->
+            <md>
+                <mrow>A(2m, p^n)\colon \frac{1}{a} (p^{n(2m)} - 1) p^{n(2m-1)} (p^{n(2m-2)} - 1) p^{n(2m-3)} \dots (p^{2n} - 1) p^n</mrow>
+            </md>
+            <!-- The n of the first p^n below is worn on the page; read as n -->
+            where <m>p^n \gt 3</m> if <m>m = 1</m>, <m>p^n \gt 2</m> if <m>m = 2</m>, and
+            <m>a = 1</m> if <m>p = 2</m>, <m>a = 2</m> if <m>p \gt 2</m>.
+            <md>
+                <mrow>FO(2m + 1, p^n)\colon \frac{1}{2} (p^{n(2m)} - 1) p^{n(2m-1)} (p^{n(2m-2)} - 1) p^{n(2m-3)} \dots</mrow>
+                <mrow>(p^{2n} - 1) p^n</mrow>
+            </md>
+            where <m>p \gt 2</m> and, for <m>m = 1</m>, <m>p^n \gt 3</m>.
+            <md>
+                <mrow>FO(2m, p^n)\colon \frac{1}{4} [p^{n(2m-1)} - \varepsilon^m p^{n(m-1)}] (p^{n(2m-2)} - 1) p^{n(2m-3)} \dots (p^{2n} - 1) p^n</mrow>
+            </md>
+            where <m>p \gt 2</m> and <m>m \gt 2</m>, while <m>\varepsilon = \pm 1</m>
+            according as <m>p^n = 4l \pm 1</m>.
+            <md>
+                <mrow>SO(2m, p^n)\colon \frac{1}{2} [p^{n(2m-1)} + \varepsilon^m p^{n(m-1)}] (p^{n(2m-2)} - 1) p^{n(2m-3)} \dots (p^{2n} - 1) p^n</mrow>
+            </md>
+            where <m>p \gt 2</m> and <m>m \gt 1</m>, <m>\varepsilon = \pm 1</m> according as
+            <m>p^n = 4l \pm 1</m>.
+            <md>
+                <mrow>FH(2m, 2^n)\colon (2^{nm} - 1) (2^{2n(m-1)} - 1) 2^{2n(m-1)} (2^{2n(m-2)} - 1) 2^{2n(m-2)} \dots</mrow>
+                <mrow>(2^{2n} - 1) 2^{2n}</mrow>
+            </md>
+            where <m>m \gt 2</m>.
+            <md>
+                <mrow>SH(2m, 2^n)\colon (2^{nm} + 1) (2^{2n(m-1)} - 1) 2^{2n(m-1)} \dots (2^{2n} - 1) 2^{2n}, \quad m \gt 1.</mrow>
+            </md>
+        </p>
+        <p>
+            In addition to these systems may be added the cyclic groups of prime order and
+            the alternating group on <m>n \gt 4</m> letters.
+        </p>
+    </section>
+
+    <!-- Original: § 288 -->
+    <section xml:id="ch20-art-288">
+        <title/>
+        <p>
+            Between certain of the above groups there exists holoedric isomorphism, a
+            relation indicated by the symbol <m>\sim</m>. For <m>p \gt 2</m>, the following
+            isomorphisms were established in § 178<!-- XREF: ch12, § 178 -->, §§
+            187<mdash/>190<!-- XREF: ch12, §§ 187-190 -->,
+            197<mdash/>198<!-- XREF: ch12, §§ 197-198 -->:
+            <md>
+                <mrow>FO(3, p^n) \sim LF(2, p^n); \quad FO(6, p^n) \sim LF(4, p^n), \text{ for } p^n = 4l + 1;</mrow>
+                <mrow>FO(5, p^n) \sim A(4, p^n); \quad SO(6, p^n) \sim LF(4, p^n), \text{ for } p^n = 4l + 3;</mrow>
+                <mrow>FO(6, p^n) \sim HO(4, p^{2n}), p^n = 4l + 3; \quad SO(6, p^n) \sim HO(4, p^{2n}), p^n = 4l + 1;</mrow>
+                <mrow>SO(4, p^n) \sim LF(2, p^{2n})</mrow>
+            </md>
+            the latter holding also for <m>p^n = 3</m>, a case not treated in §§
+            197<mdash/>198<!-- XREF: ch12, §§ 197-198 -->. For any <m>p</m>,
+            <md>
+                <mrow>LF(2, p^n) \sim A(2, p^n) \sim HO(2, p^{2n}).</mrow>
+            </md>
+            For <m>p = 2</m>, it was shown in §§ 198<!-- XREF: ch12, § 198 -->,
+            206<!-- XREF: ch13, § 206 -->, 207<!-- XREF: ch13, § 207 --> that
+            <md>
+                <mrow>SH(4, 2^n) \sim LF(2, 2^{2n}), \quad FH(6, 2^n) \sim LF(4, 2^n), \quad SH(6, 2^n) \sim HO(4, 2^{2n}).</mrow>
+            </md>
+            By <xref ref="ch18" text="custom">chapter XIII</xref>,
+            <md>
+                <mrow>FO(5, 3) \sim HO(4, 2^2), \quad LF(4, 2) \sim G^{(8)}_{\frac{1}{2} 8!}, \quad LF(3, 2) \sim LF(2, 7).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 309 (PDF 325) -->
+    <!-- Original: § 289 -->
+    <section xml:id="ch20-art-289">
+        <title/>
+        <!-- Original: Theorem (§ 289), run-in "Theorem.1) —"; the footnote mark is on the word "Theorem" and hangs on the first word of the statement -->
+        <theorem xml:id="ch20-thm-289">
+            <statement>
+                <p>
+                    The<!-- Original: footnote 1) --><fn xml:id="ch20-fn-two-groups">The existence of two non-isomorphic groups of order <m>\frac{1}{2} 8!</m> was noted in § 238<!-- XREF: ch17, § 238 -->.</fn>
+                    simple groups <m>A(2m, p^n)</m> and
+                    <md>
+                        <mrow>FO(2m + 1, p^n), \quad p \gt 2,</mrow>
+                    </md>
+                    of equal order are not isomorphic if <m>m \gt 2</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- A speck before "The" at the start of the next line is not a mark of the text -->
+        <p>
+            The proof consists in showing that the orthogonal group contains a greater number
+            of sets of conjugate operators of period two than the Abelian group. By §
+            122<!-- XREF: ch7, § 122 -->, <m>A(2m, p^n)</m>, <m>p \gt 2</m>, has exactly
+            <m>\frac{1}{2} (m + 2)</m> or <m>\frac{1}{2} (m + 1)</m> distinct sets of conjugate
+            operators of period two according as <m>m</m> is even or odd. But
+            <m>FO(2m + 1, p^n)</m> contains the following <m>m</m> distinct substitutions of
+            period two,
+            <md>
+                <mrow>C_1 C_2, \quad C_1 C_2 C_3 C_4, \dots, C_1 C_2 C_3 C_4 \dots C_{2m-1} C_{2m},</mrow>
+            </md>
+            having the respective characteristic determinants,
+            <md>
+                <mrow>(1 + K)^2 (1 - K)^{2m-1}, \quad (1 + K)^4 (1 - K)^{2m-3}, \dots, (1 + K)^{2m} (1 - K).</mrow>
+            </md>
+            By § 102<!-- XREF: ch6, § 102 -->, no two of these <m>m</m> substitutions are
+            conjugate under linear transformation.
+        </p>
+        <p>
+            For <m>m = 1</m> or for <m>m = 2</m>, the corresponding groups are isomorphic
+            (<xref ref="ch20-art-288" text="custom">§ 288</xref>).
+        </p>
+    </section>
+
+    <!-- Original: § 290 -->
+    <section xml:id="ch20-art-290">
+        <title/>
+        <p>
+            The following table gives the 53 known simple groups of composite order less than
+            one million. The alternating group on <m>n</m> letters is designated by its order
+            <m>\frac{1}{2} n!</m> The isomorphisms indicated in
+            <xref ref="ch20-art-288" text="custom">§ 288</xref> are not given in the table.
+        </p>
+        <!-- The table has no caption; it is set as bare tabulars in the printed layout: on each page two columns of (order | group), side by side, read down the left half and then down the right half. It runs onto p. 310. -->
+        <tabular halign="center">
+            <col halign="right" right="minor"/>
+            <col right="major"/>
+            <col halign="right" right="minor"/>
+            <col/>
+            <row>
+                <cell>60</cell>
+                <cell><m>LF(2, 5) \sim LF(2, 2^2) \sim \frac{1}{2} 5!</m></cell>
+                <cell>6<nbsp/>072</cell>
+                <cell><m>LF(2, 23)</m></cell>
+            </row>
+            <row>
+                <cell>168</cell>
+                <cell><m>LF(2, 7) \sim LF(3, 2)</m></cell>
+                <cell>7<nbsp/>800</cell>
+                <cell><m>LF(2, 5^2)</m></cell>
+            </row>
+            <row>
+                <cell>360</cell>
+                <cell><m>LF(2, 3^2) \sim \frac{1}{2} 6!</m></cell>
+                <cell>7<nbsp/>920</cell>
+                <!-- As printed: "9 letters" (confirmed on a zoom) -->
+                <cell>Group on 9 letters<!-- Original: footnote 2), set at the foot of the page; a table note here, since PreTeXt allows no footnote in a table --><tn>Cole, <pubtitle>Quart. Journ. of Math.</pubtitle>, vol. 27, p. 48, foot-note.</tn></cell>
+            </row>
+            <row>
+                <cell>504</cell>
+                <cell><m>LF(2, 2^3)</m></cell>
+                <cell>9<nbsp/>828</cell>
+                <cell><m>LF(2, 3^3)</m></cell>
+            </row>
+            <row>
+                <cell>660</cell>
+                <cell><m>LF(2, 11)</m></cell>
+                <cell>12<nbsp/>180</cell>
+                <cell><m>LF(2, 29)</m></cell>
+            </row>
+            <row>
+                <cell>1092</cell>
+                <cell><m>LF(2, 13)</m></cell>
+                <cell>14<nbsp/>880</cell>
+                <cell><m>LF(2, 31)</m></cell>
+            </row>
+            <row>
+                <cell>2448</cell>
+                <cell><m>LF(2, 17)</m></cell>
+                <cell>20<nbsp/>160</cell>
+                <cell><m>LF(4, 2) \sim \frac{1}{2} 8!</m></cell>
+            </row>
+            <row>
+                <cell>2520</cell>
+                <cell><m>\frac{1}{2} 7!</m></cell>
+                <cell>20<nbsp/>160</cell>
+                <cell><m>LF(3, 2^2)</m></cell>
+            </row>
+            <row>
+                <cell>3420</cell>
+                <cell><m>LF(2, 19)</m></cell>
+                <cell>25<nbsp/>308</cell>
+                <cell><m>LF(2, 37)</m></cell>
+            </row>
+            <row>
+                <cell>4080</cell>
+                <cell><m>LF(2, 2^4)</m></cell>
+                <cell>25<nbsp/>920</cell>
+                <cell><m>A(4, 3) \sim HO(4, 2^2)</m></cell>
+            </row>
+            <row>
+                <cell>5616</cell>
+                <cell><m>LF(3, 3)</m></cell>
+                <cell>32<nbsp/>736</cell>
+                <cell><m>LF(2, 2^5)</m></cell>
+            </row>
+            <row>
+                <cell>6048</cell>
+                <cell><m>HO(3, 3^2)</m></cell>
+                <cell>34<nbsp/>440</cell>
+                <cell><m>LF(2, 41)</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell>39<nbsp/>732</cell>
+                <cell><m>LF(2, 43)</m></cell>
+            </row>
+        </tabular>
+        <!-- page 310 (PDF 326): the table continues -->
+        <tabular halign="center">
+            <col halign="right" right="minor"/>
+            <col right="major"/>
+            <col halign="right" right="minor"/>
+            <col/>
+            <row>
+                <cell>51<nbsp/>888</cell>
+                <cell><m>LF(2, 47)</m></cell>
+                <cell>265<nbsp/>680</cell>
+                <cell><m>LF(2, 3^4)</m></cell>
+            </row>
+            <row>
+                <cell>58<nbsp/>800</cell>
+                <cell><m>LF(2, 7^2)</m></cell>
+                <cell>285<nbsp/>852</cell>
+                <cell><m>LF(2, 83)</m></cell>
+            </row>
+            <row>
+                <cell>62<nbsp/>400</cell>
+                <cell><m>HO(3, 2^4)</m></cell>
+                <cell>352<nbsp/>440</cell>
+                <cell><m>LF(2, 89)</m></cell>
+            </row>
+            <row>
+                <cell>74<nbsp/>412</cell>
+                <cell><m>LF(2, 53)</m></cell>
+                <cell>372<nbsp/>000</cell>
+                <cell><m>LF(3, 5)</m></cell>
+            </row>
+            <row>
+                <cell>95<nbsp/>040</cell>
+                <cell>Group on 12 letters<!-- Original: footnote 1), set at the foot of the page; a table note here --><tn>Mathieu, <pubtitle>Journal de Mathématiques</pubtitle>, 1861, p. 270; proof of simplicity by Miller.</tn></cell>
+                <cell>443<nbsp/>520</cell>
+                <cell>Group on 22 letters<!-- Original: footnote 2); the same mark is printed after "Group on 23 letters" and "Group on 24 letters" in the next table, which refer to this same note (recorded there in comments, since a table note can be neither repeated nor cited); a table note, set at the foot of the page --><tn>Miller, <pubtitle>Bull. Soc. Math. de France</pubtitle>, vol. 28, p. 266 (1900).</tn></cell>
+            </row>
+            <row>
+                <cell>102<nbsp/>660</cell>
+                <cell><m>LF(2, 59)</m></cell>
+                <cell>456<nbsp/>288</cell>
+                <cell><m>LF(2, 97)</m></cell>
+            </row>
+            <row>
+                <cell>113<nbsp/>460</cell>
+                <cell><m>LF(2, 61)</m></cell>
+                <cell>515<nbsp/>100</cell>
+                <cell><m>LF(2, 101)</m></cell>
+            </row>
+            <row>
+                <cell>126<nbsp/>000</cell>
+                <cell><m>HO(3, 5^2)</m></cell>
+                <cell>546<nbsp/>312</cell>
+                <cell><m>LF(2, 103)</m></cell>
+            </row>
+            <row>
+                <cell>150<nbsp/>348</cell>
+                <cell><m>LF(2, 67)</m></cell>
+                <cell>612<nbsp/>468</cell>
+                <cell><m>LF(2, 107)</m></cell>
+            </row>
+            <row>
+                <cell>178<nbsp/>920</cell>
+                <cell><m>LF(2, 71)</m></cell>
+                <cell>647<nbsp/>460</cell>
+                <cell><m>LF(2, 109)</m></cell>
+            </row>
+            <row>
+                <cell>181<nbsp/>440</cell>
+                <cell><m>\frac{1}{2} 9!</m></cell>
+                <cell>721<nbsp/>392</cell>
+                <cell><m>LF(2, 113)</m></cell>
+            </row>
+            <row>
+                <cell>194<nbsp/>472</cell>
+                <cell><m>LF(2, 73)</m></cell>
+                <cell>885<nbsp/>720</cell>
+                <cell><m>LF(2, 11^2)</m></cell>
+            </row>
+            <row>
+                <cell>246<nbsp/>480</cell>
+                <cell><m>LF(2, 79)</m></cell>
+                <cell>976<nbsp/>500</cell>
+                <cell><m>LF(2, 5^3)</m></cell>
+            </row>
+            <row>
+                <cell>262<nbsp/>080</cell>
+                <cell><m>LF(2, 2^6)</m></cell>
+                <cell>979<nbsp/>200</cell>
+                <cell><m>A(4, 2^2)</m></cell>
+            </row>
+        </tabular>
+        <p>
+            Aside from the simple groups <m>LF(2, p^n)</m>, the known simple groups of
+            composite orders between one million and one billion are the following:
+        </p>
+        <tabular halign="center">
+            <col halign="right" right="minor"/>
+            <col right="major"/>
+            <col halign="right" right="minor"/>
+            <col/>
+            <row>
+                <cell>1<nbsp/>451<nbsp/>520</cell>
+                <cell><m>A(6, 2)</m></cell>
+                <cell>42<nbsp/>456<nbsp/>960</cell>
+                <cell><m>LF(3, 3^2)</m></cell>
+            </row>
+            <row>
+                <cell>1<nbsp/>814<nbsp/>400</cell>
+                <cell><m>\frac{1}{2} 10!</m></cell>
+                <cell>42<nbsp/>573<nbsp/>600</cell>
+                <cell><m>HO(3, 3^4)</m></cell>
+            </row>
+            <row>
+                <cell>1<nbsp/>876<nbsp/>896</cell>
+                <cell><m>LF(3, 7)</m></cell>
+                <cell>70<nbsp/>915<nbsp/>680</cell>
+                <cell><m>HO(3, 11^2)</m></cell>
+            </row>
+            <row>
+                <cell>3<nbsp/>265<nbsp/>920</cell>
+                <cell><m>HO(4, 3^2)</m></cell>
+                <cell>138<nbsp/>297<nbsp/>600</cell>
+                <cell><m>A(4, 7)</m></cell>
+            </row>
+            <row>
+                <cell>4<nbsp/>680<nbsp/>000</cell>
+                <cell><m>A(4, 5)</m></cell>
+                <cell>174<nbsp/>182<nbsp/>400</cell>
+                <cell><m>FH(8, 2)</m></cell>
+            </row>
+            <row>
+                <cell>5<nbsp/>515<nbsp/>776</cell>
+                <cell><m>HO(3, 2^6)</m></cell>
+                <cell>197<nbsp/>406<nbsp/>720</cell>
+                <cell><m>SH(8, 2)</m></cell>
+            </row>
+            <row>
+                <cell>5<nbsp/>663<nbsp/>616</cell>
+                <cell><m>HO(3, 7^2)</m></cell>
+                <cell>212<nbsp/>427<nbsp/>600</cell>
+                <cell><m>LF(3, 11)</m></cell>
+            </row>
+            <row>
+                <cell>6<nbsp/>065<nbsp/>280</cell>
+                <cell><m>LF(4, 3)</m></cell>
+                <cell>239<nbsp/>500<nbsp/>800</cell>
+                <cell><m>\frac{1}{2} 12!</m></cell>
+            </row>
+            <row>
+                <cell>9<nbsp/>999<nbsp/>360</cell>
+                <cell><m>LF(5, 2)</m></cell>
+                <cell>244<nbsp/>823<nbsp/>040</cell>
+                <cell>Group on 24 letters<!-- Original: footnote mark 2) here, referring to the note on "Group on 22 letters" in the table above (Miller, Bull. Soc. Math. de France); not repeated --></cell>
+            </row>
+            <row>
+                <cell>10<nbsp/>200<nbsp/>960</cell>
+                <cell>Group on 23 letters<!-- Original: footnote mark 2) here, referring to the note on "Group on 22 letters" in the table above (Miller, Bull. Soc. Math. de France); not repeated --></cell>
+                <cell>270<nbsp/>178<nbsp/>272</cell>
+                <cell><m>LF(3, 13)</m></cell>
+            </row>
+            <row>
+                <cell>13<nbsp/>685<nbsp/>760</cell>
+                <cell><m>HO(5, 2^2)</m></cell>
+                <cell>811<nbsp/>273<nbsp/>008</cell>
+                <cell><m>HO(3, 13^2)</m></cell>
+            </row>
+            <row>
+                <cell>16<nbsp/>482<nbsp/>816</cell>
+                <cell><m>LF(3, 2^3)</m></cell>
+                <cell>987<nbsp/>033<nbsp/>600</cell>
+                <cell><m>LF(4, 2^2)</m></cell>
+            </row>
+            <row>
+                <cell>19<nbsp/>958<nbsp/>400</cell>
+                <cell><m>\frac{1}{2} 11!</m></cell>
+                <cell/>
+                <cell/>
+            </row>
+        </tabular>
+    </section>
 </chapter>
