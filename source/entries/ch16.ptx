@@ -84,7 +84,8 @@
                 <mrow>x' = \sigma^r x, \quad y' = \sigma^{r p^n} y, \quad z' = \sigma^{r p^{2n}} z,</mrow>
             </md>
             where <m>\sigma</m> is a primitive root of the <m>GF[p^{3n}]</m> so that
-            <m>\tau \equiv \sigma^{1 + p^n + p^{2n}}</m> is a primitive root of the
+            <!-- As printed: last exponent p^{n2}, a misprint for p^{2n} -->
+            <m>\tau \equiv \sigma^{1 + p^n + p^{n 2}}</m> is a primitive root of the
             <m>GF[p^n]</m>. The determinant of <m>V</m> is thus <m>\tau^r</m>, which by
             suitable choice of <m>r</m> may be made equal to an arbitrary mark
             <m>\neq 0</m> of the <m>GF[p^n]</m>. For types <m>B</m> and <m>C</m> we may take
@@ -562,6 +563,8 @@
             <md>
                 <mrow>V\colon \quad x' = \alpha^{-2s} x, \quad y' = \alpha^s y, \quad z' = \alpha^s z + \alpha' y + \alpha'' x \quad (\alpha' \neq 0, \ \alpha^{3s} \neq 1).</mrow>
             </md>
+        </p>
+        <p>
             Let <m>M_i</m> be a mark <m>\neq 0</m> such that its ratio to
             <m>\alpha' \alpha^{1-s}</m> is an integral mark. The power
             <m>s + k (p^n - 1)</m> of <xref ref="ch16-eq-238" text="custom">238)</xref> gives
