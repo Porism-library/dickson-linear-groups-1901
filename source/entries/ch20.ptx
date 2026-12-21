@@ -11,7 +11,7 @@
         <p>
             In the preceding chapters were derived the following systems of simple groups,
             with the specified restrictions upon the prime number <m>p</m> and the positive
-            integers <m>m</m> and <m>n</m><!-- Original: footnote 3) --><fn xml:id="ch20-fn-notations">The notations were introduced in §§ 108<!-- XREF: ch6, § 108 -->, 119<!-- XREF: ch7, § 119 -->, 148<!-- XREF: ch10, § 148 -->, 194<!-- XREF: ch12, § 194 --> and end of 209<!-- XREF: ch13, end of § 209 -->.</fn>:
+            integers <m>m</m> and <m>n</m><!-- Original: footnote 3) --><fn xml:id="ch20-fn-notations">The notations were introduced in §§ 108<!-- XREF: ch6, § 108 -->, 119<!-- XREF: ch7, § 119 -->, <xref ref="ch10-art-148" text="custom">148</xref>, <xref ref="ch12-art-194" text="custom">194</xref> and end of <xref ref="ch13-art-209" text="custom">209</xref>.</fn>:
             <md>
                 <mrow>LF(m, p^n)\colon \frac{1}{d} (p^{nm} - 1) p^{n(m-1)} (p^{n(m-1)} - 1) p^{n(m-2)} \dots (p^{2n} - 1) p^n</mrow>
             </md>
@@ -66,9 +66,9 @@
         <p>
             Between certain of the above groups there exists holoedric isomorphism, a
             relation indicated by the symbol <m>\sim</m>. For <m>p \gt 2</m>, the following
-            isomorphisms were established in § 178<!-- XREF: ch12, § 178 -->, §§
-            187<mdash/>190<!-- XREF: ch12, §§ 187-190 -->,
-            197<mdash/>198<!-- XREF: ch12, §§ 197-198 -->:
+            isomorphisms were established in <xref ref="ch12-art-178" text="custom">§ 178</xref>, §§
+            <xref ref="ch12-art-187" text="custom">187</xref><mdash/><xref ref="ch12-art-190" text="custom">190</xref>,
+            <xref ref="ch12-art-197" text="custom">197</xref><mdash/><xref ref="ch12-art-198" text="custom">198</xref>:
             <md>
                 <mrow>FO(3, p^n) \sim LF(2, p^n); \quad FO(6, p^n) \sim LF(4, p^n), \text{ for } p^n = 4l + 1;</mrow>
                 <mrow>FO(5, p^n) \sim A(4, p^n); \quad SO(6, p^n) \sim LF(4, p^n), \text{ for } p^n = 4l + 3;</mrow>
@@ -76,12 +76,12 @@
                 <mrow>SO(4, p^n) \sim LF(2, p^{2n})</mrow>
             </md>
             the latter holding also for <m>p^n = 3</m>, a case not treated in §§
-            197<mdash/>198<!-- XREF: ch12, §§ 197-198 -->. For any <m>p</m>,
+            <xref ref="ch12-art-197" text="custom">197</xref><mdash/><xref ref="ch12-art-198" text="custom">198</xref>. For any <m>p</m>,
             <md>
                 <mrow>LF(2, p^n) \sim A(2, p^n) \sim HO(2, p^{2n}).</mrow>
             </md>
-            For <m>p = 2</m>, it was shown in §§ 198<!-- XREF: ch12, § 198 -->,
-            206<!-- XREF: ch13, § 206 -->, 207<!-- XREF: ch13, § 207 --> that
+            For <m>p = 2</m>, it was shown in §§ <xref ref="ch12-art-198" text="custom">198</xref>,
+            <xref ref="ch13-art-206" text="custom">206</xref>, <xref ref="ch13-art-207" text="custom">207</xref> that
             <md>
                 <mrow>SH(4, 2^n) \sim LF(2, 2^{2n}), \quad FH(6, 2^n) \sim LF(4, 2^n), \quad SH(6, 2^n) \sim HO(4, 2^{2n}).</mrow>
             </md>
@@ -100,7 +100,7 @@
         <theorem xml:id="ch20-thm-289">
             <statement>
                 <p>
-                    The<!-- Original: footnote 1) --><fn xml:id="ch20-fn-two-groups">The existence of two non-isomorphic groups of order <m>\frac{1}{2} 8!</m> was noted in § 238<!-- XREF: ch17, § 238 -->.</fn>
+                    The<!-- Original: footnote 1) --><fn xml:id="ch20-fn-two-groups">The existence of two non-isomorphic groups of order <m>\frac{1}{2} 8!</m> was noted in <xref ref="ch16-art-238" text="custom">§ 238</xref>.</fn>
                     simple groups <m>A(2m, p^n)</m> and
                     <md>
                         <mrow>FO(2m + 1, p^n), \quad p \gt 2,</mrow>
