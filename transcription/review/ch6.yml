@@ -1,0 +1,9 @@
+entry: ch6
+decisions:
+  - pdf_page: 91
+    where: "§ 97, display defining B"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    note: "The page prints B: ξ'_k = Σ β_{ki} ξ_i (zoom p91Bdisp); the transcription had silently changed it to the primed form of 65). Restored as printed, with a comment."
+summary: "The single finding was right: the B display on p. 75 had been given the primes of 65), which the page does not print. It is now restored as printed, with a comment."

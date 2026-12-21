@@ -40,8 +40,9 @@
             <!-- The page prints "GF[p^u]" here (zoom p91pu), where GF[p^n] is meant; kept as printed -->
             Let <m>B</m> denote a second substitution with coefficients in the
             <m>GF[p^u]</m>,
+            <!-- The page prints xi'_k and xi_i here (zoom p91Bdisp), B being stated on its own like A; 65) below gives the primed form. Kept as printed -->
             <md>
-                <mrow>B\colon \qquad \xi''_k = \sum_{i=1}^{m} \beta_{ki} \xi'_i \quad (k = 1, 2, \dots, m)</mrow>
+                <mrow>B\colon \qquad \xi'_k = \sum_{i=1}^{m} \beta_{ki} \xi_i \quad (k = 1, 2, \dots, m)</mrow>
             </md>
             where
             <md>
