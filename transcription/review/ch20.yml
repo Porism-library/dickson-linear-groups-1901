@@ -1,0 +1,33 @@
+entry: ch20
+decisions:
+  - pdf_page: 323
+    where: "§ 287, footnote 3, references to §§ 148, 194 and end of 209"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Chapters V (ch10), VII (ch12) and VIII (ch13) are now transcribed; the XREF comments became xrefs to ch10-art-148, ch12-art-194, ch13-art-209 with the printed numbers as text. §§ 108 and 119 stay as XREF comments, since ch6 and ch7 are still placeholders."
+  - pdf_page: 324
+    where: "§ 288, references §§ 178, 187—190, 197—198 (twice), 198, 206, 207"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Targets in ch12 and ch13 are transcribed; replaced the XREF comments with xrefs (ch12-art-178/187/190/197/198, ch13-art-206/207), keeping the printed text and dashes."
+  - pdf_page: 325
+    where: "§ 289, footnote 1 marker at the start of the theorem"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page prints 'Theorem.¹) —'. PreTeXt supplies the 'Theorem' label itself, so the mark cannot go there. The footnote hangs on 'The', and a comment already records where the mark is printed."
+  - pdf_page: 325
+    where: "§ 289, footnote 1, reference to § 238"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The XREF comment named ch17, but § 238 is the last section of Chapter XI (ch16, which ends with ch16-thm-238 on p. 260). It is now an xref to ch16-art-238."
+  - pdf_page: 326
+    where: "§ 290, second table, 'Group on 23 letters' and 'Group on 24 letters'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page does print ²) after both, referring to the Miller note. A table note can be neither repeated nor cited, and the comments in those cells and on the 22-letter cell already record the marks."
+summary: "The text matched the scan. Cross-references into the chapters that are now transcribed (ch10, ch12, ch13, ch16) were turned into xrefs, and the wrong chapter given for § 238 was corrected. Two placement findings were rejected because PreTeXt cannot express them and comments already record them."
