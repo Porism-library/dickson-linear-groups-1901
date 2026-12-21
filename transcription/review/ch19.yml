@@ -1,0 +1,57 @@
+entry: ch19
+decisions:
+  - pdf_page: 320
+    where: "§ 283, footnote 1 on the notation, “§ 272”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch18 is transcribed and has ch18-art-272; the XREF comment became <xref ref=\"ch18-art-272\" text=\"custom\">§ 272</xref>."
+  - pdf_page: 320
+    where: "§ 283, “By the next section”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The next section is § 284 (ch19-art-284); the printed words are now a custom-text xref to it."
+  - pdf_page: 320
+    where: "§ 283, “given in § 274”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by an xref to ch18-art-274."
+  - pdf_page: 321
+    where: "§ 283, “the abstract simple group O of § 273”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by an xref to ch18-art-273."
+  - pdf_page: 321
+    where: "§ 284, opening sentence, “of § 274”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by an xref to ch18-art-274."
+  - pdf_page: 323
+    where: "§ 286, “isomorphic with O by § 275”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by an xref to ch18-art-275."
+  - pdf_page: 323
+    where: "§ 286, “216 conjugate subgroups”"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "At 300 dpi the mark is a faint grey speck below the baseline, a space away from the word, unlike the black periods nearby. A period would also cut the sentence, which runs on into “LF(2, 2²), holoedrically isomorphic …”. It is a blemish."
+  - pdf_page: 323
+    where: "§ 286, “By §§ 270—274”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Now linked as <xref ch18-art-270>§§ 270</xref><mdash/><xref ch18-art-274>274</xref>, the pattern ch18 uses for section lists. The § 118/133/136/114/121 references point to ch7 and ch9, which are still placeholders, so their XREF comments stay."
+  - pdf_page: 323
+    where: "§ 286, “(§ 189)”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch12 is transcribed and has ch12-art-189; the XREF comment was replaced by an xref."
+summary: "Codex's eight cross-reference findings were right: the references into ch18 and ch12 (and the one to § 284) are now xrefs, while those into the placeholder chapters ch7 and ch9 keep their XREF comments. The faint dot after “subgroups” on p. 307 is a scan blemish. The transcription text needed no other change."
