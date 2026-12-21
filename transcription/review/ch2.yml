@@ -1,0 +1,64 @@
+entry: ch2
+decisions:
+  - pdf_page: 31
+    pdf_pages: [30, 31]
+    where: "chapter shorttitle (running head)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "new rule: the running head prints GF[pⁿ] with a raised n; the shorttitle had TeX source 'GF[p^n]' in plain text. Now 'GF[pⁿ]' (Unicode superscript, shorttitle kept free of m); rule added to conventions.md."
+  - pdf_page: 31
+    where: "§ 23, display ∏(X_j X_i) ≡ ∏ X_i [mod F(x)]"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "the transcription already ends the display with '].'"
+  - pdf_page: 31
+    where: "§ 23, display X_j^{p^{nm}-1} - 1 ≡ 0 [mod F(x)]"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "the transcription already ends the display with '].'"
+  - pdf_page: 33
+    where: "§ 26, display 9)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "the transcription already has the full stop after '(m_1 < m, m_1 a divisor of m)'"
+  - pdf_page: 33
+    where: "§ 26, display of V_{m,p^n} and N_{m,p^n}, full stop"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "the transcription already ends the display with a full stop"
+  - pdf_page: 33
+    where: "§ 26, fraction for V_{m,p^n}"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    note: "zoomed: the p after x sits clearly above the baseline of x in the numerator (and raised in the denominator), an exponent set in a larger size, not a factor on the line; the text just before gives x^{p^n} - x. Now x^{p^{nm}} and x^{p^n}, with a comment on the setting."
+  - pdf_page: 34
+    where: "§ 27, N formula, first factor of the exponent denominators nm/(q_1 q_2) and nm/(q_1 q_2 ... q_s)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "the glyph is a poorly printed q_1 (tail damaged); the sums over q_1, q_1 q_2, ... require q_1, and the reading does not change the mathematics. Kept q_1."
+  - pdf_page: 34
+    where: "§ 27, N formula, final full stop"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "the transcription already ends with '\\right].'"
+  - pdf_page: 35
+    where: "§ 28, display of the residues (a's in the GF[p^n])"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "the transcription already has the full stop after the parenthesis"
+  - pdf_page: 35
+    where: "Ex. 2, display of the limits"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "the transcription already ends the display with a full stop"
+summary: "Two real fixes: the V_{m,p^n} fraction on PDF 33 now reads x^{p^{nm}}, x^{p^n} (the p is raised on the page), and the shorttitle writes GF[pⁿ] instead of TeX source (new rule in conventions.md). The seven missing-full-stop findings and the q_1 glyph finding are rejected: the stops are already there and q_1 is the reading the formula needs."

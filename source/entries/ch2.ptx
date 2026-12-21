@@ -5,7 +5,7 @@
     <!-- As printed: GF[p^n] in the heading. Errata (p. 312, PDF 328): "Page 14, line 12, read GF[p^m] for GF[p^n]." -->
     <title>Proof of the existence of the <m>GF[p^n]</m> for every prime <m>p</m> and integer <m>m</m></title>
     <!-- The running head prints "PROOF OF THE EXISTENCE OF THE GF[p^n], etc." -->
-    <shorttitle>Proof of the existence of the GF[p^n], etc.</shorttitle>
+    <shorttitle>Proof of the existence of the GF[pⁿ], etc.</shorttitle>
 
     <!-- Original: § 19 -->
     <section xml:id="ch2-art-19">
@@ -299,9 +299,9 @@
             <m>x^{p^{nm}} - x</m> are of degree <m>m</m> or 1. By
             § 13<!-- XREF: ch1, § 13 -->, the product of the distinct linear factors is
             <m>x^{p^n} - x</m>. Hence, if <m>m</m> be prime,
-            <!-- As printed: in the fraction for V the letter p stands on the line after x ("xp^{nm}", "xp^n"), not as an exponent of x as elsewhere (checked at 600 dpi, PDF 33) -->
+            <!-- In the fraction for V the exponent p of x is set larger than usual but raised above the line of x (PDF 33); read as x^{p^{nm}}, x^{p^n} -->
             <md>
-                <mrow>V_{m,p^n} = \frac{xp^{nm} - x}{xp^n - x}, \quad N_{m,p^n} = \frac{p^{nm} - p^n}{m}.</mrow>
+                <mrow>V_{m,p^n} = \frac{x^{p^{nm}} - x}{x^{p^n} - x}, \quad N_{m,p^n} = \frac{p^{nm} - p^n}{m}.</mrow>
             </md>
         </p>
         <p>
