@@ -418,9 +418,9 @@
             Indeed, since <m>D^{p^s+1} = 1</m>, we may set <m>D = R^{p^s - 1}</m>,
             <m>R</m> belonging to the <m>GF[p^{2s}]</m>. The fractional binary
             hyperabelian substitution becomes
-            <!-- As printed: each column has its own fraction bar (errata, p. 312: one long bar). The sign between the two arrays is faint on the scan; read "=". -->
+            <!-- As printed: the left array has a fraction bar for each column (errata, p. 312: one long bar); the right array has one long bar. The sign between the two arrays is faint on the scan; three bars, read "≡". -->
             <md>
-                <mrow>\left( \frac{\alpha_{11},}{-D \alpha_{12}^{p^s},} \quad \frac{\alpha_{12}}{D \alpha_{11}^{p^s}} \right) = \left( \frac{R \alpha_{11},}{-R^{p^s} \alpha_{12}^{p^s},} \quad \frac{R \alpha_{12}}{R^{p^s} \alpha_{11}^{p^s}} \right).</mrow>
+                <mrow>\left( \frac{\alpha_{11},}{-D \alpha_{12}^{p^s},} \quad \frac{\alpha_{12}}{D \alpha_{11}^{p^s}} \right) \equiv \left( \frac{R \alpha_{11}, \quad R \alpha_{12}}{-R^{p^s} \alpha_{12}^{p^s}, \quad R^{p^s} \alpha_{11}^{p^s}} \right).</mrow>
             </md>
             <!-- page 133 (PDF 149) -->
             The group may be transformed into the group of all linear fractional
@@ -715,8 +715,10 @@
                     If a substitution <m>S</m> of the group <m>G_{m,p,s}</m> be commutative
                     with <m>O_{r,t}^{\alpha,\beta}</m>, for certain values of
                     <m>\alpha</m>, then the following coefficients of <m>S</m> must be
-                    zero, <m>\alpha_{rj}, \alpha_{tj}, \alpha_{jr}, \alpha_{jt}</m>
-                    <m>(j = 1, \dots, m;\ j \neq r, t)</m>.
+                    zero,
+                    <md>
+                        <mrow>\alpha_{rj}, \quad \alpha_{tj}, \quad \alpha_{jr}, \quad \alpha_{jt} \qquad (j = 1, \dots, m;\ j \neq r, t).</mrow>
+                    </md>
                 </p>
             </statement>
         </lemma>
@@ -886,8 +888,8 @@
             </md>
             which <m>\neq 1</m> since <m>\alpha_{11}^{p^s+1} + \alpha_{12}^{p^s+1}</m> is
             neither zero nor 1. Applying the above process to <m>\bar{S}</m> in which
-            <!-- The page prints the exponent with s on the line ("ps+1"); errata (p. 312, PDF 328): "139, line 8, read ᾱ_{11}^{p^s+1} ≠ 1". Written p^s+1. -->
-            <m>\bar{\alpha}_{11}^{p^s+1} \neq 1</m>, we reach a substitution in the group
+            <!-- As printed: the exponent has s on the line ("ps+1"); errata (p. 312, PDF 328): "139, line 8, read ᾱ_{11}^{p^s+1} ≠ 1". -->
+            <m>\bar{\alpha}_{11}^{ps+1} \neq 1</m>, we reach a substitution in the group
             <m>I</m> in which all but one of the <m>\alpha_{1j}</m>
             <m>(j = 2, \dots, m)</m> are zero.
         </p>
@@ -1009,8 +1011,9 @@
                 <mrow>S = O_{1,2}^{\kappa,\sigma} S_1,</mrow>
             </md>
             where <m>S_1</m> is a substitution of <m>\mathsf{H}_{m,p,s}</m> of the form
+            <!-- As printed: "(i = 2; . . ., m)", a semicolon after 2 -->
             <md>
-                <mrow>\xi'_1 = \xi_1, \quad \xi'_i = \sum_{j=2}^{m} \alpha'_{ij} \xi_j \qquad (i = 2, \dots, m).</mrow>
+                <mrow>\xi'_1 = \xi_1, \quad \xi'_i = \sum_{j=2}^{m} \alpha'_{ij} \xi_j \qquad (i = 2; \dots, m).</mrow>
             </md>
             <!-- page 141 (PDF 157) -->
             Consider the substitution belonging to <m>\mathsf{H}</m>,

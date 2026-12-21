@@ -1,0 +1,57 @@
+entry: ch10
+decisions:
+  - pdf_page: 142
+    where: "Chapter heading, footnote 1)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page does hang 1) on the heading, but a PreTeXt title cannot hold a footnote; the file moves it to the first words of § 139 and says so in a comment."
+  - pdf_page: 148
+    where: "§ 144, last display, sign between the two arrays"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "At the largest zoom the faint sign has three bars; '=' changed to \\equiv, comment updated."
+  - pdf_page: 148
+    where: "§ 144, last display, right-hand array"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    note: "The right-hand array has one long fraction bar under 'Rα11, Rα12' (only the left array has two short bars); now one \\frac with both columns. Comment updated."
+  - pdf_page: 151
+    where: "§ 146, displays defining T and O"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Both rows already end in '= 1),' in the file."
+  - pdf_page: 153
+    where: "§ 147, end of the lemma statement"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The coefficients and the condition (j = 1, …, m; j ≠ r, t). are set as a display after 'must be zero,'; now an md."
+  - pdf_page: 154
+    where: "§ 149, display after 'For definiteness, let'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    note: "Enlarged, the subscript is '12' (an upright 1 with a foot serif, like the 1s in α11), not 'j2'; the argument also needs α12."
+  - pdf_page: 155
+    where: "§ 149, 'in which ᾱ11^{ps+1} ≠ 1'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'ps+1' with s on the line. The transcription had used the errata reading; now kept as printed, with the errata in a comment (the same treatment as the fraction bars on p. 132)."
+  - pdf_page: 156
+    where: "§ 150, last display, index range"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Enlarged, the mark after 2 is a semicolon: '(i = 2; …, m)'. Kept as printed with a comment."
+  - pdf_page: 160
+    where: "§ 151, second line of the W display"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The line already ends in 'T_{4,\\tau^{-1}},' in the file."
+summary: "Fixed five findings: a faint ≡ and the one-bar right-hand array on p. 132, the lemma's coefficient display on p. 137, and two misprints now kept as printed ('ps+1' on p. 139, a semicolon on p. 140). Rejected four: the heading footnote PreTeXt cannot place, two commas already present, and an α12 subscript that the scan confirms."
