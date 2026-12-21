@@ -1,0 +1,9 @@
+entry: ch14
+decisions:
+  - pdf_page: 237
+    where: "§ 213, closing parenthesis (see § 195)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints '(see § 195)'. Chapter 12 has now been transcribed and has section ch12-art-195, so the placeholder XREF comment is replaced by <xref ref=\"ch12-art-195\" text=\"custom\">§ 195</xref>, the same form as the book's other § references."
+summary: "The only finding was the § 195 placeholder on p. 221 (PDF 237). Its target in ch12 now exists, so it is now a real xref. Zooming in on the same page confirmed 'viz.,' as transcribed. The claude reviewer found no errors."
