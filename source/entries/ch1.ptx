@@ -1,8 +1,921 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: I. Definition and Properties of Finite Fields -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Definition and Properties of Finite Fields</title>
-    <p>
-        Not yet transcribed (printed pages 3-4).
-    </p>
+    <!-- page 3 (PDF 19) -->
+    <!-- The heading prints "CHAPTER I. DEFINITION AND PROPERTIES OF FINITE FIELDS." in capitals; the running head on the odd pages is the whole title -->
+    <title>Definition and properties of finite fields</title>
+
+    <!-- Original: § 1 -->
+    <section xml:id="ch1-art-1">
+        <title/>
+        <p>
+            If the difference of two integers <m>t</m> and <m>r</m> be divisible by a
+            third integer <m>p</m>, then <m>t</m> and <m>r</m> are said to be
+            <em>congruent modulo <m>p</m></em>, or <em>according to the modulus
+            <m>p</m></em>. This property is expressed by the following notation due to
+            Gauss:
+            <md>
+                <mrow>t \equiv r \quad (\operatorname{mod} p).</mrow>
+            </md>
+            For example, <m>7 \equiv 1 \; (\operatorname{mod} 3)</m>,
+            <m>7 \equiv 2 \; (\operatorname{mod} 5)</m>.
+        </p>
+        <p>
+            The totality of integers congruent modulo <m>p</m> with a given positive
+            integer <m>r \lt p</m> is given by the formula
+            <md>
+                <mrow>lp + r \quad (l = 0, \pm 1, \pm 2, \dots).</mrow>
+            </md>
+            This totality, which will be designated <m>C_r</m>, is said to form <em>a
+            class of residues modulo <m>p</m></em>; it includes every integer which gives
+            the residue <m>r</m> when divided by <m>p</m>. It follows that the <m>p</m>
+            classes <m>C_0, C_1, C_2, \dots, C_{p-1}</m> include every integer, positive
+            or negative. They are therefore said to form <em>a complete system of
+            classes of residues modulo <m>p</m></em>.
+        </p>
+        <!-- Original: Example (§ 1) -->
+        <example xml:id="ch1-example-1">
+            <p>
+                The three classes <m>C_0</m>, <m>C_1</m>, <m>C_2</m> form a complete
+                system of classes of residues modulo 3; indeed, every integer falls under
+                one of the three forms <m>3l</m>, <m>3l + 1</m>, <m>3l + 2</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="ch1-art-2">
+        <title/>
+        <!-- No diagram is printed with this article. -->
+        <p>
+            An instructive diagram is furnished by the regular polygon of <m>p</m> sides
+            inscribed in a circle. Denote the vertices taken in positive order
+            (counter-clockwise) by <m>C_0, C_1, \dots, C_{p-1}</m>. Regarding <m>C_0</m>
+            to be the origin, we take as the plot of any given integer <m>\pm m</m> that
+            vertex which is obtained by counting off from the origin <m>m</m> of the
+            divisions on the circle in the positive or the negative direction according
+            to the sign of <m>\pm m</m>. All integers of the form <m>lp + r</m>
+            <m>(l = 0, \pm 1, \pm 2, \dots)</m> are evidently plotted by the one point
+            <m>C_r</m>, so that congruent integers give rise to the same point. The
+            <m>p</m> classes of residues modulo <m>p</m> are represented unambiguously by
+            the <m>p</m> vertices of the polygon.
+        </p>
+    </section>
+
+    <!-- page 4 (PDF 20) -->
+    <!-- Original: § 3 -->
+    <section xml:id="ch1-art-3">
+        <title/>
+        <p>
+            From the numerical identities
+            <md>
+                <mrow>(lp + r) \pm (tp + s) \amp = (l \pm t)\, p + (r \pm s),</mrow>
+                <mrow>(lp + r)\, (tp + s) \amp = (ltp + ls + rt)\, p + rs,</mrow>
+            </md>
+            we obtain the following formulae for the addition, subtraction and
+            multiplication of classes of residues:
+            <md>
+                <mrow>C_r \pm C_s = C_{r \pm s}, \quad C_r \cdot C_s = C_{rs}.</mrow>
+            </md>
+        </p>
+        <p>
+            If two given classes <m>C_r</m> and <m>C_s</m>, <m>C_s \neq C_0</m>, lead
+            uniquely to a third class <m>C_x</m> such that <m>C_r = C_s C_x</m>, then
+            <m>C_x</m> is said to be the quotient of <m>C_r</m> by <m>C_s</m> and the
+            following notation employed
+            <md>
+                <mrow>C_x = C_r / C_s.</mrow>
+            </md>
+            The condition for the quotient is evidently identical with the condition
+            that there exist a solution <m>x</m> of the equation
+            <!-- Original: 1) -->
+            <md>
+                <mrow xml:id="ch1-eq-1" number="yes">r = sx + mp.</mrow>
+            </md>
+            In order that a solution <m>x</m> shall exist for <m>r</m> and <m>s</m>
+            arbitrary integers such that <m>s</m> is not divisible by <m>p</m>, it is
+            necessary and sufficient that <m>p</m> be a prime number. To prove the
+            condition necessary, let <m>p = p_1 p_2</m>, where <m>p_1 \gt 1</m>,
+            <m>p_2 \gt 1</m>. Then <xref ref="ch1-eq-1" text="custom">1)</xref> can not
+            always be satisfied; for example, when <m>s = p_1</m> and <m>r</m> is not
+            divisible by <m>p_1</m>. The condition that <m>p</m> be a prime is, moreover,
+            a sufficient one by the <xref ref="ch1-cor-4" text="custom">corollary</xref>
+            of <xref ref="ch1-art-4" text="custom">§ 4</xref>. Hence the division of
+            classes of residues, the divisor being other than the class <m>C_0</m>, is
+            <em>always</em> possible if, and only if, the modulus <m>p</m> be a prime
+            number.
+        </p>
+        <p>
+            In particular, these remarks show that the classes of residues with respect
+            to a prime modulus may be combined by the rational operations of algebra and
+            that each result is itself one of the classes of residues. For example, let
+            <m>p = 3</m>. Then
+            <md>
+                <mrow>C_1 + C_2 = C_0, \; C_2 + C_2 = C_1, \; C_2 \cdot C_2 = C_1, \; C_2 / C_1 = C_2, \; C_2 / C_2 = C_1, \; C_1 / C_2 = C_2.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="ch1-art-4">
+        <title/>
+        <!-- Original: Fermat's Theorem (§ 4) -->
+        <theorem xml:id="ch1-thm-4-fermat">
+            <title>Fermat's Theorem</title>
+            <statement>
+                <p>
+                    If an integer <m>a</m> be not divisible by a prime number <m>p</m>,
+                    then <m>a^{p-1} \equiv 1 \; (\operatorname{mod} p)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Since the integers <m>a, 2a, 3a, \dots, (p - 1)a</m> are all distinct modulo
+            <m>p</m>, their residues must be identical, apart from their order, with the
+            integers <m>1, 2, 3, \dots, p - 1</m>.
+        </p>
+        <p>
+            Forming the product of the integers in each set, we have
+            <md>
+                <mrow>a^{p-1} \cdot 1 \cdot 2 \cdot 3 \dots (p - 1) \equiv 1 \cdot 2 \cdot 3 \dots (p - 1) \quad (\operatorname{mod} p).</mrow>
+            </md>
+        </p>
+        <!-- Original: Corollary (§ 4) -->
+        <corollary xml:id="ch1-cor-4">
+            <statement>
+                <p>
+                    If <m>a</m> be not divisible by the prime number <m>p</m>, there
+                    exists an unique solution of the congruence
+                    <m>ax \equiv b \; (\operatorname{mod} p)</m>.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Applying the theorem just proven, the solution is evidently
+            <md>
+                <mrow>x \equiv a^{p-2} b \quad (\operatorname{mod} p).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 5 (PDF 21) -->
+    <!-- Original: § 5, run-in "Definition of a field. —" -->
+    <section xml:id="ch1-art-5">
+        <title>Definition of a field</title>
+        <p>
+            A set of elements <m>u_1, u_2, \dots, u_\sigma</m>, which may be combined by
+            addition subject to the formal laws
+            <md>
+                <mrow>u_i + u_j = u_j + u_i, \quad u_i + (u_j + u_k) = (u_i + u_j) + u_k,</mrow>
+            </md>
+            such that the sum of any two elements is likewise an element of the set is
+            called an <em>additive-field</em>. If two elements <m>u_i</m> and
+            <m>u_k</m> are given, there may or may not exist a third element <m>u_j</m>
+            in the set such that <m>u_i + u_j = u_k</m>. If existent, <m>u_j</m> is said
+            to be determined by subtraction, <m>u_j \equiv u_k - u_i</m>.
+            Assume<!-- Original: footnote 1) --><fn xml:id="ch1-fn-subtraction">In the additive-field of all positive integers, not every difference of two elements belongs to the field.</fn>
+            that subtraction is <em>always</em> possible in the given additive-field. The
+            set will contain the differences
+            <m>u_1 - u_1, u_2 - u_2, \dots, u_\sigma - u_\sigma</m>. Each has the additive
+            property of zero, since <m>u_j + (u_i - u_i) \equiv u_j</m>. From the latter,
+            <m>u_i - u_i \equiv u_j - u_j</m> follows by the definition of subtraction.
+            Hence the above differences all have a common value <m>u</m>. There exists no
+            new zero element <m>u'</m>, since <m>u_j + u' = u_j</m> requires
+            <m>u' = u_j - u_j \equiv u</m>. Two elements are called equal or distinct
+            according as their difference is or is not the zero element <m>u</m>. Select
+            from the original set all the distinct elements and denote them by
+            <m>u_0, u_1, u_2, \dots, u_{s-1}</m>, where <m>u_0</m> denotes the unique zero
+            element.
+        </p>
+        <p>
+            Assume next that the <m>s</m> elements <m>u_0, u_1, \dots, u_{s-1}</m> may be
+            combined by multiplication subject to the formal laws
+            <md>
+                <mrow>u_i u_j = u_j u_i, \quad u_i (u_j u_k) = (u_i u_j)\, u_k, \quad u_i (u_j \pm u_k) = u_i u_j \pm u_i u_k,</mrow>
+            </md>
+            such that the product of any two elements is itself an element of the set.
+            Then the element <m>u_0</m> will have the multiplicative properties of zero,
+            viz., for any element <m>u_j</m> of the set,
+            <md>
+                <mrow>u_j u_0 = u_0 u_j = u_0.</mrow>
+            </md>
+        </p>
+        <p>
+            Indeed, since every product <m>u_j u_i</m> is an element of the set,
+            <md>
+                <mrow>u_j (u_i - u_i) = u_j u_i - u_j u_i \equiv u_0, \quad (u_i - u_i)\, u_j = u_0.</mrow>
+            </md>
+        </p>
+        <p>
+            Given two elements <m>u_i</m> and <m>u_k</m>, <m>u_i \neq u_0</m>, there may
+            or may not exist a third element <m>u_j</m> in the set such that
+            <m>u_i u_j = u_k</m>. If existent, <m>u_j</m> is said to be determined by
+            division, <m>u_j = u_k / u_i</m>.
+            Assume<!-- Original: footnote 2) --><fn xml:id="ch1-fn-division">The set of all positive and negative integers satisfies the assumptions as to addition, subtraction and multiplication, but not that for division.</fn>
+            lastly that division is <em>always</em> possible in the set, and in a single
+            way, the divisor being other than the zero element. A set of <m>s</m>
+            distinct elements satisfying the above four conditions is said to form
+            <em>a field of order <m>s</m></em>.
+        </p>
+        <p>
+            To obtain a field of <em>finite</em> order, the assumption concerning division
+            may be replaced by the postulate that a product of two
+            <!-- page 6 (PDF 22) -->
+            elements shall be the zero element <m>u_0</m> only when one of the factors is
+            <m>u_0</m>. Under the latter hypothesis, the series of products
+            <md>
+                <mrow>u_0 u_i, \quad u_1 u_i, \quad u_2 u_i, \dots, u_{s-1} u_i \quad (u_i \neq u_0)</mrow>
+            </md>
+            are all distinct and therefore (their number <m>s</m> being finite) are
+            identical in some order with the series <m>u_0, u_1, u_2, \dots, u_{s-1}</m>.
+            Hence if <m>u_j</m> be any element of the set, the equation
+            <!-- Original: 2) -->
+            <md>
+                <mrow xml:id="ch1-eq-2" number="yes">x u_i = u_j \quad (u_i \neq u_0)</mrow>
+            </md>
+            is satisfied by one and but one element <m>x</m> of the given set. Hence
+            division by any element except <m>u_0</m> is always possible within the set
+            and gives an unique result.
+        </p>
+        <p>
+            For a field of infinite order, the assumption that division is not possible
+            in more than one way may be replaced by the above postulate that a product
+            vanishes only when one factor vanishes. Indeed, if
+            <xref ref="ch1-eq-2" text="custom">2)</xref> be satisfied by two distinct
+            values <m>x_1</m> and <m>x_2</m> of <m>x</m>, then
+            <m>u_i (x_1 - x_2) = u_0</m>, whereas each factor differs from <m>u_0</m>.
+        </p>
+        <p>
+            After the above explanations, we make the formal definition:
+        </p>
+        <!-- Original: unheaded definition in italics, page 6 -->
+        <definition xml:id="ch1-def-field">
+            <statement>
+                <p>
+                    A set of <m>s</m> distinct elements forms a field of order <m>s</m> if
+                    the elements can be combined by addition, subtraction, multiplication
+                    and division, the divisor not being the element zero (necessarily in
+                    the set), these operations being subject to the laws of elementary
+                    algebra, and if the resulting sum, difference, product or quotient be
+                    uniquely determined as an element of the set.<!-- Original: footnote 1) --><fn xml:id="ch1-fn-moore">Moore, <pubtitle>Mathematical Papers</pubtitle>, Chicago Congress of 1893, pp. 208<mdash/>242; <pubtitle>Bull. Amer. Math. Soc.</pubtitle>, December, 1893.</fn>
+                </p>
+            </statement>
+        </definition>
+        <p>
+            A field may therefore be defined by the property that <em>the rational
+            operations of algebra can be performed within the field</em>.
+        </p>
+        <p>
+            The results of <xref ref="ch1-art-3" text="custom">§ 3</xref> may now be
+            stated in the form:
+        </p>
+        <!-- Original: unheaded statement in italics, page 6 -->
+        <theorem xml:id="ch1-thm-5-residues-field">
+            <statement>
+                <p>
+                    The complete system of classes of residues modulo <m>p</m> forms a
+                    field if, and only if, <m>p</m> be a prime number.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 6, run-in "Definition of a Galois Field. —" ("Galois Field" in italics) -->
+    <section xml:id="ch1-art-6">
+        <title>Definition of a <em>Galois Field</em></title>
+        <p>
+            Let <m>P(x)</m> be a rational integral function of degree <m>n</m> having
+            integral coefficients not all divisible by a given integer <m>p</m>. If we
+            divide an arbitrary integral function <m>F(x)</m> having integral
+            coefficients by the function <m>P(x)</m>, we obtain a quotient <m>Q(x)</m>
+            and a remainder which can be written in the form
+            <m>f(x) + p \cdot q(x)</m>, where <m>f(x)</m> is of the form
+            <!-- Original: 3) -->
+            <md>
+                <mrow xml:id="ch1-eq-3" number="yes">f(x) \equiv a_0 + a_1 x + a_2 x^2 + \cdots + a_{n-1} x^{n-1},</mrow>
+            </md>
+            each <m>a_i</m> belonging to the series <m>0, 1, 2, \dots, p - 1</m>. Then
+            <!-- Original: 4) -->
+            <md>
+                <mrow xml:id="ch1-eq-4" number="yes">F(x) = f(x) + p \cdot q(x) + P(x) \cdot Q(x).</mrow>
+            </md>
+            We say that <m>f(x)</m> is the residue of <m>F(x)</m> moduli <m>p</m> and
+            <m>P(x)</m> and write
+            <!-- Original: 4_1) -->
+            <md>
+                <mrow xml:id="ch1-eq-4-1">F(x) \equiv f(x) \quad [\operatorname{modd} p,\ P(x)]. \tag{4_1}</mrow>
+            </md>
+            <!-- page 7 (PDF 23) -->
+            The totality of functions <m>F(x)</m> obtained by giving to the polynomials
+            <m>Q(x)</m> and <m>q(x)</m> in <xref ref="ch1-eq-4" text="custom">4)</xref>
+            all possible forms is said to constitute a class of residues; two functions
+            are called congruent if, and only if, they belong to the same class of
+            residues. From the form of <xref ref="ch1-eq-3" text="custom">3)</xref> there
+            are evidently <m>p^n</m> distinct classes.
+        </p>
+        <p>
+            Consider two integral functions having integral coefficients
+            <md>
+                <mrow>F_i(x) = f_i(x) + p \cdot q_i(x) + P(x) \cdot Q_i(x) \quad [i = 1, 2].</mrow>
+            </md>
+            It is evident that the class to which <m>F_1 \pm F_2</m> or <m>F_1 F_2</m>
+            belongs depends merely upon the functions <m>f_1 \pm f_2</m> or
+            <m>f_1 f_2</m> respectively, being independent of the functions <m>q_i</m>,
+            <m>Q_i</m>. Hence classes of residues combine unambiguously under addition,
+            subtraction and multiplication. In order that the division of an arbitrary
+            class by any class <m>C</m>, not the class zero <m>C_0</m>, shall lead
+            uniquely to a third class, it is necessary that the equation
+            <m>C_i C = C_0</m> shall require <m>C_i = C_0</m>. Evidently this will not be
+            the case if <m>p</m> be composite, <m>p = p_1 p_2</m>, or if <m>P(x)</m> be
+            reducible modulo <m>p</m>, viz.,
+            <md>
+                <mrow>P(x) = P_1(x) P_2(x) + p P_3(x)</mrow>
+            </md>
+            where the <m>P_i(x)</m> are integral functions having integral coefficients,
+            the degrees of <m>P_1(x)</m> and <m>P_2(x)</m> being less than the degree of
+            <m>P(x)</m>. Hence <m>p</m> must be prime and <m>P(x)</m> irreducible modulo
+            <m>p</m>.
+        </p>
+        <p>
+            Inversely, if <m>p</m> be prime and <m>P(x)</m> irreducible modulo <m>p</m>,
+            it follows from <xref ref="ch1-art-7" text="custom">§ 7</xref> that to any
+            class <m>C_{F_1}</m> other than the class <m>C_0</m> there corresponds an
+            unique class <m>C_{F'_1}</m> such that <m>C_{F'_1} C_{F_1}</m> is the class
+            unity. Hence there exists the quotient class
+            <md>
+                <mrow>\frac{C_{F_2}}{C_{F_1}} = \frac{C_{F_2} C_{F'_1}}{C_{F_1} C_{F'_1}} = C_{F_2} C_{F'_1} = C_{F_2 F'_1}.</mrow>
+            </md>
+            The <m>p^n</m> classes of residues therefore form a field called <em>a Galois
+            Field of order <m>p^n</m></em>. Moreover, the <m>p^n</m> classes of residues
+            moduli <m>p</m> and <m>P(x)</m> form a field if, and only if, <m>p</m> be
+            prime and <m>P(x)</m> be irreducible modulo <m>p</m>.
+        </p>
+        <p>
+            As an example, let <m>p = 3</m> and <m>P(x) = x^2 - x - 1</m>. The
+            <m>3^2</m> residues are
+            <md>
+                <mrow>0, \quad 1, \quad -1, \quad x, \quad x + 1, \quad x - 1, \quad -x, \quad -x + 1, \quad -x - 1.</mrow>
+            </md>
+            The sum, difference or product of any two of these may evidently be reduced
+            moduli 3 and <m>x^2 - x - 1</m> to one of the nine residues. Moreover, the
+            quotient of any one by any residue except 0 may be reduced to one of the set.
+            For example,
+            <md>
+                <mrow>\frac{1}{x} \equiv \frac{x - 1}{x(x - 1)} \equiv x - 1, \quad \frac{1}{x + 1} \equiv \frac{x}{-x + 1} \equiv \frac{-x^2}{x^2 - x} \equiv -x^2 \equiv -x - 1.</mrow>
+            </md>
+            The nine residues thus form a Galois Field of order <m>3^2</m>.
+        </p>
+    </section>
+
+    <!-- page 8 (PDF 24) -->
+    <!-- Original: § 7 -->
+    <section xml:id="ch1-art-7">
+        <title/>
+        <!-- Original: Theorem (§ 7) -->
+        <theorem xml:id="ch1-thm-7">
+            <statement>
+                <p>
+                    If two integral functions <m>F(x)</m> and <m>P(x)</m> having integral
+                    coefficients admit of no common divisor containing <m>x</m> modulo
+                    <m>p</m>, <m>p</m> being prime, we can determine two integral functions
+                    <m>F'(x)</m> and <m>P'(x)</m> having integral coefficients such that
+                    <md>
+                        <mrow>F'(x) \cdot F(x) - P'(x) \cdot P(x) \equiv 1 \quad (\operatorname{mod} p).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Applying <xref ref="ch1-art-4" text="custom">§ 4</xref>, we can set
+            <md>
+                <mrow>F(x) \equiv a \cdot A(x), \quad P(x) \equiv b \cdot B(x) \quad (\operatorname{mod} p)</mrow>
+            </md>
+            the coefficients of the highest power of <m>x</m> in <m>A(x)</m> and
+            <m>B(x)</m> being unity and the remaining coefficients integers. We perform
+            the usual process to determine the greatest common divisor of <m>A</m> and
+            <m>B</m>, neglecting however, multiples of <m>p</m>. Each remainder is
+            congruent modulo <m>p</m> to a product of an integer <m>r</m> and an integral
+            function <m>R(x)</m> with integral coefficients, that of the highest power of
+            <m>x</m> being unity. Supposing for definiteness that the degree of <m>A</m>
+            is not less than that of <m>B</m>, we obtain the congruences
+            (<m>\operatorname{mod} p</m>):
+            <md>
+                <mrow>A \amp \equiv B Q_1 + r_1 R_1</mrow>
+                <mrow>B \amp \equiv R_1 Q_2 + r_2 R_2</mrow>
+                <mrow>R_1 \amp \equiv R_2 Q_3 + r_3 R_3</mrow>
+                <mrow>\amp \ldots\ldots\ldots\ldots</mrow>
+                <mrow>R_{m-2} \amp \equiv R_{m-1} Q_m + r_m.</mrow>
+            </md>
+            We derive at once the following congruences modulo <m>p</m>:
+            <md>
+                <mrow>r_1 R_1 \amp \equiv A - Q_1 B</mrow>
+                <mrow>r_1 r_2 R_2 \amp \equiv - Q_2 A + (r_1 + Q_1 Q_2) B</mrow>
+                <mrow>r_1 r_2 r_3 R_3 \amp \equiv (r_2 + Q_2 Q_3) A - (r_2 Q_1 + r_1 Q_3 + Q_1 Q_2 Q_3) B</mrow>
+                <mrow>\amp \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots</mrow>
+                <mrow>r_1 r_2 \dots r_m \amp \equiv MA - NB,</mrow>
+            </md>
+            where <m>M</m> and <m>N</m> are integral functions of <m>x</m> having integral
+            coefficients.
+        </p>
+        <p>
+            <!-- As printed: no comma after r_1 -->
+            None of the integers <m>r_1 \dots, r_m</m> are divisible by <m>p</m>; for,
+            <m>A</m> and <m>B</m> would then have a common divisor containing <m>x</m>.
+            Hence, by <xref ref="ch1-art-4" text="custom">§ 4</xref>, there exists an
+            integer <m>r</m> such that
+            <md>
+                <mrow>r \cdot a b r_1 r_2 \dots r_m \equiv 1 \quad (\operatorname{mod} p).</mrow>
+            </md>
+            From the last congruence in the above set, we therefore find
+            <md>
+                <mrow>1 \equiv rab\, (MA - NB) \equiv F(x) \cdot rbM - P(x) \cdot raN \quad (\operatorname{mod} p).</mrow>
+            </md>
+        </p>
+        <!-- Original: Corollary (§ 7) -->
+        <corollary xml:id="ch1-cor-7">
+            <statement>
+                <p>
+                    If <m>F(x) \not\equiv 0 \; [\operatorname{modd} p,\ P(x)]</m>, <m>p</m>
+                    being prime and <m>P(x)</m> irreducible modulo <m>p</m>, we can
+                    determine an integral function <m>F'(x)</m> such that
+                    <md>
+                        <mrow>F'(x) \cdot F(x) \equiv 1 \quad [\operatorname{modd} p,\ P(x)].</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+        <!-- Original: Note (§ 7) -->
+        <note xml:id="ch1-note-7">
+            <p>
+                By an analogous use of the process for finding the greatest common
+                divisor, we obtain the following theorem:
+            </p>
+        </note>
+        <!-- page 9 (PDF 25) -->
+        <!-- Original: unheaded statement in italics, page 9, ending the Note of § 7 -->
+        <theorem xml:id="ch1-thm-7-integers">
+            <statement>
+                <p>
+                    If two integers <m>f</m> and <m>p</m> be relatively prime, we can
+                    determine two integers <m>f'</m> and <m>p'</m> such that
+                    <m>f'f - p'p = 1</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 8 -->
+    <section xml:id="ch1-art-8">
+        <title/>
+        <p>
+            The proof of the existence of a function of degree <m>n</m> irreducible
+            modulo <m>p</m> and hence of the existence of a Galois Field of order
+            <m>p^n</m>, for every prime <m>p</m> and integer <m>n</m>, will be given in
+            §§ 19<mdash/>27<!-- XREF: ch2, §§ 19-27 (ch2-art-19 to ch2-art-27) -->. We
+            will first prove that no other finite fields exist and that not more than
+            one Galois Field of a given order <m>p^n</m> exists.
+        </p>
+    </section>
+
+    <!-- Original: § 9 -->
+    <section xml:id="ch1-art-9">
+        <title/>
+        <p>
+            Consider an abstract field <m>F[s]</m> composed of a finite number
+            <m>s \gt 1</m> of elements or <em>marks</em> <m>u_0, u_1, \dots, u_{s-1}</m>.
+            Having every difference <m>u_i - u_i</m>, the field contains a mark, denoted
+            by <m>u_{(0)}</m>, which has the properties of zero viz., for every
+            <m>u_i</m>,
+            <!-- As printed: "u_i + u_(0) = u_(0)" (the property of zero would give u_i on the right); kept -->
+            <md>
+                <mrow>u_i + u_{(0)} = u_{(0)}, \quad u_{(0)} u_i = u_i u_{(0)} = u_{(0)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Having every quotient
+            <md>
+                <mrow>u_i / u_i \quad (u_i \neq u_{(0)}),</mrow>
+            </md>
+            the field contains a mark <m>u_{(1)}</m> having the properties of unity;
+            viz., for every <m>u_i</m>,
+            <md>
+                <mrow>u_i u_{(1)} = u_{(1)} u_i = u_i.</mrow>
+            </md>
+            The field thus contains every integral mark
+            <md>
+                <mrow>u_{(c)} \amp = u_{(1)} + u_{(1)} + \cdots + u_{(1)} \quad (c \text{ terms}),</mrow>
+                <mrow>u_{(-c)} \amp = u_{(0)} - u_{(c)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Since there exists only a finite number of marks in the <m>F[s]</m>, there
+            must arise equalities in the series
+            <md>
+                <mrow>\dots, \quad u_{(-2)}, \quad u_{(-1)}, \quad u_{(0)}, \quad u_{(1)}, \quad u_{(2)}, \dots</mrow>
+            </md>
+            If <m>u_{(r)} = u_{(s)}</m>, we have
+            <md>
+                <mrow>u_{(0)} = u_{(r)} - u_{(s)} = u_{(r-s)}.</mrow>
+            </md>
+            Denoting by <m>p</m> the least positive integer such that
+            <m>u_{(p)} = u_{(0)}</m>, the <m>p</m> marks
+            <md>
+                <mrow>u_{(0)}, \quad u_{(1)}, \quad u_{(2)}, \dots, u_{(p-1)}</mrow>
+            </md>
+            are all distinct, while
+            <md>
+                <mrow>u_{(r)} = u_{(s)} \text{ if, and only if, } r \equiv s \quad (\operatorname{mod} p).</mrow>
+            </md>
+            <em>This integer <m>p</m> is a prime number.</em> For, if
+            <md>
+                <mrow>p = p_1 p_2, \quad p \gt p_1,</mrow>
+            </md>
+            we have, by hypothesis, <m>u_{(p_1)} \neq u_{(0)}</m>. Hence, from
+            <md>
+                <mrow>u_{(p_1)} \cdot u_{(p_2)} = u_{(p)} = u_{(0)},</mrow>
+            </md>
+            <!-- The page sets "=" above ">" (p_2 ≧ p); written \geqq -->
+            we derive <m>u_{(p_2)} = u_{(0)}</m> and hence <m>p_2 \geqq p</m>. Hence the
+            integral marks of the <m>F[s]</m> form a field <m>F[p]</m> which is the
+            abstract form of the field of the classes of residues with respect to a prime
+            modulus <m>p</m>. When there is no ambiguity, we denote by <m>c</m> the
+            integral mark <m>u_{(c)}</m>.
+        </p>
+    </section>
+
+    <!-- page 10 (PDF 26) -->
+    <!-- Original: § 10 -->
+    <section xml:id="ch1-art-10">
+        <title/>
+        <!-- Original: Theorem (§ 10) -->
+        <theorem xml:id="ch1-thm-10">
+            <statement>
+                <p>
+                    The order of <m>F[s]</m> is a power of <m>p</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            If <m>u_1</m> be a fixed mark <m>\neq u_0</m> of the <m>F[s]</m>, the
+            products
+            <md>
+                <mrow>c_1 u_1 \qquad (c_1 = 0, 1, \dots, p - 1)</mrow>
+            </md>
+            give <m>p</m> distinct marks of the field. If <m>s \gt p</m>, there exists a
+            mark <m>u_2</m> not of the form <m>c_1 u_1</m>. Then
+            <md>
+                <mrow>c_1 u_1 + c_2 u_2 \qquad (c_1, c_2 = 0, 1, \dots, p - 1)</mrow>
+            </md>
+            gives <m>p^2</m> distinct marks. If <m>s \gt p^2</m>, there exists a mark
+            <m>u_3</m> not of the form <m>c_1 u_1 + c_2 u_2</m>, so that
+            <md>
+                <mrow>c_1 u_1 + c_2 u_2 + c_3 u_3 \quad (c_1, c_2, c_3 = 0, 1, \dots, p - 1)</mrow>
+            </md>
+            gives <m>p^3</m> distinct marks. Proceeding similarly, we must ultimately
+            obtain all the marks of the <m>F[s]</m> expressed by the formula
+            <md>
+                <mrow>c_1 u_1 + c_2 u_2 + \cdots + c_n u_n \quad (\text{every } c_i = 0, 1, \dots, p - 1),</mrow>
+            </md>
+            not two of these <m>p^n</m> expressions being equal. Hence <m>s = p^n</m>.
+        </p>
+        <!-- Original: Definition (§ 10) -->
+        <definition xml:id="ch1-def-linearly-independent">
+            <statement>
+                <p>
+                    A set of marks <m>u_1, u_2, \dots, u_k</m> are said to be linearly
+                    independent with respect to the included field <m>F[p]</m>, if the
+                    equation
+                    <md>
+                        <mrow>c_1 u_1 + c_2 u_2 + \cdots + c_k u_k = 0,</mrow>
+                    </md>
+                    where the <m>c</m>'s are marks of the <m>F[p]</m>, can be satisfied
+                    only when every <m>c_i = 0</m>.
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: Definition (§ 10), second -->
+        <definition xml:id="ch1-def-belong-irreducible">
+            <statement>
+                <p>
+                    A rational integral function of any number of indeterminates
+                    <m>X_1, X_2, \dots, X_k</m> is said <em>to belong to a field</em> if its
+                    coefficients are marks of that field. It is <em>irreducible in the
+                    field</em> if it is not identically the product of two or more
+                    functions belonging to the field, each function involving some of the
+                    indeterminates <m>X_i</m>. An equation between functions belonging to a
+                    field is said to belong to the field.
+                </p>
+            </statement>
+        </definition>
+    </section>
+
+    <!-- Original: § 11 -->
+    <section xml:id="ch1-art-11">
+        <title/>
+        <!-- Original: Theorem (§ 11) -->
+        <theorem xml:id="ch1-thm-11">
+            <statement>
+                <p>
+                    <!-- The page sets "=" above "<" (k ≦ n); written \leqq -->
+                    Any mark <m>u</m> of the <m>F[s = p^n]</m> satisfies an equation of
+                    degree <m>k \leqq n</m>,
+                    <md>
+                        <mrow>\sum_{i=0}^{k} c_i X^i = 0, \quad (c_k \neq 0)</mrow>
+                    </md>
+                    belonging to and irreducible in the <m>F[p]</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Indeed, a linear relation with coefficients belonging to the <m>F[p]</m>
+            certainly holds between any <m>n + 1</m> marks of the <m>F[p^n]</m> and hence
+            between
+            <md>
+                <mrow>u^0, \quad u^1, \quad u^2, \dots, u^n.</mrow>
+            </md>
+            If such a relation holds between the first <m>k + 1</m> of these powers of
+            <m>u</m>, <m>u</m> satisfies an equation of degree <m>k</m>.
+        </p>
+    </section>
+
+    <!-- page 11 (PDF 27) -->
+    <!-- Original: § 12 -->
+    <section xml:id="ch1-art-12">
+        <title/>
+        <p>
+            Let <m>u</m> be any mark <m>\neq 0</m> of the <m>F[s = p^n]</m>. The marks
+            <md>
+                <mrow>u^t \qquad (t = 0, \pm 1, \pm 2, \dots)</mrow>
+            </md>
+            belonging to our finite field are not all distinct. From <m>u^r = u^s</m>, we
+            derive <m>u^{r-s} = 1</m>. The least positive integer <m>e</m> for which
+            <m>u^e = 1</m> is called the <em>period</em> of the mark <m>u</m>, while
+            <m>u</m> is said <em>to belong to the exponent <m>e</m></em>. The marks
+            <m>1, u, u^2, \dots, u^{e-1}</m> are all distinct.
+        </p>
+        <p>
+            We may form a rectangular array of the marks <m>\neq 0</m> of the field as
+            follows:
+            <md>
+                <mrow>\begin{array}{llll} 1 \amp u \amp u^2 \amp \dots u^{e-1} \\ u_1 \amp u u_1 \amp u^2 u_1 \amp \dots u^{e-1} u_1 \\ u_2 \amp u u_2 \amp u^2 u_2 \amp \dots u^{e-1} u_2 \\ \cdot \amp \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \end{array}</mrow>
+            </md>
+            where <m>u_1</m> is any mark <m>\neq 0</m> not occurring in the first line,
+            <m>u_2</m> any mark <m>\neq 0</m> not in the first or second lines, etc.
+            Evidently the marks in any line are different from each other and from those
+            in the preceding lines. Since each new mark <m>u_i</m> gives rise to a set of
+            <m>e</m> new marks, the number <m>p^n - 1</m> of the marks <m>\neq 0</m> in
+            the <m>F[p^n]</m> is a multiple of <m>e</m>.
+        </p>
+        <!-- Original: Theorem (§ 12) -->
+        <theorem xml:id="ch1-thm-12">
+            <statement>
+                <p>
+                    The period of any mark <m>\neq 0</m> of the <m>F[p^n]</m> is a divisor
+                    of <m>p^n - 1</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 13 -->
+    <section xml:id="ch1-art-13">
+        <title/>
+        <p>
+            Raising <m>u^e</m> to the power <m>(p^n - 1)/e</m>, we have
+            <md>
+                <mrow>u^{p^n - 1} = 1, \quad \text{if } u \neq 0.</mrow>
+            </md>
+            We have thus the following generalization of Fermat's Theorem:
+        </p>
+        <!-- Original: unheaded statement in italics, page 11 -->
+        <theorem xml:id="ch1-thm-13">
+            <statement>
+                <p>
+                    Every mark of the <m>F[p^n]</m> satisfies the equation
+                    <md>
+                        <mrow>X^{p^n} - X = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We have therefore the following decomposition in the <m>F[p^n]</m>:
+            <md>
+                <mrow>X^{p^n} - X = \prod_{i=0}^{p^n - 1} (X - u_i),</mrow>
+            </md>
+            <m>u_i</m> running over the <m>p^n</m> marks of the <m>F[p^n]</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 14 -->
+    <section xml:id="ch1-art-14">
+        <title/>
+        <!-- Original: Theorem (§ 14) -->
+        <theorem xml:id="ch1-thm-14">
+            <statement>
+                <p>
+                    <!-- As printed: "exponents e_1 e_2", with no comma between them -->
+                    If two marks <m>u_1</m>, <m>u_2</m> belong respectively to exponents
+                    <m>e_1 e_2</m> which are relatively prime, their product <m>u_1 u_2</m>
+                    belongs to the exponent <m>e_1 e_2</m> and the <m>e_1 e_2</m> marks
+                    <md>
+                        <mrow>u_1^{d_1} u_2^{d_2} \qquad \begin{pmatrix} d_1 = 0, 1, \dots, e_1 - 1 \\ d_2 = 0, 1, \dots, e_2 - 1 \end{pmatrix}</mrow>
+                    </md>
+                    are all distinct.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 12 (PDF 28) -->
+        <p>
+            If <m>u_1 u_2</m> has the period <m>t</m>, we have
+            <md>
+                <mrow>(u_1 u_2)^{t e_1} = u_2^{t e_1} = 1,</mrow>
+            </md>
+            whence <m>t</m> is divisible by <m>e_2</m>; similarly, <m>t</m> is divisible
+            by <m>e_1</m>. But
+            <md>
+                <mrow>(u_1 u_2)^{e_1 e_2} = 1.</mrow>
+            </md>
+            Hence <m>t = e_1 e_2</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 15 -->
+    <section xml:id="ch1-art-15">
+        <title/>
+        <p>
+            We prove as in algebra the theorem:
+        </p>
+        <!-- Original: unheaded statement in italics, page 12 -->
+        <theorem xml:id="ch1-thm-15">
+            <statement>
+                <p>
+                    An equation of degree <m>k</m> belonging to a field has in the field at
+                    most <m>k</m> roots, unless it be an identity, when every mark of the
+                    field is a root.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 16 -->
+    <section xml:id="ch1-art-16">
+        <title/>
+        <!-- Original: Theorem (§ 16) -->
+        <theorem xml:id="ch1-thm-16">
+            <statement>
+                <p>
+                    For every divisor <m>d</m> of <m>s - 1</m>, the equation
+                    <md>
+                        <mrow>X^d - 1 = 0</mrow>
+                    </md>
+                    has in the <m>F[s = p^n]</m> exactly <m>d</m> roots.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Setting <m>s - 1 = dq</m>, we have the identity
+            <md>
+                <mrow>X^{s-1} - 1 \equiv (X^d - 1)\, (X^{d(q-1)} + X^{d(q-2)} + \cdots + X^d + 1).</mrow>
+            </md>
+        </p>
+        <p>
+            Since the last factor belongs to the <m>F[s]</m> and does not vanish for the
+            mark zero, it vanishes for at most <m>d(q - 1)</m> marks of the field. But the
+            left side of the identity vanishes for <m>s - 1</m> marks of the field. Hence
+            the factor <m>X^d - 1</m> must vanish for at least <m>d</m> marks.
+        </p>
+    </section>
+
+    <!-- Original: § 17 -->
+    <section xml:id="ch1-art-17">
+        <title/>
+        <p>
+            Decompose <m>p^n - 1</m> into its prime factors,
+            <md>
+                <mrow>p^n - 1 = p_1^{h_1} p_2^{h_2} \dots p_k^{h_k}.</mrow>
+            </md>
+        </p>
+        <p>
+            For each integer <m>i</m> of the series <m>1, 2, \dots, k</m>, the equation
+            <md>
+                <mrow>X^{p_i^{h_i}} - 1 = 0</mrow>
+            </md>
+            has by <xref ref="ch1-art-16" text="custom">§ 16</xref> exactly
+            <m>p_i^{h_i}</m> roots belonging to the <m>F[s = p^n]</m>. Of these roots
+            <m>p_i^{h_i - 1}</m> are also roots of the equation
+            <md>
+                <mrow>X^{p_i^{h_i - 1}} - 1 = 0</mrow>
+            </md>
+            and thus belong to exponents less than <m>p_i^{h_i}</m>. The remaining roots
+            <m>u_i</m>, in number
+            <md>
+                <mrow>p_i^{h_i} - p_i^{h_i - 1} = p_i^{h_i} \left(1 - \frac{1}{p_i}\right),</mrow>
+            </md>
+            belong to the exponent <m>p_i^{h_i}</m> itself. Any product of the form
+            <md>
+                <mrow>w = u_1 u_2 \dots u_k</mrow>
+            </md>
+            will by <xref ref="ch1-art-14" text="custom">§ 14</xref> belong to the
+            exponent <m>p^n - 1</m>. Forming in every possible way the product <m>w</m>,
+            we obtain<!-- Original: footnote 1) --><fn xml:id="ch1-fn-phi">This number equals <m>\Phi(p^n - 1)</m>, where <m>\Phi(t)</m> denotes the number of integers less than and relatively prime to the positive integer <m>t</m>. See Dirichlet, <pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, § 11.</fn>
+            <!-- page 13 (PDF 29) -->
+            <md>
+                <mrow>\prod_{i=1}^{k} p_i^{h_i} \left(1 - \frac{1}{p_i}\right)</mrow>
+            </md>
+            such marks. Each mark <m>w</m> belonging to the exponent <m>s - 1</m> is
+            called a <em>primitive root</em> of the equation
+            <md>
+                <mrow>X^{s-1} - 1 = 0</mrow>
+            </md>
+            and also a primitive root of the <m>F[s]</m>. Since the powers
+            <m>w^1, w^2, \dots, w^{s-1}</m> are all distinct, we may state the theorem:
+        </p>
+        <!-- Original: unheaded statement in italics, page 13 -->
+        <theorem xml:id="ch1-thm-17">
+            <statement>
+                <p>
+                    The <m>p^n - 1</m> marks <m>\neq 0</m> of the <m>F[s = p^n]</m> are
+                    the <m>p^n - 1</m> successive powers of a primitive root of that field.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: Corollary (§ 17), printed "Corollary." without a dash -->
+        <corollary xml:id="ch1-cor-17">
+            <statement>
+                <p>
+                    If <m>d</m> be any divisor of <m>p^n - 1</m>, the mark
+                    <m>w^{(p^n - 1)/d}</m> belongs to the exponent <m>d</m>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 18 -->
+    <section xml:id="ch1-art-18">
+        <title/>
+        <p>
+            We may now recognize in our <m>F[s]</m> the abstract form of a Galois Field
+            of order <m>s = p^n</m>. Indeed, by
+            <xref ref="ch1-art-11" text="custom">§ 11</xref>, the primitive root
+            <m>w</m> satisfies an equation of degree <m>k \leqq n</m>,
+            <!-- The page sets "=" above "<" (k ≦ n); written \leqq -->
+            <md>
+                <mrow>W_k(x) = 0,</mrow>
+            </md>
+            belonging to and irreducible in the <m>F[p]</m>. Every mark <m>\neq 0</m> of
+            the <m>F[s]</m>, being a power of <m>w</m>, can be reduced by the identity
+            <m>W_k(w) \equiv 0</m> to the form
+            <md>
+                <mrow>c_1 w^{k-1} + c_2 w^{k-2} + \cdots + c_{k-1} w + c_k,</mrow>
+            </md>
+            where the <m>c</m>'s belong to the <m>F[p]</m>. The mark zero evidently falls
+            under this form. Since, inversely, every one of these <m>p^k</m> expressions
+            is a mark of the <m>F[s]</m>, we must have <m>k = n</m>. Hence every mark of
+            the <m>F[s = p^n]</m> represents a class of residues moduli <m>p</m>, a
+            prime, and <m>W_n(x)</m>, a function with integral coefficients irreducible
+            modulo <m>p</m>. Every existent field is therefore the abstract form of a
+            Galois Field.
+        </p>
+        <p>
+            Suppose there could exist a second field <m>F'[p^n]</m> of order equal to
+            that of <m>F[p^n]</m>. The field <m>F[p^n]</m> possesses a primitive root
+            <m>w</m> satisfying an equation <m>W_n(x) = 0</m>, of degree <m>n</m>,
+            belonging to and irreducible in the <m>F[p]</m>. The function <m>W_n(x)</m>
+            divides <m>x^{p^n} - x</m> in the
+            <m>F[p]</m><!-- Original: footnote 1) --><fn xml:id="ch1-fn-another-proof">Another proof is given in § 23<!-- XREF: ch2, § 23 (ch2-art-23) -->.</fn>.
+            We may, indeed, apply in the <m>F[p]</m> Euclid's process for finding the
+            greatest common divisor of these functions. If there were no common factor,
+            we would ultimately reach as a remainder a constant, whereas the process may
+            be interpreted in the <m>GF[p^n]</m>, in which field the common factor
+            <m>x - w</m> exists. Hence <m>W_n</m> and <m>x^{p^n} - x</m> have a common
+            factor in the <m>F[p]</m>. Moreover, <m>W_n</m> is irreducible in that field.
+        </p>
+        <p>
+            Since <m>F[p]</m> is contained in <m>F'[p^n]</m>, the division of
+            <m>x^{p^n} - x</m> by <m>W_n</m> is, à fortiori, possible in the
+            <m>F'[p^n]</m>. It follows from <xref ref="ch1-art-13" text="custom">§ 13</xref>
+            that
+            <!-- page 14 (PDF 30) -->
+            the equation <m>W_n(x) = 0</m> completely decomposes in the <m>F'[p^n]</m>.
+            Any one of its roots <m>w'</m> is a primitive root in the <m>F'[p^n]</m>.
+            Indeed, by its definition, <m>W_n(x)</m> does not divide <m>x^e - x</m> in
+            the <m>F[p]</m> for <m>e \lt p^n</m>. The powers of <m>w'</m> therefore give
+            all the marks of the <m>F'[p^n]</m>. Hence <m>F[p^n]</m> and <m>F'[p^n]</m>
+            are abstract forms of the same Galois Field. These results, first proven by
+            Moore (loc. cit.<!-- the footnote to § 5, ch1-fn-moore -->), may be stated as
+            follows:
+        </p>
+        <!-- Original: Theorem (§ 18) -->
+        <theorem xml:id="ch1-thm-18">
+            <statement>
+                <p>
+                    Every existent field of finite order <m>s</m> may be represented as a
+                    Galois Field of order <m>s = p^n</m>. The <m>GF[p^n]</m> is defined
+                    uniquely by its order; in particular, it is independent of the special
+                    irreducible congruence used in its construction.
+                </p>
+            </statement>
+        </theorem>
+    </section>
 </chapter>
