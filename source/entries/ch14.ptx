@@ -1,8 +1,232 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IX. Linear groups with certain invariants of degree q &gt; 2 -->
 <chapter xml:id="ch14" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Linear groups with certain invariants of degree q &gt; 2</title>
-    <p>
-        Not yet transcribed (printed pages 218-221).
-    </p>
+    <!-- page 218 (PDF 234): the chapter begins below the exercises that end Chapter VIII -->
+    <!-- The heading prints "LINEAR GROUPS WITH CERTAIN INVARIANTS OF DEGREE q > 2." -->
+    <title>Linear groups with certain invariants of degree <m>q \gt 2</m></title>
+    <!-- The running head prints "LINEAR GROUPS WITH CERTAIN INVARIANTS OF DEGREE q > 2." (p. 219) -->
+    <shorttitle>Linear groups with certain invariants of degree q &gt; 2</shorttitle>
+
+    <!-- Original: § 211 -->
+    <section xml:id="ch14-art-211">
+        <title/>
+        <p>
+            Consider the group <m>G_3</m> of substitutions in an arbitrary field
+            <md>
+                <mrow>S \left\{ \begin{aligned} x'_i \amp = \sum_{j=1}^{r} (L_{ij} x_j + M_{ij} y_j + N_{ij} z_j) \\ y'_i \amp = \sum_{j=1}^{r} (\lambda_{ij} x_j + \mu_{ij} y_j + \nu_{ij} z_j) \\ z'_i \amp = \sum_{j=1}^{r} (l_{ij} x_j + m_{ij} y_j + n_{ij} z_j) \end{aligned} \right. \qquad (i = 1, \dots, r)</mrow>
+            </md>
+            which leave absolutely invariant the function of degree <m>q = 3</m>
+            <md>
+                <mrow>\Phi_3 \equiv \sum_{i=1}^{r} x_i y_i z_i.</mrow>
+            </md>
+            It will be convenient to employ a symbol, analogous to a determinant,
+            <md>
+                <mrow>\left\{ \begin{matrix} A \amp B \amp C \\ \alpha \amp \beta \amp \gamma \\ a \amp b \amp c \end{matrix} \right\} \equiv A \beta c + A \gamma b + B \alpha c + B \gamma a + C \alpha b + C \beta a.</mrow>
+            </md>
+            The conditions that <m>S</m> shall leave <m>\Phi_3</m> absolutely invariant are then
+            <md>
+                <!-- Original: 215) -->
+                <mrow xml:id="ch14-eq-215" number="yes">\sum_{i=1}^{r} L_{ij} \lambda_{ij} l_{ij} = 0, \quad \sum_{i=1}^{r} M_{ij} \mu_{ij} m_{ij} = 0, \quad \sum_{i=1}^{r} N_{ij} \nu_{ij} n_{ij} = 0,</mrow>
+                <!-- page 219 (PDF 235) -->
+                <!-- Original: 216) -->
+                <mrow xml:id="ch14-eq-216" number="yes">\sum_{i=1}^{r} (L_{ij} \lambda_{ij} l_{ik} + L_{ij} l_{ij} \lambda_{ik} + \lambda_{ij} l_{ij} L_{ik}) = 0,</mrow>
+                <!-- Original: 217) -->
+                <mrow xml:id="ch14-eq-217" number="yes">\sum_{i=1}^{r} (L_{ij} \lambda_{ij} m_{ik} + L_{ij} l_{ij} \mu_{ik} + \lambda_{ij} l_{ij} M_{ik}) = 0,</mrow>
+                <!-- Original: 218) -->
+                <mrow xml:id="ch14-eq-218" number="yes">\sum_{i=1}^{r} (L_{ij} \lambda_{ij} n_{ik} + L_{ij} l_{ij} \nu_{ik} + \lambda_{ij} l_{ij} N_{ik}) = 0,</mrow>
+                <!-- Original: 219) -->
+                <mrow xml:id="ch14-eq-219" number="yes">\sum_{i=1}^{r} \left\{ \begin{matrix} L_{ij} \amp L_{ik} \amp L_{it} \\ \lambda_{ij} \amp \lambda_{ik} \amp \lambda_{it} \\ l_{ij} \amp l_{ik} \amp l_{it} \end{matrix} \right\} = 0, \quad \sum_{i=1}^{r} \left\{ \begin{matrix} L_{ij} \amp L_{ik} \amp M_{it} \\ \lambda_{ij} \amp \lambda_{ik} \amp \mu_{it} \\ l_{ij} \amp l_{ik} \amp m_{it} \end{matrix} \right\} = 0, \quad \sum_{i=1}^{r} \left\{ \begin{matrix} L_{ij} \amp L_{ik} \amp N_{it} \\ \lambda_{ij} \amp \lambda_{ik} \amp \nu_{it} \\ l_{ij} \amp l_{ik} \amp n_{it} \end{matrix} \right\} = 0,</mrow>
+                <!-- Original: 220) -->
+                <mrow xml:id="ch14-eq-220" number="yes">\sum_{i=1}^{r} \left\{ \begin{matrix} L_{ij} \amp M_{ik} \amp N_{it} \\ \lambda_{ij} \amp \mu_{ik} \amp \nu_{it} \\ l_{ij} \amp m_{ik} \amp n_{it} \end{matrix} \right\} = \begin{matrix} 1 \\ 0 \end{matrix} \qquad \begin{array}{l} (\text{if } j = k = t) \\ (\text{unless } j = k = t), \end{array}</mrow>
+            </md>
+            where, throughout, <m>i, j, k = 1, \dots, r</m>, while <m>k \neq j</m> in
+            <xref ref="ch14-eq-216" text="custom">216)</xref> and
+            <xref ref="ch14-eq-219" text="custom">219)</xref>, and <m>t \neq j, k</m> in the first
+            of the relations <xref ref="ch14-eq-219" text="custom">219)</xref>; together with
+            relations derived from <xref ref="ch14-eq-216" text="custom">216)</xref>,
+            <xref ref="ch14-eq-217" text="custom">217)</xref>,
+            <xref ref="ch14-eq-218" text="custom">218)</xref> and
+            <xref ref="ch14-eq-219" text="custom">219)</xref> upon interchanging
+            <m>L, \lambda, l</m> with <m>M, \mu, m</m> or with <m>N, \nu, n</m>. But relation
+            <xref ref="ch14-eq-216" text="custom">216)</xref> must also hold for <m>k = j</m>,
+            being then derived from the first one of set
+            <xref ref="ch14-eq-215" text="custom">215)</xref> upon multiplying the latter by 3.
+            Similarly <xref ref="ch14-eq-219" text="custom">219)</xref> must hold for
+            <m>k = j</m>, being then derived from
+            <xref ref="ch14-eq-216" text="custom">216)</xref>,
+            <xref ref="ch14-eq-217" text="custom">217)</xref>,
+            <xref ref="ch14-eq-218" text="custom">218)</xref>. Lastly, the first of relations
+            <xref ref="ch14-eq-219" text="custom">219)</xref> must hold for <m>t = k = j</m>,
+            being then derived from the first of the set
+            <xref ref="ch14-eq-215" text="custom">215)</xref> upon multiplying by 6. Hence the
+            above conditions must hold for <m>i, j, k = 1, \dots, r</m> independently.
+        </p>
+        <p>
+            <!-- The page sets "=" above "<"; written \leqq (as ch10, ch11) -->
+            Let <m>j</m> be any fixed integer <m>\leqq r</m> and consider the <m>3r</m>
+            equations <xref ref="ch14-eq-216" text="custom">216)</xref>,
+            <xref ref="ch14-eq-217" text="custom">217)</xref>,
+            <xref ref="ch14-eq-218" text="custom">218)</xref> for <m>k = 1, \dots, r</m>.
+            Taking as unknowns the <m>3r</m> products
+            <md>
+                <!-- Original: 221) -->
+                <mrow xml:id="ch14-eq-221" number="yes">L_{ij} \lambda_{ij}, \quad L_{ij} l_{ij}, \quad \lambda_{ij} l_{ij} \qquad (i = 1, \dots, r),</mrow>
+            </md>
+            the determinant of their coefficients is seen to equal the determinant of <m>S</m>
+            and is therefore not zero by hypothesis. Hence the products
+            <xref ref="ch14-eq-221" text="custom">221)</xref> are all zero. From the analogous
+            conditions,
+            <md>
+                <!-- Original: 222) -->
+                <mrow xml:id="ch14-eq-222" number="yes">M_{ij} \mu_{ij} = M_{ij} m_{ij} = \mu_{ij} m_{ij} = 0 \qquad (i, j = 1, \dots, r),</mrow>
+                <!-- Original: 223) -->
+                <mrow xml:id="ch14-eq-223" number="yes">N_{ij} \nu_{ij} = N_{ij} n_{ij} = \nu_{ij} n_{ij} = 0 \qquad (i, j = 1, \dots, r).</mrow>
+            </md>
+        </p>
+        <p>
+            Expanding the symbols in <xref ref="ch14-eq-219" text="custom">219)</xref>
+            according to the last columns and applying a similar reasoning to the resulting
+            equations, we find
+            <md>
+                <!-- Original: 224) -->
+                <mrow xml:id="ch14-eq-224" number="yes">L_{ij} \lambda_{ik} + L_{ik} \lambda_{ij} = L_{ij} l_{ik} + L_{ik} l_{ij} = \lambda_{ij} l_{ik} + \lambda_{ik} l_{ij} = 0.</mrow>
+            </md>
+            <!-- 225) and 226) are named here but not displayed in the original -->
+            We obtain similar identities 225) and 226) between the <m>M, \mu, m</m> and the
+            <m>N, \nu, n</m>. From <xref ref="ch14-eq-220" text="custom">220)</xref> for
+            <m>j \neq k</m> and the following of type
+            <xref ref="ch14-eq-219" text="custom">219)</xref>,
+            <!-- page 220 (PDF 236) -->
+            <md>
+                <mrow>\sum_{i=1}^{r} \left\{ \begin{matrix} L_{ij} \amp M_{ik} \amp M_{it} \\ \lambda_{ij} \amp \mu_{ik} \amp \mu_{it} \\ l_{ij} \amp m_{ik} \amp m_{it} \end{matrix} \right\} = 0, \qquad \sum_{i=1}^{r} \left\{ \begin{matrix} L_{ij} \amp M_{ik} \amp L_{it} \\ \lambda_{ij} \amp \mu_{ik} \amp \lambda_{it} \\ l_{ij} \amp m_{ik} \amp l_{it} \end{matrix} \right\} = 0,</mrow>
+            </md>
+            each set holding for <m>t = 1, \dots, r</m>, we derive as above
+            <md>
+                <!-- Original: 227) -->
+                <mrow xml:id="ch14-eq-227" number="yes">L_{ij} \mu_{ik} + M_{ik} \lambda_{ij} = L_{ij} m_{ik} + M_{ik} l_{ij} = \lambda_{ij} m_{ik} + \mu_{ik} l_{ij} = 0.</mrow>
+            </md>
+            By a similar process, we get, for <m>k \neq j</m>,
+            <md>
+                <!-- Original: 228) -->
+                <mrow xml:id="ch14-eq-228" number="yes">L_{ij} \nu_{ik} + N_{ik} \lambda_{ij} = L_{ij} n_{ik} + N_{ik} l_{ij} = \lambda_{ij} n_{ik} + \nu_{ik} l_{ij} = 0,</mrow>
+                <!-- Original: 229) -->
+                <mrow xml:id="ch14-eq-229" number="yes">N_{ij} \mu_{ik} + M_{ik} \nu_{ij} = N_{ij} m_{ik} + M_{ik} n_{ij} = \nu_{ij} m_{ik} + \mu_{ik} n_{ij} = 0.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 212 -->
+    <section xml:id="ch14-art-212">
+        <title/>
+        <!-- Original: Theorem (§ 212), run-in "Theorem. —" -->
+        <theorem xml:id="ch14-thm-212">
+            <statement>
+                <p>
+                    The group <m>G_3</m> is generated by the substitutions
+                    <md>
+                        <!-- Original: 230) -->
+                        <mrow xml:id="ch14-eq-230" number="yes">(x_i y_i), \quad (x_i z_i), \quad P_{ij} \equiv (x_i x_j)(y_i y_j)(z_i z_j).</mrow>
+                    </md>
+                    together with the substitutions of the type
+                    <md>
+                        <!-- Original: 231) -->
+                        <mrow xml:id="ch14-eq-231" number="yes">x'_i = L_i x_i, \quad y'_i = \mu_i y_i, \quad z'_i = n_i z_i, \quad L_i \mu_i n_i = 1, \quad (i = 1, \dots, r).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>S</m> denote any given substitution of <m>G_3</m>. We can determine a
+            suitable product <m>\Sigma</m> of the substitutions
+            <xref ref="ch14-eq-230" text="custom">230)</xref> such that
+            <m>\Sigma S \equiv S_1</m> will have the coefficient <m>L_{11} \neq 0</m>. Then by
+            <xref ref="ch14-eq-221" text="custom">221)</xref>,
+            <xref ref="ch14-eq-224" text="custom">224)</xref>,
+            <xref ref="ch14-eq-227" text="custom">227)</xref>,
+            <xref ref="ch14-eq-228" text="custom">228)</xref>, we find
+            <md>
+                <mrow>\lambda_{11} = l_{11} = 0, \quad \lambda_{1k} = l_{1k} = 0, \quad \mu_{1k} = m_{1k} = 0, \quad \nu_{1k} = n_{1k} = 0 \quad (k = 2, \dots, r).</mrow>
+            </md>
+            Hence <m>S_1</m> replaces <m>y_1</m> and <m>z_1</m> by the respective functions
+            <md>
+                <mrow>\mu_{11} y_1 + \nu_{11} z_1, \quad m_{11} y_1 + n_{11} z_1.</mrow>
+            </md>
+            The product <m>\Sigma_1 S_1 \equiv S_2</m>, where <m>\Sigma_1</m> is the identity if
+            <m>\mu_{11} \neq 0</m> but <m>\Sigma_1 \equiv (y_1 z_1)</m> if <m>\mu_{11} = 0</m>,
+            will be of the form <m>S_1</m> with the new coefficient <m>\mu_{11} \neq 0</m>. Then
+            by <xref ref="ch14-eq-222" text="custom">222)</xref>, 225),
+            <xref ref="ch14-eq-227" text="custom">227)</xref> and
+            <xref ref="ch14-eq-229" text="custom">229)</xref>, we find
+            <md>
+                <mrow>M_{11} = m_{11} = 0, \quad M_{1k} = 0, \quad L_{1j} = 0, \quad N_{1j} = 0 \quad (j, k = 2, \dots, r).</mrow>
+            </md>
+            Hence must <m>n_{11} \neq 0</m> and therefore <m>N_{11} = \nu_{11} = 0</m> by
+            <xref ref="ch14-eq-223" text="custom">223)</xref>. Hence <m>S_2</m> replaces
+            <!-- The page prints a period, not a comma, after "n_{11} z_1" -->
+            <m>x_1, y_1, z_1</m> by <m>L_{11} x_1, \mu_{11} y_1, n_{11} z_1</m>. respectively.
+            Also
+            <md>
+                <mrow>S = \Sigma^{-1} \Sigma_1^{-1} S_2.</mrow>
+            </md>
+        </p>
+        <p>
+            Since the determinant of <m>S_2</m> is not zero, the coefficients <m>L_{2j}</m>,
+            <m>M_{2j}</m>, <m>N_{2j}</m> <m>(j = 2, \dots, r)</m> are not all zero. We may
+            therefore determine a suitable product <m>\Sigma'</m> of the substitutions
+            <xref ref="ch14-eq-230" text="custom">230)</xref>, in which <m>i, j \gt 1</m>,
+            such that <m>\Sigma' S_2 \equiv S_3</m> will have <m>L_{22} \neq 0</m>. Proceeding
+            as above, we find that <m>S = \Sigma'' S_4</m>, where <m>\Sigma''</m> is derived
+            from the substitutions <xref ref="ch14-eq-230" text="custom">230)</xref>, while
+            <m>S_4</m> merely multiplies <m>x_1, y_1, z_1, x_2, y_2, z_2</m> by constants.
+            After <m>r</m> such steps, we reach a substitution of the form
+            <xref ref="ch14-eq-231" text="custom">231)</xref>.
+        </p>
+        <!-- Original: Corollary (§ 212), run-in "Corollary. —" -->
+        <corollary xml:id="ch14-cor-212">
+            <statement>
+                <p>
+                    Any substitution leaving <m>\Phi_3</m> invariant may be expressed as a
+                    product <m>AB</m>, where <m>A</m> is of the form
+                    <xref ref="ch14-eq-231" text="custom">231)</xref> and <m>B</m> is derived
+                    from the substitutions <xref ref="ch14-eq-230" text="custom">230)</xref>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 213 -->
+    <section xml:id="ch14-art-213">
+        <title/>
+        <!-- page 221 (PDF 237) -->
+        <p>
+            The preceding methods may be
+            employed<!-- Original: footnote 1) --><fn xml:id="ch14-fn-proceed"><pubtitle>Proceed. Lond. Math. Soc.</pubtitle>, vol. 30, pp. 200<mdash/>208. On pp. 203<mdash/>204 the numerical factors are incorrect; <m>C</m> should equal <m>t_1! \, t_2! \dots t_r!</m> The proof however is valid.</fn>
+            to investigate the group <m>G_q</m> of linear substitutions <m>S</m> on
+            <m>rq</m> indices with coefficients in an arbitrary field which leave absolutely
+            invariant the function
+            <md>
+                <mrow>\Phi_q \equiv \sum_{i=1}^{r} \xi_{i1} \xi_{i2} \dots \xi_{iq}.</mrow>
+            </md>
+            For <m>q \gt 2</m>, it is seen that <m>S = AB</m>, where <m>A</m> merely multiplies
+            each index <m>\xi_{ij}</m> by a constant, while <m>B</m> is a permutation on the
+            indices <m>\xi_{ij}</m> having the imprimitive
+            systems<!-- Original: footnote 2) --><fn xml:id="ch14-fn-imprimitive"><m>B</m> replaces the indices of any set <m>\xi_{i1}, \xi_{i2}, \dots, \xi_{iq}</m> by indices all in one set.</fn>
+            <md>
+                <!-- Original: 232) -->
+                <mrow xml:id="ch14-eq-232" number="yes">\xi_{11}, \xi_{12}, \dots, \xi_{1q}; \quad \xi_{21}, \xi_{22}, \dots, \xi_{2q}; \dots; \quad \xi_{r1}, \xi_{r2}, \dots, \xi_{rq}.</mrow>
+            </md>
+            The substitutions <m>A</m> form a commutative group which is transformed into itself
+            by every substitution <m>B</m> and is therefore self-conjugate under <m>G_q</m>. The
+            quotient-group is the group of the substitutions <m>B</m>. The latter has a
+            self-conjugate subgroup <m>R</m> formed by the direct product of <m>r</m> symmetric
+            groups, the general one being on the <m>q</m> letters
+            <m>\xi_{i1}, \xi_{i2}, \dots, \xi_{iq}</m>; the quotient-group
+            <!-- The page prints {L}, not {B} -->
+            <m>\{L\}/R</m> is a symmetric group on <m>r</m> letters, viz., the <m>r</m> sets
+            <xref ref="ch14-eq-232" text="custom">232)</xref>. The structure of the group
+            <m>G_q</m>, <m>q \gt 2</m>, is therefore completely determined. The result is
+            essentially different from that for the case <m>q = 2</m> (see
+            § 195<!-- XREF: ch12, § 195 (ch12-art-195) -->).
+        </p>
+    </section>
 </chapter>
