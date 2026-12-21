@@ -11,7 +11,7 @@
     <section xml:id="ch12-art-166">
         <title/>
         <p>
-            Any quadratic form<!-- Original: footnote 1) on the chapter heading --><fn xml:id="ch12-fn-heading">The results of this chapter were given by the author in the <pubtitle>American Journal of Mathematics</pubtitle>, vol. 21 (1899), pp. 193<mdash/>256, and partially in earlier papers there cited. For the case <m>n = 1</m>, the order of the first orthogonal group was determined by Jordan, Traité, pp. 161<mdash/>170.</fn>
+            Any quadratic form<!-- Original: footnote 1) on the chapter heading --><fn xml:id="ch12-fn-heading">The results of this chapter were given by the author in the <pubtitle>American Journal of Mathematics</pubtitle>, vol. 21 (1899), pp. 193<mdash/>256, and partially in earlier papers there cited. For the case <m>n = 1</m>, the order of the first orthogonal group was determined by Jordan, <pubtitle>Traité</pubtitle>, pp. 161<mdash/>170.</fn>
             with coefficients in the <m>GF[p^n]</m>, <m>p \gt 2</m>,
             <md>
                 <mrow>f \equiv \alpha_{11} \xi_1^2 + 2 \alpha_{12} \xi_1 \xi_2 + \alpha_{22} \xi_2^2 + 2 \alpha_{13} \xi_1 \xi_3 + \cdots + \alpha_{mm} \xi_m^2</mrow>
@@ -123,7 +123,7 @@
                 <mrow>\xi'_1 = \xi_1 - \frac{\beta_{12}}{\beta_{11}} \xi_2, \quad \xi'_i = \xi_i \qquad (i = 2, \dots, m)</mrow>
             </md>
             we obtain a form in which the coefficient of <m>\xi_1 \xi_2</m> is zero, while
-            that of <m>\xi_1^2</m> remains <m>\beta_{11} \neq 0</m>. In a similar manner,
+            that<!-- Misprint kept as printed: "that" for "that of" --> <m>\xi_1^2</m> remains <m>\beta_{11} \neq 0</m>. In a similar manner,
             we can make the coefficients of <m>\xi_1 \xi_3, \dots, \xi_1 \xi_m</m> all
             zero. In the resulting form
             <md>
@@ -598,7 +598,7 @@
     <section xml:id="ch12-art-177">
         <title/>
         <p>
-            For the case<!-- Original: footnote 1) --><fn xml:id="ch12-fn-direct-treatment">For a more direct treatment of this case, but one involving considerable calculation, see <pubtitle>Amer. Journal</pubtitle>, vol. 21, pp. 202<mdash/>204, in which the proof of Jordan, Traité, pp. 164<mdash/>166, for <m>n = 1</m>, is corrected and generalized.</fn>
+            For the case<!-- Original: footnote 1) --><fn xml:id="ch12-fn-direct-treatment">For a more direct treatment of this case, but one involving considerable calculation, see <pubtitle>Amer. Journal</pubtitle>, vol. 21, pp. 202<mdash/>204, in which the proof of Jordan, <pubtitle>Traité</pubtitle>, pp. 164<mdash/>166, for <m>n = 1</m>, is corrected and generalized.</fn>
             <m>-1</m> a square in the <m>GF[p^n]</m> and <m>\mu = 1</m>, it follows from
             <xref ref="ch12-art-178" text="custom">§§ 178</xref><mdash/><xref ref="ch12-art-179" text="custom">179</xref>
             that <m>O_1(3, p^n)</m> contains a subgroup of order <em>at least</em>
@@ -703,7 +703,7 @@
             <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> in the <m>GF[p^{2n}]</m> such that
             <m>\alpha</m> is conjugate (§ 73<!-- XREF: ch4, § 73 -->) with <m>\delta</m>,
             <m>\beta</m> with <m>-\gamma</m>, with respect to the <m>GF[p^n]</m>. By
-            § 144<!-- XREF: ch10, § 144 -->, the resulting substitutions
+            <xref ref="ch10-art-144" text="custom">§ 144</xref>, the resulting substitutions
             <xref ref="ch12-eq-151" text="custom">151)</xref> of determinant unity form a
             group holoedrically isomorphic with <m>LF(2, p^n)</m>. The corresponding
             substitutions <m>X</m> form a subgroup <m>O'_1(3, p^n)</m> of
@@ -1180,7 +1180,7 @@
     <section xml:id="ch12-art-186">
         <title/>
         <p>
-            We continue the investigations begun in § 163<!-- XREF: ch11, § 163 --> on
+            We continue the investigations begun in <xref ref="ch11-art-163" text="custom">§ 163</xref> on
             the senary group <m>G'_{4,2}</m>, whose substitutions leave absolutely
             invariant the Pfaffian <m>[1\ 2\ 3\ 4]</m>, viz.,
             <md>
@@ -1197,7 +1197,7 @@
                 <mrow xml:id="ch12-eq-153" number="yes">(p^{4n} - 1) p^{3n} (p^{3n} - 1) p^{2n} (p^{2n} - 1) p^n.</mrow>
             </md>
             <!-- As printed: "G_{4,2}" here without the prime of G'_{4,2} above (zoom p188g) -->
-            It will therefore follow from the theorem of § 163<!-- XREF: ch11, § 163 -->
+            It will therefore follow from the theorem of <xref ref="ch11-art-163" text="custom">§ 163</xref>
             that <m>G_{4,2}</m> is a subgroup of index two under the group <m>G_6</m>.
         </p>
     </section>
@@ -1218,7 +1218,7 @@
                 <mrow>\Psi \equiv \sum_{i=1}^{6} \xi_i^2.</mrow>
             </md>
             Hence <m>G_6</m> is holoedrically isomorphic with <m>O_1(6, p^n)</m>. By
-            § 164<!-- XREF: ch11, § 164 -->, the following substitution of <m>G_6</m>
+            <xref ref="ch11-art-164" text="custom">§ 164</xref>, the following substitution of <m>G_6</m>
             (leaving four of the indices fixed):
             <md>
                 <mrow>Y'_{13} = \tau Y_{13}, \quad Y'_{24} = \tau^{-1} Y_{24}</mrow>
@@ -1282,7 +1282,7 @@
             Having every <m>Q_{3,4}^{\gamma,\delta}</m>, <m>O</m> contains their
             transformed <m>Q_{i,j}^{\gamma,\delta}</m> <m>(i \neq j)</m> by the even
             substitution <m>(\xi_3 \xi_i)(\xi_4 \xi_j)</m>. By
-            § 164<!-- XREF: ch11, § 164 -->, Note, <m>O</m> contains the product
+            <xref ref="ch11-art-164" text="custom">§ 164</xref>, Note, <m>O</m> contains the product
             <m>O_{1,2}^{\varrho,\sigma} O_{3,4}^{\varrho,\sigma}</m> and therefore also
             every <m>O_{i,j}^{\varrho,\sigma} O_{k,l}^{\varrho,\sigma}</m>, where
             <m>i</m>, <m>j</m>, <m>k</m>, <m>l</m> are distinct. Hence <m>O</m> contains
@@ -1309,7 +1309,7 @@
             <m>O'_1(6, p^n)</m> of index at most 2 under <m>O_1(6, p^n)</m>
             (<xref ref="ch12-art-182" text="custom">§ 182</xref>), it follows that
             <m>O \equiv O'_1(6, p^n)</m>. We have therefore, by
-            § 163<!-- XREF: ch11, § 163 -->, the theorem:
+            <xref ref="ch11-art-163" text="custom">§ 163</xref>, the theorem:
         </p>
         <!-- Original: unnumbered theorem in italics, introduced by "We have therefore, by § 163, the theorem:" (§ 187) -->
         <theorem xml:id="ch12-thm-187">
@@ -1518,7 +1518,7 @@
             Since <m>O'</m> contains the group <m>O'_{-1}(6, p^n)</m> but is of index 2
             under <m>O_{-1}(6, p^n)</m>, it follows from
             <xref ref="ch12-art-182" text="custom">§ 182</xref> that
-            <m>O' \equiv O'_{-1}(6, p^n)</m>. Applying § 163<!-- XREF: ch11, § 163 -->, we
+            <m>O' \equiv O'_{-1}(6, p^n)</m>. Applying <xref ref="ch11-art-163" text="custom">§ 163</xref>, we
             have the theorem:
         </p>
         <!-- Original: unnumbered theorem in italics, introduced by "Applying § 163, we have the theorem:" (§ 188) -->
@@ -1548,11 +1548,11 @@
             </statement>
         </theorem>
         <p>
-            By § 161<!-- XREF: ch11, § 161 -->, <m>A(4, p^n)</m>, <m>p \gt 2</m> is
+            By <xref ref="ch11-art-161" text="custom">§ 161</xref>, <m>A(4, p^n)</m>, <m>p \gt 2</m> is
             holoedrically isomorphic with the second compound <m>A_{4,2}</m> of the
             quaternary special Abelian group. <m>A_{4,2}</m> leaves absolutely invariant
             the Pfaffian <m>[1234]</m> and <m>Y_{12} + Y_{34}</m>. By the introduction of
-            the new indices (§ 162<!-- XREF: ch11, § 162 -->)
+            the new indices (<xref ref="ch11-art-162" text="custom">§ 162</xref>)
             <md>
                 <mrow>Y \equiv \frac{1}{2} (Y_{12} - Y_{34}), \quad Z_1 \equiv \frac{1}{2} (Y_{12} + Y_{34}); \quad Y_{12} \equiv Z_1 + Y, \quad Y_{34} \equiv Z_1 - Y,</mrow>
             </md>
@@ -1653,7 +1653,7 @@
             <m>O_{2,4}</m> is not a <m>Q_{2,4}^{x,y}</m> since
             <m>2x^2 - 1 = \alpha^2 - \beta^2</m> requires <m>x^2 = - \beta^2</m>. But
             <m>C_1 C_4 = Q_{1,4}^{0,1}</m> belongs to <m>Q_1</m>. Since <m>K</m> does not
-            belong to <m>Q</m> (§ 164<!-- XREF: ch11, § 164 -->), it follows that
+            belong to <m>Q</m> (<xref ref="ch11-art-164" text="custom">§ 164</xref>), it follows that
             <m>O_{2,4}^{\varrho,\sigma}</m>
             <md>
                 <mrow>\varrho \equiv \alpha^2 - \beta^2, \quad \sigma \equiv 2 \alpha\beta,</mrow>
@@ -1726,7 +1726,7 @@
             </md>
             The special Abelian group <m>SA(4, p^n)</m> is a subgroup of <m>H'</m>. Denote
             their second compound groups by <m>A_{4,2}</m> and <m>H_{4,2}</m>
-            respectively. By § 161<!-- XREF: ch11, § 161 -->, <m>A_{4,2}</m> leaves
+            respectively. By <xref ref="ch11-art-161" text="custom">§ 161</xref>, <m>A_{4,2}</m> leaves
             absolutely invariant the functions
             <md>
                 <mrow>F_4 \equiv Y_{12} Y_{34} - Y_{13} Y_{24} + Y_{14} Y_{23}, \quad Z \equiv Y_{12} + Y_{34}.</mrow>
@@ -1777,12 +1777,12 @@
             Hence <m>\Omega''</m> belongs to the <m>GF[p^n]</m> and has determinant unity.
         </p>
         <p>
-            If, in § 162<!-- XREF: ch11, § 162 -->, we set <m>Y \equiv \xi_1</m>,
+            If, in <xref ref="ch11-art-162" text="custom">§ 162</xref>, we set <m>Y \equiv \xi_1</m>,
             <m>Z_1 \equiv - J \xi_6</m>, we obtain the present transformation of indices
             <xref ref="ch12-eq-165" text="custom">165)</xref>. Hence, if we express any
             substitution <m>[\alpha]_2</m> of <m>A_{4,2}</m> in terms of the new indices, we
             obtain a substitution, not involving <m>\xi_6</m>, the matrix of whose
-            coefficients is given in § 162<!-- XREF: ch11, § 162 -->. Hence
+            coefficients is given in <xref ref="ch11-art-162" text="custom">§ 162</xref>. Hence
             <m>A_{4,2}</m> is transformed into a group <m>A''</m> of substitutions belonging
             to the <m>GF[p^n]</m> which do not involve <m>\xi_6</m> and which leave
             absolutely invariant
@@ -1795,7 +1795,7 @@
             <md>
                 <mrow>A\colon \qquad Y'_{14} = \omega^{p^n+1} Y_{14}, \quad Y'_{23} = \omega^{-p^n-1} Y_{23},</mrow>
             </md>
-            it is necessary and sufficient (by § 164<!-- XREF: ch11, § 164 -->) that
+            it is necessary and sufficient (by <xref ref="ch11-art-164" text="custom">§ 164</xref>) that
             <m>\omega^{p^n+1}</m> be a square in the <m>GF[p^n]</m> and hence that
             <m>\omega</m> be a square in the <m>GF[p^{2n}]</m>,
             <md>
@@ -2473,7 +2473,7 @@
             <xref ref="ch12-art-172" text="custom">§ 172</xref>, has the order
             <m>(p^{3n} - p^n)(p^{2n} - 1) p^n</m>. Hence <m>L_{2, p^n}</m> is composed of
             the substitutions <xref ref="ch12-eq-183" text="custom">183)</xref> alone.
-            Those of these, substitutions which satisfy
+            Those of these<!-- The page shows only a faint grey speck after "these" at the line end, not a printed comma --> substitutions which satisfy
             <xref ref="ch12-eq-185" text="custom">185)</xref> form a subgroup
             <m>L'_{2, p^n}</m> of index two. It is extended to the main group
             <m>L_{2, p^n}</m> by a substitution <m>T_{2,\kappa}</m>.
