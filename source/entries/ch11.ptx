@@ -1,8 +1,710 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VI. The compounds of a linear homogeneous group -->
 <chapter xml:id="ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 145 (PDF 161): the chapter begins at the top of the page -->
+    <!-- The heading prints "THE COMPOUNDS OF A LINEAR HOMOGENEOUS GROUP.1)"; its footnote hangs on the first words of § 153, since a title can hold no footnote -->
     <title>The compounds of a linear homogeneous group</title>
-    <p>
-        Not yet transcribed (printed pages 145-155).
-    </p>
+
+    <!-- Original: § 153 -->
+    <section xml:id="ch11-art-153">
+        <title/>
+        <p>
+            It was shown<!-- Original: footnote 1) on the chapter heading --><fn xml:id="ch11-fn-heading">This chapter gives a new exposition of results published by the author in the following journals: <pubtitle>Bulletin of the Amer. Math. Soc.</pubtitle>, vol. 5 (1898), pp. 120<mdash/>135; <pubtitle>Proceed. Lond. Math. Soc.</pubtitle>, vol. 30 (1898), pp. 70<mdash/>98; <pubtitle>Transactions of the Amer. Math. Soc.</pubtitle>, vol. 1 (1900), pp. 91<mdash/>96.</fn>
+            in § 98<!-- XREF: ch6, § 98 --> that the linear substitutions
+            <md>
+                <mrow>A\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, m)</mrow>
+            </md>
+            combine according to the law
+            <md>
+                <mrow>A'' \equiv A'A\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha''_{ij} \xi_j \qquad (i = 1, \dots, m)</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\alpha''_{ij} \equiv \sum_{k=1}^{m} \alpha_{ik} \alpha'_{kj} \qquad (i, j = 1, \dots, m).</mrow>
+            </md>
+            In Sylvester's umbral notation, the general <m>q^{\text{th}}</m> minor of the
+            determinant <m>| \alpha_{ij} |</m> is as follows:
+            <md>
+                <mrow>\umbral{i_1 \amp i_2 \dots i_q}{j_1 \amp j_2 \dots j_q}_{\alpha} \equiv \left| \begin{matrix} \alpha_{i_1 j_1} \amp \alpha_{i_1 j_2} \dots \alpha_{i_1 j_q} \\ \alpha_{i_2 j_1} \amp \alpha_{i_2 j_2} \dots \alpha_{i_2 j_q} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \\ \alpha_{i_q j_1} \amp \alpha_{i_q j_2} \dots \alpha_{i_q j_q} \end{matrix} \right|.</mrow>
+            </md>
+            The formula expressing the <m>q^{\text{th}}</m> minors of
+            <m>| \alpha''_{ij} |</m> in terms of the <m>q^{\text{th}}</m> minors of
+            <m>| \alpha_{ij} |</m> and of <m>| \alpha'_{ij} |</m> is the
+            following<!-- Original: footnote 2) --><fn xml:id="ch11-fn-scott">Scott, <pubtitle>Theory of determinants</pubtitle>, p. 53.</fn>:
+            <!-- Original: 133) -->
+            <md>
+                <mrow xml:id="ch11-eq-133" number="yes">\umbral{i_1 \dots i_q}{j_1 \dots j_q}_{\alpha''} = \sum \umbral{i_1 \dots i_q}{l_1 \dots l_q}_{\alpha} \cdot \umbral{l_1 \dots l_q}{j_1 \dots j_q}_{\alpha'},</mrow>
+            </md>
+            the summation extending over the <m>C_{m,q}</m> combinations
+            <m>l_1, l_2, \dots, l_q</m> of the <m>m</m> integers <m>1, 2, \dots, m</m>
+            taken <m>q</m> at a time.
+        </p>
+        <p>
+            Consider the linear homogeneous substitutions on <m>C_{m,q}</m> variables
+            <m>Y_{l_1, l_2, \dots, l_q}</m>
+            <md>
+                <mrow>[\alpha]_q\colon \qquad Y'_{i_1, i_2, \dots, i_q} = \sum_{l_1, \dots, l_q} \umbral{i_1 \amp i_2 \dots i_q}{l_1 \amp l_2 \dots l_q}_{\alpha} Y_{l_1, l_2, \dots, l_q}</mrow>
+            </md>
+            where the sets <m>(i_1, i_2, \dots, i_q)</m> and <m>(l_1, l_2, \dots, l_q)</m>
+            take independently
+            <!-- page 146 (PDF 162) -->
+            the <m>C_{m,q}</m> combinations <m>q</m> together of the integers
+            <m>1, 2, \dots, m</m> and where we suppose
+            <md>
+                <mrow>i_1 \lt i_2 \lt \dots \lt i_q, \quad l_1 \lt l_2 \lt \dots \lt l_q.</mrow>
+            </md>
+            The determinant of the substitution <m>[\alpha]_q</m> is called the
+            <m>q^{\text{th}}</m> compound of the determinant
+            <m>\umbral{1 \amp 2 \dots m}{1 \amp 2 \dots m}_{\alpha}</m> and
+            equals<!-- Original: footnote 1) --><fn xml:id="ch11-fn-muir">Muir, <pubtitle>Theory of determinants</pubtitle>, § 174.</fn>
+            the latter raised to the power <m>C_{m-1, q-1}</m>. In virtue of formula
+            <xref ref="ch11-eq-133" text="custom">133)</xref>, we have the following
+            formula of composition:
+            <md>
+                <mrow>[\alpha'']_q = [\alpha']_q [\alpha]_q.</mrow>
+            </md>
+            Hence if the substitutions <m>A \equiv (\alpha_{ij})</m> form a group
+            <m>G_m</m>, the substitutions <m>[\alpha]_q</m> form a group <m>G_{m,q}</m>
+            called <q>the <m>q^{\text{th}}</m> compound of the <m>m</m>-ary group
+            <m>G_m</m></q>. We may therefore state the theorem:
+        </p>
+        <!-- Original: unheaded theorem in italics (§ 153) -->
+        <theorem xml:id="ch11-thm-153">
+            <statement>
+                <p>
+                    Any linear homogeneous group is isomorphic with each of its compounds.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 154 -->
+    <section xml:id="ch11-art-154">
+        <title/>
+        <!-- Original: Theorem (§ 154) -->
+        <theorem xml:id="ch11-thm-154">
+            <statement>
+                <p>
+                    The general linear homogeneous group <m>GLH(m, p^n)</m> has
+                    <m>(d, 1)</m> isomorphism with its <m>q^{\text{th}}</m> compound, if
+                    <m>d</m> be the greatest common divisor of <m>q</m> and <m>p^n - 1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We verify first that at least <m>d</m> substitutions of
+            <m>G_m \equiv GLH(m, p^n)</m> correspond to the identical substitution in its
+            <m>q^{\text{th}}</m> compound <m>G_{m,q}</m>. In fact, there exist in the
+            <m>GF[p^n]</m> exactly <m>d</m> marks <m>\delta</m> for which
+            <m>\delta^d = 1</m> (§ 16<!-- XREF: ch1, § 16 -->). For every such mark
+            <m>\delta</m>, the substitution belonging to <m>G_m</m>,
+            <md>
+                <mrow>(\alpha_{ij}) \equiv \left( \begin{matrix} \delta \amp 0 \dots 0 \\ 0 \amp \delta \dots 0 \\ \cdot \amp \cdot \quad \cdot \quad \cdot \\ 0 \amp 0 \dots \delta \end{matrix} \right)</mrow>
+            </md>
+            gives rise to the substitution <m>[\alpha]_q \equiv I</m> in <m>G_{m,q}</m>.
+        </p>
+        <p>
+            To prove the inverse, consider the matrix <m>J</m> formed of certain
+            coefficients of the substitution <m>[\alpha]_q</m>, in which
+            <!-- The page sets "=" above "<"; written \leqq (as ch10) -->
+            <m>q \lt j \leqq m</m>:
+            <md>
+                <mrow>\left( \begin{array}{lll} \phantom{-}\umbral{1\ 2 \dots q-1\ q}{1\ 2 \dots q-1\ q} \amp -\umbral{1\ 2 \dots q-1\ q}{1\ 2 \dots q-1\ j} \cdots (-1)^q \amp \umbral{1\ 2 \dots q-1\ q}{2\ 3 \dots q \quad j} \\ -\umbral{1\ 2 \dots q-1\ j}{1\ 2 \dots q-1\ q} \amp \phantom{-}\umbral{1\ 2 \dots q-1\ j}{1\ 2 \dots q-1\ j} \cdots (-1)^{q+1} \amp \umbral{1\ 2 \dots q-1\ j}{2\ 3 \dots q \quad j} \\ \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ (-1)^q \umbral{2\ 3 \dots q \quad j}{1\ 2 \dots q-1\ q} \amp (-1)^{q+1} \umbral{2\ 3 \dots q \quad j}{1\ 2 \dots q-1\ j} \cdots \amp \umbral{2\ 3 \dots q \quad j}{2\ 3 \dots q \quad j} \end{array} \right).</mrow>
+            </md>
+            <!-- page 147 (PDF 163) -->
+            Consider also the matrix <m>A</m> of determinant <m>\Delta</m>,
+            <md>
+                <mrow>A \equiv \left( \begin{matrix} \alpha_{jj} \amp \alpha_{qj} \dots \alpha_{1j} \\ \alpha_{jq} \amp \alpha_{qq} \dots \alpha_{1q} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \\ \alpha_{j1} \amp \alpha_{q1} \dots \alpha_{11} \end{matrix} \right).</mrow>
+            </md>
+            The composition of the matrices <m>J</m> and <m>A</m> gives the result
+            <md>
+                <mrow>JA \equiv \left( \begin{matrix} \Delta \amp 0 \dots 0 \\ 0 \amp \Delta \dots 0 \\ \cdot \amp \cdot \quad \cdot \quad \cdot \\ 0 \amp 0 \dots \Delta \end{matrix} \right).</mrow>
+            </md>
+        </p>
+        <p>
+            We seek those substitutions of <m>G_m</m> which correspond to the identity in
+            <m>G_{m,q}</m>. Suppose, therefore, that <m>[\alpha]_q</m> reduces to the
+            identical substitution, so that the matrix <m>J</m> is the identity. In this
+            case we have
+            <!-- The page prints "=" crossed by a vertical stroke in "i ≠ k"; written \neq -->
+            <md>
+                <mrow>\Delta^{q+1} = \Delta, \quad \alpha_{ik} = 0, \quad \alpha_{ii} = \Delta \quad (i, k = 1, 2 \dots, q, j;\ i \neq k).</mrow>
+            </md>
+            Taking in turn <m>j = q + 1, q + 2, \dots, m</m>, we have the result
+            <md>
+                <mrow>(\alpha_{ij}) \equiv \left( \begin{matrix} \Delta \amp 0 \dots 0 \\ 0 \amp \Delta \dots 0 \\ \cdot \amp \cdot \quad \cdot \quad \cdot \\ 0 \amp 0 \dots \Delta \end{matrix} \right).</mrow>
+            </md>
+            Hence <m>\Delta \neq 0</m> and therefore <m>\Delta^q = 1</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 155 -->
+    <section xml:id="ch11-art-155">
+        <title/>
+        <!-- Original: Theorem (§ 155) -->
+        <theorem xml:id="ch11-thm-155">
+            <statement>
+                <p>
+                    The special linear homogeneous group <m>SLH(m, p^n)</m> has
+                    <m>(g, 1)</m> isomorphism with its <m>q^{\text{th}}</m> compound, if
+                    <m>g</m> denotes the greatest common divisor of <m>m, q, p^n - 1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The proof is quite similar to that of the last section. The following
+            <m>m</m>-ary substitution of determinant unity in the <m>GF[p^n]</m>,
+            <md>
+                <mrow>\left( \begin{matrix} \delta \amp 0 \dots 0 \\ 0 \amp \delta \dots 0 \\ \cdot \amp \cdot \quad \cdot \quad \cdot \\ 0 \amp 0 \dots \delta \end{matrix} \right), \quad \delta^m = 1, \quad \delta^{p^n - 1} = 1,</mrow>
+            </md>
+            will give <m>[\alpha]_q = I</m> only when <m>\delta^q = 1</m>. Hence must
+            <m>\delta^g = 1</m>. The inverse is proven as above.
+        </p>
+    </section>
+
+    <!-- Original: § 156 -->
+    <section xml:id="ch11-art-156">
+        <title/>
+        <!-- Original: Theorem (§ 156) -->
+        <theorem xml:id="ch11-thm-156">
+            <statement>
+                <p>
+                    The second compound of the general linear homogeneous group
+                    <m>GLH(m, p^n)</m> leaves invariant the Pfaffian
+                    <md>
+                        <mrow>[1\ \ 2 \dots m] \equiv \left| \begin{array}{lll} Y_{12}, \amp Y_{13}, \dots, \amp Y_{1m} \\ \amp Y_{23}, \dots, \amp Y_{2m} \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \\ \amp \amp Y_{m-1\, m} \end{array} \right|.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 148 (PDF 164) -->
+        <p>
+            The square of <m>[1\ \ 2 \dots m]</m> is the skew-symmetric determinant
+            <md>
+                <mrow>\Delta \equiv \left| \begin{array}{lllll} 0 \amp Y_{12} \amp Y_{13} \amp Y_{14} \dots Y_{1m} \\ Y_{21} \amp 0 \amp Y_{23} \amp Y_{24} \dots Y_{2m} \\ Y_{31} \amp Y_{32} \amp 0 \amp Y_{34} \dots Y_{3m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \\ Y_{m1} \amp Y_{m2} \amp Y_{m3} \amp Y_{m4} \dots 0 \end{array} \right|,</mrow>
+            </md>
+            where <m>Y_{ij} \equiv -Y_{ji}</m>.
+        </p>
+        <p>
+            By § 100<!-- XREF: ch6, § 100 -->, <m>G \equiv GLH(m, p^n)</m> is generated
+            by the substitutions <m>B_{r,s,\lambda}</m> and <m>D_m</m>. The corresponding
+            substitutions of the second compound <m>G_{m,2}</m> will therefore generate
+            the latter group. To <m>B_{1,2,\lambda}</m> and <m>D_1</m> there correspond
+            the respective substitutions of <m>G_{m,2}</m>:
+            <!-- As printed: no prime on the left-hand Y_{ij} in the line for \overline{D}_1 -->
+            <md alignment="gather">
+                <mrow>\overline{B}_{1,2,\lambda}\colon \quad \left\{ \begin{array}{ll} Y'_{12} = Y_{12}, \quad Y'_{1i} = Y_{1i} + \lambda Y_{2i} \amp \qquad (i = 3, \dots, m) \\ Y'_{ij} = Y_{ij} \amp \qquad (i, j = 2, \dots, m;\ i \lt j). \end{array} \right.</mrow>
+                <mrow>\overline{D}_1\colon \quad Y'_{1j} = D Y_{1j}\ (j = 2, \dots, m), \quad Y_{ij} = Y_{ij}\ (i, j = 2, \dots, m).</mrow>
+            </md>
+            But <m>\Delta</m> is unaltered by an interchange of any two subscripts as 1
+            with 3; for, the resulting determinant may be derived from <m>\Delta</m> by
+            interchanging the first and third rows and the first and third columns. It
+            therefore suffices to prove that <m>\Delta</m> remains invariant, up to a
+            multiplicative constant, upon applying the substitutions
+            <m>\overline{B}_{1,2,\lambda}</m> and <m>\overline{D}_1</m>. By inspection,
+            <m>\overline{D}_1</m> multiplies <m>\Delta</m> by <m>D^2</m>. Also
+            <m>\overline{B}_{1,2,\lambda}</m> transforms <m>\Delta</m> into the
+            determinant
+            <md>
+                <mrow>\left| \begin{array}{llll} 0 \amp Y_{12} \amp Y_{13} + \lambda Y_{23} \amp Y_{14} + \lambda Y_{24} \dots Y_{1m} + \lambda Y_{2m} \\ Y_{21} \amp 0 \amp Y_{23} \amp Y_{24} \quad\ \dots Y_{2m} \\ Y_{31} + \lambda Y_{32} \amp Y_{32} \amp 0 \amp Y_{34} \quad\ \dots Y_{3m} \\ \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ Y_{m1} + \lambda Y_{m2} \amp Y_{m2} \amp Y_{m3} \amp Y_{m4} \quad\ \dots 0 \end{array} \right|.</mrow>
+            </md>
+            This reduces at once to <m>\Delta</m> since <m>Y_{12} + Y_{21} = 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 157 -->
+    <section xml:id="ch11-art-157">
+        <title/>
+        <!-- Original: Theorem (§ 157) -->
+        <theorem xml:id="ch11-thm-157">
+            <statement>
+                <p>
+                    For <m>m</m> odd, the substitution <m>[\alpha]_2</m> of the second
+                    compound gives rise to the substitution
+                    <md>
+                        <mrow>F'_i = \sum_{j=1}^{m} A_{ij} F_j \qquad (i = 1, \dots, m)</mrow>
+                    </md>
+                    upon the Pfaffians <m>F_j \equiv [1\ \ 2 \dots j - 1\ \ j + 1 \dots m]</m>,
+                    if <m>A_{ij}</m> denotes the
+                    minor<!-- Original: footnote 1) --><fn xml:id="ch11-fn-adjoint">Or the adjoint of <m>\alpha_{ij}</m> without its prefixed sign.</fn>
+                    complementary to <m>\alpha_{ij}</m> in the determinant
+                    <m>| \alpha_{ij} |</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 149 (PDF 165) -->
+        <p>
+            Consider the Pfaffian <m>F_j</m>, <m>j</m> being a fixed integer
+            <!-- The page sets "=" above "<"; written \leqq -->
+            <m>\leqq m</m>. By the last section, it is unchanged by the substitutions
+            <md>
+                <mrow>\overline{B}_{r,s,\lambda} \qquad (r, s = 1, 2, \dots, j - 1, j + 1, \dots, m).</mrow>
+            </md>
+            Furthermore, <m>\overline{B}_{j,s,\lambda}</m> alters no element of
+            <m>F_j</m> and hence leaves <m>F_j</m> unchanged. Finally, we prove that
+            <m>\overline{B}_{r,j,\lambda}</m> replaces <m>F_j</m> by
+            <md>
+                <mrow>F_j + (-1)^{j+r+1} \lambda F_r.</mrow>
+            </md>
+            Indeed, <m>\overline{B}_{1,j,\lambda}</m> replaces <m>F_j</m> by
+            <md alignment="gather">
+                <mrow>\left| \begin{array}{lllll} Y_{12} + \lambda Y_{j2}, \amp Y_{13} + \lambda Y_{j3}, \dots, \amp Y_{1\, j-1} + \lambda Y_{j\, j-1}, \amp Y_{1\, j+1} + \lambda Y_{j\, j+1}, \dots, \amp Y_{1m} + \lambda Y_{jm} \\ \amp Y_{23} \qquad\quad , \dots, \amp Y_{2\, j-1} \amp , Y_{2\, j+1} \qquad\quad , \dots, \amp Y_{2m} \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \\ \amp \amp \amp Y_{j-1\, j+1} \qquad , \dots, \amp Y_{j-1\, m} \\ \amp \amp \amp \amp \dots, Y_{j+1\, m} \\ \amp \amp \amp \amp \cdot \quad \cdot \quad \cdot \quad \cdot \\ \amp \amp \amp \amp Y_{m-1\, m} \end{array} \right|</mrow>
+                <mrow>\equiv \left| \begin{array}{lll} Y_{12}, \amp Y_{13}, \dots, Y_{1\, j-1}, \amp Y_{1\, j+1}, \dots, Y_{1m} \\ \amp Y_{23}, \dots, Y_{2\, j-1}, \amp Y_{2\, j+1}, \dots, Y_{2m} \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ \amp \amp Y_{m-1\, m} \end{array} \right| + \lambda \left| \begin{array}{ll} Y_{j2}, \amp Y_{j3}, \dots, Y_{jm} \\ \amp Y_{23}, \dots, Y_{2m} \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \\ \amp Y_{m-1\, m} \end{array} \right|</mrow>
+                <mrow>\equiv [1\ \ 2\ \ 3 \dots j - 1\ \ j + 1 \dots m] + \lambda\, [j\ \ 2\ \ 3 \dots j - 1\ \ j + 1 \dots m]</mrow>
+                <mrow>\equiv F_j + (-1)^{j-2} \lambda F_1.</mrow>
+            </md>
+            Interchanging 1 with <m>r</m>, we see that <m>\overline{B}_{r,j,\lambda}</m>
+            replaces
+            <md>
+                <mrow>[r\ \ 2\ \ 3 \dots j - 1\ \ j + 1 \dots r - 1\ \ 1\ \ r + 1 \dots m] \equiv -F_j</mrow>
+            </md>
+            by
+            <!-- The first exponent j-2 has a speck over its minus sign on the page -->
+            <md>
+                <mrow>-F_j + (-1)^{j-2} \lambda\, [2\ \ 3 \dots r - 1\ \ 1\ \ r + 1 \dots m] \equiv -F_j + (-1)^{j-2+r-2} \lambda F_r.</mrow>
+            </md>
+            <!-- As printed: B without the bar here -->
+            Hence <m>B_{r,j,\lambda}</m> induces upon the Pfaffians <m>F_i</m> the
+            substitution
+            <md>
+                <mrow>S_{rj}\colon \qquad F'_j = F_j + (-1)^{j+r+1} \lambda F_r, \quad F'_i = F_i</mrow>
+                <mrow>\qquad\qquad\qquad\qquad (i = 1, \dots, j - 1, j + 1, \dots, m).</mrow>
+            </md>
+            By inspection, <m>\overline{D}_j</m> gives rise to the substitution
+            <md>
+                <mrow>S_j\colon \qquad F'_j = F_j, \quad F'_i = D F_i \quad (i = 1, \dots, j - 1, j + 1, \dots, m).</mrow>
+            </md>
+            Our theorem is therefore true for the particular substitutions
+            <m>B_{r,s,\lambda}</m>, <m>D_1</m> which generate the group <m>G_m</m>.
+        </p>
+        <p>
+            To complete the proof of the theorem, we show that, if
+            <m>S \equiv (\alpha_{ij})</m> induces upon the <m>F_i</m> the substitution
+            <!-- page 150 (PDF 166) -->
+            <md>
+                <mrow>\Sigma\colon \qquad F'_i = \sum_{j=1}^{m} A_{ij} F_j \qquad (i = 1, \dots, m),</mrow>
+            </md>
+            where <m>A_{ij}</m> is the minor of <m>| \alpha_{ij} |</m> complementary to
+            <m>\alpha_{ij}</m>, the products <m>D_1 S</m> and <m>B_{r,s,\lambda} S</m>
+            will induce upon the <m>F_i</m> the substitutions called for by the theorem.
+            First, the product <m>D_1 S</m> will induce upon the <m>F_i</m> the
+            substitution
+            <md>
+                <mrow>S_1 \Sigma\colon \qquad F'_i = A_{i1} F_1 + \sum_{j=2}^{m} D A_{ij} F_j \qquad (i = 1, \dots, m).</mrow>
+            </md>
+            The matrices of the two products <m>D_1 S</m> and <m>S_1 \Sigma</m> are
+            respectively
+            <md>
+                <mrow>\left( \begin{matrix} D\alpha_{11} \amp \alpha_{12} \dots \alpha_{1m} \\ D\alpha_{21} \amp \alpha_{22} \dots \alpha_{2m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \\ D\alpha_{m1} \amp \alpha_{m2} \dots \alpha_{mm} \end{matrix} \right), \qquad \left( \begin{matrix} A_{11} \amp D A_{12} \dots D A_{1m} \\ A_{21} \amp D A_{22} \dots D A_{2m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \\ A_{m1} \amp D A_{m2} \dots D A_{mm} \end{matrix} \right).</mrow>
+            </md>
+            Here the second matrix is derived from the first by the law expressed by our
+            theorem.
+        </p>
+        <p>
+            Next, the product <m>B_{r,s,\lambda} S</m> induces upon the <m>F_i</m> the
+            substitution
+            <md>
+                <mrow>S_{rs} \Sigma\colon \qquad F'_i = \sum_{k=1}^{m} A_{ik} F_k + (-1)^{s+r+1} \lambda A_{is} F_r \quad (i = 1, \dots, m).</mrow>
+            </md>
+            <!-- As printed: "R_{r,s,λ}S" for B_{r,s,λ}S -->
+            The matrices of the two products <m>R_{r,s,\lambda} S</m> and
+            <m>S_{r,s} \Sigma</m> are
+            <md>
+                <mrow>\left( \begin{matrix} \alpha_{11} \amp \alpha_{12} \dots \alpha_{1s} + \lambda \alpha_{1r} \dots \alpha_{1m} \\ \alpha_{21} \amp \alpha_{22} \dots \alpha_{2s} + \lambda \alpha_{2r} \dots \alpha_{2m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ \alpha_{m1} \amp \alpha_{m2} \dots \alpha_{ms} + \lambda \alpha_{mr} \dots \alpha_{mm} \end{matrix} \right), \quad \left( \begin{matrix} A_{11} \amp A_{12} \dots A_{1r} + (-1)^{s+r+1} \lambda A_{1s} \dots A_{1m} \\ A_{21} \amp A_{22} \dots A_{2r} + (-1)^{s+r+1} \lambda A_{2s} \dots A_{2m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ A_{m1} \amp A_{m2} \dots A_{mr} + (-1)^{s+r+1} \lambda A_{ms} \dots A_{mm} \end{matrix} \right)</mrow>
+            </md>
+            The second matrix is seen to be derived from the first according to the law
+            expressed in the theorem.
+        </p>
+        <!-- Original: Corollary (§ 157); its statement is set upright on the page -->
+        <corollary xml:id="ch11-cor-157">
+            <statement>
+                <p>
+                    The second compound of any linear homogeneous group <m>G_m</m> gives
+                    rise to a linear group on the <m>m</m> Pfaffians
+                    <m>F_1, \dots, F_m</m> which is identical with the
+                    <m>m - 1^{\text{st}}</m> compound of <m>G_m</m>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 158 -->
+    <section xml:id="ch11-art-158">
+        <title/>
+        <p>
+            We can establish in an analogous manner the theorem:
+        </p>
+        <!-- Original: theorem run into the text of § 158, in italics -->
+        <theorem xml:id="ch11-thm-158">
+            <statement>
+                <p>
+                    The linear substitution <m>[\alpha]_2</m> of the second compound of any
+                    <m>m</m>-ary linear homogeneous group <m>G_m</m>, which corresponds to
+                    the substitution <m>(\alpha_{ij})</m> of <m>G_m</m>, effects upon the
+                    <m>C_{m,2}</m> Pfaffians
+                    <md>
+                        <mrow>[i_1 i_2 \dots i_{m-2}] \qquad \left( \begin{matrix} i_1, i_2, \dots, i_{m-2} = 1, \dots, m \\ i_1 \lt i_2 \lt \dots \lt i_{m-2} \end{matrix} \right)</mrow>
+                    </md>
+                    a linear homogeneous substitution identical with the substitution
+                    <m>[\alpha]_{m-2}</m> of the <m>(m - 2)^{\text{nd}}</m> compound of
+                    <m>G_m</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The group induced by the second compound of <m>G_m</m> upon these Pfaffians
+            is therefore the <m>(m - 2)^{\text{nd}}</m> compound of <m>G_m</m>.
+        </p>
+    </section>
+
+    <!-- page 151 (PDF 167) -->
+    <!-- Original: § 159 -->
+    <section xml:id="ch11-art-159">
+        <title/>
+        <!-- Original: Theorem (§ 159) -->
+        <theorem xml:id="ch11-thm-159">
+            <statement>
+                <p>
+                    The <m>q^{\text{th}}</m> and <m>m - q^{\text{th}}</m> compounds of the
+                    special linear group <m>SLH(m, p^n)</m> are holoedrically isomorphic.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The theorem follows from <xref ref="ch11-art-155" text="custom">§ 155</xref>
+            since the greatest common divisor of <m>m, q, p^n - 1</m> equals that of
+            <m>m, m - q, p^n - 1</m>.
+        </p>
+        <p>
+            We proceed to set up the correspondence between the individual substitutions
+            of the two groups. We may express the <m>q^{\text{th}}</m> minors of the
+            determinant <m>| A_{ij} |</m>, adjungate to <m>D \equiv | \alpha_{ij} |</m>,
+            in terms of the <m>m - q^{\text{th}}</m> minors of the latter determinant by
+            the formula,
+            <md>
+                <mrow>\umbral{i_1 \amp i_2 \dots i_q}{j_1 \amp j_2 \dots j_q}_A = D^{q-1} \umbral{1\ 2 \dots i_1 - 1\ \ i_1 + 1 \dots i_q - 1\ \ i_q + 1 \dots m}{1\ 2 \dots j_1 - 1\ \ j_1 + 1 \dots j_q - 1\ \ j_q + 1 \dots m}_{\alpha}.</mrow>
+            </md>
+            Hence, if we write (for every
+            <!-- The page sets "=" above "<"; written \leqq -->
+            <m>i_1 \lt i_2 \lt \cdots \lt i_q \leqq m</m>)
+            <!-- As printed: no dots between "2" and "i_1 - 1" in the subscript of Y -->
+            <md>
+                <mrow>Y_{1\ \ 2\ \ \ i_1 - 1\ \ i_1 + 1 \dots i_q - 1\ \ i_q + 1 \dots m} \equiv Z_{i_1\ \ i_2 \dots i_q},</mrow>
+            </md>
+            the general substitution <m>[\alpha]_{m-q}</m> of the
+            <m>m - q^{\text{th}}</m> compound of the general <m>m</m>-ary linear group
+            takes the form
+            <md>
+                <mrow>Z'_{i_1\ \ i_2 \dots i_q} = D^{1-q} \sum_{j_1 \lt j_2 \cdots \lt j_q}^{1 \dots m} \umbral{i_1 \amp i_2 \dots i_q}{j_1 \amp j_2 \dots j_q}_A Z_{j_1\ \ j_2 \dots j_q}.</mrow>
+            </md>
+            If we take <m>D = 1</m>, this substitution belongs to the
+            <m>q^{\text{th}}</m> compound, being derived from the substitution
+            <m>(A_{ij})</m> of determinant
+            <md>
+                <mrow>| A_{ij} | = | \alpha_{ij} |^{m-1} = D^{m-1} = 1.</mrow>
+            </md>
+            Hence to <m>[\alpha]_{m-q}</m>, the <m>m - q^{\text{th}}</m> compound of
+            <m>(\alpha_{ij})</m> of determinant unity, corresponds <m>[A]_q</m>, the
+            <m>q^{\text{th}}</m> compound of <m>(A_{ij})</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 160 -->
+    <section xml:id="ch11-art-160">
+        <title/>
+        <!-- Original: Theorem (§ 160) -->
+        <theorem xml:id="ch11-thm-160">
+            <statement>
+                <p>
+                    <!-- As printed: C_{m,2} (the group is 2m-ary) -->
+                    The general Abelian group <m>GA(2m, p^n)</m> is the largest
+                    <m>2m</m>-ary linear homogeneous group in the <m>GF[p^n]</m> whose
+                    second compound has as a relative invariant the linear function of its
+                    <m>C_{m,2}</m> variables <m>Y_{ij}</m>,
+                    <md>
+                        <mrow>Z \equiv \sum_{l=1}^{m} Y_{2l-1\, 2l}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            It will be convenient to employ a notation for the general substitution
+            <m>S</m> of <m>GA(2m, p^n)</m> more compact than that of
+            § 110<!-- XREF: ch7, § 110 -->, viz.,
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{2m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, 2m).</mrow>
+            </md>
+            The Abelian conditions 76)<!-- XREF: ch7, display 76) --> then take the
+            form (see § 112<!-- XREF: ch7, § 112 -->)
+            <!-- Original: 139) -->
+            <!-- The page sets "=" above "<" in "j ≦ k"; written \leqq -->
+            <md alignment="gather">
+                <mrow xml:id="ch11-eq-139" number="yes">\sum_{l=1}^{m} \left| \begin{matrix} \alpha_{2l-1\, j} \amp \alpha_{2l-1\, k} \\ \alpha_{2l\, j} \amp \alpha_{2l\, k} \end{matrix} \right| = \mu\, \varepsilon_{jk} \equiv \begin{cases} \mu \amp (\text{if } k = j + 1 = \text{even}) \\ 0 \amp (\text{unless } k = j + 1 = \text{even}) \end{cases}</mrow>
+                <mrow>\qquad\qquad\qquad\qquad\qquad\qquad (j, k = 1, \dots, 2m;\ j \leqq k).</mrow>
+            </md>
+            These conditions may also be obtained by the method of
+            § 129<!-- XREF: ch9, § 129 -->.
+        </p>
+        <!-- page 152 (PDF 168) -->
+        <p>
+            The corresponding substitution of the second compound is
+            <md>
+                <mrow>[\alpha]_2\colon \quad Y'_{i_1 i_2} = \sum_{j_1 \lt j_2}^{j_1, j_2 = 1 \dots 2m} \left| \begin{matrix} \alpha_{i_1 j_1} \amp \alpha_{i_1 j_2} \\ \alpha_{i_2 j_1} \amp \alpha_{i_2 j_2} \end{matrix} \right| Y_{j_1 j_2} \qquad \left( \begin{matrix} i_1, i_2 = 1, \dots, 2m \\ i_1 \lt i_2 \end{matrix} \right).</mrow>
+            </md>
+            In virtue of <xref ref="ch11-eq-139" text="custom">139)</xref>,
+            <m>[\alpha]_2</m> transforms <m>Z</m> into
+            <md>
+                <mrow>\sum_{j_1, j_2} \left\{ \sum_{l=1}^{m} \left| \begin{matrix} \alpha_{2l-1\, j_1} \amp \alpha_{2l-1\, j_2} \\ \alpha_{2l\, j_1} \amp \alpha_{2l\, j_2} \end{matrix} \right| \right\} Y_{j_1 j_2} = \mu \sum_{j_1 j_2} \varepsilon_{j_1 j_2} Y_{j_1 j_2} = \mu Z.</mrow>
+            </md>
+            <!-- As printed: "139," for "139)"; the errata (p. 312, PDF 328): "152, line 5, read 139) for 139,." -->
+            Inversely, if <m>[\alpha]_2</m> transforms <m>Z</m> into <m>\mu Z</m>, the
+            relations <xref ref="ch11-eq-139" text="custom">139,</xref> follow.
+        </p>
+    </section>
+
+    <!-- Original: § 161 -->
+    <section xml:id="ch11-art-161">
+        <title/>
+        <p>
+            Since the Abelian group <m>GA(2m, p^n)</m> contains the substitution
+            <md>
+                <mrow>T\colon \qquad \xi'_i = -\xi_i \qquad (i = 1, \dots, 2m),</mrow>
+            </md>
+            it is (by <xref ref="ch11-art-154" text="custom">§ 154</xref>) holoedrically
+            or hemiedrically isomorphic with its second compound according as
+            <m>p = 2</m> or <m>p \gt 2</m>.
+        </p>
+        <p>
+            If <m>S</m> belong to the special Abelian group <m>SA(2m, p^n)</m>, so that
+            <m>\mu = 1</m>, the corresponding substitution <m>[\alpha]_2</m> of the
+            second compound will leave <m>Z</m> absolutely invariant. Since <m>S</m> then
+            has determinant unity (§ 114<!-- XREF: ch7, § 114 -->), <m>[\alpha]_2</m>
+            will leave absolutely invariant the Pfaffian <m>[1\ \ 2 \dots 2m]</m>
+            (<xref ref="ch11-art-156" text="custom">§ 156</xref>). If in
+            <m>SA(2m, p^n)</m> we consider <m>S</m> and <m>TS</m> to be identical, we
+            obtain the quotient-group <m>A(2m, p^n)</m>. The latter is therefore simply
+            isomorphic with the second compound of <m>SA(2m, p^n)</m>. Applying
+            § 119<!-- XREF: ch7, § 119 -->, we may state the theorem:
+        </p>
+        <!-- Original: unheaded theorem in italics (§ 161) -->
+        <theorem xml:id="ch11-thm-161">
+            <statement>
+                <p>
+                    Except for <m>(2m, p^n) = (2, 2)</m>, <m>(2, 3)</m> and <m>(4, 2)</m>
+                    the second compound of <m>SA(2m, p^n)</m> is a simple group which leaves
+                    absolutely invariant the Pfaffian <m>[1\ \ 2 \dots 2m]</m> and the
+                    linear function <m>Z</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 162 -->
+    <section xml:id="ch11-art-162">
+        <title/>
+        <p>
+            For <m>2m = 4</m>, <m>p \gt 2</m>, we introduce as new variables
+            <md>
+                <mrow>Y \equiv \tfrac{1}{2} (Y_{12} - Y_{34}), \quad Z_1 \equiv \tfrac{1}{2} (Y_{12} + Y_{34}).</mrow>
+            </md>
+            The general substitution <m>[\alpha]_2</m> of the second compound of
+            <m>SA(4, p^n)</m> takes the form, in which the unaltered index <m>Z_1</m>
+            does not appear<!-- Original: footnote 1) --><fn xml:id="ch11-fn-matrix-form">In <xref ref="ch11-art-164" text="custom">§ 164</xref> below, the second compound <m>[\alpha]_2</m> of an arbitrary quaternary linear homogeneous substitution is written in matrix form.</fn>,
+            <!-- The page rules the table under its header row and to the left of its body only -->
+            <md>
+                <mrow>\begin{array}{r|ccccc} \amp Y \amp Y_{13} \amp Y_{14} \amp Y_{23} \amp Y_{24} \\ \hline Y' = \amp 2\umbral{1\,2}{1\,2} - 1 \amp \umbral{1\,2}{1\,3} \amp \umbral{1\,2}{1\,4} \amp \umbral{1\,2}{2\,3} \amp \umbral{1\,2}{2\,4} \\ Y'_{13} = \amp 2\umbral{1\,3}{1\,2} \amp \umbral{1\,3}{1\,3} \amp \umbral{1\,3}{1\,4} \amp \umbral{1\,3}{2\,3} \amp \umbral{1\,3}{2\,4} \\ Y'_{14} = \amp 2\umbral{1\,4}{1\,2} \amp \umbral{1\,4}{1\,3} \amp \umbral{1\,4}{1\,4} \amp \umbral{1\,4}{2\,3} \amp \umbral{1\,4}{2\,4} \\ Y'_{23} = \amp 2\umbral{2\,3}{1\,2} \amp \umbral{2\,3}{1\,3} \amp \umbral{2\,3}{1\,4} \amp \umbral{2\,3}{2\,3} \amp \umbral{2\,3}{2\,4} \\ Y'_{24} = \amp 2\umbral{2\,4}{1\,2} \amp \umbral{2\,4}{1\,3} \amp \umbral{2\,4}{1\,4} \amp \umbral{2\,4}{2\,3} \amp \umbral{2\,4}{2\,4} \end{array}</mrow>
+            </md>
+            <!-- page 153 (PDF 169) -->
+            For example, <m>[\alpha]_2</m> replaces <m>Y_{13}</m> by the function
+            <md>
+                <mrow>\umbral{1\,3}{1\,2} (Y + Z_1) + \umbral{1\,3}{1\,3} Y_{13} + \umbral{1\,3}{1\,4} Y_{14} + \umbral{1\,3}{2\,3} Y_{23} + \umbral{1\,3}{2\,4} Y_{24} + \umbral{1\,3}{3\,4} (Z_1 - Y),</mrow>
+            </md>
+            which becomes <m>Y'_{13}</m> of the table if we apply the Abelian relation
+            <md>
+                <mrow>\umbral{1\,3}{1\,2} + \umbral{1\,3}{3\,4} \equiv \left| \begin{matrix} \alpha_{11} \amp \alpha_{12} \\ \alpha_{31} \amp \alpha_{32} \end{matrix} \right| + \left| \begin{matrix} \alpha_{13} \amp \alpha_{14} \\ \alpha_{33} \amp \alpha_{34} \end{matrix} \right| = 0.</mrow>
+            </md>
+            Similarly, it replaces <m>Y</m> by the function
+            <!-- As printed: the last term has "Z_1 - Y)" with no opening parenthesis -->
+            <md>
+                <mrow>\frac{1}{2} \left\{ \umbral{1\,2}{1\,2} - \umbral{3\,4}{1\,2} \right\} (Y + Z_1) + \frac{1}{2} \left\{ \umbral{1\,2}{1\,3} - \umbral{3\,4}{1\,3} \right\} Y_{13} + \cdots</mrow>
+                <mrow>\qquad\qquad\qquad + \frac{1}{2} \left\{ \umbral{1\,2}{3\,4} - \umbral{3\,4}{3\,4} \right\} Z_1 - Y).</mrow>
+            </md>
+            By means of the Abelian relations
+            <md>
+                <mrow>\umbral{3\,4}{1\,2} = 1 - \umbral{1\,2}{1\,2}, \quad \umbral{1\,2}{3\,4} = 1 - \umbral{1\,2}{1\,2}, \quad \umbral{3\,4}{3\,4} = \umbral{1\,2}{1\,2}, \quad \umbral{3\,4}{1\,3} = -\umbral{1\,2}{1\,3}.</mrow>
+            </md>
+            Hence <m>Y</m> is replaced by the function <m>Y'</m> given by the above
+            table.
+        </p>
+        <p>
+            It is therefore a substitution on five indices leaving absolutely invariant
+            the function
+            <md>
+                <mrow>\Phi \equiv Z_1^2 - [1\ \ 2\ \ 3\ \ 4] \equiv Y^2 + Y_{13} Y_{24} - Y_{14} Y_{23}.</mrow>
+            </md>
+        </p>
+        <!-- Original: unheaded theorem in italics (§ 162) -->
+        <theorem xml:id="ch11-thm-162">
+            <statement>
+                <p>
+                    For <m>p \gt 2</m>, the simple group <m>A(4, p^n)</m> is holoedrically
+                    isomorphic with a subgroup of the quinary linear group leaving the
+                    quadratic function <m>\Phi</m> absolutely invariant.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This theorem and the results of
+            <xref ref="ch11-art-163" text="custom">§ 163</xref><mdash/><xref ref="ch11-art-165" text="custom">165</xref>
+            find application in Chapters <xref ref="ch12" text="custom">VII</xref> and
+            <xref ref="ch13" text="custom">VIII</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 163 -->
+    <section xml:id="ch11-art-163">
+        <title/>
+        <p>
+            By <xref ref="ch11-art-155" text="custom">§ 155</xref>, the quaternary linear
+            group of determinant unity <m>SLH(4, p^n) \equiv G'_4</m> is holoedrically or
+            hemiedrically isomorphic with its second compound <m>G'_{4,2}</m> according
+            as <m>p = 2</m> or <m>p \gt 2</m>. By §§ 103<mdash/>104<!-- XREF: ch6, §§ 103-104 -->,
+            <m>G'_4</m> has as maximal invariant subgroup the group generated by the
+            substitution
+            <md>
+                <mrow>M_{\mu}\colon \qquad \xi'_i = \mu \xi_i \qquad (i = 1, 2, 3, 4),</mrow>
+            </md>
+            where <m>\mu</m> is a primitive root of <m>\mu^d = 1</m>, <m>d</m> being the
+            greatest common divisor of 4 and <m>p^n - 1</m>. The quotient-group
+            <m>LF(4, p^n)</m> is a simple group of order
+            <md>
+                <mrow>\frac{1}{d} (p^{4n} - 1) p^{3n} (p^{3n} - 1) p^{2n} (p^{2n} - 1) p^n.</mrow>
+            </md>
+            To <m>M_{\mu}</m> there corresponds in <m>G'_{4,2}</m> the substitution which
+            multiplies every index by <m>\mu^2</m> and therefore the identity if
+            <m>p = 2</m> or <m>p^n = 4l + 3</m>; while, for <m>p^n = 4l + 1</m>, it is
+            the substitution <m>T</m> multiplying each of the six indices by <m>-1</m>.
+            We may state the theorem:
+        </p>
+        <!-- page 154 (PDF 170) -->
+        <!-- Original: unheaded theorem in italics (§ 163) -->
+        <theorem xml:id="ch11-thm-163">
+            <statement>
+                <p>
+                    For <m>p^n = 2^n</m> or <m>p^n = 4l + 3</m>, <m>G'_{4,2}</m> is a simple
+                    group holoedrically isomorphic with <m>LF(4, p^n)</m>. For
+                    <m>p^n = 4l + 1</m>, <m>G'_{4,2}</m> has a maximal self-conjugate
+                    subgroup <m>\{I, T\}</m> of order two, the quotient-group being
+                    holoedrically isomorphic with <m>LF(4, p^n)</m>. If <m>e = 1</m> or
+                    <m>2</m> according as <m>p = 2</m> or <m>p \gt 2</m>, the order of
+                    <m>G'_{4,2}</m> is
+                    <md>
+                        <mrow>\frac{1}{e} (p^{4n} - 1) p^{3n} (p^{3n} - 1) p^{2n} (p^{2n} - 1) p^n.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 164 -->
+    <section xml:id="ch11-art-164">
+        <title/>
+        <!-- Original: Theorem (§ 164) -->
+        <theorem xml:id="ch11-thm-164">
+            <statement>
+                <p>
+                    The second compound <m>G_{4,2}</m> of the general linear homogeneous
+                    group <m>G_4</m> in the <m>GF[p^n]</m> contains the substitution
+                    <!-- Original: 140) -->
+                    <!-- Greek nu, by the glyph's pointed base and hook (600 dpi) -->
+                    <md>
+                        <mrow xml:id="ch11-eq-140" number="yes">Y'_{12} = \nu Y_{12}, \ Y'_{13} = Y_{13}, \ Y'_{14} = Y_{14}, \ Y'_{23} = Y_{23}, \ Y'_{24} = Y_{24}, \ Y'_{34} = \nu^{-1} Y_{34}</mrow>
+                    </md>
+                    if, and only if, <m>\nu</m> be a square in the field.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To the substitution <m>(\alpha_{ij})</m> of <m>G_4</m> corresponds in
+            <m>G_{4,2}</m> the substitution <m>[\alpha]_2</m>:
+            <!-- The page rules the table under its header row and to the left of its body only -->
+            <md>
+                <mrow>\begin{array}{r|cccccc} \amp Y_{12} \amp Y_{13} \amp Y_{14} \amp Y_{23} \amp Y_{24} \amp Y_{34} \\ \hline Y'_{12} = \amp \umbral{1\,2}{1\,2} \amp \umbral{1\,2}{1\,3} \amp \umbral{1\,2}{1\,4} \amp \umbral{1\,2}{2\,3} \amp \umbral{1\,2}{2\,4} \amp \umbral{1\,2}{3\,4} \\ Y'_{13} = \amp \umbral{1\,3}{1\,2} \amp \umbral{1\,3}{1\,3} \amp \umbral{1\,3}{1\,4} \amp \umbral{1\,3}{2\,3} \amp \umbral{1\,3}{2\,4} \amp \umbral{1\,3}{3\,4} \\ Y'_{14} = \amp \umbral{1\,4}{1\,2} \amp \umbral{1\,4}{1\,3} \amp \umbral{1\,4}{1\,4} \amp \umbral{1\,4}{2\,3} \amp \umbral{1\,4}{2\,4} \amp \umbral{1\,4}{3\,4} \\ Y'_{23} = \amp \umbral{2\,3}{1\,2} \amp \umbral{2\,3}{1\,3} \amp \umbral{2\,3}{1\,4} \amp \umbral{2\,3}{2\,3} \amp \umbral{2\,3}{2\,4} \amp \umbral{2\,3}{3\,4} \\ Y'_{24} = \amp \umbral{2\,4}{1\,2} \amp \umbral{2\,4}{1\,3} \amp \umbral{2\,4}{1\,4} \amp \umbral{2\,4}{2\,3} \amp \umbral{2\,4}{2\,4} \amp \umbral{2\,4}{3\,4} \\ Y'_{34} = \amp \umbral{3\,4}{1\,2} \amp \umbral{3\,4}{1\,3} \amp \umbral{3\,4}{1\,4} \amp \umbral{3\,4}{2\,3} \amp \umbral{3\,4}{2\,4} \amp \umbral{3\,4}{3\,4} \end{array}</mrow>
+            </md>
+            Consider the <q>partial substitution</q>, possibly of determinant zero,
+            <!-- Original: 141) -->
+            <md>
+                <mrow xml:id="ch11-eq-141" number="yes">\begin{array}{r|ccc} \amp Y_{23} \amp Y_{24} \amp Y_{34} \\ \hline Y'_{23} = \amp \umbral{2\,3}{2\,3} \amp \umbral{2\,3}{2\,4} \amp \umbral{2\,3}{3\,4} \\ Y'_{24} = \amp \umbral{2\,4}{2\,3} \amp \umbral{2\,4}{2\,4} \amp \umbral{2\,4}{3\,4} \\ Y'_{34} = \amp \umbral{3\,4}{2\,3} \amp \umbral{3\,4}{2\,4} \amp \umbral{3\,4}{3\,4} \end{array}</mrow>
+            </md>
+            Its determinant is readily seen to equal
+            <md>
+                <mrow>\left| \begin{matrix} \alpha_{22} \amp \alpha_{23} \amp \alpha_{24} \\ \alpha_{32} \amp \alpha_{33} \amp \alpha_{34} \\ \alpha_{42} \amp \alpha_{43} \amp \alpha_{44} \end{matrix} \right|^2.</mrow>
+            </md>
+            <!-- page 155 (PDF 171) -->
+            If <m>[\alpha]_2</m> be the particular substitution
+            <xref ref="ch11-eq-140" text="custom">140)</xref>, the <q>partial
+            substitution</q> <xref ref="ch11-eq-141" text="custom">141)</xref> becomes
+            <md>
+                <mrow>\left( \begin{matrix} 1 \amp 0 \amp 0 \\ 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp \nu^{-1} \end{matrix} \right)</mrow>
+            </md>
+            of determinant <m>\nu^{-1}</m>. Hence if
+            <xref ref="ch11-eq-140" text="custom">140)</xref> belong to <m>G_{4,2}</m>,
+            <m>\nu</m> must be a square in the field.
+        </p>
+        <p>
+            Inversely, if <m>\nu</m> be a square,
+            <xref ref="ch11-eq-140" text="custom">140)</xref> is the second compound of
+            the following substitution of determinant unity:
+            <md>
+                <mrow>\left( \begin{matrix} \nu^{1/2} \amp 0 \amp 0 \amp 0 \\ 0 \amp \nu^{1/2} \amp 0 \amp 0 \\ 0 \amp 0 \amp \nu^{-1/2} \amp 0 \\ 0 \amp 0 \amp 0 \amp \nu^{-1/2} \end{matrix} \right).</mrow>
+            </md>
+        </p>
+        <!-- Original: Note (§ 164) -->
+        <note xml:id="ch11-note-164">
+            <p>
+                The second compound contains the substitution
+                <md>
+                    <mrow>Y'_{12} = \nu Y_{12}, \ Y'_{13} = \nu Y_{13}, \ Y'_{14} = Y_{14}, \ Y'_{23} = Y_{23}, \ Y'_{24} = \nu^{-1} Y_{24}, \ Y'_{34} = \nu^{-1} Y_{34}.</mrow>
+                </md>
+                In fact, the latter is the second compound of the substitution
+                <md>
+                    <mrow>\left( \begin{matrix} \nu \amp 0 \amp 0 \amp 0 \\ 0 \amp 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp 0 \amp \nu^{-1} \end{matrix} \right).</mrow>
+                </md>
+            </p>
+        </note>
+    </section>
+
+    <!-- Original: § 165 -->
+    <section xml:id="ch11-art-165">
+        <title/>
+        <!-- Original: Theorem (§ 165) -->
+        <theorem xml:id="ch11-thm-165">
+            <statement>
+                <p>
+                    For <m>p = 2</m>, every substitution of <m>G'_{4,2}</m> satisfies the
+                    relation
+                    <md>
+                        <mrow>\umbral{1\,2}{1\,2} \umbral{3\,4}{3\,4} + \umbral{1\,2}{1\,3} \umbral{3\,4}{2\,4} + \umbral{1\,2}{1\,4} \umbral{3\,4}{2\,3} + \umbral{1\,3}{1\,2} \umbral{2\,4}{3\,4} + \umbral{1\,3}{1\,3} \umbral{2\,4}{2\,4}</mrow>
+                        <mrow>\qquad + \umbral{1\,3}{1\,4} \umbral{2\,4}{2\,3} + \umbral{1\,4}{1\,2} \umbral{2\,3}{3\,4} + \umbral{1\,4}{1\,3} \umbral{2\,3}{2\,4} + \umbral{1\,4}{1\,4} \umbral{2\,3}{2\,3} \equiv 1 \pmod{2},</mrow>
+                    </md>
+                    formed by multiplying each coefficient of the partial substitution
+                    <xref ref="ch11-eq-141" text="custom">141)</xref> by that coefficient
+                    of the matrix <m>[\alpha]_2</m> which lies symmetrical to it.
+                    <m>G'_{4,2}</m> does not contain the substitution
+                    <m>M_1 \equiv (Y_{12} Y_{34})</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The left member of our relation is seen to be the expansion of the
+            expression
+            <!-- The page rules the four-rowed determinant between its second and third rows -->
+            <md>
+                <mrow>\left| \begin{array}{cccc} \alpha_{11} \amp \alpha_{12} \amp \alpha_{13} \amp \alpha_{14} \\ \alpha_{21} \amp \alpha_{22} \amp \alpha_{23} \amp \alpha_{24} \\ \hline \alpha_{31} \amp \alpha_{32} \amp \alpha_{33} \amp \alpha_{34} \\ \alpha_{41} \amp \alpha_{42} \amp \alpha_{43} \amp \alpha_{44} \end{array} \right| + 2 \alpha_{44} \left| \begin{matrix} \alpha_{11} \amp \alpha_{12} \amp \alpha_{13} \\ \alpha_{21} \amp \alpha_{22} \amp \alpha_{23} \\ \alpha_{31} \amp \alpha_{32} \amp \alpha_{33} \end{matrix} \right|</mrow>
+            </md>
+            and is therefore <m>\equiv 1 \pmod{2}</m>, since <m>| \alpha_{ij} | = 1</m>.
+            The substitution <m>M_1</m> does not satisfy the relation and so does not
+            belong to the group <m>G'_{4,2}</m>.
+        </p>
+    </section>
 </chapter>
