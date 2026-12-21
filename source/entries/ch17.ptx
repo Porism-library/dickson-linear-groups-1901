@@ -346,9 +346,9 @@
         </p>
         <p>
             It was shown that if any substitution <m>S</m> of a cyclic
-            <m>G_{\frac{s+1}{2;\, 1}}</m> be of period <m>\gt 2</m> (viz.,
+            <m>G_{\frac{s \mp 1}{2;\, 1}}</m> be of period <m>\gt 2</m> (viz.,
             <m>S \neq S^{-1}</m>), then <m>S</m> is transformed into itself by no substitutions
-            of <m>G_{M(s)}</m> other than those of the cyclic <m>G_{\frac{s+1}{2;\, 1}}</m>.
+            of <m>G_{M(s)}</m> other than those of the cyclic <m>G_{\frac{s \mp 1}{2;\, 1}}</m>.
             Hence the latter is the largest commutative subgroup of <m>G_{M(s)}</m> which
             contains the substitution <m>S</m>. A commutative subgroup containing an operator
             of period <m>\gt 2</m> and different from <m>p</m> is therefore a cyclic group. A
@@ -683,7 +683,7 @@
             Then, according as <m>p \gt 2</m>; <m>p = 2</m>, the
             <m>\frac{s e}{2;\, 1}</m> substitutions
             <md>
-                <mrow>V = \left(\frac{\varepsilon_i,\ \ \varepsilon_i \beta}{0,\ \ \varepsilon_i^{-1}}\right) = \left(\frac{1,\ \beta}{0,\ 1}\right) \left(\frac{\varepsilon_i,\ \ 0}{0,\ \ \varepsilon_i^{-1}}\right),</mrow>
+                <mrow>V = \left(\frac{\varepsilon_i,\ \ \varepsilon_i \beta}{0,\ \ \varepsilon_i^{-1}}\right) \equiv \left(\frac{1,\ \beta}{0,\ 1}\right) \left(\frac{\varepsilon_i,\ \ 0}{0,\ \ \varepsilon_i^{-1}}\right),</mrow>
             </md>
             where <m>\beta</m> ranges over the <m>GF[s]</m>, constitute the largest subgroup
             <m>H</m> of <m>G_{M(s)}</m> under which <m>G_{p^m}</m> is self-conjugate. But
