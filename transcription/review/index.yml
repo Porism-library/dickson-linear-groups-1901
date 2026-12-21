@@ -1,0 +1,9 @@
+entry: index
+decisions:
+  - pdf_page: 327
+    where: "right column, entry 'group, 65; ...', 'see alternating, icosahedral,'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page prints the misprint 'alternatiug', which had been silently corrected; it is now kept as printed, with an XML comment."
+summary: "The one finding was real: the misprint 'alternatiug' on PDF page 327 is now kept as printed, with a comment. The rest of the entry was not changed."
