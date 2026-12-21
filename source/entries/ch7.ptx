@@ -1,8 +1,1381 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: II. The Abelian linear group -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 89 (PDF 105) -->
+    <!-- The heading prints "CHAPTER II." and "THE ABELIAN LINEAR GROUP.1)"; its footnote hangs on the first words of § 110, since a title can hold no footnote -->
     <title>The Abelian linear group</title>
-    <p>
-        Not yet transcribed (printed pages 89-109).
-    </p>
+
+    <!-- Original: § 110 -->
+    <section xml:id="ch7-art-110">
+        <title/>
+        <p>
+            <!-- Original: footnote 1), on the chapter heading --><fn xml:id="ch7-fn-title">Investigated by Jordan, <pubtitle>Traité</pubtitle>, pp. 171<mdash/>186, for the case <m>n = 1</m>; by the author, <pubtitle>Quar. Jour. of Math.</pubtitle>, 1897, pp. 169<mdash/>178, ibid., 1899, pp. 383<mdash/>4, for general <m>n</m>.</fn>A
+            linear homogeneous substitution on <m>2m</m> indices with coefficients
+            belonging to the <m>GF[p^n]</m> is called <em>Abelian</em> if, when operating
+            simultaneously upon two sets of <m>2m</m> indices,
+            <md>
+                <mrow>\xi_{i1}, \quad \eta_{i1}; \quad \xi_{i2}, \quad \eta_{i2} \quad (i = 1, 2, \dots, m),</mrow>
+            </md>
+            it leaves formally invariant up to a factor (belonging to the field) the
+            bilinear function
+            <!-- Original: 74) -->
+            <md>
+                <mrow xml:id="ch7-eq-74" number="yes">\varphi \equiv \sum_{i=1}^{m} \begin{vmatrix} \xi_{i1} \amp \eta_{i1} \\ \xi_{i2} \amp \eta_{i2} \end{vmatrix}.</mrow>
+            </md>
+            The totality of such substitutions constitutes a group called the
+            <em>general Abelian linear group</em><!-- Original: footnote 2) --><fn xml:id="ch7-fn-linear">To distinguish these groups from the ordinary Abelian, i.e. commutative, groups, we prefix the adjective <em>linear</em>. The Abelian linear group is not commutative in general.</fn>
+            <m>GA(2m, p^n)</m>. These of its substitutions which leave <m>\varphi</m>
+            absolutely invariant form the <em>special Abelian linear group</em>
+            <m>SA(2m, p^n)</m>. For other definitions of these groups see
+            <xref ref="ch11-art-160" text="custom">§ 160</xref> below and the author's
+            article, <pubtitle>Transactions of the American Mathematical Society</pubtitle>,
+            vol. 1, pp. 30<mdash/>38.
+        </p>
+        <p>
+            The conditions that the linear substitution
+            <!-- Original: 75) -->
+            <md>
+                <mrow xml:id="ch7-eq-75" number="yes">S\colon \quad \left\{ \begin{aligned} \xi'_i \amp = \sum_{j=1}^{m} (\alpha_{ij} \xi_j + \gamma_{ij} \eta_j) \\ \eta'_i \amp = \sum_{j=1}^{m} (\beta_{ij} \xi_j + \delta_{ij} \eta_j) \end{aligned} \right. \qquad (i = 1, 2, \dots, m)</mrow>
+            </md>
+            shall leave <m>\varphi</m> formally<!-- Original: footnote 3) --><fn xml:id="ch7-fn-formally">The indices <m>\xi_i</m> and <m>\eta_i</m> are treated as arbitrary quantities. Formal invariance is used in antithesis to numerical invariance.</fn>
+            invariant up to the factor <m>\mu</m> are
+            <!-- Original: 76) -->
+            <md>
+                <mrow xml:id="ch7-eq-76" number="yes">\left. \begin{aligned} \amp \sum_{i=1}^{m} \begin{vmatrix} \alpha_{ij} \amp \gamma_{ij} \\ \beta_{ij} \amp \delta_{ij} \end{vmatrix} = \mu, \quad \sum_{i=1}^{m} \begin{vmatrix} \alpha_{ij} \amp \gamma_{ik} \\ \beta_{ij} \amp \delta_{ik} \end{vmatrix} = 0, \\ \amp \sum_{i=1}^{m} \begin{vmatrix} \alpha_{ij} \amp \alpha_{ik} \\ \beta_{ij} \amp \beta_{ik} \end{vmatrix} = 0, \quad \sum_{i=1}^{m} \begin{vmatrix} \gamma_{ij} \amp \gamma_{ik} \\ \delta_{ij} \amp \delta_{ik} \end{vmatrix} = 0. \end{aligned} \right. \qquad (j, k = 1, \dots, m;\ j \neq k)</mrow>
+            </md>
+        </p>
+        <p>
+            For <m>m = 1</m>, the Abelian group <m>GA(2, p^n)</m> is evidently identical
+            with the general binary linear homogeneous group <m>GLH(2, p^n)</m>. In
+            <!-- page 90 (PDF 106) -->
+            determining the structure of the Abelian group, we may therefore suppose
+            <m>m \gt 1</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 111 -->
+    <section xml:id="ch7-art-111">
+        <title/>
+        <p>
+            We proceed to determine the substitution reciprocal to <m>S</m>,
+            <md>
+                <mrow>S^{-1}\colon \quad \left\{ \begin{aligned} \xi'_i \amp = \sum_{j=1}^{m} (\alpha'_{ij} \xi_j + \gamma'_{ij} \eta_j) \\ \eta'_i \amp = \sum_{j=1}^{m} (\beta'_{ij} \xi_j + \delta'_{ij} \eta_j) \end{aligned} \right. \qquad (i = 1, 2, \dots, m).</mrow>
+            </md>
+            Supposing <m>S</m> to be Abelian, we obtain the same result upon multiplying
+            <m>\varphi</m> by <m>\mu</m> that we obtain upon operating the substitution
+            <m>S</m> upon the two sets of indices. The identity of the two results is not
+            destroyed by operating the substitution <m>S^{-1}</m> upon the indices
+            <m>\xi_{i1}</m>, <m>\eta_{i1}</m> <m>(i = 1, \dots, m)</m> of one set. The
+            result obtained upon multiplying <m>\varphi</m> by <m>\mu</m> and then
+            applying the substitution <m>S^{-1}</m> upon the indices <m>\xi_{i1}</m>,
+            <m>\eta_{i1}</m> is therefore identical with the result obtained by applying
+            the substitution <m>S</m> upon the indices <m>\xi_{i2}</m>, <m>\eta_{i2}</m>
+            alone. Equating the two results, we find
+            <md>
+                <mrow>\mu \sum_{i, j}^{1, \dots, m} \{ (\alpha'_{ij} \xi_{j1} + \gamma'_{ij} \eta_{j1}) \eta_{i2} - (\beta'_{ij} \xi_{j1} + \delta'_{ij} \eta_{j1}) \xi_{i2} \}</mrow>
+                <mrow>\equiv \sum_{i, j}^{1, \dots, m} \{ \xi_{i1} (\beta_{ij} \xi_{j2} + \delta_{ij} \eta_{j2}) - \eta_{i1} (\alpha_{ij} \xi_{j2} + \gamma_{ij} \eta_{j2}) \}.</mrow>
+            </md>
+            From this identity in the indices <m>\xi_{ij}</m>, <m>\eta_{ij}</m>, we find
+            <md>
+                <mrow>\mu \alpha'_{ij} = \delta_{ji}, \quad \mu \gamma'_{ij} = -\gamma_{ji}, \quad \mu \beta'_{ij} = -\beta_{ji}, \quad \mu \delta'_{ij} = \alpha_{ji}.</mrow>
+            </md>
+            Hence the reciprocal of the Abelian substitution
+            <xref ref="ch7-eq-75" text="custom">75)</xref> is
+            <!-- Original: 77) -->
+            <md>
+                <mrow xml:id="ch7-eq-77" number="yes">S^{-1}\colon \quad \left\{ \begin{aligned} \xi'_i \amp = \frac{1}{\mu} \sum_{j=1}^{m} (\delta_{ji} \xi_j - \gamma_{ji} \eta_j) \\ \eta'_i \amp = \frac{1}{\mu} \sum_{j=1}^{m} (-\beta_{ji} \xi_j + \alpha_{ji} \eta_j) \end{aligned} \right. \qquad (i = 1, 2, \dots, m).</mrow>
+            </md>
+        </p>
+        <p>
+            When <m>S^{-1}</m> is operated upon the two sets of indices, <m>\varphi</m> must
+            be multiplied by <m>1/\mu</m>. Forming the relations expressing this fact, we
+            obtain the following conditions, together entirely equivalent to the set of
+            conditions <xref ref="ch7-eq-76" text="custom">76)</xref>:
+            <!-- Original: 78) -->
+            <md>
+                <mrow xml:id="ch7-eq-78" number="yes">\left. \begin{aligned} \amp \sum_{i=1}^{m} \begin{vmatrix} \alpha_{ki} \amp \gamma_{ki} \\ \beta_{ki} \amp \delta_{ki} \end{vmatrix} = \mu, \quad \sum_{i=1}^{m} \begin{vmatrix} \alpha_{ki} \amp \gamma_{ki} \\ \beta_{ji} \amp \delta_{ji} \end{vmatrix} = 0, \\ \amp \sum_{i=1}^{m} \begin{vmatrix} \alpha_{ki} \amp \gamma_{ki} \\ \alpha_{ji} \amp \gamma_{ji} \end{vmatrix} = 0, \quad \sum_{i=1}^{m} \begin{vmatrix} \beta_{ki} \amp \delta_{ki} \\ \beta_{ji} \amp \delta_{ji} \end{vmatrix} = 0. \end{aligned} \right. \qquad (j, k = 1, \dots, m;\ j \neq k)</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 91 (PDF 107) -->
+    <!-- Original: § 112 -->
+    <section xml:id="ch7-art-112">
+        <title/>
+        <p>
+            Since the conditions <xref ref="ch7-eq-76" text="custom">76)</xref> and
+            <xref ref="ch7-eq-78" text="custom">78)</xref> will be used repeatedly in this
+            and the succeeding chapters, it will be found to be of great assistance to
+            apply the following scheme by which these conditions can be read off by
+            inspection from the matrix of the coefficients of <m>S</m>:
+            <!-- The scheme is printed as a ruled table: a vertical rule after every second column and a horizontal rule after every second row -->
+            <md>
+                <mrow>\begin{array}{|cc|cc|ccc|cc|} \hline \alpha_{11} \amp \gamma_{11} \amp \alpha_{12} \amp \gamma_{12} \amp \cdot \amp \cdot \amp \cdot \amp \alpha_{1m} \amp \gamma_{1m} \\ \beta_{11} \amp \delta_{11} \amp \beta_{12} \amp \delta_{12} \amp \cdot \amp \cdot \amp \cdot \amp \beta_{1m} \amp \delta_{1m} \\ \hline \alpha_{21} \amp \gamma_{21} \amp \alpha_{22} \amp \gamma_{22} \amp \cdot \amp \cdot \amp \cdot \amp \alpha_{2m} \amp \gamma_{2m} \\ \beta_{21} \amp \delta_{21} \amp \beta_{22} \amp \delta_{22} \amp \cdot \amp \cdot \amp \cdot \amp \beta_{2m} \amp \delta_{2m} \\ \hline \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \hline \alpha_{m1} \amp \gamma_{m1} \amp \alpha_{m2} \amp \gamma_{m2} \amp \cdot \amp \cdot \amp \cdot \amp \alpha_{mm} \amp \gamma_{mm} \\ \beta_{m1} \amp \delta_{m1} \amp \beta_{m2} \amp \delta_{m2} \amp \cdot \amp \cdot \amp \cdot \amp \beta_{mm} \amp \delta_{mm} \\ \hline \end{array}</mrow>
+            </md>
+        </p>
+        <p>
+            The <m>1^{\text{st}}</m> and <m>2^{\text{nd}}</m> rows of this matrix will be
+            called <em>complementary</em>, likewise the <m>3^{\text{rd}}</m> and
+            <m>4^{\text{th}}</m> rows, <ellipsis/>, finally the <m>2m - 1^{\text{st}}</m>
+            and the <m>2m^{\text{th}}</m> rows. Similarly, the <m>1^{\text{st}}</m> and
+            <m>2^{\text{nd}}</m> columns will be called complementary, also the
+            <m>3^{\text{rd}}</m> and <m>4^{\text{th}}</m>, .<nbsp/>., finally, the
+            <m>2m - 1^{\text{st}}</m> and <m>2m^{\text{th}}</m> columns.
+        </p>
+        <p>
+            The left member of each of the relations
+            <xref ref="ch7-eq-78" text="custom">78)</xref> is a sum of determinants built
+            from the coefficients of two rows, the elements of each individual determinant
+            belonging to complementary columns. If the two rows be the
+            <m>s^{\text{th}}</m> and <m>t^{\text{th}}</m>, we denote this sum by
+            <m>R_{st}</m>. The relations <xref ref="ch7-eq-78" text="custom">78)</xref> may
+            then be written (taking <m>s \lt t</m>)
+            <!-- Original: 79) -->
+            <md>
+                <mrow xml:id="ch7-eq-79" number="yes">R_{2l-1, 2l} = \mu, \quad R_{st} = 0 \quad (\text{unless } t = s + 1 = \text{even}).</mrow>
+            </md>
+            Similarly, if we denote by <m>C_{st}</m> the sum of the determinants built
+            from the coefficients of the <m>s^{\text{th}}</m> and <m>t^{\text{th}}</m>
+            columns, the elements of each individual determinant belonging to
+            complementary rows, we may write the relations
+            <xref ref="ch7-eq-76" text="custom">76)</xref> in the compact form
+            <!-- Original: 80) -->
+            <!-- The page prints the subscript of C with no comma, "2l-1 2l" (zoom z107sub), where 79) has "2l-1, 2l"; kept as printed -->
+            <md>
+                <mrow xml:id="ch7-eq-80" number="yes">C_{2l-1\ 2l} = \mu, \quad C_{st} = 0 \quad (\text{unless } t = s + 1 = \text{even}).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 113 -->
+    <section xml:id="ch7-art-113">
+        <title/>
+        <!-- Original: Theorem (§ 113), run-in "Theorem. —" -->
+        <theorem xml:id="ch7-thm-113">
+            <statement>
+                <p>
+                    The factors of composition of <m>GA(2m, p^n)</m> are the prime factors
+                    of <m>p^n - 1</m> together with the factors of composition of
+                    <m>SA(2m, p^n)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>\varrho</m> be a primitive root of the <m>GF[p^n]</m>. The general
+            Abelian group contains the substitution
+            <md>
+                <mrow>U\colon \qquad \xi'_i = \varrho \xi_i, \quad \eta'_i = \eta_i \quad (i = 1, 2, \dots, m)</mrow>
+            </md>
+            which multiplies <m>\varphi</m> by <m>\varrho</m>. Let <m>S</m> be any Abelian
+            substitution and <m>\mu = \varrho^r</m> the factor by which it multiplies
+            <m>\varphi</m>. We have
+            <!-- page 92 (PDF 108) -->
+            <md>
+                <mrow>S = U^r T,</mrow>
+            </md>
+            where <m>T</m> is a new Abelian substitution not altering <m>\varphi</m> and
+            hence in the special Abelian group. Since <m>r</m> may be any one of the
+            integers <m>1, 2, \dots, p^n - 1</m>, the order of <m>GA(2m, p^n)</m> is
+            <m>p^n - 1</m> times the order <m>SA[2m, p^n]</m> of the group
+            <m>SA(2m, p^n)</m>.
+        </p>
+        <p>
+            Let <m>\alpha, \beta, \dots</m> be the prime factors whose product gives
+            <m>p^n - 1</m>. Let
+            <m>A, A_\alpha, A_{\alpha\beta}, \dots, A_{p^n - 1} \equiv SA(2m, p^n)</m> be
+            the groups formed by the combination of the substitutions of
+            <m>SA(2m, p^n)</m> with
+            <md>
+                <mrow>U, \quad U^\alpha, \quad U^{\alpha\beta}, \dots, U^{p^n - 1} \equiv I</mrow>
+            </md>
+            respectively. Evidently these groups have the respective orders
+            <md>
+                <mrow>(p^n - 1) SA[2m, p^n], \quad \frac{1}{\alpha} (p^n - 1) SA[2m, p^n],</mrow>
+                <mrow>\frac{1}{\alpha\beta} (p^n - 1) SA[2m, p^n], \dots, SA[2m, p^n],</mrow>
+            </md>
+            while each is self-conjugate under <m>A \equiv GA(2m, p^n)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 114 -->
+    <section xml:id="ch7-art-114">
+        <title/>
+        <!-- Original: Theorem (§ 114), run-in "Theorem. —" -->
+        <theorem xml:id="ch7-thm-114">
+            <statement>
+                <p>
+                    The group <m>SA(2m, p^n)</m> is generated by the
+                    substitutions<!-- Original: footnote 1) --><fn xml:id="ch7-fn-omit">In the expression for each substitution we omit the indices not altered. For example, <m>M_i</m> alters only the two indices <m>\eta_i</m> and <m>\xi_i</m>.</fn>
+                    <md>
+                        <mrow>M_i\colon \amp \qquad \xi'_i = \eta_i, \amp \eta'_i \amp = -\xi_i;</mrow>
+                        <mrow>L_{i, \lambda}\colon \amp \qquad \xi'_i = \xi_i + \lambda \eta_i;</mrow>
+                        <mrow>N_{i, j, \lambda}\colon \amp \qquad \xi'_i = \xi_i + \lambda \eta_j, \amp \xi'_j \amp = \xi_j + \lambda \eta_i,</mrow>
+                    </md>
+                    where <m>i, j = 1, 2, \dots, m</m>; <m>i \neq j</m>; and where
+                    <m>\lambda</m> is an arbitrary mark of the <m>GF[p^n]</m>. Every
+                    substitution of the group has determinant unity.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            From these substitutions leaving <m>\varphi</m> absolutely invariant, we
+            obtain other simple substitutions of <m>SA(2m, p^n) \equiv G</m> as follows:
+            <md>
+                <mrow>L'_{i, \lambda} \equiv M_i^{-1} L_{i, -\lambda} M_i\colon \amp \quad \eta'_i = \eta_i + \lambda \xi_i;</mrow>
+                <mrow>Q_{i, j, \lambda} \equiv M_j N_{i, j, -\lambda} M_j^{-1}\colon \amp \quad \xi'_i = \xi_i + \lambda \xi_j, \quad \eta'_j = \eta_j - \lambda \eta_i;</mrow>
+                <mrow>R_{i, j, \lambda} \equiv M_j^{-1} Q_{j, i, \lambda} M_j\colon \amp \quad \eta'_i = \eta_i - \lambda \xi_j, \quad \eta'_j = \eta_j - \lambda \xi_i;</mrow>
+                <mrow>T_{i, \lambda} \equiv L'_{i, \lambda} L_{i, -\lambda^{-1}} L'_{i, \lambda} M_i\colon \amp \quad \xi'_i = \lambda \xi_i, \quad \eta'_i = \lambda^{-1} \eta_i;</mrow>
+                <mrow>P_{ij} \equiv Q_{j, i, 1}^{-1} Q_{i, j, 1} Q_{j, i, 1} = (\xi_i \xi_j)(\eta_i \eta_j).</mrow>
+            </md>
+        </p>
+        <p>
+            Let <m>S</m> be any substitution of <m>G</m> and let it replace
+            <m>\xi_1</m> by
+            <md>
+                <mrow>\omega_1 \equiv \sum_{j=1}^{m} (\alpha_{1j} \xi_j + \gamma_{1j} \eta_j) \quad [\alpha_{1j}, \gamma_{1j} \text{ not all zero}].</mrow>
+            </md>
+            We can set <m>S = VS'</m>, where <m>V</m> is derived from the above
+            substitutions and <m>S'</m> is a substitution of <m>G</m> in which the
+            coefficient corresponding
+            <!-- page 93 (PDF 109) -->
+            to <m>\alpha_{11}</m> in <m>S</m> is not zero. Indeed, according as
+            <m>\alpha_{1j} \neq 0</m> or <m>\gamma_{1j} \neq 0</m>, we may take
+            <m>V = P_{1j}</m> or <m>P_{1j} M_j</m>. Let <m>S'</m> replace <m>\xi_1</m> by
+            <md>
+                <mrow>\omega'_1 \equiv \sum_{j=1}^{m} (\alpha'_{1j} \xi_j + \gamma'_{1j} \eta_j) \quad [\alpha'_{11} \neq 0].</mrow>
+            </md>
+            We can determine a substitution <m>S_1</m> derived from the above types
+            which shall replace <m>\xi_1</m> by <m>\omega'_1</m>, viz.,
+            <!-- The page prints alpha'_{12} and gamma'_{1m} with primes but gamma_{12} and alpha_{1m} without (zoom z109s1); kept as printed -->
+            <md>
+                <mrow>S_1 = L_{1, \beta} M_1 L_{1, \alpha} Q_{1, 2, \alpha'_{12}} N_{1, 2, \gamma_{12}} \dots Q_{1, m, \alpha_{1m}} N_{1, m, \gamma'_{1m}},</mrow>
+            </md>
+            where <m>\alpha</m> and <m>\beta</m> are determined by the conditions
+            <md>
+                <mrow>\alpha = -\alpha'_{11} + \alpha'_{12} \gamma'_{12} + \cdots + \alpha'_{1m} \gamma'_{1m}, \quad 1 + \beta \alpha'_{11} = \gamma'_{11}.</mrow>
+            </md>
+            Hence <m>S' = S_1 S''</m>, where <m>S''</m> is a new substitution of
+            <m>G</m> which leaves <m>\xi_1</m> fixed. Let <m>S''</m> replace
+            <m>\eta_1</m> by
+            <md>
+                <mrow>\omega_2 \equiv \sum_{j=1}^{m} (\beta_{1j} \xi_j + \delta_{1j} \eta_j).</mrow>
+            </md>
+            For <m>\mu = 1</m>, <m>\alpha_{11} = 1</m>,
+            <m>\gamma_{11} = \alpha_{12} = \gamma_{12} = \cdots = \alpha_{1m} = \gamma_{1m} = 0</m>,
+            the relation <m>R_{12} = \mu</m> of
+            <xref ref="ch7-eq-79" text="custom">79)</xref> gives <m>\delta_{11} = 1</m> in
+            the substitution <m>S''</m>. The substitution
+            <md>
+                <mrow>S_2 \equiv L'_{1, \tau} R_{1, 2, -\beta_{12}} Q_{2, 1, -\delta_{12}} \dots R_{1, m, -\beta_{1m}} Q_{m, 1, -\delta_{1m}}</mrow>
+            </md>
+            will replace <m>\eta_1</m> by <m>\omega_2</m> if we take
+            <md>
+                <mrow>\tau = \beta_{11} - \beta_{12} \delta_{12} - \beta_{13} \delta_{13} - \cdots - \beta_{1m} \delta_{1m}.</mrow>
+            </md>
+            Hence <m>S'' = S_2 S'''</m>, where <m>S'''</m> is a new substitution of
+            <m>G</m> which leaves <m>\xi_1</m> and <m>\eta_1</m> unaltered and thus has
+            the form
+            <md>
+                <mrow>S'''\colon \quad \left\{ \begin{aligned} \xi'_1 \amp = \xi_1, \quad \xi'_i = \sum_{j=1}^{m} (\alpha_{ij} \xi_j + \gamma_{ij} \eta_j) \\ \eta'_1 \amp = \eta_1, \quad \eta'_i = \sum_{j=1}^{m} (\beta_{ij} \xi_j + \delta_{ij} \eta_j) \end{aligned} \right. \qquad (i = 2, 3, \dots, m).</mrow>
+            </md>
+            Applying the following relations of set
+            <xref ref="ch7-eq-79" text="custom">79)</xref>,
+            <md>
+                <mrow>R_{1t} = 0, \quad R_{2t} = 0 \quad (t = 3, 4, \dots, 2m),</mrow>
+            </md>
+            we find
+            <md>
+                <mrow>\alpha_{i1} = \beta_{i1} = \gamma_{i1} = \delta_{i1} = 0 \quad (i = 2, 3, \dots, m).</mrow>
+            </md>
+            The relations between the coefficients <m>\alpha_{ij}</m>,
+            <m>\gamma_{ij}</m>, <m>\beta_{ij}</m>, <m>\delta_{ij}</m>
+            <m>(i, j = 2, \dots, m)</m> of <m>S'''</m> are seen to be precisely those
+            holding for a special Abelian substitution on <m>m - 1</m> pairs of indices.
+            Furthermore,
+            <md>
+                <mrow>S = VS' = VS_1 S'' = VS_1 S_2 S''',</mrow>
+            </md>
+            where <m>V</m>, <m>S_1</m>, <m>S_2</m> were derived from the types of
+            substitutions given in the theorem.
+        </p>
+        <p>
+            After <m>m</m> operations similar to that by which <m>S'''</m> was derived
+            from <m>S</m>, we reach a substitution which leaves fixed all the indices
+            <!-- page 94 (PDF 110) -->
+            and is therefore the identity. Hence <m>S</m> is a product of substitutions
+            of the given types. Since the latter are all of determinant unity, so is
+            also the general substitution <m>S</m> of the group.
+        </p>
+    </section>
+
+    <!-- Original: § 115 -->
+    <section xml:id="ch7-art-115">
+        <title/>
+        <!-- Original: Theorem (§ 115), run-in "Theorem. —" -->
+        <theorem xml:id="ch7-thm-115">
+            <statement>
+                <p>
+                    The order <m>SA[2m, p^n]</m> of the special Abelian group equals
+                    <md>
+                        <mrow>(p^{n(2m)} - 1) p^{n(2m-1)} (p^{n(2m-2)} - 1) p^{n(2m-3)} \dots (p^{2n} - 1) p^n.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            There are <m>(p^n)^{2m} - 1</m> sets of values of <m>\alpha_{1j}</m>,
+            <m>\gamma_{1j}</m> <m>(j = 1, \dots, m)</m>, not all zero, which give distinct
+            functions <m>\omega_1</m>. In the function <m>\omega_2</m>,
+            <m>\delta_{11} = 1</m> while <m>\beta_{11}</m>, <m>\beta_{1j}</m>,
+            <m>\delta_{1j}</m> <m>(j = 2, \dots, m)</m> are arbitrary in the field. Hence
+            <m>\omega_2</m> may be chosen in <m>(p^n)^{2m-1}</m> ways. We have therefore
+            the recursion formula
+            <md>
+                <mrow>SA[2m, p^n] = (p^{n(2m)} - 1) p^{n(2m-1)} \cdot SA[2m - 2, p^n].</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 116 -->
+    <section xml:id="ch7-art-116">
+        <title/>
+        <!-- Original: Theorem (§ 116), run-in "Theorem. —" -->
+        <theorem xml:id="ch7-thm-116">
+            <statement>
+                <p>
+                    For <m>p \gt 2</m>, the factors of composition of <m>SA(2m, p^n)</m>
+                    are <m>\frac{1}{2} SA[2m, p^n]</m> and 2, the case <m>p^n = 3</m>,
+                    <m>m = 1</m> being
+                    exceptional.<!-- Original: footnote 1) --><fn xml:id="ch7-fn-m1">For <m>m = 1</m>, <m>SA(2m, p^n)</m> is identical with the group of all binary linear homogeneous substitutions of determinant unity. Its factors of composition are therefore given by the theorem of <xref ref="ch6-art-103" text="custom">§ 103</xref>.</fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Every substitution of <m>G \equiv SA(2m, p^n)</m> is commutative with
+            <md>
+                <mrow>T \equiv T_{1, -1} T_{2, -1} \dots T_{m, -1}\colon \quad \xi'_i = -\xi_i, \quad \eta'_i = -\eta_i \quad (i = 1, \dots, m).</mrow>
+            </md>
+            The group <m>K \equiv \{I, T\}</m> of order 2 is therefore self-conjugate
+            under <m>G</m>. In order to show that <m>K</m> is the maximal self-conjugate
+            subgroup of <m>G</m>, we prove that a self-conjugate subgroup <m>J</m> of
+            <m>G</m>, which contains <m>K</m> without being identical with <m>K</m>, must
+            coincide with <m>G</m>.
+        </p>
+        <p>
+            Let <m>S</m>, given by <xref ref="ch7-eq-75" text="custom">75)</xref>, be a
+            substitution of <m>J</m> not in <m>K</m>. Then <m>J</m> contains the products
+            <md>
+                <mrow>S^{-1} \cdot L_{i, \lambda}^{-1} S L_{i, \lambda}, \quad S^{-1} \cdot L'^{-1}_{i, \lambda} S L'_{i, \lambda} \quad (i = 1, \dots, m)</mrow>
+            </md>
+            where <m>\lambda</m> is a fixed mark <m>\neq 0</m>. Suppose first that all of
+            these products reduce to the identity. Then, for example, <m>S</m> is
+            commutative with both <m>L_{1, \lambda}</m> and <m>L'_{1, \lambda}</m>, so
+            that, by the proof of <xref ref="ch6-cor-100-1" text="custom">Corollary I</xref>
+            of <xref ref="ch6-art-100" text="custom">§ 100</xref>, <m>S</m> has the form
+            <md>
+                <mrow>\begin{pmatrix} \alpha_{11} \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \\ 0 \amp \alpha_{11} \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \\ 0 \amp 0 \amp \alpha_{22} \amp \gamma_{22} \amp \dots \amp \alpha_{2m} \amp \gamma_{2m} \\ 0 \amp 0 \amp \beta_{22} \amp \delta_{22} \amp \dots \amp \beta_{2m} \amp \delta_{2m} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ 0 \amp 0 \amp \alpha_{m2} \amp \gamma_{m2} \amp \dots \amp \alpha_{mm} \amp \gamma_{mm} \\ 0 \amp 0 \amp \beta_{m2} \amp \delta_{m2} \amp \dots \amp \beta_{mm} \amp \delta_{mm} \end{pmatrix}.</mrow>
+            </md>
+            <!-- page 95 (PDF 111) -->
+            But <m>S</m> is to be commutative with every pair <m>L_{i, \lambda}</m> and
+            <m>L'_{i, \lambda}</m>. It follows that <m>S</m> reduces to the form
+            <md>
+                <mrow>\overline{S}\colon \quad \xi'_i = \alpha_{ii} \xi_i, \quad \eta'_i = \alpha_{ii} \eta_i \quad (i = 1, 2, \dots, m).</mrow>
+            </md>
+            By the first type of Abelian conditions given under
+            <xref ref="ch7-eq-79" text="custom">79)</xref>, we have
+            <m>\alpha_{ii} = \pm 1</m>. Since <m>S</m> is not in <m>K</m>, the
+            <m>\alpha_{ii}</m> are not all <m>+1</m> and not all <m>-1</m>. Transforming
+            <m>\overline{S}</m> by a suitable product of the form <m>P_{1r} P_{2s}</m>,
+            we may suppose that <m>\alpha_{11} = 1</m>, <m>\alpha_{22} = -1</m> in
+            <m>\overline{S}</m>. Then <m>J</m> contains
+            <!-- The page shows no comma between 1 and 2 in the subscript of the first factor, under its superscript (zoom z111N2); written with the comma of the second factor -->
+            <m>N_{1, 2, \mu}^{-1} \overline{S} N_{1, 2, \mu}</m>, which replaces
+            <m>\xi_1</m> by <m>\xi_1 - 2 \mu \eta_2</m> and is therefore (since
+            <m>p \neq 2</m>) not of the form <m>\overline{S}</m>. Taking it in place of
+            our initial substitution <m>S</m>, we are led to the case next considered.
+        </p>
+        <p>
+            Suppose that not all of the above products reduce to the identity
+            <m>I</m>; for example, let
+            <md>
+                <mrow>S_1 \equiv S^{-1} L_{1, \lambda}^{-1} S L_{1, \lambda} \neq I.</mrow>
+            </md>
+            If <m>S^{-1}</m> replaces <m>\eta_1</m> by the linear function
+            <m>\omega / \lambda</m>, the product denoted by <m>S_1</m> has the following
+            form, in which the coefficients of <m>\xi'_1</m> have not been calculated:
+            <md>
+                <mrow>S_1\colon \quad \left\{ \begin{aligned} \xi'_1 = \sum_{j=1}^{m} (\alpha_j \xi_j + \gamma_j \eta_j), \quad \xi'_i \amp = \xi_i - \alpha_{i1} \omega \quad (i = 2, \dots, m), \\ \eta'_i \amp = \eta_i - \beta_{i1} \omega \quad (i = 1, \dots, m). \end{aligned} \right.</mrow>
+            </md>
+        </p>
+        <p>
+            From <m>S_1</m> we proceed to determine a substitution <m>\neq I</m>
+            belonging to <m>J</m> and leaving <m>2m - 3</m> indices unaltered.
+            <m>S_1</m> itself is such a substitution if
+            <m>\alpha_{i1} = \beta_{i1} = 0</m> <m>(i = 2, \dots, m)</m>. In the contrary
+            case, the transformed of <m>S</m> by a suitable <m>P_{2j}</m> or
+            <m>P_{2j} M_2</m> will have <m>\alpha_{21} \neq 0</m>. Consider therefore
+            <m>S_1</m> when <m>\alpha_{21} \neq 0</m>, and introduce the new indices
+            <md>
+                <mrow>\overline{\xi}_1 = \xi_1, \quad \overline{\eta}_1 = \eta_1, \quad \overline{\xi}_2 = \xi_2, \quad \overline{\eta}_2 = -\frac{1}{\alpha_{21}} \sum_{j=2}^{m} (\beta_{j1} \xi_j - \alpha_{j1} \eta_j),</mrow>
+                <mrow>\overline{\xi}_i = \xi_i - \frac{\alpha_{i1}}{\alpha_{21}} \xi_2, \quad \overline{\eta}_i = \eta_i - \frac{\beta_{i1}}{\alpha_{21}} \xi_2 \quad (i = 3, \dots, m),</mrow>
+            </md>
+            an operation equivalent to the transformation of <m>S_1</m> by the following
+            product <m>T</m> belonging to the group <m>G</m>:
+            <!-- The page prints a period for the first comma in the subscript of the first R, "3.2" (zoom z111T); written with a comma -->
+            <md>
+                <mrow>Q_{3, 2, -\alpha_{31}/\alpha_{21}} R_{3, 2, \beta_{31}/\alpha_{21}} \dots Q_{m, 2, -\alpha_{m1}/\alpha_{21}} R_{m, 2, \beta_{m1}/\alpha_{21}} L'_{2, \sigma}</mrow>
+            </md>
+            where
+            <!-- The first denominator is printed as a Latin italic a, a_{21}, beside alpha_{21} in the second (zoom z111sig); kept as printed -->
+            <md>
+                <mrow>\sigma \equiv -\sum_{j=2}^{m} \frac{\alpha_{j1}}{a_{21}} \frac{\beta_{j1}}{\alpha_{21}}.</mrow>
+            </md>
+            We obtain the substitution <m>S_2 \equiv T^{-1} S_1 T</m>, leaving fixed
+            <m>2m - 3</m> indices, viz.,
+            <!-- The second line opens with a brace and closes with a bracket, as printed -->
+            <md>
+                <mrow>\overline{\xi}'_i = (\xi_i - \alpha_{i1} \omega) - \frac{\alpha_{i1}}{\alpha_{21}} (\xi_2 - \alpha_{21} \omega) \equiv \overline{\xi}_i, \quad \overline{\eta}'_i = \overline{\eta}_i \quad (i = 3, \dots, m)</mrow>
+                <mrow>\overline{\eta}'_2 = -\frac{1}{\alpha_{21}} \sum_{j=2}^{m} \{ \beta_{j1} (\xi_j - \alpha_{j1} \omega) - \alpha_{j1} (\eta_j - \beta_{j1} \omega) ] \equiv \overline{\eta}_2.</mrow>
+            </md>
+            <!-- page 96 (PDF 112) -->
+            Writing <m>\xi_i</m>, <m>\eta_i</m> for <m>\overline{\xi}_i</m>,
+            <m>\overline{\eta}_i</m> in <m>S_2</m>, and applying conditions
+            <xref ref="ch7-eq-79" text="custom">79)</xref>, viz.,
+            <md>
+                <mrow>R_{34} = 1, \quad R_{14} = R_{24} = 0, \quad R_{1j} = R_{2j} = R_{3j} = 0 \quad (j = 5, 6, \dots, 2m),</mrow>
+            </md>
+            we find that <m>S_2</m> takes the form
+            <md>
+                <mrow>S_2\colon \quad \left\{ \begin{aligned} \xi'_1 \amp = \alpha_{11} \xi_1 + \gamma_{11} \eta_1 + \gamma_{12} \eta_2, \amp \eta'_1 \amp = \beta_{11} \xi_1 + \delta_{11} \eta_1 + \delta_{12} \eta_2, \\ \xi'_2 \amp = \alpha_{21} \xi_1 + \gamma_{21} \eta_1 + \xi_2 + \gamma_{22} \eta_2, \amp \eta'_2 \amp = \eta_2, \end{aligned} \right.</mrow>
+            </md>
+            the indices <m>\xi_i</m>, <m>\eta_i</m> <m>(i = 3, \dots, m)</m>, not being
+            altered by <m>S_2</m> and the substitutions below, are not written in the
+            formulae.
+        </p>
+        <p>
+            The group <m>J</m> contains the product
+            <md>
+                <mrow>S_3 \equiv S_2^{-1} \cdot N_{1, 2, \mu}^{-1} S_2 N_{1, 2, \mu}\colon \quad \left\{ \begin{aligned} \xi'_1 \amp = \xi_1 + \mu (1 - \alpha_{11}) \eta_2, \amp \xi'_2 \amp = \xi_2 + \Phi, \\ \eta'_1 \amp = \eta_1 - \mu \beta_{11} \eta_2, \amp \eta'_2 \amp = \eta_2, \end{aligned} \right.</mrow>
+            </md>
+            where <m>\Phi</m> is a linear function of <m>\xi_1</m>, <m>\eta_1</m>,
+            <m>\eta_2</m>.
+        </p>
+        <p>
+            a) Suppose first that <m>S_3</m> is not the identity. If
+            <m>1 - \alpha_{11} \neq 0</m>, we may define <m>\tau</m> by the equation
+            <md>
+                <mrow>(1 - \alpha_{11}) \tau = \beta_{11}.</mrow>
+            </md>
+            Then <m>J</m> contains <m>S_4 \equiv L'^{-1}_{1, \tau} S_3 L'_{1, \tau}</m>,
+            which has the form
+            <md>
+                <mrow>\left. \begin{aligned} \xi'_1 \amp = \xi_1 + \gamma_{12} \eta_2, \amp \eta'_1 \amp = \eta_1, \\ \xi'_2 \amp = \xi_2 + \alpha_{21} \xi_1 + \gamma_{21} \eta_1 + \gamma_{22} \eta_2, \amp \eta'_2 \amp = \eta_2. \end{aligned} \right. \quad (\gamma_{12} \neq 0)</mrow>
+            </md>
+            Applying the conditions <m>R_{13} = R_{23} = 0</m> of
+            <xref ref="ch7-eq-79" text="custom">79)</xref>, we find that
+            <m>\gamma_{12} = \gamma_{21}</m>, <m>\alpha_{21} = 0</m>, so that <m>S_4</m> has
+            the following form (with <m>\alpha \neq 0</m>):
+            <!-- Original: 81) -->
+            <md>
+                <mrow xml:id="ch7-eq-81" number="yes">\left\{ \begin{aligned} \xi'_1 \amp = \xi_1 + \alpha \eta_2, \amp \eta'_1 \amp = \eta_1, \\ \xi'_2 \amp = \xi_2 + \alpha \eta_1 + \beta \eta_2, \amp \eta'_2 \amp = \eta_2. \end{aligned} \right.</mrow>
+            </md>
+            If, on the contrary, <m>1 - \alpha_{11} = 0</m>, <m>J</m> will contain
+            <m>M_1^{-1} S_3 M_1</m>, which is not the identity and has the form
+            <xref ref="ch7-eq-81" text="custom">81)</xref>. In either case, <m>J</m>
+            contains a substitution <xref ref="ch7-eq-81" text="custom">81)</xref> in
+            which <m>\alpha</m> and <m>\beta</m> are not both zero.
+        </p>
+        <p>
+            If <m>\alpha = 0</m>, <m>\beta \neq 0</m>,
+            <xref ref="ch7-eq-81" text="custom">81)</xref> is of the form
+            <m>L_{2, \beta} \neq I</m>. If <m>\alpha \neq 0</m>, <m>J</m> contains the
+            transformed of <xref ref="ch7-eq-81" text="custom">81)</xref> by
+            <m>Q_{2, 1, \lambda}</m>, giving the substitution
+            <md>
+                <mrow>\xi'_1 \amp = \xi_1 + \alpha \eta_2, \amp \eta'_1 \amp = \eta_1,</mrow>
+                <mrow>\xi'_2 \amp = \xi_2 + \alpha \eta_1 + (\beta + 2 \alpha \lambda) \eta_2, \amp \eta'_2 \amp = \eta_2.</mrow>
+            </md>
+            Taking <m>\lambda = -\beta / 2 \alpha</m>, this becomes
+            <m>N_{1, 2, \alpha}</m>. Then <m>J</m> contains
+            <!-- Original: 82) -->
+            <md>
+                <mrow xml:id="ch7-eq-82" number="yes">L_{1, -\alpha^2} \equiv N_{1, 2, \alpha} \cdot M_2^{-1} N_{1, 2, \alpha}^{-1} M_2 (M_2 L_{2, 1})^{-1} N_{1, 2, \alpha} (M_2 L_{2, 1}).</mrow>
+            </md>
+            Transforming by <m>P_{12}</m>, we reach <m>L_{2, -\alpha^2}</m>. In either
+            case, <m>J</m> contains a substitution of the form <m>L_{2, \lambda}</m>
+            <m>(\lambda \neq 0)</m>.
+        </p>
+        <p>
+            We next prove that <m>J</m> contains all the generators
+            <m>L_{i, \mu}</m>, <m>M_i</m> and <m>N_{i, j, \mu}</m> of the group <m>G</m>.
+            Having <m>L_{2, \lambda}</m>, <m>J</m> contains the product
+            <md>
+                <mrow>T_{2, \tau}^{-1} L_{2, \lambda} T_{2, \tau} \equiv L_{2, \lambda \tau^2} \quad (\tau \text{ any mark } \neq 0).</mrow>
+            </md>
+            <!-- page 97 (PDF 113) -->
+            The product of two such substitutions gives
+            <m>L_{2, \lambda (\tau_1^2 + \tau_2^2)}</m>. But, by
+            <xref ref="ch4-art-64" text="custom">§ 64</xref>, marks <m>\tau_1</m> and
+            <m>\tau_2</m> can be found in the <m>GF[p^n]</m>, <m>p \gt 2</m>, such that
+            <m>\tau_1^2 + \tau_2^2</m> has an arbitrary value <m>\mu</m> in the field.
+            Hence <m>J</m> contains <m>L_{2, \mu}</m>.
+            <!-- The page prints "Then I contains" (zoom z113M2), where J is meant; kept as printed -->
+            Then <m>I</m> contains the product
+            <!-- The first index of the middle L is broken in the print (zoom z113M2b); read as 2, as in the outer factors -->
+            <md>
+                <mrow>M_2 \equiv L_{2, 1} \cdot M_2^{-1} L_{2, 1} M_2 \cdot L_{2, 1}.</mrow>
+            </md>
+            Hence <m>J</m> contains <m>L_{i, \mu}</m> and <m>M_i</m>, the transformed of
+            <m>L_{2, \mu}</m> and <m>M_2</m> respectively by <m>P_{2i}</m>. Finally,
+            <m>J</m>
+            contains<!-- Original: footnote 1) --><fn xml:id="ch7-fn-reach">We might reach <m>N_{1, 2, \alpha}</m> by <xref ref="ch7-eq-82" text="custom">82)</xref> and then obtain <m>N_{i, j, \mu}</m> in the group <m>J</m>.</fn>
+            <!-- Original: 83) -->
+            <md>
+                <mrow xml:id="ch7-eq-83" number="yes">N_{i, j, \mu} \equiv Q_{i, j, 1}^{-1} L_{i, \mu} L_{j, \mu} Q_{i, j, 1} L_{i, \mu}^{-2} L_{j, \mu}^{-1}.</mrow>
+            </md>
+        </p>
+        <p>
+            b) Suppose, however, that <m>S_3 \equiv I</m>. Then <m>S_2</m> is commutative
+            with <m>N_{1, 2, \mu}</m>, so that
+            <md>
+                <mrow>\alpha_{11} = 1, \quad \beta_{11} = 0, \quad \delta_{11} = 1, \quad \delta_{12} = \alpha_{21}.</mrow>
+            </md>
+            Applying the Abelian conditions <m>R_{13} = R_{23} = 0</m>, we find that
+            <m>\delta_{12} = 0</m>, <m>\gamma_{12} = \gamma_{21}</m>, so that <m>S_2</m>
+            becomes
+            <md>
+                <mrow>S_2\colon \quad \left\{ \begin{aligned} \xi'_1 \amp = \xi_1 + \gamma_{11} \eta_1 + \gamma_{12} \eta_2, \amp \eta'_1 \amp = \eta_1, \\ \xi'_2 \amp = \xi_2 + \gamma_{12} \eta_1 + \gamma_{22} \eta_2, \amp \eta'_2 \amp = \eta_2. \end{aligned} \right.</mrow>
+            </md>
+            <m>S_2</m> is not the identity since <m>S_1</m> is not. If
+            <m>\gamma_{11} = 0</m>, <m>S_2</m> is of the form
+            <xref ref="ch7-eq-81" text="custom">81)</xref> considered under case a). If
+            <m>\gamma_{11} \neq 0</m>, <m>J</m> contains <m>S'_2</m>, the transformed of
+            <m>S_2</m> by <m>Q_{2, 1, \lambda}</m>, where
+            <m>\lambda \equiv -\gamma_{12} / \gamma_{11}</m>, viz.,
+            <!-- Original: 84) -->
+            <md>
+                <mrow xml:id="ch7-eq-84" number="yes">S'_2\colon \quad \left\{ \begin{aligned} \xi'_1 \amp = \xi_1 + \gamma_{11} \eta_1, \amp \eta'_1 \amp = \eta_1, \\ \xi'_2 \amp = \xi_2 + \delta \eta_2, \amp \eta'_2 \amp = \eta_2. \end{aligned} \right. \quad [\delta \equiv \gamma_{22} + \lambda \gamma_{12}]</mrow>
+            </md>
+            For <m>\delta = 0</m>, <m>S'_2 \equiv L_{1, \gamma_{11}}</m>. For
+            <m>\delta \neq 0</m>, <m>J</m> contains the transformed of <m>S'_2</m> by
+            <m>T_{1, \lambda} T_{2, \mu}</m>, <m>\lambda</m> and <m>\mu</m> being
+            arbitrary marks <m>\neq 0</m>, giving the substitution
+            <md>
+                <mrow>\xi'_1 \amp = \xi_1 + \lambda^2 \gamma_{11} \eta_1, \amp \eta'_1 \amp = \eta_1,</mrow>
+                <mrow>\xi'_2 \amp = \xi_2 + \mu^2 \delta \eta_2, \amp \eta'_2 \amp = \eta_2.</mrow>
+            </md>
+            Forming the product of two such substitutions and noting that, for
+            <m>p \gt 2</m>, the equation <m>\lambda_1^2 + \lambda_2^2 = \varkappa</m> has
+            solutions in the <m>GF[p^n]</m> for <m>\varkappa</m> an arbitrary mark
+            <m>\neq 0</m> of the field, we find that <m>J</m> contains
+            <md>
+                <mrow>L_{1, \alpha} L_{2, \beta}\colon \qquad \xi'_1 = \xi_1 + \alpha \eta_1, \quad \xi'_2 = \xi_2 + \beta \eta_2,</mrow>
+            </md>
+            where <m>\alpha</m> and <m>\beta</m> are arbitrary marks <m>\neq 0</m>. A
+            suitable product of two such substitutions gives
+            <md>
+                <mrow>L_{1, \alpha} L_{2, \beta} \cdot L_{1, \alpha} L_{2, -\beta} \equiv L_{1, 2\alpha}.</mrow>
+            </md>
+            In every case we reach in <m>J</m> a substitution <m>L_{1, \lambda}</m>,
+            where <m>\lambda \neq 0</m>, and therefore also <m>L_{2, \lambda}</m>. It
+            follows as in case a) that <m>J \equiv G</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 117 -->
+    <section xml:id="ch7-art-117">
+        <title/>
+        <!-- Original: Theorem (§ 117), run-in "Theorem. —" -->
+        <theorem xml:id="ch7-thm-117">
+            <statement>
+                <p>
+                    For <m>p = 2</m>, <m>SA(2m, p^n)</m> is simple except when
+                    <m>m = 2</m>, <m>p^n = 2</m>, and when <m>m = 1</m>, <m>p^n = 2</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 98 (PDF 114) -->
+        <p>
+            For <m>p = 2</m>, a substitution <m>S</m> of <m>G \equiv SA(2m, p^n)</m> is
+            commutative with every <m>L_{i, \lambda}</m> and every
+            <m>L'_{i, \lambda}</m> only when <m>S</m> is the identity. Proceeding as in
+            <xref ref="ch7-art-116" text="custom">§ 116</xref>, we find that a
+            self-conjugate subgroup <m>J</m> of <m>G</m>, which contains a substitution
+            <m>S \neq I</m>, will contain either a substitution of the form
+            <xref ref="ch7-eq-81" text="custom">81)</xref> with <m>\alpha</m> and
+            <m>\beta</m> not both zero or else a substitution <m>S'_2</m> of the form
+            <xref ref="ch7-eq-84" text="custom">84)</xref> in which
+            <m>\gamma_{11} \neq 0</m>.
+        </p>
+        <p>
+            We next prove that <m>J</m> contains either <m>L_{1, \lambda}</m>
+            <m>(\lambda \neq 0)</m> or else <m>N_{1, 2, 1} L_{2, 1}</m>. For
+            <m>\delta = 0</m>, <m>S'_2 = L_{1, \gamma_{11}}</m>. For <m>\delta \neq 0</m>,
+            we transform <m>S'_2</m> by a suitable <m>T_{1, \lambda} T_{2, \mu}</m> and
+            obtain the substitution <m>L_{1, 1} L_{2, 1}</m>. Hence <m>J</m>
+            contains<!-- Original: footnote 1) --><fn xml:id="ch7-fn-relation">This relation follows from <xref ref="ch7-eq-83" text="custom">83)</xref>, if <m>p = 2</m>, by taking <m>i = 1</m>, <m>j = 2</m>, <m>\mu = 1</m>.</fn>
+            <md>
+                <mrow>Q_{1, 2, 1}^{-1} L_{1, 1} L_{2, 1} Q_{1, 2, 1} \equiv N_{1, 2, 1} L_{2, 1}.</mrow>
+            </md>
+        </p>
+        <p>
+            For <m>\alpha = 0</m>, <xref ref="ch7-eq-81" text="custom">81)</xref> becomes
+            <m>L_{2, \beta}</m>, so that we reach <m>L_{1, \beta}</m> in <m>J</m>. If
+            <m>\beta = 0</m>, <xref ref="ch7-eq-81" text="custom">81)</xref> becomes
+            <m>N_{1, 2, \alpha}</m>, so that, by
+            <xref ref="ch7-eq-82" text="custom">82)</xref>, <m>J</m> contains
+            <m>L_{1, -\alpha^2}</m>. Finally, if <m>\alpha \neq 0</m>,
+            <m>\beta \neq 0</m>, the transformed of
+            <xref ref="ch7-eq-81" text="custom">81)</xref> by
+            <m>T_{1, \lambda} T_{2, \mu}</m> gives the substitution
+            <md>
+                <mrow>\xi'_1 = \xi_1 + \alpha \lambda \mu \eta_2, \quad \xi'_2 = \xi_2 + \alpha \lambda \mu \eta_1 + \beta \mu^2 \eta_2.</mrow>
+            </md>
+            In the <m>GF[2^n]</m>, we may take
+            <md>
+                <mrow>\mu = \beta^{-1/2}, \quad \lambda = \alpha^{-1} \mu^{-1},</mrow>
+            </md>
+            when the last substitution becomes <m>N_{1, 2, 1} L_{2, 1}</m>.
+        </p>
+        <p>
+            Having a substitution <m>L_{1, \lambda}</m> <m>(\lambda \neq 0)</m>, <m>J</m>
+            will coincide with <m>G</m>. Indeed, <m>T_{1, \tau}</m> transforms
+            <m>L_{1, \lambda}</m> into <m>L_{1, \lambda \tau^2}</m>. Since every mark of
+            the field is a square, we reach <m>L_{1, \sigma}</m>, <m>\sigma</m>
+            arbitrary. Then, as at the end of case a) of
+            <xref ref="ch7-art-116" text="custom">§ 116</xref>, <m>J</m> contains every
+            <m>L_{i, \sigma}</m>, <m>M_i</m>, <m>N_{i, j, \sigma}</m> and hence coincides
+            with <m>G</m>.
+        </p>
+        <p>
+            There remains the case in which <m>J</m> contains
+            <m>N_{1, 2, 1} L_{2, 1}</m>. <em>Then <m>J</m> will contain all the products,
+            two at a time, of the substitutions</em>
+            <!-- Original: 85) -->
+            <md>
+                <mrow xml:id="ch7-eq-85" number="yes">L_{i, 1}, \quad M_i, \quad N_{i, j, 1} \quad (i, j = 1, 2, \dots, m;\ i \neq j).</mrow>
+            </md>
+            <!-- The sign before m, here and below, is printed as "=" set above "<" (zoom z114leq2); written \leqq, as ch6 does -->
+            Indeed, if <m>i</m> and <m>j</m> be any two distinct integers
+            <m>\leqq m</m>, <m>J</m> contains
+            <md>
+                <mrow>(P_{1i} P_{2j})^{-1} N_{1, 2, 1} L_{2, 1} (P_{1i} P_{2j}) = N_{i, j, 1} L_{i, 1} = L_{i, 1} N_{i, j, 1},</mrow>
+                <mrow>L_{i, 1} N_{i, j, 1} \cdot L_{j, 1} N_{i, j, 1} = L_{i, 1} L_{j, 1},</mrow>
+                <mrow>M_i^{-1} L_{i, 1} L_{j, 1} M_i \cdot L_{i, 1} L_{j, 1} = L_{i, 1} M_i, \quad (L_{i, 1} M_i)^2 = M_i L_{i, 1},</mrow>
+                <mrow>L_{i, 1} L_{j, 1} \cdot L_{i, 1} M_i = L_{j, 1} M_i = M_i L_{j, 1}, \quad M_i L_{j, 1} \cdot L_{j, 1} M_j = M_i M_j.</mrow>
+            </md>
+            Our statement is therefore proved if <m>m = 2</m>. If <m>m \gt 2</m>, let
+            <m>i</m>, <m>j</m>, <m>k</m> be any three distinct integers
+            <m>\leqq m</m>. Then <m>J</m> contains
+            <md>
+                <mrow>N_{i, j, 1} L_{i, 1} \cdot L_{i, 1} L_{k, 1} = N_{i, j, 1} L_{k, 1} = L_{k, 1} N_{i, j, 1},</mrow>
+                <mrow>N_{i, j, 1} L_{i, 1} \cdot L_{i, 1} M_k = N_{i, j, 1} M_k = M_k N_{i, j, 1}.</mrow>
+            </md>
+        </p>
+        <!-- page 99 (PDF 115) -->
+        <p>
+            We next prove that, for <m>m \gt 2</m>, <m>J</m> contains <m>L_{1, 1}</m>.
+            Since, for <m>p = 2</m>,
+            <md>
+                <mrow>L'_{i, 1} = M_i L_{i, 1} M_i, \quad R_{i, j, 1} = M_i M_j N_{i, j, 1} M_i M_j,</mrow>
+            </md>
+            it follows that <m>J</m> will contain the substitution
+            <md>
+                <mrow>D \equiv L'_{1, 1} L'_{2, 1} L'_{3, 1} R_{1, 2, 1} R_{2, 3, 1} R_{3, 1, 1},</mrow>
+            </md>
+            the latter being the product of an even number 24 of the substitutions
+            <xref ref="ch7-eq-85" text="custom">85)</xref>. This product is seen to be
+            <md>
+                <mrow>D\colon \quad \xi'_i = \xi_i, \quad \eta'_i = \eta_i + \xi_1 + \xi_2 + \xi_3 \quad (i = 1, 2, 3).</mrow>
+            </md>
+            But <m>D</m> is transformed into <m>L_{1, 1}</m> by the following Abelian
+            substitution of period two:
+            <md>
+                <mrow>\xi'_1 \amp = \eta_1 + \xi_2 + \xi_3, \amp \eta'_1 \amp = \xi_1 + \xi_2 + \xi_3,</mrow>
+                <mrow>\xi'_2 \amp = \xi_2, \amp \eta'_2 \amp = \xi_1 + \eta_1 + \xi_2 + \eta_2 + \xi_3,</mrow>
+                <mrow>\xi'_3 \amp = \xi_3, \amp \eta'_3 \amp = \xi_1 + \eta_1 + \xi_2 + \xi_3 + \eta_3.</mrow>
+            </md>
+            Hence <m>J</m> contains <m>L_{1, 1}</m> and therefore also
+            <md>
+                <mrow>L_{i, 1} L_{1, 1} \cdot L_{1, 1} = L_{i, 1} \quad T_{i, \tau}^{-1} L_{i, 1} T_{i, \tau} = L_{i, \tau^2}, \quad M_i L_{1, 1} \cdot L_{1, 1} = M_i,</mrow>
+                <mrow>N_{i, j, 1} L_{1, 1} \cdot L_{1, 1} = N_{i, j, 1}, \quad T_{i, \tau}^{-1} N_{i, j, 1} T_{i, \tau} = N_{i, j, \tau}.</mrow>
+            </md>
+            Hence, for <m>p = 2</m>, <m>m \gt 2</m>, <m>J</m> is identical with
+            <m>G</m>, so that <m>G</m> is simple.
+        </p>
+        <p>
+            For <m>p = 2</m>, <m>m = 2</m>, <m>J</m> contains <m>M_1 M_2</m> as above, and
+            therefore also
+            <md>
+                <mrow>M_1 M_2 \cdot T_{1, \tau}^{-1} M_1 M_2 T_{1, \tau} \equiv T_{1, \tau^2}.</mrow>
+            </md>
+            Hence <m>J</m> contains every <m>T_{1, \alpha}</m>. But
+            <m>R_{1, 2, \lambda}</m> transforms <m>T_{1, \alpha}</m> into
+            <m>R_{1, 2, \lambda (1 + \alpha)} T_{1, \alpha}</m>. If <m>n \gt 1</m>, the
+            <m>GF[2^n]</m> contains a mark <m>\alpha</m> neither zero nor unity, so that
+            <m>1 + \alpha \neq 0</m>, <m>\alpha \neq 0</m>. Hence, for <m>n \gt 1</m>, the
+            group <m>J</m> contains <m>R_{1, 2, \lambda (1 + \alpha)} = R_{1, 2, 1}</m>,
+            by proper choice of <m>\lambda</m>. It therefore contains
+            <m>N_{1, 2, 1}</m>. Having the products in pairs of the substitutions
+            <xref ref="ch7-eq-85" text="custom">85)</xref>, <m>J</m> contains
+            <m>M_i</m> and <m>L_{i, 1}</m>. Thus <m>J \equiv G</m>.
+        </p>
+        <p>
+            The fact that the case <m>m = 2</m>, <m>p = 2</m>, <m>n = 1</m> is
+            exceptional is shown in the following section.
+        </p>
+    </section>
+
+    <!-- Original: § 118 -->
+    <section xml:id="ch7-art-118">
+        <title/>
+        <!-- Original: Theorem (§ 118), run-in "Theorem. —" -->
+        <theorem xml:id="ch7-thm-118">
+            <statement>
+                <p>
+                    The Abelian group <m>SA(4, 2)</m> on four indices modulo 2 is
+                    holoedrically isomorphic with the symmetric group on six
+                    letters.<!-- Original: footnote 1) --><fn xml:id="ch7-fn-jordan">This theorem was first proved by Jordan by means of the groups of Steiner, <pubtitle>Traité</pubtitle>, No. 335. The proof given in the text is due to the author, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 31, pp. 40<mdash/>41.</fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By <xref ref="ch18-art-264" text="custom">§ 264</xref> of Chapter XIII, the
+            symmetric group on 6 letters is holoedrically isomorphic with the abstract
+            group <m>G_{6!}</m> generated by <m>B_1</m>, <m>B_2</m>, <m>B_3</m>,
+            <m>B_4</m>, <m>B_5</m> subject to the generational relations
+            <md>
+                <mrow>B_1^2 = B_2^2 = B_3^2 = B_4^2 = B_5^2 = I,</mrow>
+                <mrow>(B_1 B_2)^3 = (B_2 B_3)^3 = (B_3 B_4)^3 = (B_4 B_5)^3 = I,</mrow>
+                <mrow>(B_1 B_3)^2 = (B_1 B_4)^2 = (B_1 B_5)^2 = (B_2 B_4)^2 = (B_2 B_5)^2 = (B_3 B_5)^2 = I.</mrow>
+            </md>
+            <!-- page 100 (PDF 116) -->
+            To the operators <m>B_i</m> we make correspond the following substitutions
+            of <m>SA(4, 2)</m>:
+            <!-- Original: 86) -->
+            <md>
+                <mrow xml:id="ch7-eq-86" number="yes">B_1 \sim M_1, \quad B_2 \sim L_{1, 1}, \quad B_3 \sim S, \quad B_4 \sim L_{2, 1}, \quad B_5 \sim M_2,</mrow>
+            </md>
+            where <m>S</m> denotes the Abelian substitution of period two:
+            <!-- Printed as a table of coefficients: the indices xi_1, eta_1, xi_2, eta_2 above the columns, a rule under them and a rule to the left of the entries -->
+            <md>
+                <mrow>\begin{array}{r|cccc} \amp \xi_1 \amp \eta_1 \amp \xi_2 \amp \eta_2 \\ \hline \xi'_1 = \amp 0 \amp 1 \amp 1 \amp 1 \\ \eta'_1 = \amp 1 \amp 0 \amp 1 \amp 1 \\ \xi'_2 = \amp 1 \amp 1 \amp 0 \amp 1 \\ \eta'_2 = \amp 1 \amp 1 \amp 1 \amp 0 \end{array}</mrow>
+            </md>
+            We readily verify that the relations corresponding to the above generational
+            relations are satisfied in virtue of the correspondences
+            <xref ref="ch7-eq-86" text="custom">86)</xref>. Since <m>SA(4, 2)</m> has
+            the order
+            <md>
+                <mrow>(2^4 - 1) 2^3 (2^2 - 1) 2 \equiv 6!,</mrow>
+            </md>
+            the isomorphism between <m>SA(4, 2)</m> and <m>G_{6!}</m> is holoedric.
+        </p>
+    </section>
+
+    <!-- Original: § 119 -->
+    <section xml:id="ch7-art-119">
+        <title/>
+        <p>
+            In determining the factors of composition of the general and special
+            Abelian groups on <m>2m</m> indices with coefficients in the
+            <m>GF[p^n]</m>, we have been led to a quotient-group,
+            <m>SA(2m, p^n)/K</m>, where <m>K \equiv \{I, T\}</m> is of order 1 or 2
+            according as <m>p = 2</m> or <m>p \gt 2</m>. Owing to the great importance of
+            simple groups, we will designate this quotient-group as <m>A(2m, p^n)</m>,
+            it being a simple group except in the three cases <m>m = 1</m>,
+            <m>p^n = 2</m>; <m>m = 1</m>, <m>p^n = 3</m>; <m>m = 2</m>, <m>p^n = 2</m>, when
+            its factors of composition are 2, 3; 2, 2, 3; 2, <m>\frac{1}{2} 6!</m>,
+            respectively. The order <m>A[2m, p^n]</m> of <m>A(2m, p^n)</m> is
+            <md>
+                <mrow>\frac{1}{a} (p^{n(2m)} - 1) p^{n(2m-1)} (p^{n(2m-2)} - 1) p^{n(2m-3)} \dots (p^{2n} - 1) p^n,</mrow>
+            </md>
+            where <m>a = 1</m> or 2 according as <m>p = 2</m> or <m>p \gt 2</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 120 -->
+    <section xml:id="ch7-art-120">
+        <title/>
+        <!-- The page prints this italic heading on a line of its own above "120."; it covers §§ 120-121, so it is set as the first paragraph of § 120 -->
+        <p>
+            <em>Conjugacy of operators of period
+            two</em><!-- Original: footnote 1) --><fn xml:id="ch7-fn-conjugacy">Taken from the author's article, <pubtitle>Quarterly Journal</pubtitle>, vol. 32, pp. 42<mdash/>63.</fn>
+            <em>in <m>SA(2m, p^n)</m> and <m>A(2m, p^n)</m></em>.
+        </p>
+        <!-- Original: Theorem (§ 120), run-in "Theorem. —" -->
+        <theorem xml:id="ch7-thm-120">
+            <statement>
+                <p>
+                    Within the special Abelian group <m>SA(2m, p^n)</m> any substitution
+                    <m>S</m> defined by <xref ref="ch7-eq-75" text="custom">75)</xref> is
+                    conjugate with a substitution <m>\Sigma</m> which replaces
+                    <m>\xi_1</m> and <m>\eta_1</m> by the respective functions
+                    <md>
+                        <mrow>\alpha_{11} \xi_1 + \gamma_{11} \eta_1 + \alpha_{1m} \xi_m, \quad \beta_{11} \xi_1 + \delta_{11} \eta_1 + \delta_{1\, m-1} \eta_{m-1} + \delta_{1m} \eta_m,</mrow>
+                    </md>
+                    where either <m>\delta_{1\, m-1} = 0</m> or else <m>\delta_{1m} = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The theorem is evident if
+            <m>\alpha_{1i} = \gamma_{1i} = \beta_{1i} = \delta_{1i} = 0</m>
+            <m>(i = 2, \dots, m)</m>. In the contrary case, we may suppose that
+            <m>\alpha_{1m}</m>, <m>\gamma_{1m}</m>, <m>\beta_{1m}</m>, <m>\delta_{1m}</m>
+            are not all zero, first transforming <m>S</m> by <m>P_{im}</m> where <m>i</m>
+            is a certain one
+            <!-- page 101 (PDF 117) -->
+            of the integers <m>2, 3, \dots, m</m>. According as
+            <m>\alpha_{1m} \neq 0</m>, <m>\gamma_{1m} \neq 0</m>,
+            <m>\beta_{1m} \neq 0</m> or <m>\delta_{1m} \neq 0</m>, we transform
+            <m>S</m> by <m>I</m>, <m>M_m</m>, <m>M_1</m>, or <m>M_1 M_m</m> respectively
+            and obtain a substitution <m>S'</m> in which <m>\alpha_{1m} \neq 0</m>.
+            Transforming <m>S'</m> by <m>L_{m, \lambda}</m>, we obtain a substitution
+            <m>S''</m> which replaces <m>\xi_1</m> by
+            <md>
+                <mrow>\alpha_{11} \xi_1 + \gamma_{11} \eta_1 + \cdots + \alpha_{1m} \xi_m + (\gamma_{1m} - \lambda \alpha_{1m}) \eta_m.</mrow>
+            </md>
+            Since <m>\alpha_{1m} \neq 0</m>, we can choose <m>\lambda</m> in the field to
+            make the coefficient of <m>\eta_m</m> vanish. Transforming <m>S''</m> (in
+            which now <m>\alpha_{1m} \neq 0</m>, <m>\gamma_{1m} = 0</m>) by
+            <m>L'_{1, \varrho}</m>, we reach a substitution <m>S_1</m> which replaces
+            <m>\xi_1</m>, <m>\eta_1</m> by respectively
+            <md>
+                <mrow>(\alpha_{11} - \varrho \gamma_{11}) \xi_1 + \gamma_{11} \eta_1 + \cdots + \alpha_{1m} \xi_m,</mrow>
+                <mrow>(\quad) \xi_1 + (\quad) \eta_1 + \cdots + (\beta_{1m} + \varrho \alpha_{1m}) \xi_m + \delta_{1m} \eta_m.</mrow>
+            </md>
+            We choose <m>\varrho</m> to make <m>\beta_{1m} + \varrho \alpha_{1m} = 0</m>.
+            Hence <m>S_1</m> has <m>\alpha_{1m} \neq 0</m>,
+            <m>\gamma_{1m} = \beta_{1m} = 0</m>.
+        </p>
+        <p>
+            We next determine an Abelian substitution which affects only the indices
+            <m>\xi_2</m>, <m>\eta_2</m>, <m>\xi_m</m>, <m>\eta_m</m> and which transforms
+            <m>S_1</m> into a substitution <m>S_2</m> having <m>\alpha_{1m} \neq 0</m>,
+            <m>\gamma_{1m} = \beta_{1m} = \gamma_{12} = \beta_{12} = 0</m>.
+        </p>
+        <p>
+            a) Let <m>\alpha_{12} = \gamma_{12} = 0</m>. If <m>\delta_{12} = 0</m>, the
+            transformed of <m>S_1</m> by <m>M_2</m> gives <m>S_2</m>. If
+            <m>\beta_{12}</m> and <m>\delta_{12}</m> are both not zero, we transform
+            <m>S_1</m> by <m>L'_{2, \varrho}</m>, where
+            <m>\beta_{12} - \varrho \delta_{12} = 0</m>, and obtain <m>S_2</m>.
+        </p>
+        <p>
+            b) Let <m>\alpha_{12}</m> and <m>\gamma_{12}</m> be not both zero.
+            Transforming by <m>M_2</m> when <m>\gamma_{12} \neq 0</m>, we may suppose
+            that <m>\alpha_{12} \neq 0</m> in <m>S_1</m>. Transforming it by
+            <m>L_{2, \varrho}</m>, we can make <m>\gamma_{12} = 0</m>. If then
+            <m>\delta_{12} \neq 0</m>, we transform by <m>L'_{2, \varrho}</m> and make
+            <m>\beta_{12} = 0</m>. Suppose, however, that <m>\delta_{12} = 0</m>. If
+            <m>\delta_{1m} \neq 0</m>, we transform by <m>R_{2, m, \lambda}</m>, where
+            <m>\beta_{12} + \lambda \delta_{1m} = 0</m>, and reach <m>S_2</m>. But if
+            <m>\delta_{1m} = 0</m>, we have <m>S_2</m> if <m>\beta_{12} = 0</m>; while
+            for <m>\beta_{12} \neq 0</m>, we transform by
+            <m>Q_{m, 2, \varrho} M_2</m>, where
+            <m>\alpha_{12} - \varrho \alpha_{1m} = 0</m>, and reach <m>S_2</m>.
+        </p>
+        <p>
+            In an analogous manner, we can determine an Abelian substitution which
+            affects only <m>\xi_3</m>, <m>\eta_3</m>, <m>\xi_m</m>, <m>\eta_m</m> and
+            which transforms <m>S_2</m> into a substitution <m>S_3</m> having
+            <md>
+                <mrow>\alpha_{1m} \neq 0, \quad \gamma_{12} = \beta_{12} = \gamma_{13} = \beta_{13} = \gamma_{1m} = \beta_{1m} = 0.</mrow>
+            </md>
+            Repeating the process, we may also make
+            <md>
+                <mrow>\gamma_{14} = \beta_{14} = \cdots = \gamma_{1\, m-1} = \beta_{1\, m-1} = 0.</mrow>
+            </md>
+            We therefore reach a substitution <m>\overline{S}</m> conjugate with
+            <m>S</m> within the special Abelian group and replacing <m>\xi_1</m>,
+            <m>\eta_1</m> by respectively
+            <md>
+                <mrow>\alpha_{11} \xi_1 + \gamma_{11} \eta_1 + \sum_{j=2}^{m} \alpha_{1j} \xi_j, \quad \beta_{11} \xi_1 + \sum_{j=1}^{m} \delta_{1j} \eta_j \qquad [\alpha_{1m} \neq 0].</mrow>
+            </md>
+        </p>
+        <p>
+            Transforming <m>\overline{S}</m> by <m>Q_{m, 2, \sigma}</m>, where
+            <m>\alpha_{12} - \sigma \alpha_{1m} = 0</m>, we obtain a substitution of the
+            form <m>\overline{S}</m> but having <m>\alpha_{12} = 0</m>. Similarly, we may
+            make <m>\alpha_{13} = \cdots = \alpha_{1\, m-1} = 0</m>. If, in the resulting
+            substitution <m>\overline{S}_1</m>,
+            <!-- page 102 (PDF 118) -->
+            <m>\delta_{12} = \cdots = \delta_{1m} = 0</m>, we have reached
+            <m>\Sigma</m>. If <m>\delta_{1m} \neq 0</m>, we transform
+            <m>\overline{S}_1</m> by <m>Q_{2, m, \sigma}</m>, where
+            <m>\delta_{12} + \sigma \delta_{1m} = 0</m>, and reach a substitution of the
+            form <m>\overline{S}_1</m> but having also <m>\delta_{12} = 0</m>. In a
+            similar manner we make <m>\delta_{13} = \cdots = \delta_{1\, m-1} = 0</m> and
+            reach <m>\Sigma</m>. Finally, if <m>\delta_{1m} = 0</m> but
+            <m>\delta_{12}</m>, <m>\delta_{13}</m>, <m>\dots</m>,
+            <m>\delta_{1\, m-1}</m> are not all zero, we may suppose that
+            <m>\delta_{1\, m-1} \neq 0</m>, first transforming by some
+            <m>P_{i\, m-1}</m>. We then transform it by <m>Q_{i, m-1, \varrho}</m>, for
+            <m>i = 2, 3, \dots, m - 2</m> in succession, and make
+            <md>
+                <mrow>\delta_{12} = \delta_{13} = \cdots = \delta_{1\, m-2} = 0,</mrow>
+            </md>
+            so that we reach <m>\Sigma</m>.
+        </p>
+        <!-- Original: Corollary (§ 120), run-in "Corollary. —" -->
+        <corollary xml:id="ch7-cor-120">
+            <statement>
+                <p>
+                    If <m>\alpha_{1i}</m>, <m>\gamma_{1i}</m>, <m>\beta_{1i}</m>,
+                    <m>\delta_{1i}</m> <m>(i = 2, \dots, m)</m> are not all zero in
+                    <m>S</m>, it is conjugate within <m>SA(2m, p^n)</m> with one of the
+                    two types of substitutions:
+                    <!-- The subscript of the last xi in the first line is worn (zoom z118Sig); read as m, as in the second line -->
+                    <md>
+                        <mrow>\Sigma_1\colon \quad \xi'_1 = \alpha_{11} \xi_1 + \gamma_{11} \eta_1 + \xi_m, \quad \eta'_1 = \beta_{11} \xi_1 + \delta_{11} \eta_1 + \delta \eta_m, \dots</mrow>
+                        <mrow>\Sigma_2\colon \quad \xi'_1 = \alpha_{11} \xi_1 + \gamma_{11} \eta_1 + \xi_m, \quad \eta'_1 = \beta_{11} \xi_1 + \delta_{11} \eta_1 + \eta_{m-1}, \dots</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Since the conjugate substitution <m>\Sigma</m> then has
+            <m>\alpha_{1m} \neq 0</m>, we may transform it by
+            <!-- Here and in the next sentence the page sets the second subscript of T on the line, "T_m, alpha_{1m}" and "T^{-1}_{m-1}, delta_{1 m-1}" (zoom z118T), where T_{m, alpha_{1m}} is meant; kept as printed -->
+            <m>T_m, \alpha_{1m}</m>. Then if <m>\delta_{1\, m-1} = 0</m>, we have
+            <m>\Sigma_1</m>. In the contrary case, we transform also by
+            <m>T_{m-1}^{-1}, \delta_{1\, m-1}</m> and get <m>\Sigma_2</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 121 -->
+    <section xml:id="ch7-art-121">
+        <title/>
+        <!-- Original: Theorem (§ 121), run-in "Theorem. —" -->
+        <theorem xml:id="ch7-thm-121">
+            <statement>
+                <p>
+                    The special Abelian group <m>SA(2m, p^n)</m>, <m>p \gt 2</m>, contains
+                    exactly <m>m</m> sets of conjugate substitutions of period 2. The
+                    <m>r^{\text{th}}</m> set includes
+                    <md>
+                        <mrow>\frac{(p^{n(2m)} - 1)(p^{n(2m-2)} - 1) \dots (p^{n(2m-2r+2)} - 1)}{(p^{n(2r)} - 1)(p^{n(2r-2)} - 1) \dots (p^{2n} - 1)} \cdot p^{2nr(m-r)}</mrow>
+                    </md>
+                    substitutions all conjugate with
+                    <m>T_r \equiv T_{1, -1} T_{2, -1} \dots T_{r, -1}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In order that the special Abelian substitution
+            <xref ref="ch7-eq-75" text="custom">75)</xref> shall be identical with its
+            reciprocal <xref ref="ch7-eq-77" text="custom">77)</xref>, for
+            <m>\mu = 1</m>, it is necessary and sufficient that
+            <md>
+                <mrow>\alpha_{ij} = \delta_{ji}, \quad \gamma_{ij} = -\gamma_{ji}, \quad \beta_{ij} = -\beta_{ji}, \quad (i, j = 1, \dots, m).</mrow>
+            </md>
+            Every substitution of period 2 of <m>SA(2m, p^n)</m>, <m>p \gt 2</m>, has
+            therefore the form
+            <md>
+                <mrow>S \equiv \begin{pmatrix} \alpha_{11} \amp 0 \amp \alpha_{12} \amp \gamma_{12} \amp \dots \amp \alpha_{1m} \amp \gamma_{1m} \\ 0 \amp \alpha_{11} \amp \beta_{12} \amp \delta_{12} \amp \dots \amp \beta_{1m} \amp \delta_{1m} \\ \delta_{12} \amp -\gamma_{12} \amp \alpha_{22} \amp 0 \amp \dots \amp \alpha_{2m} \amp \gamma_{2m} \\ -\beta_{12} \amp \alpha_{12} \amp 0 \amp \alpha_{22} \amp \dots \amp \beta_{2m} \amp \delta_{2m} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \delta_{1m} \amp -\gamma_{1m} \amp \delta_{2m} \amp -\gamma_{2m} \amp \dots \amp \alpha_{mm} \amp 0 \\ -\beta_{1m} \amp \alpha_{1m} \amp -\beta_{2m} \amp \alpha_{2m} \amp \dots \amp 0 \amp \alpha_{mm} \end{pmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            For <m>m = 1</m>, we have <m>\alpha_{11}^2 = 1</m>, so that
+            <m>T_{1, -1}</m> is the only substitution <m>S</m>. In order to prove the
+            first part of our theorem by induction, we assume that every special Abelian
+            substitution in the
+            <!-- page 103 (PDF 119) -->
+            <m>GF[p^n]</m>, <m>p \gt 2</m>, on <m>t \lt m</m> pairs of indices is
+            conjugate within the group <m>SA(2t, p^n)</m> with one of the substitutions
+            <m>T_r</m> <m>(r \leqq t)</m> and proceed to prove that a like result holds
+            for <m>m</m> pairs of indices. In view of
+            <xref ref="ch7-art-120" text="custom">§ 120</xref>, we may suppose that
+            <m>S</m> has one of the three forms <m>\Sigma_1</m>, <m>\Sigma_2</m> or
+            <m>S_1</m>, the latter having
+            <m>\alpha_{1i} = \gamma_{1i} = \beta_{1i} = \delta_{1i} = 0</m>
+            <m>(i = 2, \dots, m)</m>. An <m>S</m> of the form <m>S_1</m> is evidently a
+            product <m>T_{1, \pm 1} S_2</m>, where <m>S_2</m> affects only the
+            <m>m - 1</m> sets of indices <m>\xi_2, \eta_2, \dots, \xi_m, \eta_m</m>. By
+            hypothesis, <m>S_2</m> is conjugate with one of the products, <m>I</m>,
+            <m>T_{2, -1}</m>, <m>T_{2, -1} T_{3, -1}</m>, <m>\dots</m>,
+            <m>T_{2, -1} T_{3, -1} \dots T_{m, -1}</m>. Hence an <m>S</m> of the form
+            <m>S_1</m> is conjugate with some <m>T_r</m> <m>(r = 1, 2, \dots, m)</m>. We
+            proceed to consider <m>\Sigma_1</m> and <m>\Sigma_2</m> in the following
+            three cases.
+        </p>
+        <p>
+            <em>Case</em> a). <m>\delta \neq 0</m> in <m>\Sigma_1</m>. Then <m>S</m> has
+            the form
+            <md>
+                <mrow>\Sigma_1 = \begin{pmatrix} \alpha_{11} \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp 1 \amp 0 \\ 0 \amp \alpha_{11} \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp 0 \amp \delta \\ 0 \amp 0 \amp \alpha_{22} \amp 0 \amp \dots \amp \alpha_{2\, m-1} \amp \gamma_{2\, m-1} \amp \alpha_{2m} \amp \gamma_{2m} \\ 0 \amp 0 \amp 0 \amp \alpha_{22} \amp \dots \amp \beta_{2\, m-1} \amp \delta_{2\, m-1} \amp \beta_{2m} \amp \delta_{2m} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \delta \amp 0 \amp \delta_{2m} \amp -\gamma_{2m} \amp \dots \amp \delta_{m-1\, m} \amp -\gamma_{m-1\, m} \amp \alpha_{mm} \amp 0 \\ 0 \amp 1 \amp -\beta_{2m} \amp \alpha_{2m} \amp \dots \amp -\beta_{m-1\, m} \amp \alpha_{m-1\, m} \amp 0 \amp \alpha_{mm} \end{pmatrix}.</mrow>
+            </md>
+            The Abelian conditions <xref ref="ch7-eq-79" text="custom">79)</xref> give
+            at once
+            <!-- The chain is printed without "= 0" at its end (zoom z119cond); kept as printed -->
+            <md>
+                <mrow>\alpha_{im} = \beta_{im} = \gamma_{im} = \delta_{im} \quad (i = 2, \dots, m - 1), \quad \alpha_{11} + \alpha_{mm} = 0.</mrow>
+            </md>
+            Hence <m>\Sigma_1 \equiv \Sigma'_1 \Sigma''_1</m>, where
+            <m>\Sigma''_1</m> affects only the indices
+            <md>
+                <mrow>\xi_i, \eta_i \qquad (i = 2, \dots, m - 1),</mrow>
+            </md>
+            while <m>\Sigma'_1</m> affects only <m>\xi_1</m>, <m>\eta_1</m>,
+            <m>\xi_m</m>, <m>\eta_m</m>, viz.,
+            <md>
+                <mrow>\Sigma'_1\colon \quad \begin{array}{r|cccc} \amp \xi_1 \amp \eta_1 \amp \xi_m \amp \eta_m \\ \hline \xi'_1 = \amp \alpha_{11} \amp 0 \amp 1 \amp 0 \\ \eta'_1 = \amp 0 \amp \alpha_{11} \amp 0 \amp \delta \\ \xi'_m = \amp \delta \amp 0 \amp -\alpha_{11} \amp 0 \\ \eta'_m = \amp 0 \amp 1 \amp 0 \amp -\alpha_{11}. \end{array}</mrow>
+            </md>
+            By hypothesis <m>\Sigma''_1</m> is conjugate with some product of the
+            <md>
+                <mrow>T_{i, -1} \qquad (i = 2, \dots, m - 1).</mrow>
+            </md>
+            In order to make the induction from one to two pairs of indices, we must
+            prove that <m>\Sigma'_1</m> is conjugate with a product of
+            <m>T_{1, -1}</m> and <m>T_{m, -1}</m>. Transforming <m>\Sigma'_1</m> by
+            <m>Q_{1, m, \sigma}</m>, we obtain the substitution
+            <md>
+                <mrow>\begin{pmatrix} \alpha_{11} + \sigma \delta \amp 0 \amp 1 - 2 \sigma \alpha_{11} - \sigma^2 \delta \amp 0 \\ 0 \amp \alpha_{11} + \sigma \delta \amp 0 \amp \delta \\ \delta \amp 0 \amp -\alpha_{11} - \sigma \delta \amp 0 \\ 0 \amp 1 - 2 \sigma \alpha_{11} - \sigma^2 \delta \amp 0 \amp -\alpha_{11} - \sigma \delta \end{pmatrix}.</mrow>
+            </md>
+            <!-- page 104 (PDF 120) -->
+            Taking <m>\alpha_{11} + \sigma \delta = 0</m> and transforming the resulting
+            substitution by <m>T_{m, \delta}^{-1}</m>, we obtain
+            <m>P_{1m} \equiv (\xi_1 \xi_m)(\eta_1 \eta_m)</m>. The latter is transformed
+            into <m>T_{1, -1}</m> by the following Abelian substitutions (and by no
+            others):
+            <md>
+                <mrow>\begin{pmatrix} \alpha_{11} \amp \gamma_{11} \amp -\alpha_{11} \amp -\gamma_{11} \\ \beta_{11} \amp \delta_{11} \amp -\beta_{11} \amp -\delta_{11} \\ \alpha_{m1} \amp \gamma_{m1} \amp \alpha_{m1} \amp \gamma_{m1} \\ \beta_{m1} \amp \delta_{m1} \amp \beta_{m1} \amp \delta_{m1} \end{pmatrix} \quad \begin{bmatrix} 2 (\alpha_{11} \delta_{11} - \beta_{11} \gamma_{11}) = 1 \\ 2 (\alpha_{m1} \delta_{m1} - \beta_{m1} \gamma_{m1}) = 1 \end{bmatrix}.</mrow>
+            </md>
+            It follows that, if <m>\delta \neq 0</m>, <m>\Sigma_1</m> is conjugate with
+            some <m>T_r</m>.
+        </p>
+        <p>
+            <em>Case</em> b). <m>\delta = 0</m> in <m>\Sigma_1</m>. The Abelian conditions
+            <xref ref="ch7-eq-79" text="custom">79)</xref> now give
+            <md>
+                <mrow>\gamma_{im} = \delta_{im} = 0 \quad (i = 2, \dots, m - 1), \quad \alpha_{11} + \alpha_{mm} = 0, \quad \alpha_{11}^2 = 1.</mrow>
+            </md>
+            Transforming <m>\Sigma_1</m> by <m>Q_{1, m, \lambda}</m>, where
+            <m>1 - 2 \lambda \alpha_{11} = 0</m>, we obtain
+            <md>
+                <mrow>W \equiv \begin{pmatrix} \alpha_{11} \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \\ 0 \amp \alpha_{11} \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \\ 0 \amp 0 \amp \alpha_{22} \amp 0 \amp \dots \amp \alpha_{2m} \amp 0 \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ 0 \amp 0 \amp -\beta_{2m} \amp \alpha_{2m} \amp \dots \amp 0 \amp -\alpha_{11} \end{pmatrix}.</mrow>
+            </md>
+            Hence <m>W = T_{1, \pm 1} W'</m>, where <m>W'</m> affects only
+            <m>\xi_i</m>, <m>\eta_i</m> <m>(i = 2, \dots, m)</m> and may therefore, by
+            hypothesis, be transformed into a product of the <m>T_{j, -1}</m> by an
+            Abelian substitution on the same indices. It will transform <m>W</m> into a
+            product of the <m>T_{j, -1}</m> <m>(j = 1, \dots, m)</m>, which is conjugate
+            with some <m>T_r</m>.
+        </p>
+        <p>
+            <em>Case</em> c). In virtue of the Abelian conditions, <m>\Sigma_2</m> becomes
+            <md>
+                <mrow>\begin{pmatrix} \alpha_{11} \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp 1 \amp 0 \\ 0 \amp \alpha_{11} \amp 0 \amp 0 \amp \dots \amp 0 \amp 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp \alpha_{22} \amp 0 \amp \dots \amp 0 \amp \gamma_{2\, m-1} \amp \alpha_{2m} \amp 0 \\ 0 \amp 0 \amp 0 \amp \alpha_{22} \amp \dots \amp 0 \amp \delta_{2\, m-1} \amp \beta_{2m} \amp 0 \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ 1 \amp 0 \amp \delta_{2\, m-1} \amp -\gamma_{2\, m-1} \amp \dots \amp -\alpha_{11} \amp 0 \amp \alpha_{m-1\, m} \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp -\alpha_{11} \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp -\alpha_{11} \amp 0 \\ 0 \amp 1 \amp -\beta_{2m} \amp \alpha_{2m} \amp \dots \amp 0 \amp \alpha_{m-1\, m} \amp 0 \amp -\alpha_{11} \end{pmatrix}.</mrow>
+            </md>
+            Transforming <m>\Sigma_2</m> by the product
+            <m>Q_{1, m, \lambda} Q_{m-1, 1, \sigma}</m>, where
+            <m>1 - 2 \lambda \alpha_{11} = 0</m>, <m>1 + 2 \sigma \alpha_{11} = 0</m>, we
+            get a similar substitution but having zeros in place of the four elements 1.
+            Since it is of the form <m>W</m>, we may proceed as in case b).
+        </p>
+        <!-- page 105 (PDF 121) -->
+        <p>
+            To complete the proof of our theorem, we note that
+            <md>
+                <mrow>T_1 \equiv T_{1, -1}, \quad T_2 \equiv T_{1, -1} T_{2, -1}, \dots, T_m \equiv T_{1, -1} T_{2, -1} \dots T_{m, -1}</mrow>
+            </md>
+            have the respective characteristic determinants (with parameter <m>K</m>)
+            <md>
+                <mrow>(1 + K)^2 (1 - K)^{2m-2}, \quad (1 + K)^4 (1 - K)^{2m-4}, \dots, (1 + K)^{2m}.</mrow>
+            </md>
+            Hence no two of them are conjugate under linear transformation.
+        </p>
+        <p>
+            The most general substitution of <m>SA(2m, p^n)</m> commutative with
+            <m>T_r</m> is seen to be <m>A \equiv A_r A_{m-r}</m>, where <m>A_r</m> is an
+            arbitrary special Abelian substitution on the indices <m>\xi_i</m>,
+            <m>\eta_i</m> <m>(i = 1, \dots, r)</m> and <m>A_{m-r}</m> an arbitrary one on
+            the indices <m>\xi_i</m>, <m>\eta_i</m> <m>(i = r + 1, \dots, m)</m>. By
+            <xref ref="ch7-art-115" text="custom">§ 115</xref> the number of
+            substitutions <m>A_r</m> and <m>A_{m-r}</m> is respectively
+            <m>SA[2r, p^n]</m> and <m>SA[2m - 2r, p^n]</m>. Dividing
+            <m>SA[2m, p^n]</m> by the product of the foregoing numbers, we obtain the
+            number of substitutions of <m>SA(2m, p^n)</m> conjugate with <m>T_r</m>
+            within the group.
+        </p>
+    </section>
+
+    <!-- Original: § 122 -->
+    <section xml:id="ch7-art-122">
+        <title/>
+        <!-- The page prints this italic heading on a line of its own above "122."; it covers §§ 122-123, so it is set as the first paragraph of § 122 -->
+        <p>
+            <em>Operators of period 2 of <m>A(2m, p^n)</m></em>,
+            <xref ref="ch7-art-122" text="custom">§§ 122</xref><mdash/><xref ref="ch7-art-123" text="custom">123</xref>.
+        </p>
+        <p>
+            By <xref ref="ch7-art-119" text="custom">§ 119</xref>, we obtain the
+            quotient-group <m>A(2m, p^n)</m> by considering as identical <m>S</m> and
+            <m>ST \equiv TS</m>, where <m>S</m> is an arbitrary substitution of
+            <m>SA(2m, p^n)</m> and <m>T</m> is the self-conjugate substitution
+            <m>T_{1, -1} T_{2, -1} \dots T_{m, -1}</m>. In particular, <m>T_r</m> and
+            <m>T_r T</m> become identical in the quotient-group. But the latter is
+            conjugate with <m>T_{m-r}</m>. Furthermore, if <m>s = m/2</m> or
+            <m>(m - 1)/2</m> according as <m>m</m> is even or odd, no two of the operators
+            <m>T_1, T_2, \dots, T_s</m> are conjugate within the quotient-group. The
+            special Abelian substitutions of period 2 lead therefore to just <m>s</m>
+            distinct sets of conjugate operators of <m>A(2m, p^n)</m>, <m>p \gt 2</m>. To
+            complete the study of the operators of period 2 of <m>A(2m, p^n)</m>, it
+            remains to determine the conjugacy of the special Abelian substitutions
+            <m>S</m> for which <m>S^2 = T</m>. Being of period 4, such an <m>S</m> is not
+            conjugate to any <m>T_r</m>. Moreover, no two of the corresponding operators
+            of the quotient-group are conjugate, since that would require one of the
+            four relations
+            <md>
+                <mrow>A^{-1} S A = T_r \text{ or } T T_r, \quad A^{-1} (ST) A = T_r \text{ or } T T_r,</mrow>
+            </md>
+            <m>A</m> being Abelian. But any of these would require that <m>S</m> be
+            conjugate with some <m>T_i</m> within the special Abelian group, whereas
+            their periods are different. Making use of the result of
+            <xref ref="ch7-art-123" text="custom">§ 123</xref>, we may state the
+            theorem:
+        </p>
+        <!-- Original: unnumbered italic statement closing § 122, with no heading -->
+        <theorem xml:id="ch7-thm-122">
+            <statement>
+                <p>
+                    According as <m>m</m> is even or odd, the group <m>A(2m, p^n)</m>,
+                    <m>p \gt 2</m>, has exactly <m>\frac{1}{2} (m + 2)</m> or
+                    <m>\frac{1}{2} (m + 1)</m> distinct sets of conjugate operators of
+                    period 2.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- page 106 (PDF 122) -->
+    <!-- Original: § 123 -->
+    <section xml:id="ch7-art-123">
+        <title/>
+        <!-- Original: Theorem (§ 123), run-in "Theorem. —" -->
+        <theorem xml:id="ch7-thm-123">
+            <statement>
+                <p>
+                    Within the special Abelian group on <m>2m</m> indices in the
+                    <m>GF[p^n]</m>, <m>p \gt 2</m>, every substitution <m>S</m>, such that
+                    <m>S^2 = T</m>, is conjugate with
+                    <m>M \equiv M_1 M_2 \dots M_m</m>.<!-- Original: footnote 1) --><fn xml:id="ch7-fn-conjugates">For the number of conjugates see <xref ref="ch13-ex-8" text="custom">Ex. 8</xref>, end of Ch. VIII.</fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Taking as <m>S</m> the general substitution
+            <xref ref="ch7-eq-75" text="custom">75)</xref>, whose reciprocal is given by
+            <xref ref="ch7-eq-77" text="custom">77)</xref> for <m>\mu = 1</m>, the
+            condition <m>S = S^{-1} T</m> is seen to require
+            <md>
+                <mrow>\alpha_{ij} = -\delta_{ji}, \quad \gamma_{ij} = \gamma_{ji}, \quad \beta_{ij} = \beta_{ji} \quad (i, j = 1, \dots, m).</mrow>
+            </md>
+            The matrix of coefficients of the general <m>S</m> is therefore
+            <md>
+                <mrow>S \equiv \begin{pmatrix} \alpha_{11} \amp \gamma_{11} \amp \alpha_{12} \amp \gamma_{12} \amp \dots \amp \alpha_{1m} \amp \gamma_{1m} \\ \beta_{11} \amp -\alpha_{11} \amp \beta_{12} \amp \delta_{12} \amp \dots \amp \beta_{1m} \amp \delta_{1m} \\ -\delta_{12} \amp \gamma_{12} \amp \alpha_{22} \amp \gamma_{22} \amp \dots \amp \alpha_{2m} \amp \gamma_{2m} \\ \beta_{12} \amp -\alpha_{12} \amp \beta_{22} \amp -\alpha_{22} \amp \dots \amp \beta_{2m} \amp \delta_{2m} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ -\delta_{1m} \amp \gamma_{1m} \amp -\delta_{2m} \amp \gamma_{2m} \amp \dots \amp \alpha_{mm} \amp \gamma_{mm} \\ \beta_{1m} \amp -\alpha_{1m} \amp \beta_{2m} \amp -\alpha_{2m} \amp \dots \amp \beta_{mm} \amp -\alpha_{mm} \end{pmatrix},</mrow>
+            </md>
+            subject to the special Abelian conditions.
+        </p>
+        <p>
+            Take first <m>m = 1</m>. Then <m>S</m> has the form
+            <md>
+                <mrow>S \equiv \begin{pmatrix} \alpha_{11} \amp \gamma_{11} \\ \beta_{11} \amp -\alpha_{11} \end{pmatrix} \qquad [-\alpha_{11}^2 - \beta_{11} \gamma_{11} = 1].</mrow>
+            </md>
+            It is conjugate with a similar substitution in which <m>\alpha_{11} = 0</m>.
+            In fact, if <m>\beta_{11} \neq 0</m>, the transformed of <m>S</m> by
+            <m>L_{1, \lambda}</m> replaces <m>\eta_1</m> by
+            <md>
+                <mrow>\beta_{11} \xi_1 - (\alpha_{11} + \lambda \beta_{11}) \eta_1,</mrow>
+            </md>
+            in which the coefficient of <m>\eta_1</m> may be made zero by choice of
+            <m>\lambda</m>. If <m>\beta_{11} = 0</m>, <m>\gamma_{11} \neq 0</m>, we first
+            transform <m>S</m> by <m>M_1</m> and then proceed as before. If
+            <m>\beta_{11} = \gamma_{11} = 0</m>, we first transform <m>S</m> by
+            <m>L'_{1, \lambda}</m> and obtain a substitution which replaces
+            <m>\eta_1</m> by <m>2 \lambda \alpha_{11} \xi_1 - \alpha_{11} \eta_1</m>, so
+            that the new <m>\beta_{11} \neq 0</m>.
+        </p>
+        <p>
+            With <m>\alpha_{11} = 0</m>, <m>S</m> takes the form
+            <md>
+                <mrow>\begin{pmatrix} 0 \amp \gamma \\ -\gamma^{-1} \amp 0 \end{pmatrix}</mrow>
+            </md>
+            and is the transformed of <m>M_1</m> by the special Abelian substitution
+            <md>
+                <mrow>\begin{pmatrix} \varrho \gamma \amp -\sigma \gamma \\ \sigma \amp \varrho \end{pmatrix} \qquad [\gamma (\varrho^2 + \sigma^2) = 1].</mrow>
+            </md>
+            Indeed, by <xref ref="ch4-art-64" text="custom">§ 64</xref>, there exist
+            solutions in the <m>GF[p^n]</m>, <m>p \gt 2</m>, of
+            <md>
+                <mrow>\varrho^2 + \sigma^2 = 1/\gamma.</mrow>
+            </md>
+        </p>
+        <p>
+            To prove the theorem by induction for <m>m</m> pairs of indices, we assume
+            it true for <m>t</m> pairs of indices <m>t \lt m</m>.
+        </p>
+        <!-- page 107 (PDF 123) -->
+        <p>
+            If <m>\alpha_{1i} = \beta_{1i} = \gamma_{1i} = \delta_{1i} = 0</m>
+            <m>(i = 2, \dots, m)</m>, then <m>S = S_1 S'</m>, where <m>S_1</m> affects
+            only <m>\xi_1</m>, <m>\eta_1</m> and is therefore conjugate with <m>M_1</m>,
+            and where
+            <!-- The page prints S'_1 here (zoom z123S), where the factor S' of S = S_1 S' is meant; kept as printed -->
+            <m>S'_1</m> affects only <m>\xi_i</m>, <m>\eta_i</m> <m>(i = 2, \dots, m)</m>
+            and is, by assumption, conjugate with <m>M_2 M_3 \dots M_m</m>. Hence
+            <m>S</m> is conjugate with <m>M_1 M_2 M_3 \dots M_m</m> within
+            <m>SA(2m, p^n)</m>.
+        </p>
+        <p>
+            In the contrary case, <m>S</m> is conjugate (by
+            <xref ref="ch7-art-120" text="custom">§ 120</xref>) with one of the two
+            substitutions <m>\Sigma_1</m>, <m>\Sigma_2</m>. We consider the following
+            three cases.
+        </p>
+        <p>
+            <em>Case</em> a). If <m>\Sigma_1</m>, with <m>\delta \neq 0</m>, be of the
+            form <m>S</m> above, the Abelian conditions give
+            <md>
+                <mrow>\alpha_{im} = \beta_{im} = \gamma_{im} = \delta_{im} = 0 \quad (i = 2, \dots, m - 1),</mrow>
+                <mrow>\alpha_{mm} = -\alpha_{11}, \quad \gamma_{mm} = -\delta \gamma_{11}, \quad \delta \beta_{mm} = -\beta_{11}.</mrow>
+            </md>
+            Hence <m>\Sigma_1 \equiv \Sigma'_1 \Sigma''_1</m>, where <m>\Sigma'_1</m> has
+            the form
+            <md>
+                <mrow>\Sigma'_1\colon \quad \begin{array}{r|cccc} \amp \xi_1 \amp \eta_1 \amp \xi_m \amp \eta_m \\ \hline \xi'_1 = \amp \alpha_{11} \amp \gamma_{11} \amp 1 \amp 0 \\ \eta'_1 = \amp \beta_{11} \amp -\alpha_{11} \amp 0 \amp \delta \\ \xi'_m = \amp -\delta \amp 0 \amp -\alpha_{11} \amp -\delta \gamma_{11} \\ \eta'_m = \amp 0 \amp -1 \amp -\beta_{11}/\delta \amp \alpha_{11} \end{array}</mrow>
+            </md>
+            while <m>\Sigma''_1</m> affects only <m>\xi_i</m>, <m>\eta_i</m>
+            <m>(i = 2, \dots, m - 1)</m> and is, by assumption, transformed into
+            <m>M_2 M_3 \dots M_{m-1}</m> by some special Abelian substitution affecting
+            only the same indices. We proceed to prove that <m>\Sigma'_1</m> may be
+            transformed into <m>M_1 M_m</m> by a special Abelian substitution on the
+            indices <m>\xi_1</m>, <m>\eta_1</m>, <m>\xi_m</m>, <m>\eta_m</m>. The
+            proposition that <m>\Sigma_1</m> is conjugate with
+            <m>M_1 M_2 \dots M_m</m> under <m>SA(2m, p^n)</m> will then follow.
+        </p>
+        <p>
+            If <m>\beta_{11} = \gamma_{11} = 0</m> in <m>\Sigma'_1</m>, we transform it by
+            <m>N_{1, m, \lambda}</m> and get
+            <md>
+                <mrow>\begin{pmatrix} \alpha_{11} \amp -2\lambda \amp 1 \amp 0 \\ 0 \amp -\alpha_{11} \amp 0 \amp \delta \\ -\delta \amp 0 \amp -\alpha_{11} \amp 2 \lambda \delta \\ 0 \amp -1 \amp 0 \amp \alpha_{11} \end{pmatrix}.</mrow>
+            </md>
+            This is of the form <m>\Sigma'_1</m>, but has <m>\gamma_{11} \neq 0</m>.
+            Next, if <m>\gamma_{11} = 0</m>, <m>\beta_{11} \neq 0</m>, we transform
+            <m>\Sigma'_1</m> by <m>M_1 M_m T_{m, \delta}</m> and get a substitution of the
+            form <m>\Sigma'_1</m> in which, however, <m>\gamma_{11} \neq 0</m>,
+            <m>\beta_{11} = 0</m>. We may therefore assume that
+            <m>\gamma_{11} \neq 0</m> in <m>\Sigma'_1</m>. Transforming it by
+            <m>L'_{1, \lambda} L'_{m, \lambda/\delta}</m>, where
+            <m>\lambda \equiv \alpha_{11} / \gamma_{11}</m>, we get a substitution of the
+            form
+            <md>
+                <mrow>V \equiv \begin{pmatrix} 0 \amp \gamma_{11} \amp 1 \amp 0 \\ \beta \amp 0 \amp 0 \amp \delta \\ -\delta \amp 0 \amp 0 \amp -\delta \gamma_{11} \\ 0 \amp -1 \amp -\beta/\delta \amp 0 \end{pmatrix}.</mrow>
+            </md>
+            <!-- page 108 (PDF 124) -->
+            If <m>\beta = 0</m>, then <m>\delta = 1</m> and the transformed of <m>V</m>
+            by
+            <!-- The page sets the last subscript of R on the line, "R_{1,m}, -gamma_11^{-1}", as with T on p. 102; kept as printed -->
+            <m>R_{1, m}, -\gamma_{11}^{-1}</m> gives
+            <md>
+                <mrow>W \equiv \begin{pmatrix} 0 \amp \gamma_{11} \amp 0 \amp 0 \\ -\gamma_{11}^{-1} \amp 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp -\delta \gamma_{11} \\ 0 \amp 0 \amp \gamma_{11}^{-1} \delta^{-1} \amp 0 \end{pmatrix}.</mrow>
+            </md>
+            If <m>\beta \neq 0</m>, the transformed of <m>V</m> by
+            <m>N_{1, m, \delta/\beta}</m> gives a substitution of the form <m>W</m>.
+            Since <m>W</m> is the product of a substitution on the indices
+            <m>\xi_1</m>, <m>\eta_1</m> and a substitution on the indices
+            <m>\xi_m</m>, <m>\eta_m</m>, it is conjugate with <m>M_1 M_m</m>.
+        </p>
+        <p>
+            <em>Case</em> b). If <m>\Sigma_1</m>, with <m>\delta = 0</m>, be of the form
+            <m>S</m>, the Abelian conditions give
+            <md>
+                <mrow>\beta_{11} = \gamma_{mm} = 0, \quad \alpha_{11} + \alpha_{mm} = 0, \quad \gamma_{im} = \delta_{im} = 0 \quad (i = 2, \dots, m - 1).</mrow>
+            </md>
+            Transforming <m>\Sigma_1</m> by <m>L_{1, \sigma}</m>, where
+            <m>\gamma_{11} - 2 \sigma \alpha_{11} = 0</m>, we get
+            <md>
+                <mrow>\Sigma'_1 \equiv \begin{pmatrix} \alpha_{11} \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp 1 \amp 0 \\ 0 \amp -\alpha_{11} \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp \alpha_{22} \amp \gamma_{22} \amp \dots \amp \alpha_{2\, m-1} \amp \gamma_{2\, m-1} \amp \alpha_{2m} \amp 0 \\ 0 \amp 0 \amp \beta_{22} \amp -\alpha_{22} \amp \dots \amp \beta_{2\, m-1} \amp \delta_{2\, m-1} \amp \beta_{2m} \amp 0 \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ 0 \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp -\alpha_{11} \amp 0 \\ 0 \amp -1 \amp \beta_{2m} \amp -\alpha_{2m} \amp \dots \amp \beta_{m-1\, m} \amp -\alpha_{m-1\, m} \amp \beta_{mm} \amp \alpha_{11} \end{pmatrix}.</mrow>
+            </md>
+            Transforming <m>\Sigma'_1</m> by <m>Q_{1, m, \sigma}</m>, we obtain a
+            substitution <m>\Sigma''_1</m> which differs from <m>\Sigma'_1</m> only in
+            having the coefficients <m>\pm 1</m> replaced by
+            <m>\pm (1 - 2 \sigma \alpha_{11})</m>. By choice of <m>\sigma</m>, the latter
+            may be made zero. Hence <m>\Sigma''_1 \equiv S_1 S'</m>, where <m>S_1</m>
+            affects only <m>\xi_1</m>, <m>\eta_1</m> and is therefore conjugate with
+            <m>M_1</m>, while <m>S'</m> affects only <m>\xi_i</m>, <m>\eta_i</m>
+            <m>(i = 2, \dots, m)</m> and is, by assumption, conjugate with
+            <m>M_2 M_3 \dots M_m</m>. Hence <m>\Sigma''_1</m> is conjugate with
+            <md>
+                <mrow>M_1 M_2 \dots M_m.</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Case</em> c). If <m>\Sigma_2</m> be an Abelian substitution of the form
+            <m>S</m>, it becomes
+            <md>
+                <mrow>\Sigma_2 \equiv \begin{pmatrix} \alpha_{11} \amp \gamma_{11} \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp 1 \amp 0 \\ \beta_{11} \amp -\alpha_{11} \amp 0 \amp 0 \amp \dots \amp 0 \amp 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp \alpha_{22} \amp \gamma_{22} \amp \dots \amp 0 \amp \gamma_{2\, m-1} \amp \alpha_{2m} \amp 0 \\ 0 \amp 0 \amp \beta_{22} \amp -\alpha_{22} \amp \dots \amp 0 \amp \delta_{2\, m-1} \amp \beta_{2m} \amp 0 \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ -1 \amp 0 \amp -\delta_{2\, m-1} \amp \gamma_{2\, m-1} \amp \dots \amp -\alpha_{11} \amp \gamma_{m-1\, m-1} \amp \alpha_{m-1\, m} \amp -\gamma_{11} \\ 0 \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp \alpha_{11} \amp -\beta_{11} \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp -\gamma_{11} \amp -\alpha_{11} \amp 0 \\ 0 \amp -1 \amp \beta_{2m} \amp -\alpha_{2m} \amp \dots \amp -\beta_{11} \amp -\alpha_{m-1\, m} \amp \beta_{mm} \amp \alpha_{11} \end{pmatrix}.</mrow>
+            </md>
+            <!-- page 109 (PDF 125) -->
+            Suppose first that <m>\alpha_{11} = 0</m>, so that
+            <m>-\beta_{11} \gamma_{11} = 1</m>. Transforming <m>\Sigma_2</m> by
+            <m>R_{1, m, \lambda}</m>, where <m>1 + \lambda \gamma_{11} = 0</m>, we reach a
+            substitution equal to a product <m>S_1 S'</m>, where <m>S_1</m> affects
+            <m>\xi_1</m>, <m>\eta_1</m> only and <m>S'</m> affects
+            <md>
+                <mrow>\xi_i, \eta_i \qquad (i = 2, \dots, m)</mrow>
+            </md>
+            only.
+        </p>
+        <p>
+            Suppose, however, that <m>\alpha_{11} \neq 0</m>. Transforming
+            <m>\Sigma_2</m> by <m>L_{m-1, \varrho}</m>,
+            <md>
+                <mrow>\gamma_{m-1\, m-1} + 2 \varrho \alpha_{11} = 0,</mrow>
+            </md>
+            we obtain a substitution <m>\Sigma'_2</m> of the form <m>\Sigma_2</m> and
+            having <m>\gamma_{m-1\, m-1} = 0</m>. Transforming <m>\Sigma'_2</m> by
+            <m>L'_{m, \varrho}</m>, where <m>\beta_{mm} - 2 \varrho \alpha_{11} = 0</m>,
+            we obtain a substitution <m>\Sigma''_2</m> of the form <m>\Sigma_2</m>, but
+            having <m>\beta_{mm} = \gamma_{m-1\, m-1} = 0</m>.
+        </p>
+        <p>
+            If <m>\beta_{11} = \gamma_{11} = 0</m>, we transform <m>\Sigma''_2</m> by
+            <m>Q_{m-1, 1, \lambda}</m>, where <m>1 - 2 \lambda \alpha_{11} = 0</m>, and
+            afterwards by <m>Q_{1, m, \varrho}</m>, where
+            <m>1 - 2 \varrho \alpha_{11} = 0</m>, and obtain a product <m>S_1 S'</m>,
+            where <m>S_1</m> affects only <m>\xi_1</m>, <m>\eta_1</m> and <m>S'</m>
+            affects only <m>\xi_i</m>, <m>\eta_i</m> <m>(i \gt 1)</m>.
+        </p>
+        <p>
+            If <m>\gamma_{11} = 0</m>, <m>\beta_{11} \neq 0</m>, we transform
+            <m>\Sigma''_2</m> by <m>P_{m-1\, m} M_1 M_{m-1} M_m</m> and get
+            <md>
+                <mrow>\begin{pmatrix} -\alpha_{11} \amp -\beta_{11} \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp 1 \amp 0 \\ 0 \amp \alpha_{11} \amp 0 \amp 0 \amp \dots \amp 0 \amp 1 \amp 0 \amp 0 \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ -1 \amp 0 \amp \beta_{2m} \amp -\alpha_{2m} \amp \dots \amp \alpha_{11} \amp 0 \amp -\alpha_{m-1\, m} \amp \beta_{11} \\ 0 \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp -\alpha_{11} \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp \beta_{11} \amp \alpha_{11} \amp 0 \\ 0 \amp -1 \amp \delta_{2\, m-1} \amp -\gamma_{2\, m-1} \amp \dots \amp 0 \amp \alpha_{m-1\, m} \amp 0 \amp -\alpha_{11} \end{pmatrix}</mrow>
+            </md>
+            which has the form of <m>\Sigma''_2</m> with <m>\gamma_{11} \neq 0</m>. We
+            therefore treat the latter case only. Transforming <m>\Sigma''_2</m> by
+            <m>L'_{m, \varrho}</m>, where
+            <md>
+                <mrow>\alpha_{m-1\, m} + \varrho \gamma_{11} = 0,</mrow>
+            </md>
+            we obtain a substitution <m>U</m> of the form <m>\Sigma_2</m>, but having
+            <m>\alpha_{m-1\, m}</m> and <m>\gamma_{m-1\, m-1}</m> both zero. Transforming
+            <m>U</m> by <m>R_{m-1, m, \lambda} L'_{1, -\lambda}</m>, where
+            <m>\alpha_{11} + \lambda \gamma_{11} = 0</m>, we get a substitution of the
+            form
+            <md>
+                <mrow>\begin{pmatrix} 0 \amp \gamma_{11} \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp 1 \amp 0 \\ -1/\gamma_{11} \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp 1 \amp 0 \amp 0 \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ -1 \amp 0 \amp -\delta_{2\, m-1} \amp \gamma_{2\, m-1} \amp \dots \amp 0 \amp 0 \amp 0 \amp -\gamma_{11} \\ 0 \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp 1/\gamma_{11} \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp -\gamma_{11} \amp 0 \amp 0 \\ 0 \amp -1 \amp \beta_{2m} \amp -\alpha_{2m} \amp \dots \amp 1/\gamma_{11} \amp 0 \amp \beta_{mm} \amp 0 \end{pmatrix}.</mrow>
+            </md>
+            Transforming this by <m>R_{1, m, \lambda}</m>, where
+            <m>1 + \lambda \gamma_{11} = 0</m>, we get a similar substitution with the
+            elements <m>\pm 1</m> replaced by zeros, and therefore the product of a
+            substitution on <m>\xi_1</m>, <m>\eta_1</m> by a substitution on the indices
+            <m>\xi_i</m>, <m>\eta_i</m> <m>(i = 2, \dots, m)</m>. It is therefore
+            conjugate with
+            <md>
+                <mrow>M_1 M_2 \dots M_m.</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
