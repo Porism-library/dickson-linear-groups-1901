@@ -166,7 +166,7 @@
             A set of elements <m>u_1, u_2, \dots, u_\sigma</m>, which may be combined by
             addition subject to the formal laws
             <md>
-                <mrow>u_i + u_j = u_j + u_i, \quad u_i + (u_j + u_k) = (u_i + u_j) + u_k,</mrow>
+                <mrow>u_i + u_j = u_j + u_i; \quad u_i + (u_j + u_k) = (u_i + u_j) + u_k,</mrow>
             </md>
             such that the sum of any two elements is likewise an element of the set is
             called an <em>additive-field</em>. If two elements <m>u_i</m> and
@@ -303,7 +303,7 @@
             <m>P(x)</m> and write
             <!-- Original: 4_1) -->
             <md>
-                <mrow xml:id="ch1-eq-4-1">F(x) \equiv f(x) \quad [\operatorname{modd} p,\ P(x)]. \tag{4_1}</mrow>
+                <mrow xml:id="ch1-eq-4-1">F(x) \equiv f(x) \quad [\operatorname{modd} p,\ P(x)]. \tag{$4_1$}</mrow>
             </md>
             <!-- page 7 (PDF 23) -->
             The totality of functions <m>F(x)</m> obtained by giving to the polynomials
@@ -471,7 +471,7 @@
             The proof of the existence of a function of degree <m>n</m> irreducible
             modulo <m>p</m> and hence of the existence of a Galois Field of order
             <m>p^n</m>, for every prime <m>p</m> and integer <m>n</m>, will be given in
-            §§ 19<mdash/>27<!-- XREF: ch2, §§ 19-27 (ch2-art-19 to ch2-art-27) -->. We
+            <xref ref="ch2-art-19" text="custom">§§ 19</xref><mdash/><xref ref="ch2-art-27" text="custom">27</xref>. We
             will first prove that no other finite fields exist and that not more than
             one Galois Field of a given order <m>p^n</m> exists.
         </p>
@@ -858,8 +858,9 @@
             We may now recognize in our <m>F[s]</m> the abstract form of a Galois Field
             of order <m>s = p^n</m>. Indeed, by
             <xref ref="ch1-art-11" text="custom">§ 11</xref>, the primitive root
-            <m>w</m> satisfies an equation of degree <m>k \leqq n</m>,
+            <m>w</m> satisfies an equation of degree <m>k \leqq n</m>.
             <!-- The page sets "=" above "<" (k ≦ n); written \leqq -->
+            <!-- As printed: a period after "k ≦ n", though the sentence continues (§ 11 prints a comma here); kept -->
             <md>
                 <mrow>W_k(x) = 0,</mrow>
             </md>
@@ -883,7 +884,7 @@
             <m>w</m> satisfying an equation <m>W_n(x) = 0</m>, of degree <m>n</m>,
             belonging to and irreducible in the <m>F[p]</m>. The function <m>W_n(x)</m>
             divides <m>x^{p^n} - x</m> in the
-            <m>F[p]</m><!-- Original: footnote 1) --><fn xml:id="ch1-fn-another-proof">Another proof is given in § 23<!-- XREF: ch2, § 23 (ch2-art-23) -->.</fn>.
+            <m>F[p]</m><!-- Original: footnote 1) --><fn xml:id="ch1-fn-another-proof">Another proof is given in <xref ref="ch2-art-23" text="custom">§ 23</xref>.</fn>.
             We may, indeed, apply in the <m>F[p]</m> Euclid's process for finding the
             greatest common divisor of these functions. If there were no common factor,
             we would ultimately reach as a remainder a constant, whereas the process may
