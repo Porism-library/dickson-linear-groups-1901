@@ -1,0 +1,27 @@
+entry: preface
+decisions:
+  - pdf_page: 10
+    where: "list of references, Serret item"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "\"Algèbre supérieure\" is printed in roman; pubtitle markup removed"
+  - pdf_page: 10
+    where: "list of references, Jordan item"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "\"Traité des substitutions\" is printed in roman; pubtitle markup removed"
+  - pdf_page: 10
+    where: "list of references, Moore item"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "\"Congress Mathematical Papers\" is printed in roman (only Bull. Amer. Math. Soc. is italic); pubtitle markup removed"
+  - pdf_page: 10
+    where: "list of references, Borel et Drach item"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "\"Théorie des nombres et algèbre supérieure\" is printed in roman; pubtitle markup removed"
+summary: "All four findings were confirmed on PDF page 10: the book titles are set in roman, so their pubtitle markup (which renders in italics) was removed. No other changes were made."
