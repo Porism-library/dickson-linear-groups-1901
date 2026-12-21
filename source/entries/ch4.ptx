@@ -178,6 +178,8 @@
             <md>
                 <mrow>\eta^2 + \alpha_1 \alpha_2 \xi_2^2 = \alpha_1 \varkappa.</mrow>
             </md>
+        </p>
+        <p>
             1<degree/>. If <m>-\alpha_1 \alpha_2 = \lambda^2</m>, a square <m>\neq 0</m> in the
             <m>GF[p^n]</m>, we set
             <md>
@@ -288,6 +290,8 @@
             <md>
                 <mrow>\alpha_1 \xi_1^2 + \alpha_2 \xi_2^2 = \eta, \quad \alpha_3 \xi_3^2 + \cdots + \alpha_{2m} \xi_{2m}^2 = \varkappa - \eta.</mrow>
             </md>
+        </p>
+        <p>
             1<degree/>. Let <m>\varkappa \neq 0</m>. For each of the <m>p^n - 2</m> values of
             <m>\eta</m> different from <m>\varkappa</m> and 0, the first equation has
             <m>p^n - \lambda</m> sets of solutions, while by hypothesis the second has
@@ -409,7 +413,9 @@
                 <mrow>3^{\circ}.\ \xi^2 = \alpha \neq 0, \quad \eta^2 = \alpha + 1 \neq 0,</mrow>
             </md>
             giving <m>4S</m> sets of solutions <m>\xi</m>, <m>\eta</m>.
-            <!-- page 49 (PDF 65) -->
+        </p>
+        <!-- page 49 (PDF 65) -->
+        <p>
             Hence, if <m>-1</m> be a square, we have
             <md>
                 <mrow>p^n - 1 = 2 + 2 + 4S, \quad N + S + 1 = \frac{1}{2}(p^n - 1).</mrow>
@@ -573,7 +579,7 @@
             Field</em> of the additive-group <m>[\lambda_1, \dots, \lambda_m]</m>. Every
             <!-- The prime of k' is covered by a blot (zoom p67kp); read k' from the next sentence -->
             <m>GF[p^{k'}]</m> included within the <m>GF[p^k]</m> is called <em>a multiplier
-            Galois Field</em> of the additive-group. By § 23<!-- XREF: ch2, § 23 -->,
+            Galois Field</em> of the additive-group. By <xref ref="ch2-art-23" text="custom">§ 23</xref>,
             <m>k'</m> is a divisor of <m>k</m> and <m>k</m> a divisor of <m>n</m>.
         </p>
         <!-- Original: unlabelled statement set in italics (§ 70), followed by "In proof," -->
