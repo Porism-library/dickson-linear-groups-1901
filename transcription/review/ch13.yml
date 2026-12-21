@@ -1,0 +1,39 @@
+entry: ch13
+decisions:
+  - pdf_page: 213
+    where: "§ 199, source comment before “We first prove”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Zoom shows the two strokes of = set above > in m ≧ 3; the comment said 'under'. Comment corrected; \\geqq unchanged."
+  - pdf_page: 215
+    where: "§ 199, source comment before the final transformation"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The final (i = 1, . . ., m − 2) shows an ordinary ellipsis, not the two dots the comment described. The wrong clause was removed from the comment; the math (\\dots) is unchanged."
+  - pdf_page: 216
+    where: "§ 200, “It follows that S takes the form”"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "At full zoom only a single small mid-height dot follows 'form'. There is no lower dot, so it is not a colon but a stray mark, and it does not affect the sense. Kept without punctuation."
+  - pdf_page: 218
+    where: "§ 202(b), end of the final display"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page does print 'f.₁', but the existing source comment already records it. Writing f_1. is the sensible reading; TeX cannot set a period between a letter and its subscript in any meaningful way."
+  - pdf_page: 227
+    where: "§ 208, display Σ = Q_{2,m,ϰ} T Q_{2,m,1}"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already ends with the period: '\\varkappa \\equiv \\beta_{mm} / \\beta_{m2}.'"
+  - pdf_page: 232
+    where: "§ 210, Ex. 5, label c) of the display α_{ji} = δ_{ji}"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The book renders printed 'N)' labels as PreTeXt's '(N)' numbers (190) and onward use number=\"yes\"). \\tag{c} is the same treatment for a letter label, an '<!-- Original: c) -->' comment records the print, and the cross-reference text keeps 'c)'."
+summary: "Codex's six minor findings were checked on the scan; Claude reported none. Two inaccurate source comments were corrected (pp. 213, 215). The other four were rejected: one is a stray dot, not a colon, one misprint is already recorded in a comment, one period is already present, and the c) tag follows the book's equation-label treatment. Nothing remains open."
