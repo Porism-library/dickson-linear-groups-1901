@@ -1,0 +1,52 @@
+entry: ch15
+decisions:
+  - pdf_page: 241
+    where: "§ 214, form S-bar, last term of the ζ'_{0j} line"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed: the glyph after λ is ink-damaged (the dot of the i blotted, a stray vertical stroke beside it), not a prime. Every parallel term and the derived expressions on p. 242 (Σ[α'_{2i} …] λ_i) have λ_i; the existing comment already records the damage."
+  - pdf_page: 245
+    where: "§ 216, \"Let T' denote\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Zoom shows a T with a faint, partly broken crossbar. The argument requires T' (the transformation named on the line above; T' τ follows). The existing comment records the faint bar."
+  - pdf_page: 246
+    pdf_pages: [246, 253, 254, 255]
+    where: "§ 217 sets a), b), c); § 222 totals a)–e)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints the labels as a), b), c) (and a)–e) in § 222); \\tag{x} rendered (x). Changed to \\tag*{x)}, as ch10 already does for 120). The xrefs keep their custom text."
+  - pdf_page: 249
+    where: "§ 218, general-case array of H_0"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page has a full-width row of continuation dots below the closed box. Added it as a dotted mrow after the array."
+  - pdf_page: 250
+    where: "§ 218, \"The matrix of the coefficients of H_0\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already has \\mathsf{H}_0 here. Italic H_0 begins in § 219, and a comment there says so."
+  - pdf_page: 250
+    where: "§ 219, last row of D_{λ_3}"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The scan's right edge cuts off after \"+1\". The closing parenthesis and bar are supplied from the pattern of D_{λ_1}, D_{λ_2}, and an existing comment records this. The reading is certain, so nothing changes."
+  - pdf_page: 252
+    where: "§ 221, matrix (α_{ij})"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Zoom shows tall built-up parentheses with no middle point, not braces. Changed \\left\\{ … \\right\\} to \\left( … \\right)."
+  - pdf_page: 256
+    where: "§ 223, footnote 1 to the table of canonical substitutions"
+    reviewers: [codex, checks]
+    severity: minor
+    verdict: rejected
+    note: "The footnote does display x' = αx, y' = βy, z' = γz, w' = γ(w + z) on its own line. It is transcribed as a <tn> in the table (PreTeXt allows no footnote there), and a tn takes inline content only, so the display can't be expressed. The rest of the page is the table, with no other displayed formulas."
+summary: "Three findings were real and are fixed: the a)–e) label style on pp. 246 and 253–255, the missing row of continuation dots under the general H_0 array (p. 249), and parentheses instead of braces on the matrix of § 221 (p. 252). The other findings were rejected after zooming: damaged glyphs whose reading is settled by context, an H_0 already in sans-serif, a clipped closing already documented, and a footnote display that a table note cannot hold."

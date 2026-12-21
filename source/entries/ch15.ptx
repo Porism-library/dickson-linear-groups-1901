@@ -530,9 +530,9 @@
             integers
             <!-- Original: labels a), b), c) -->
             <md>
-                <mrow xml:id="ch15-set-a">1, \ a_1 + 1, \ a_1 + a_2 + 1, \dots, \ a_1 + a_2 + \cdots + a_r + 1; \tag{a}</mrow>
-                <mrow xml:id="ch15-set-b">1, \ b_1 + 1, \ b_1 + b_2 + 1, \dots, \ b_1 + b_2 + \cdots + b_s + 1; \tag{b}</mrow>
-                <mrow xml:id="ch15-set-c">1, \ c_1 + 1, \ c_1 + c_2 + 1, \dots, \ c_1 + c_2 + \cdots + c_t + 1. \tag{c}</mrow>
+                <mrow xml:id="ch15-set-a">1, \ a_1 + 1, \ a_1 + a_2 + 1, \dots, \ a_1 + a_2 + \cdots + a_r + 1; \tag*{a)}</mrow>
+                <mrow xml:id="ch15-set-b">1, \ b_1 + 1, \ b_1 + b_2 + 1, \dots, \ b_1 + b_2 + \cdots + b_s + 1; \tag*{b)}</mrow>
+                <mrow xml:id="ch15-set-c">1, \ c_1 + 1, \ c_1 + c_2 + 1, \dots, \ c_1 + c_2 + \cdots + c_t + 1. \tag*{c)}</mrow>
             </md>
             Also let <m>A</m> denote any integer <m>\leqq \alpha</m> not an <m>a</m>,
             <m>B</m> any integer <m>\leqq \beta</m> not a <m>b</m>, <m>C</m> any integer
@@ -755,6 +755,7 @@
             In the general case, <m>\mathsf{H}_0</m> is seen to take the form:
             <md>
                 <mrow>\begin{array}{r|cccc|ccc|} \amp \eta_{0\,1} \amp \eta_{0\,2} \amp \eta_{0\,3} \amp \dots\, \eta_{0\,a_1} \amp \eta_{0\,a_1+1} \amp \eta_{0\,a_1+2} \amp \dots\, \eta_{0\,a_1+a_2} \\ \hline \eta'_{0\,1} = \amp \delta_{11} \amp 0 \amp 0 \amp \dots\, 0 \amp \delta_{1\,a_1+1} \amp 0 \amp \dots\, 0 \\ \eta'_{0\,2} = \amp \delta_{21} \amp \delta_{11} \amp 0 \amp \dots\, 0 \amp \delta_{2\,a_1+1} \amp \delta_{1\,a_1+1} \amp \dots\, 0 \\ \eta'_{0\,3} = \amp \delta_{31} \amp \delta_{21} \amp \delta_{11} \amp \dots\, 0 \amp \delta_{3\,a_1+1} \amp \delta_{2\,a_1+1} \amp \dots\, 0 \\ \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \\ \eta'_{0\,a_1} = \amp \delta_{a_1\,1} \amp \delta_{a_1-1\,1} \amp \delta_{a_1-2\,1} \amp \dots\, \delta_{11} \amp \delta_{a_1\,a_1+1} \amp \delta_{a_1-1\,a_1+1} \amp \dots\, \delta'' \\ \hline \eta'_{0\,a_1+1} = \amp \delta_{a_1+1\,1} \amp 0 \amp 0 \amp \dots\, 0 \amp \delta_{a_1+1\,a_1+1} \amp 0 \amp \dots\, 0 \\ \eta'_{0\,a_1+2} = \amp \delta_{a_1+2\,1} \amp \delta_{a_1+1\,1} \amp 0 \amp \dots\, 0 \amp \delta_{a_1+2\,a_1+1} \amp \delta_{a_1+1\,a_1+1} \amp \dots\, 0 \\ \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \\ \eta'_{0\,a_1+a_2} = \amp \delta_{a_1+a_2\,1} \amp \delta_{a_1+a_2-1\,1} \amp \delta_{a_1+a_2-2\,1} \amp \dots\, \delta' \amp \delta_{a_1+a_2\,a_1+1} \amp \delta_{a_1+a_2-1\,a_1+1} \amp \dots\, \delta_{a_1+1\,a_1+1} \\ \hline \end{array}</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
             </md>
             If <m>a_1 = a_2</m>, <m>\delta' = \delta_{a_1+1\,1}</m> and
             <m>\delta'' = \delta_{1\,a_1+1}</m>. If <m>a_1 \gt a_2</m>, we have
@@ -946,7 +947,7 @@
             preassigned marks of the <m>GF[p^n]</m> such that <m>\alpha_m \neq 0</m>. The
             required substitution is
             <md>
-                <mrow>(\alpha_{ij}) \equiv \left\{ \begin{matrix} \alpha_1 \amp \alpha_2 \amp \alpha_3 \dots \alpha_{m-1} \amp \alpha_m \\ 1 \amp 0 \amp 0 \dots 0 \amp 0 \\ 0 \amp 1 \amp 0 \dots 0 \amp 0 \\ 0 \amp 0 \amp 1 \dots 0 \amp 0 \\ \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \\ 0 \amp 0 \amp 0 \dots 1 \amp 0 \end{matrix} \right\}.</mrow>
+                <mrow>(\alpha_{ij}) \equiv \left( \begin{matrix} \alpha_1 \amp \alpha_2 \amp \alpha_3 \dots \alpha_{m-1} \amp \alpha_m \\ 1 \amp 0 \amp 0 \dots 0 \amp 0 \\ 0 \amp 1 \amp 0 \dots 0 \amp 0 \\ 0 \amp 0 \amp 1 \dots 0 \amp 0 \\ \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \\ 0 \amp 0 \amp 0 \dots 1 \amp 0 \end{matrix} \right).</mrow>
             </md>
         </p>
     </section>
@@ -1006,7 +1007,7 @@
             is therefore
             <!-- Original: a) -->
             <md>
-                <mrow xml:id="ch15-count-a">\frac{1}{3} (p^{3n} - p^n) (p^{3n} - p^n) (p^{3n} - p^{2n}). \tag{a}</mrow>
+                <mrow xml:id="ch15-count-a">\frac{1}{3} (p^{3n} - p^n) (p^{3n} - p^n) (p^{3n} - p^{2n}). \tag*{a)}</mrow>
             </md>
         </p>
         <p>
@@ -1027,7 +1028,7 @@
             <m>G_3</m> reducible to the canonical forms <m>B</m> is
             <!-- Original: b) -->
             <md>
-                <mrow xml:id="ch15-count-b">\frac{1}{2} (p^{2n} - p^n) (p^n - 1) (p^{3n} - 1) p^{3n}. \tag{b}</mrow>
+                <mrow xml:id="ch15-count-b">\frac{1}{2} (p^{2n} - p^n) (p^n - 1) (p^{3n} - 1) p^{3n}. \tag*{b)}</mrow>
             </md>
         </p>
         <p>
@@ -1074,7 +1075,7 @@
             reducible to the canonical forms <m>C</m> is thus
             <!-- Original: c) -->
             <md>
-                <mrow xml:id="ch15-count-c">\begin{aligned} \amp (p^n - 1) + (p^{3n} - 1) (p^n - 2) p^{2n} \\ \amp \qquad + \frac{1}{6} (p^n - 2) (p^n - 3) (p^{3n} - 1) (p^n + 1) p^{3n}. \end{aligned} \tag{c}</mrow>
+                <mrow xml:id="ch15-count-c">\begin{aligned} \amp (p^n - 1) + (p^{3n} - 1) (p^n - 2) p^{2n} \\ \amp \qquad + \frac{1}{6} (p^n - 2) (p^n - 3) (p^{3n} - 1) (p^n + 1) p^{3n}. \end{aligned} \tag*{c)}</mrow>
             </md>
         </p>
         <p>
@@ -1096,7 +1097,7 @@
             is thus
             <!-- Original: d) -->
             <md>
-                <mrow xml:id="ch15-count-d">(p^n - 1) (p^{3n} - 1) (p^n + 1) + (p^n - 1) (p^n - 2) (p^{3n} - 1) (p^n + 1) p^{2n}. \tag{d}</mrow>
+                <mrow xml:id="ch15-count-d">(p^n - 1) (p^{3n} - 1) (p^n + 1) + (p^n - 1) (p^n - 2) (p^{3n} - 1) (p^n + 1) p^{2n}. \tag*{d)}</mrow>
             </md>
         </p>
         <p>
@@ -1109,7 +1110,7 @@
             The number of substitutions reducible to the canonical forms <m>E</m> is
             <!-- Original: e) -->
             <md>
-                <mrow xml:id="ch15-count-e">(p^n - 1) (p^{3n} - 1) (p^{2n} - 1) p^n. \tag{e}</mrow>
+                <mrow xml:id="ch15-count-e">(p^n - 1) (p^{3n} - 1) (p^{2n} - 1) p^n. \tag*{e)}</mrow>
             </md>
         </p>
         <p>
