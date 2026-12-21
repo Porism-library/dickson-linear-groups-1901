@@ -1,8 +1,2722 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VII. Linear homogeneous group in the GF[p^n], p &gt; 2, defined by a quadratic invariant -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Linear homogeneous group in the GF[p^n], p &gt; 2, defined by a quadratic invariant</title>
-    <p>
-        Not yet transcribed (printed pages 156-197).
-    </p>
+    <!-- page 156 (PDF 172) -->
+    <!-- The heading prints "LINEAR HOMOGENEOUS GROUP IN THE GF[p^n], p > 2, DEFINED BY A QUADRATIC INVARIANT.1)"; its footnote hangs on the first words of § 166, since a title can hold no footnote -->
+    <title>Linear homogeneous group in the <m>GF[p^n]</m>, <m>p \gt 2</m>, defined by a quadratic invariant</title>
+    <!-- The running head prints "LINEAR GROUP WITH QUADRATIC INVARIANT." -->
+    <shorttitle>Linear group with quadratic invariant</shorttitle>
+
+    <!-- Original: § 166 -->
+    <section xml:id="ch12-art-166">
+        <title/>
+        <p>
+            Any quadratic form<!-- Original: footnote 1) on the chapter heading --><fn xml:id="ch12-fn-heading">The results of this chapter were given by the author in the <pubtitle>American Journal of Mathematics</pubtitle>, vol. 21 (1899), pp. 193<mdash/>256, and partially in earlier papers there cited. For the case <m>n = 1</m>, the order of the first orthogonal group was determined by Jordan, Traité, pp. 161<mdash/>170.</fn>
+            with coefficients in the <m>GF[p^n]</m>, <m>p \gt 2</m>,
+            <md>
+                <mrow>f \equiv \alpha_{11} \xi_1^2 + 2 \alpha_{12} \xi_1 \xi_2 + \alpha_{22} \xi_2^2 + 2 \alpha_{13} \xi_1 \xi_3 + \cdots + \alpha_{mm} \xi_m^2</mrow>
+            </md>
+            may, by using the notation <m>\alpha_{ji} \equiv \alpha_{ij}</m>, be written in
+            the form
+            <md>
+                <mrow>f \equiv \sum_{i,j}^{1, \dots, m} \alpha_{ij} \xi_i \xi_j.</mrow>
+            </md>
+            By the <em>determinant</em> (or discriminant) of <m>f</m> we mean
+            <md>
+                <mrow>\Delta \equiv \begin{vmatrix} \alpha_{11} \amp \alpha_{12} \dots \alpha_{1m} \\ \alpha_{21} \amp \alpha_{22} \dots \alpha_{2m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \\ \alpha_{m1} \amp \alpha_{m2} \dots \alpha_{mm} \end{vmatrix}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 167 -->
+    <section xml:id="ch12-art-167">
+        <title/>
+        <!-- Original: Theorem (§ 167) -->
+        <theorem xml:id="ch12-thm-167">
+            <statement>
+                <p>
+                    Upon applying to <m>f</m> a linear <m>m</m>-ary transformation of
+                    determinant <m>D</m>, the determinant <m>\Delta</m> of <m>f</m> is
+                    multiplied by <m>D^2</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In view of § 100<!-- XREF: ch6, § 100 -->, it suffices to prove the theorem
+            for the types of transformations considered in the cases 1<degree/> and
+            2<degree/> following.
+        </p>
+        <p>
+            1<degree/>. Upon applying to <m>f</m> the transformation
+            <md>
+                <mrow>\xi'_1 = \xi_1 + \lambda \xi_2, \quad \xi'_i = \xi_i \qquad (i = 2, \dots, m)</mrow>
+            </md>
+            we obtain the function
+            <md>
+                <mrow>f + 2 \lambda \sum_{j=1}^{m} \alpha_{1j} \xi_2 \xi_j + \lambda^2 \alpha_{11} \xi_2^2.</mrow>
+            </md>
+            Its determinant is
+            <md>
+                <mrow>\begin{vmatrix} \alpha_{11} \amp \alpha_{12} + \lambda \alpha_{11} \amp \alpha_{13} \amp \dots \alpha_{1m} \\ \alpha_{21} + \lambda \alpha_{11} \amp \alpha_{22} + \lambda \alpha_{21} + \lambda \alpha_{12} + \lambda^2 \alpha_{11} \amp \alpha_{23} + \lambda \alpha_{13} \amp \dots \alpha_{2m} + \lambda \alpha_{1m} \\ \alpha_{31} \amp \alpha_{32} + \lambda \alpha_{31} \amp \alpha_{33} \amp \dots \alpha_{3m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \\ \alpha_{m1} \amp \alpha_{m2} + \lambda \alpha_{m1} \amp \alpha_{m3} \amp \dots \alpha_{mm} \end{vmatrix}.</mrow>
+            </md>
+            Multiply the first row by <m>\lambda</m> and subtract from the second row;
+            afterwards multiply the first column by <m>\lambda</m> and subtract from the
+            second. We obtain the original determinant <m>\Delta = | \alpha_{ij} |</m>.
+        </p>
+        <!-- page 157 (PDF 173) -->
+        <p>
+            2<degree/>. Upon applying to <m>f</m> the transformation
+            <md>
+                <mrow>\xi'_1 = D \xi_1, \quad \xi'_i = \xi_i \qquad (i = 2, \dots, m)</mrow>
+            </md>
+            we obtain the function
+            <md>
+                <mrow>D^2 \alpha_{11} \xi_1^2 + 2 D \sum_{j=2}^{m} \alpha_{1j} \xi_1 \xi_j + \sum_{i,j}^{2, \dots, m} \alpha_{ij} \xi_i \xi_j.</mrow>
+            </md>
+            Its determinant is
+            <md>
+                <mrow>\begin{vmatrix} D^2 \alpha_{11} \amp D \alpha_{12} \amp \dots D \alpha_{1m} \\ D \alpha_{21} \amp \alpha_{22} \amp \dots \alpha_{2m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \\ D \alpha_{m1} \amp \alpha_{m2} \amp \dots \alpha_{mm} \end{vmatrix} \equiv D^2 | \alpha_{ij} |.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 168 -->
+    <section xml:id="ch12-art-168">
+        <title/>
+        <!-- Original: Theorem (§ 168) -->
+        <theorem xml:id="ch12-thm-168">
+            <statement>
+                <p>
+                    A quadratic form <m>f</m> with coefficients in the <m>GF[p^n]</m>,
+                    <m>p \gt 2</m>, and of determinant <m>\Delta \neq 0</m> can be reduced
+                    by a linear homogeneous substitution belonging to the field to the form
+                    <!-- Original: 142) -->
+                    <md>
+                        <mrow xml:id="ch12-eq-142" number="yes">\sum_{i=1}^{m} \alpha_i \xi_i^2 \qquad (\text{each } \alpha_i \neq 0).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Since <m>\Delta \neq 0</m>, the coefficients
+            <m>\alpha_{11}, \alpha_{12}, \dots, \alpha_{1m}</m> are not all zero. If
+            <m>\alpha_{11} = 0</m>, we may suppose that <m>\alpha_{12} \neq 0</m>, for
+            example. Applying to <m>f</m> the substitution of determinant
+            <m>- 2 \lambda \neq 0</m>,
+            <md>
+                <mrow>\xi'_1 = \lambda \xi_1 + \lambda \xi_2, \quad \xi'_2 = \xi_1 - \xi_2, \quad \xi'_i = \xi_i \quad (i = 3, \dots, m)</mrow>
+            </md>
+            we obtain a form in which the coefficient of <m>\xi_1^2</m> is
+            <m>\alpha_{22} + 2 \lambda \alpha_{12}</m>. Taking for <m>\lambda</m> any one
+            of the <m>p^n - 2</m> marks different from zero and from
+            <m>- \alpha_{22} / 2 \alpha_{12}</m>, the coefficient of <m>\xi_1^2</m> will be
+            not zero. Whether <m>\alpha_{11}</m> be zero or not, we thus obtain a form
+            <md>
+                <mrow>f' \equiv \sum_{i,j}^{1, \dots, m} \beta_{ij} \xi_i \xi_j \qquad (\beta_{11} \neq 0)</mrow>
+            </md>
+            whose determinant <m>\Delta'</m> is not zero by
+            <xref ref="ch12-art-167" text="custom">§ 167</xref>.
+        </p>
+        <p>
+            Applying to <m>f'</m> the substitution
+            <md>
+                <mrow>\xi'_1 = \xi_1 - \frac{\beta_{12}}{\beta_{11}} \xi_2, \quad \xi'_i = \xi_i \qquad (i = 2, \dots, m)</mrow>
+            </md>
+            we obtain a form in which the coefficient of <m>\xi_1 \xi_2</m> is zero, while
+            that of <m>\xi_1^2</m> remains <m>\beta_{11} \neq 0</m>. In a similar manner,
+            we can make the coefficients of <m>\xi_1 \xi_3, \dots, \xi_1 \xi_m</m> all
+            zero. In the resulting form
+            <md>
+                <mrow>\beta_{11} \xi_1^2 + \sum_{i,j}^{2, \dots, m} \gamma_{ij} \xi_i \xi_j,</mrow>
+            </md>
+            the coefficients <m>\gamma_{22}, \gamma_{23}, \dots, \gamma_{2m}</m> are not
+            all zero, since the determinant of the transformed form is not zero by
+            <xref ref="ch12-art-167" text="custom">§ 167</xref>.
+            <!-- page 158 (PDF 174) -->
+            Proceeding with this form as we did with <m>f</m>, we reach a form
+            <md>
+                <mrow>\beta_{11} \xi_1^2 + \delta_{11} \xi_2^2 + \sum_{i,j}^{3, \dots, m} \varepsilon_{ij} \xi_i \xi_j</mrow>
+            </md>
+            of determinant <m>\neq 0</m>. After <m>m - 1</m> such steps we reach the form
+            <xref ref="ch12-eq-142" text="custom">142)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 169 -->
+    <section xml:id="ch12-art-169">
+        <title/>
+        <p>
+            Certain of the <m>\alpha_i</m> in
+            <xref ref="ch12-eq-142" text="custom">142)</xref> are squares and the others
+            are not-squares in the <m>GF[p^n]</m>. By applying a suitable substitution
+            which interchanges the <m>\xi_i</m>, we may suppose that in the resulting form
+            <m>\alpha_1, \dots, \alpha_s</m> are squares, say
+            <m>a_1^2, \dots, a_s^2</m>, while <m>\alpha_{s+1}, \dots, \alpha_m</m> are
+            not-squares, say <m>\nu a_{s+1}^2, \dots, \nu a_m^2</m>, <m>\nu</m> being a
+            particular not-square. Applying the substitution
+            <md>
+                <mrow>\xi'_i = a_i^{-1} \xi_i \qquad (i = 1, \dots, m)</mrow>
+            </md>
+            our form is transformed into
+            <md>
+                <mrow>f_s \equiv \sum_{i=1}^{s} \xi_i^2 + \nu \sum_{i=s+1}^{m} \xi_i^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Furthermore, we can transform <m>f_s</m> into <m>f_{s+2}</m> and <em>vice
+            versa</em>. In fact, the substitution of determinant
+            <m>\alpha^2 + \beta^2</m>
+            <md>
+                <mrow>\xi'_i = \alpha \xi_i - \beta \xi_j, \quad \xi'_j = \beta \xi_i + \alpha \xi_j</mrow>
+            </md>
+            transforms <m>\xi_i^2 + \xi_j^2</m> into
+            <m>(\alpha^2 + \beta^2)(\xi_i^2 + \xi_j^2)</m>. By § 64<!-- XREF: ch4, § 64 -->,
+            <m>\alpha</m> and <m>\beta</m> may be chosen in the <m>GF[p^n]</m>,
+            <m>p \gt 2</m>, such that
+            <md>
+                <mrow>\alpha^2 + \beta^2 = \nu.</mrow>
+            </md>
+            We have therefore only two canonical forms, <m>f_m</m> and <m>f_{m-1}</m>. The
+            latter form may be dropped if <m>m</m> be odd. Indeed, <m>f_{m-1}</m> can, for
+            <m>m</m> odd, be transformed into
+            <md>
+                <mrow>f_0 \equiv \nu (\xi_1^2 + \xi_2^2 + \cdots + \xi_m^2).</mrow>
+            </md>
+            But the linear group leaving <m>f_0</m> invariant leaves also
+            <md>
+                <mrow>f_m \equiv \xi_1^2 + \xi_2^2 + \cdots + \xi_m^2</mrow>
+            </md>
+            invariant. We may therefore state the theorem:
+        </p>
+        <!-- Original: unnumbered theorem in italics, introduced by "We may therefore state the theorem:" (§ 169) -->
+        <theorem xml:id="ch12-thm-169">
+            <statement>
+                <p>
+                    The group of all linear homogeneous <m>m</m>-ary substitutions in the
+                    <m>GF[p^n]</m>, <m>p \gt 2</m>, which leave invariant a quadratic form
+                    <m>f</m> belonging to the field and of determinant not zero, can be
+                    transformed by a linear homogeneous <m>m</m>-ary substitution belonging
+                    to the field into the group of all linear homogeneous <m>m</m>-ary
+                    substitutions in the <m>GF[p^n]</m> which leave invariant
+                    <md>
+                        <mrow>F_{\mu} \equiv \sum_{i=1}^{m-1} \xi_i^2 + \mu \xi_m^2,</mrow>
+                    </md>
+                    where <m>\mu = 1</m> for <m>m</m> odd, but <m>\mu = 1</m> or a
+                    particular not-square <m>\nu</m> for <m>m</m> even.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- page 159 (PDF 175) -->
+    <!-- Original: § 170 -->
+    <section xml:id="ch12-art-170">
+        <title/>
+        <p>
+            The conditions that the substitution
+            <!-- A small mark after the upper limit m of the sum looks like a prime; read as a speck (zoom p175m) -->
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, m)</mrow>
+            </md>
+            shall leave <m>F_{\mu}</m> invariant are the following:
+            <!-- Original: 143) -->
+            <md>
+                <mrow xml:id="ch12-eq-143" number="yes">\alpha_{1j}^2 + \alpha_{2j}^2 + \cdots + \alpha_{m-1\, j}^2 + \mu \alpha_{mj}^2 = \begin{cases} 1 \amp (j = 1, \dots, m - 1) \\ \mu \amp (j = m) \end{cases}</mrow>
+            </md>
+            <!-- Original: 144) -->
+            <md>
+                <mrow xml:id="ch12-eq-144" number="yes">\alpha_{1j} \alpha_{1k} + \cdots + \alpha_{m-1\, j} \alpha_{m-1\, k} + \mu \alpha_{mj} \alpha_{mk} = 0 \qquad (j, k = 1, \dots, m;\ j \neq k).</mrow>
+            </md>
+            It follows readily that the inverse of <m>S</m> is
+            <md>
+                <mrow>S^{-1}\colon \qquad \begin{cases} \xi'_i = \displaystyle\sum_{j=1}^{m-1} \alpha_{ji} \xi_j + \mu \alpha_{mi} \xi_m \amp (i = 1, \dots, m - 1) \\ \xi'_m = \displaystyle\frac{1}{\mu} \sum_{j=1}^{m-1} \alpha_{jm} \xi_j + \alpha_{mm} \xi_m. \amp \end{cases}</mrow>
+            </md>
+            The determinant of <m>S^{-1}</m> is seen to equal the determinant <m>D</m> of
+            <m>S</m>. Hence <m>D^2 = 1</m>, being the determinant of
+            <m>S^{-1} S \equiv I</m>.
+        </p>
+        <p>
+            Writing the relations <xref ref="ch12-eq-143" text="custom">143)</xref> and
+            <xref ref="ch12-eq-144" text="custom">144)</xref> for the substitution
+            <m>S^{-1}</m>, we obtain the following relations, which are evidently together
+            equivalent to the set <xref ref="ch12-eq-143" text="custom">143)</xref> and
+            <xref ref="ch12-eq-144" text="custom">144)</xref>:
+            <!-- Original: 145) -->
+            <md>
+                <mrow xml:id="ch12-eq-145" number="yes">\alpha_{j1}^2 + \alpha_{j2}^2 + \cdots + \alpha_{j\, m-1}^2 + \frac{1}{\mu} \alpha_{jm}^2 = \begin{cases} 1 \amp (j = 1, \dots, m - 1) \\ 1/\mu \amp (j = m) \end{cases}</mrow>
+            </md>
+            <!-- Original: 146) -->
+            <md>
+                <mrow xml:id="ch12-eq-146" number="yes">\alpha_{j1} \alpha_{k1} + \cdots + \alpha_{j\, m-1} \alpha_{k\, m-1} + \frac{1}{\mu} \alpha_{jm} \alpha_{km} = 0 \qquad (j, k = 1, \dots, m;\ j \neq k).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 171 -->
+    <section xml:id="ch12-art-171">
+        <title/>
+        <p>
+            The substitutions leaving <m>F_{\mu}</m> invariant were proven to have
+            determinant <m>\pm 1</m>. Among them occur substitutions of determinant
+            <m>-1</m>, as
+            <md>
+                <mrow>C_i\colon \qquad \xi'_i = - \xi_i, \quad \xi'_j = \xi_j \quad (j = 1, \dots, m;\ j \neq i).</mrow>
+            </md>
+            The group <m>\overline{O}_{\mu}(m, p^n)</m> of all linear substitutions leaving
+            <m>F_{\mu}</m> invariant has therefore a subgroup of index two
+            <m>O_{\mu}(m, p^n)</m> composed of all linear <m>m</m>-ary substitutions in the
+            <m>GF[p^n]</m> of determinant unity which leave <m>F_{\mu}</m> invariant. The
+            latter substitutions will be called <em>orthogonal</em>.<!-- Original: footnote 1) --><fn xml:id="ch12-fn-orthogonal">This unusual restriction of the term orthogonal to substitutions of determinant <m>+1</m> is done in the interest of the later terminology and notation. We will be concerned with such substitutions alone. If it became necessary to consider substitutions of determinant <m>-1</m> which leave <m>F_{\mu}</m> invariant, they might be designated <em>extended</em> (erweiterte) <em>orthogonal substitutions</em> and the group <m>\overline{O}_{\mu}(m, p^n)</m> designated the extended orthogonal group.</fn>
+            For <m>\mu = 1</m>, we have the <em>first orthogonal group</em>
+            <m>O_1(m, p^n)</m>; for <m>m</m> even and <m>\mu = \nu</m>, we have the
+            <em>second orthogonal group</em> <m>O_{\nu}(m, p^n)</m>.
+        </p>
+    </section>
+
+    <!-- page 160 (PDF 176) -->
+    <!-- Original: § 172 -->
+    <section xml:id="ch12-art-172">
+        <title/>
+        <!-- Original: Theorem (§ 172) -->
+        <theorem xml:id="ch12-thm-172">
+            <statement>
+                <p>
+                    The order <m>\Omega_{\mu}(m, p^n)</m> of <m>O_{\mu}(m, p^n)</m> is, for
+                    <m>m</m> odd,
+                    <md>
+                        <mrow>(p^{n(m-1)} - 1) p^{n(m-2)} (p^{n(m-3)} - 1) p^{n(m-4)} \dots (p^{2n} - 1) p^n,</mrow>
+                    </md>
+                    and, for <m>m</m> even,
+                    <md>
+                        <mrow>\left[ p^{n(m-1)} \mp \varepsilon^{\frac{m}{2}} p^{n \left( \frac{m}{2} - 1 \right)} \right] (p^{n(m-2)} - 1) p^{n(m-3)} \dots (p^{2n} - 1) p^n,</mrow>
+                    </md>
+                    where the sign <m>\mp</m> is <m>-</m> or <m>+</m> according as
+                    <m>\mu = 1</m> or <m>\nu</m>, and where <m>\varepsilon = \pm 1</m>
+                    according to the form <m>4l \pm 1</m> of <m>p^n</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We notice first that the number of substitutions <m>S, S', \dots</m> of
+            <m>O_{\mu}(m, p^n)</m> which leave <m>\xi_1</m> fixed is
+            <m>\Omega_{\mu}(m - 1, p^n)</m>. In fact, they have <m>\alpha_{11} = 1</m>,
+            <m>\alpha_{12} = \alpha_{13} = \cdots = \alpha_{1m} = 0</m>, and therefore by
+            <xref ref="ch12-eq-146" text="custom">146)</xref> for <m>j = 1</m>,
+            <md>
+                <mrow>\alpha_{k1} = 0 \qquad (k = 2, \dots, m).</mrow>
+            </md>
+            Hence they belong to the group <m>O_{\mu}(m - 1, p^n)</m> leaving invariant
+            <md>
+                <mrow>\xi_2^2 + \xi_3^2 + \cdots + \xi_{m-1}^2 + \mu \xi_m^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Let <m>T</m> be a general substitution of <m>O_{\mu}(m, p^n)</m> and let it
+            replace <m>\xi_1</m> by
+            <md>
+                <mrow>\omega_1 \equiv \sum_{k=1}^{m} \alpha_{1k} \xi_k,</mrow>
+            </md>
+            where, by <xref ref="ch12-eq-145" text="custom">145)</xref> for <m>j = 1</m>,
+            <!-- Original: 147) -->
+            <md>
+                <mrow xml:id="ch12-eq-147" number="yes">\alpha_{11}^2 + \alpha_{12}^2 + \cdots + \alpha_{1\, m-1}^2 + \frac{1}{\mu} \alpha_{1m}^2 = 1.</mrow>
+            </md>
+            The <m>\Omega_{\mu}(m - 1, p^n)</m> substitutions <m>TS, TS', \dots</m> and no
+            others of the group will replace <m>\xi_1</m> by <m>\omega_1</m>. If,
+            therefore, <m>P_{\mu}(m, p^n)</m> denote the number of distinct linear
+            functions <m>\omega_1</m> by which the substitutions of
+            <m>O_{\mu}(m, p^n)</m> can replace <m>\xi_1</m>, we have for the order of the
+            latter group,
+            <md>
+                <mrow>\Omega_{\mu}(m, p^n) = P_{\mu}(m, p^n)\, \Omega_{\mu}(m - 1, p^n).</mrow>
+            </md>
+            This recursion formula gives
+            <md>
+                <mrow>\Omega_{\mu}(m, p^n) = P_{\mu}(m, p^n)\, P_{\mu}(m - 1, p^n) \dots P_{\mu}(2, p^n),</mrow>
+            </md>
+            since the identity is the only substitution of determinant unity on one index
+            which leaves <m>\mu \xi_m^2</m> invariant, so that
+            <m>\Omega_{\mu}(1, p^n) = 1</m>.
+        </p>
+        <p>
+            It will be shown in <xref ref="ch12-art-174" text="custom">§§ 174</xref><mdash/><xref ref="ch12-art-180" text="custom">180</xref>
+            that <m>P_{\mu}(k, p^n)</m> equals the number of sets of solutions in the
+            <m>GF[p^n]</m> of the equation
+            <md>
+                <mrow>\alpha_1^2 + \alpha_2^2 + \cdots + \alpha_{k-1}^2 + \frac{1}{\mu} \alpha_k^2 = 1,</mrow>
+            </md>
+            and hence, by §§ 65<mdash/>66<!-- XREF: ch4, §§ 65-66 -->,
+            <m>P_{\mu}(k, p^n) =</m>
+            <md>
+                <mrow>p^{n(k-1)} \mp \varepsilon^{\frac{k}{2}} p^{n \left( \frac{k}{2} - 1 \right)} \amp\amp (k \text{ even})</mrow>
+                <mrow>p^{n(k-1)} \pm \varepsilon^{\frac{k-1}{2}} p^{n(k-1)/2} \amp\amp (k \text{ odd})</mrow>
+            </md>
+            the upper signs holding if <m>\mu = 1</m>, the lower signs if
+            <m>\mu = \nu</m>, and <m>\varepsilon</m> denoting <m>+1</m> or <m>-1</m>
+            according as <m>-1</m> is a square or a not-square
+            <!-- page 161 (PDF 177) -->
+            in the <m>GF[p^n]</m>. Whether the integer <m>t</m> be even or odd, we find
+            that the product
+            <md>
+                <mrow>P_{\mu}(2t + 1, p^n)\, P_{\mu}(2t, p^n) \amp = p^{nt} (p^{nt} \pm \varepsilon^t) \cdot p^{n(t-1)} (p^{nt} \mp \varepsilon^t)</mrow>
+                <mrow>\amp \equiv (p^{2nt} - 1) p^{n(2t-1)}.</mrow>
+            </md>
+            We derive at once the expression for <m>\Omega_{\mu}(m, p^n)</m> given in the
+            theorem.
+        </p>
+    </section>
+
+    <!-- Original: § 173 -->
+    <section xml:id="ch12-art-173">
+        <title/>
+        <!-- Original: Theorem (§ 173) -->
+        <theorem xml:id="ch12-thm-173">
+            <statement>
+                <p>
+                    The orthogonal group <m>O_{\mu}(m, p^n)</m> is generated by the
+                    substitutions<!-- Original: footnote 1) --><fn xml:id="ch12-fn-indices-altered">For simplicity we write only the indices altered by the substitution.</fn>
+                    <md>
+                        <mrow>O_{i,j}^{\alpha,\beta}\colon \qquad \begin{cases} \xi'_i = \phantom{-} \alpha \xi_i + \beta \xi_j \\ \xi'_j = - \beta \xi_i + \alpha \xi_j \end{cases} \quad [\alpha^2 + \beta^2 = 1] \qquad (i, j \lt m)</mrow>
+                    </md>
+                    <md>
+                        <mrow>O_{i,m}^{\gamma,\delta}\colon \qquad \begin{cases} \xi'_i = \phantom{-} \gamma \xi_i + \delta \xi_m \\ \xi'_m = - \dfrac{\delta}{\mu} \xi_i + \gamma \xi_m \end{cases} \left[ \gamma^2 + \frac{1}{\mu} \delta^2 = 1 \right] \qquad (i \lt m)</mrow>
+                    </md>
+                    with the following exceptions:
+                </p>
+                <p>
+                    1<degree/>. For <m>p^n = 5</m>, <m>m \geqq 3</m>, <m>\mu = 1</m>, we may take as
+                    the necessary additional generator
+                    <md>
+                        <mrow>R_{123}\colon \qquad \begin{cases} \xi'_1 = \xi_1 + \xi_2 + 2 \xi_3, \\ \xi'_2 = \xi_1 + 2 \xi_2 + \xi_3, \\ \xi'_3 = 2 \xi_1 + \xi_2 + \xi_3. \end{cases} \qquad R_{123}^2 = I.</mrow>
+                    </md>
+                </p>
+                <p>
+                    2<degree/>. For <m>p^n = 3</m>, <m>m \geqq 4</m>, <m>\mu = 1</m>, we may choose as
+                    the necessary additional generator
+                    <md>
+                        <mrow>W_{1234}\colon \qquad \begin{cases} \xi'_1 = \xi_1 - \xi_2 - \xi_3 - \xi_4, \\ \xi'_2 = \xi_1 - \xi_2 + \xi_3 + \xi_4, \\ \xi'_3 = \xi_1 + \xi_2 - \xi_3 + \xi_4, \\ \xi'_4 = \xi_1 + \xi_2 + \xi_3 - \xi_4. \end{cases} \qquad W_{1234}^3 = I.</mrow>
+                    </md>
+                </p>
+                <p>
+                    3<degree/>. For <m>p^n = 3</m>, <m>m \geqq 3</m>, <m>\mu = \nu \equiv -1</m>, we
+                    may take as the necessary additional generator
+                    <!-- As printed: the third line has "ξ_m" without a prime on the left -->
+                    <md>
+                        <mrow>V_{12m}\colon \qquad \begin{cases} \xi'_1 = \phantom{-} \xi_1 - \xi_2 - \xi_m, \\ \xi'_2 = \phantom{-} \xi_1 - \xi_2 + \xi_m, \\ \xi_m = - \xi_1 - \xi_2. \end{cases} \qquad V_{12m}^3 = I.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For <m>m = 2</m>, the theorem is readily proven. If any orthogonal substitution
+            replaces <m>\xi_1</m> by <m>\gamma \xi_1 + \delta \xi_2</m>, then
+            <m>S \equiv O_{1,2}^{\gamma,\delta} S_1</m>, where <m>S_1</m> leaves
+            <m>\xi_1</m> fixed and is therefore the identity.
+        </p>
+        <p>
+            For <m>m = 3</m>, the theorem follows from
+            <xref ref="ch12-art-174" text="custom">§§ 174</xref><mdash/><xref ref="ch12-art-179" text="custom">179</xref>.
+            For <m>m \gt 3</m>, it follows from
+            <xref ref="ch12-art-180" text="custom">§ 180</xref>.
+        </p>
+    </section>
+
+    <!-- page 162 (PDF 178) -->
+    <!-- Original: § 174 -->
+    <section xml:id="ch12-art-174">
+        <title/>
+        <!-- Original: Theorem (§ 174) -->
+        <theorem xml:id="ch12-thm-174">
+            <statement>
+                <p>
+                    If <m>\alpha_1</m>, <m>\alpha_2</m>, <m>\alpha_3</m> be any set of
+                    solutions in the <m>GF[p^n]</m>, <m>p \gt 2</m>, of the equation
+                    <md>
+                        <mrow>\alpha_1^2 + \alpha_2^2 + \frac{1}{\mu} \alpha_3^2 = 1,</mrow>
+                    </md>
+                    there exists a substitution <m>S</m>, derived from the generators of
+                    <xref ref="ch12-art-173" text="custom">§ 173</xref> which leave
+                    <m>\xi_1^2 + \xi_2^2 + \mu \xi_3^2</m> invariant, such that <m>S</m>
+                    replaces <m>\xi_1</m> by
+                    <m>\alpha_1 \xi_1 + \alpha_2 \xi_2 + \alpha_3 \xi_3</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The proposition follows if <m>1 - \alpha_1^2</m> or <m>1 - \alpha_2^2</m> be a
+            square <m>\neq 0</m> in the <m>GF[p^n]</m>. For example, if
+            <m>1 - \alpha_2^2 = \tau^2</m>, then
+            <md>
+                <mrow>\left( \frac{\alpha_1}{\tau} \right)^2 + \frac{1}{\mu} \left( \frac{\alpha_3}{\tau} \right)^2 = 1,</mrow>
+            </md>
+            so that we may take
+            <md>
+                <mrow>S \equiv O_{1,3}^{\frac{\alpha_1}{\tau}, \frac{\alpha_3}{\tau}} O_{1,2}^{\tau, \alpha_2}.</mrow>
+            </md>
+        </p>
+        <p>
+            The proposition will be true for <m>\alpha_1</m>, <m>\alpha_2</m>,
+            <m>\alpha_3</m> if true for the quantities
+            <md>
+                <mrow>\alpha'_1 \equiv \alpha_1 \varrho - \alpha_2 \sigma, \quad \alpha'_2 \equiv \alpha_1 \sigma + \alpha_2 \varrho, \quad \alpha'_3 \equiv \alpha_3,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\varrho^2 + \sigma^2 = 1,</mrow>
+            </md>
+            so that we have
+            <!-- Original: 148) -->
+            <md>
+                <mrow xml:id="ch12-eq-148" number="yes">\alpha_1^{\prime 2} + \alpha_2^{\prime 2} + \frac{1}{\mu} \alpha_3^{\prime 2} = \alpha_1^2 + \alpha_2^2 + \frac{1}{\mu} \alpha_3^2 = 1.</mrow>
+            </md>
+            In fact, if the group contains a substitution <m>S'</m> which replaces
+            <m>\xi_1</m> by <m>\alpha'_1 \xi_1 + \alpha'_2 \xi_2 + \alpha'_3 \xi_3</m>, it
+            will contain the product <m>S \equiv O_{1,2}^{\varrho, -\sigma} S'</m> which
+            replaces <m>\xi_1</m> by
+            <m>\alpha_1 \xi_1 + \alpha_2 \xi_2 + \alpha_3 \xi_3</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 175 -->
+    <section xml:id="ch12-art-175">
+        <title/>
+        <p>
+            Consider first the case in which <m>-1</m> is a not-square in the
+            <m>GF[p^n]</m>. By § 64<!-- XREF: ch4, § 64 -->, there are <m>p^n + 1</m>
+            sets of solutions <m>\varrho</m>, <m>\sigma</m> in the field of the equation
+            <m>\varrho^2 + \sigma^2 = 1</m>. Not more than two of these sets of solutions
+            give the same value to
+            <md>
+                <mrow>\alpha'_2 \equiv \alpha_1 \sigma + \alpha_2 \varrho.</mrow>
+            </md>
+            Indeed, upon eliminating <m>\sigma</m>, we obtain a quadratic for
+            <m>\varrho</m>. Hence <m>\alpha'_2</m> takes at least
+            <m>\frac{1}{2}(p^n + 1)</m> distinct values. But, by
+            § 67<!-- XREF: ch4, § 67 -->, there are exactly
+            <m>\frac{1}{2}(p^n - 3)</m> distinct marks <m>\eta \neq 0</m> for which
+            <m>\eta^2 - 1</m> is a square<!-- Original: footnote 1) --><fn xml:id="ch12-fn-zero-square">Zero is not reckoned as a square.</fn>,
+            so that <m>1 - \eta^2</m> is a not-square. Hence there exist at least two
+            values of <m>\alpha'_2</m> for which <m>1 - \alpha_2^{\prime 2}</m> is a square
+            or zero. If it be a square, our theorem follows from the previous section.
+            There remains the case <m>\alpha_2^{\prime 2} = 1</m>, for which, by
+            <xref ref="ch12-eq-148" text="custom">148)</xref>,
+            <md>
+                <mrow>\alpha_1^{\prime 2} = - \frac{1}{\mu} \alpha_3^{\prime 2}.</mrow>
+            </md>
+            If <m>\mu = 1</m>, we have <m>\alpha'_1 = \alpha'_3 = 0</m>, since <m>-1</m>
+            is a not-square, and the required substitution is
+            <m>S = O_{1,2}^{0, \alpha'_2}</m>. If <m>\mu</m> be a not-square, we may take
+            <m>\mu = -1</m>, so that
+            <md>
+                <mrow>\alpha'_1 = \pm \alpha'_3, \quad \alpha_2^{\prime 2} = 1.</mrow>
+            </md>
+            <!-- page 163 (PDF 179) -->
+            But the theorem is true for <m>\alpha'_1</m>, <m>\alpha'_2</m>,
+            <m>\alpha'_3</m> if true for the quantities
+            <md>
+                <mrow>\alpha''_1 \equiv \alpha'_1 \beta - \alpha'_3 \gamma, \quad \alpha''_2 \equiv \alpha'_2, \quad \alpha''_3 \equiv - \alpha'_1 \gamma + \alpha'_3 \beta,</mrow>
+            </md>
+            where <m>\beta^2 - \gamma^2 = 1</m>. In fact, if <m>S''</m> replaces
+            <m>\xi_1</m> by <m>\alpha''_1 \xi_1 + \alpha''_2 \xi_2 + \alpha''_3 \xi_3</m>,
+            then <m>O_{1,3}^{\beta,\gamma} S''</m> will replace <m>\xi_1</m> by
+            <m>\alpha'_1 \xi_1 + \alpha'_2 \xi_2 + \alpha'_3 \xi_3</m>. The
+            <m>p^n - 1</m> sets of solutions in the <m>GF[p^n]</m> of the equation
+            <m>\beta^2 - \gamma^2 = 1</m> are given by
+            <md>
+                <mrow>\beta = \frac{1}{2} (\tau + 1/\tau), \quad \mp \gamma = \frac{1}{2} (\tau - 1/\tau),</mrow>
+            </md>
+            where <m>\tau</m> runs through the series of marks <m>\neq 0</m> of the field.
+            Hence <m>\beta \mp \gamma</m> may be given an arbitrary value
+            <m>\tau \neq 0</m> in the field. The theorem being evident if
+            <m>\alpha'_1 = 0</m>, we exclude this case. Then
+            <m>\alpha''_1 \equiv \alpha'_1 (\beta \mp \gamma)</m> may be made to assume an
+            arbitrary value except zero, and hence, if <m>p^n \gt 3</m>, a value for which
+            <m>1 - \alpha_1^{\prime\prime 2}</m> is a square in the field
+            (§ 64<!-- XREF: ch4, § 64 -->). For <m>p^n = 3</m>, <m>\alpha'_1</m>,
+            <m>\alpha'_2</m>, <m>\alpha'_3</m> are each <m>\pm 1</m>, so that we may
+            evidently take
+            <md>
+                <mrow>S = C V_{123} K,</mrow>
+            </md>
+            where <m>C</m> and <m>K</m> are products formed from <m>C_1</m>,
+            <m>C_2</m>, <m>C_3</m>. But, if <m>C</m> be the product of an odd number of
+            the <m>C_i</m>, we note that
+            <md>
+                <mrow>C_1 V_{123} = C_2 C_3 V_{123} C_1 C_2 C_3.</mrow>
+            </md>
+            We may therefore assume that <m>C</m> and <m>K</m> are each products of an
+            even number of the <m>C_i</m> and therefore derived from the given generators.
+        </p>
+    </section>
+
+    <!-- Original: § 176 -->
+    <section xml:id="ch12-art-176">
+        <title/>
+        <p>
+            Suppose next that <m>-1</m> is the square of a mark <m>i</m> of the
+            <m>GF[p^n]</m>, while <m>\mu</m> is a not-square. There exist
+            <m>p^n + 1</m> sets of solutions in the field of the equation
+            <!-- Original: 149) -->
+            <md>
+                <mrow xml:id="ch12-eq-149" number="yes">\beta^2 + \frac{1}{\mu} \gamma^2 = 1.</mrow>
+            </md>
+            But the theorem is true for <m>\alpha_1</m>, <m>\alpha_2</m>, <m>\alpha_3</m>
+            if true for
+            <md>
+                <mrow>\alpha'_1 \equiv \alpha_1, \quad \alpha'_2 \equiv \beta \alpha_2 + \frac{\gamma}{\mu} \alpha_3, \quad \alpha'_3 \equiv - \gamma \alpha_2 + \beta \alpha_3.</mrow>
+            </md>
+            Indeed, if <m>S'</m> replaces <m>\xi_1</m> by
+            <m>\alpha'_1 \xi_1 + \alpha'_2 \xi_2 + \alpha'_3 \xi_3</m>, then
+            <m>O_{2,3}^{\beta,\gamma} S'</m> will replace <m>\xi_1</m> by
+            <m>\alpha_1 \xi_1 + \alpha_2 \xi_2 + \alpha_3 \xi_3</m>.
+        </p>
+        <p>
+            There are at least <m>\frac{1}{2}(p^n + 1)</m> sets of solutions of
+            <xref ref="ch12-eq-149" text="custom">149)</xref> for which the values of
+            <m>\alpha'_2</m> are distinct; for, upon eliminating <m>\beta</m>, we obtain a
+            quadratic for <m>\gamma</m>. But, by § 67<!-- XREF: ch4, § 67 -->, there exist
+            only <m>\frac{1}{2}(p^n - 1)</m> marks <m>i \xi</m>, and hence as many
+            distinct marks <m>\xi</m>, for which
+            <md>
+                <mrow>(i \xi)^2 + 1 \equiv 1 - \xi^2 = \text{not-square}.</mrow>
+            </md>
+            <!-- page 164 (PDF 180) -->
+            Hence at least one set of solutions of
+            <xref ref="ch12-eq-149" text="custom">149)</xref> will make
+            <m>1 - \alpha_2^{\prime 2}</m> a square or zero. If it be a square, the
+            theorem follows from <xref ref="ch12-art-174" text="custom">§ 174</xref>. If it
+            be zero, we have by <xref ref="ch12-eq-148" text="custom">148)</xref>,
+            <md>
+                <mrow>\alpha_1^{\prime 2} = - \frac{1}{\mu} \alpha_3^{\prime 2}.</mrow>
+            </md>
+            Hence <m>\alpha'_1 = \alpha'_3 = 0</m>, <m>\alpha_2^{\prime 2} = 1</m>, so that
+            we may take <m>S = O_{1,2}^{0, \alpha'_2}</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 177 -->
+    <section xml:id="ch12-art-177">
+        <title/>
+        <p>
+            For the case<!-- Original: footnote 1) --><fn xml:id="ch12-fn-direct-treatment">For a more direct treatment of this case, but one involving considerable calculation, see <pubtitle>Amer. Journal</pubtitle>, vol. 21, pp. 202<mdash/>204, in which the proof of Jordan, Traité, pp. 164<mdash/>166, for <m>n = 1</m>, is corrected and generalized.</fn>
+            <m>-1</m> a square in the <m>GF[p^n]</m> and <m>\mu = 1</m>, it follows from
+            <xref ref="ch12-art-178" text="custom">§§ 178</xref><mdash/><xref ref="ch12-art-179" text="custom">179</xref>
+            that <m>O_1(3, p^n)</m> contains a subgroup of order <em>at least</em>
+            <m>p^n (p^{2n} - 1)</m> generated by the substitutions
+            <m>O_{i,j}^{\alpha,\beta}</m>, together with <m>R_{123}</m> if
+            <m>p^n = 5</m>, all of determinant <m>+1</m>. But, by
+            <xref ref="ch12-art-172" text="custom">§ 172</xref>, the order of
+            <m>O_1(3, p^n)</m> is <m>P_1(3, p^n)\, P_1(2, p^n)</m>. Here
+            <m>P_1(2, p^n) = p^n - 1</m>, being the number of functions
+            <md>
+                <mrow>\alpha_1 \xi_1 + \alpha_2 \xi_2 \qquad (\alpha_1^2 + \alpha_2^2 = 1)</mrow>
+            </md>
+            by which the substitutions of <m>O_1(2, p^n)</m> can replace <m>\xi_1</m>.
+            Also
+            <md>
+                <mrow>P_1(3, p^n) \leqq p^{2n} + p^n.</mrow>
+            </md>
+            In fact, if a substitution of <m>O_1(3, p^n)</m> replace <m>\xi_1</m> by
+            <md>
+                <mrow>\omega_1 \equiv \alpha_1 \xi_1 + \alpha_2 \xi_2 + \alpha_3 \xi_3,</mrow>
+            </md>
+            then
+            <!-- Original: 150) -->
+            <md>
+                <mrow xml:id="ch12-eq-150" number="yes">\alpha_1^2 + \alpha_2^2 + \alpha_3^2 = 1.</mrow>
+            </md>
+            By § 66<!-- XREF: ch4, § 66 -->, this equation has <m>p^{2n} + p^n</m> sets of
+            solutions in the <m>GF[p^n]</m>, <m>-1</m> being a square. The order of
+            <m>O_1(3, p^n)</m> is thus <em>at most</em> <m>(p^{2n} + p^n)(p^n - 1)</m>.
+            From the two results it follows that this number equals the order of
+            <m>O_1(3, p^n)</m> and that for every set of solutions of
+            <xref ref="ch12-eq-150" text="custom">150)</xref> there exists a substitution
+            of <m>O_1(3, p^n)</m>, derived from <m>O_{i,j}^{\alpha,\beta}</m> and
+            <m>R</m>, which replaces <m>\xi_1</m> by <m>\omega_1</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 178 -->
+    <section xml:id="ch12-art-178">
+        <title/>
+        <!-- Original: Theorem (§ 178) -->
+        <theorem xml:id="ch12-thm-178">
+            <statement>
+                <p>
+                    The first orthogonal group <m>O_1(3, p^n)</m> contains a subgroup
+                    <m>O'_1(3, p^n)</m> holoedrically isomorphic with the group
+                    <m>LF(2, p^n)</m> of linear fractional substitutions of determinant
+                    unity.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>-1 = i^2</m>, so that <m>i</m> belongs to the <m>GF[p^n]</m> if and
+            only if <m>-1</m> be a square in that field. Introduce in place of
+            <m>\xi_1</m>, <m>\xi_2</m>, <m>\xi_3</m> the new indices
+            <md>
+                <mrow>\eta_1 \equiv - i \xi_1, \quad \eta_2 \equiv \xi_2 - i \xi_3, \quad \eta_3 \equiv \xi_2 + i \xi_3,</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>- \eta_1^2 + \eta_2 \eta_3 \equiv \xi_1^2 + \xi_2^2 + \xi_3^2.</mrow>
+            </md>
+            <!-- page 165 (PDF 181) -->
+            The following substitution of determinant unity,
+            <!-- The page sets the matrix of Y as a table: column heads eta_1, eta_2, eta_3 above a rule, the rows headed eta'_1 =, eta'_2 =, eta'_3 = -->
+            <md>
+                <mrow>Y\colon \qquad \begin{array}{r|lll} \amp \eta_1 \amp \eta_2 \amp \eta_3 \\ \hline \eta'_1 = \amp \alpha\delta + \beta\gamma \amp \alpha\gamma \amp \beta\delta \\ \eta'_2 = \amp 2 \alpha\beta \amp \alpha^2 \amp \beta^2 \\ \eta'_3 = \amp 2 \gamma\delta \amp \gamma^2 \amp \delta^2 \end{array} \qquad (\alpha\delta - \beta\gamma) = 1</mrow>
+            </md>
+            leaves <m>\eta_2 \eta_3 - \eta_1^2</m> absolutely invariant. Written in terms
+            of the indices <m>\xi_1</m>, <m>\xi_2</m>, <m>\xi_3</m>, it takes the form
+            <md>
+                <mrow>X \equiv \begin{pmatrix} \alpha\delta + \beta\gamma \amp i(\alpha\gamma + \beta\delta) \amp \alpha\gamma - \beta\delta \\ - i(\alpha\beta + \gamma\delta) \amp \frac{1}{2}(\alpha^2 + \beta^2 + \gamma^2 + \delta^2) \amp \frac{i}{2}(- \alpha^2 + \beta^2 - \gamma^2 + \delta^2) \\ \alpha\beta - \gamma\delta \amp \frac{i}{2}(\alpha^2 + \beta^2 - \gamma^2 - \delta^2) \amp \frac{1}{2}(\alpha^2 - \beta^2 - \gamma^2 + \delta^2) \end{pmatrix}.</mrow>
+            </md>
+            It follows that <m>X</m> has determinant unity
+            (§ 101<!-- XREF: ch6, § 101 -->) and leaves
+            <m>\xi_1^2 + \xi_2^2 + \xi_3^2</m> absolutely invariant. Giving to the
+            substitution <m>Y</m> the notation
+            <!-- Original: 151) -->
+            <md>
+                <mrow xml:id="ch12-eq-151" number="yes">\begin{bmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{bmatrix} \equiv \begin{bmatrix} - \alpha \amp - \beta \\ - \gamma \amp - \delta \end{bmatrix} \qquad (\alpha\delta - \beta\gamma = 1)</mrow>
+            </md>
+            we readily verify the formula of composition
+            <md>
+                <mrow>\begin{bmatrix} \alpha' \amp \beta' \\ \gamma' \amp \delta' \end{bmatrix} \begin{bmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{bmatrix} = \begin{bmatrix} \alpha\alpha' + \beta\gamma' \amp \alpha\beta' + \beta\delta' \\ \gamma\alpha' + \delta\gamma' \amp \gamma\beta' + \delta\delta' \end{bmatrix}.</mrow>
+            </md>
+            The group of the substitutions <m>X</m>, being isomorphic with the group of the
+            substitutions <m>Y</m>, is isomorphic with the group of the linear fractional
+            substitutions <xref ref="ch12-eq-151" text="custom">151)</xref>. But <m>Y</m>
+            and therefore <m>X</m> is the identity if and only if
+            <m>\alpha = \delta = \pm 1</m>, <m>\beta = \gamma = 0</m>. Hence the
+            isomorphism is holoedric.
+        </p>
+        <p>
+            If <m>-1</m> be a square in the <m>GF[p^n]</m>, so that the coefficients of
+            <m>X</m> belong to that field, the substitutions <m>X</m> form a group
+            <m>O'_1(3, p^n)</m>, a subgroup of <m>O_1(3, p^n)</m>, which is holoedrically
+            isomorphic with <m>LF(2, p^n)</m>.
+        </p>
+        <p>
+            If <m>-1</m> be a not-square in the <m>GF[p^n]</m>, the coefficients of
+            <m>X</m> will belong to the <m>GF[p^n]</m> if we choose <m>\alpha</m>,
+            <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> in the <m>GF[p^{2n}]</m> such that
+            <m>\alpha</m> is conjugate (§ 73<!-- XREF: ch4, § 73 -->) with <m>\delta</m>,
+            <m>\beta</m> with <m>-\gamma</m>, with respect to the <m>GF[p^n]</m>. By
+            § 144<!-- XREF: ch10, § 144 -->, the resulting substitutions
+            <xref ref="ch12-eq-151" text="custom">151)</xref> of determinant unity form a
+            group holoedrically isomorphic with <m>LF(2, p^n)</m>. The corresponding
+            substitutions <m>X</m> form a subgroup <m>O'_1(3, p^n)</m> of
+            <m>O_1(3, p^n)</m>.
+        </p>
+        <p>
+            In each case, the subgroup <m>O'_1(3, p^n)</m> has the order
+            <m>\frac{1}{2} p^n (p^{2n} - 1)</m>, since it is holoedrically isomorphic with
+            <m>LF(2, p^n)</m>. We proceed to prove that this subgroup does not coincide
+            with <m>O_1(3, p^n)</m>. In order that <m>O_{2,3}^{a,b}</m> shall be of the
+            form <m>X</m>, it is necessary and sufficient that
+            <!-- The sign in "a - bi" carries specks above and below that make it look like a division sign; read as minus (zoom p181d) -->
+            <md>
+                <mrow>\beta = \gamma = 0, \quad \alpha\delta = 1, \quad \alpha^2 = a + bi, \quad \delta^2 = a - bi.</mrow>
+            </md>
+            <!-- page 166 (PDF 182) -->
+            According to the definition of <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>,
+            <m>\delta</m> in the above cases, the expressions
+            <md>
+                <mrow>A \equiv \frac{1}{2}(\delta + \alpha), \quad B \equiv \frac{i}{2}(\delta - \alpha)</mrow>
+            </md>
+            belong to the <m>GF[p^n]</m>. The above conditions then give
+            <md>
+                <mrow>a = 2A^2 - 1, \quad b = 2AB, \quad A^2 + B^2 = 1,</mrow>
+            </md>
+            <!-- As printed: no period after "§ 181" at the end of the sentence -->
+            so that <m>O_{2,3}^{a,b}</m> must be the special substitution
+            <m>Q_{2,3}^{A,B}</m> defined in <xref ref="ch12-art-181" text="custom">§ 181</xref>
+            Any orthogonal substitution <m>O_{2,3}</m> not of the form <m>Q_{2,3}</m>, and
+            therefore not of the form <m>X</m>, will extend <m>O'_1(3, p^n)</m> to a larger
+            subgroup <m>G</m> of <m>O_1(3, p^n)</m>. The order of <m>G</m> is therefore
+            <em>at least</em> <m>p^n (p^{2n} - 1)</m>. From the remarks at the end of
+            <xref ref="ch12-art-177" text="custom">§ 177</xref>, it follows that <m>G</m>
+            has exactly this order and hence coincides with <m>O_1(3, p^n)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 179 -->
+    <section xml:id="ch12-art-179">
+        <title/>
+        <p>
+            We proceed to the proof that, if <m>-1</m> be a square <m>i^2</m> in the
+            <m>GF[p^n]</m>, the group <m>O_1(3, p^n)</m> is generated by the substitutions
+            <m>O_{i,j}^{\alpha,\beta}</m> together with <m>R_{123}</m> if <m>p^n = 5</m>.
+            If <m>p^n \gt 5</m>, there exist (§ 64<!-- XREF: ch4, § 64 -->) marks
+            <m>\beta</m> and <m>\tau</m> in the <m>GF[p^n]</m> such that
+            <md>
+                <mrow>1 + \beta^2 = \tau^2 \qquad (\beta \neq 0, \ \tau \neq 0).</mrow>
+            </md>
+            Then the product
+            <md>
+                <mrow>O_{1,2}^{0,1}\, O_{2,3}^{\frac{1}{\tau}, \frac{\beta}{\tau}}\, O_{1,2}^{i\beta, -\tau}\, O_{2,3}^{\frac{1}{2}\left(\frac{1}{\tau} + \tau\right), \frac{i}{2}\left(\frac{1}{\tau} - \tau\right)}</mrow>
+                <mrow>\equiv \begin{pmatrix} 1 \amp i\beta \amp - \beta \\ - i\beta \amp 1 + \frac{1}{2}\beta^2 \amp \frac{i}{2}\beta^2 \\ \beta \amp \frac{i}{2}\beta^2 \amp 1 - \frac{1}{2}\beta^2 \end{pmatrix} \equiv \begin{bmatrix} 1 \amp \beta \\ 0 \amp 1 \end{bmatrix}.</mrow>
+            </md>
+            But <m>\begin{bmatrix} \alpha \amp 0 \\ 0 \amp \alpha^{-1} \end{bmatrix}</m>,
+            which is an <m>O_{2,3}</m>, transforms
+            <m>\begin{bmatrix} 1 \amp \beta \\ 0 \amp 1 \end{bmatrix}</m> into
+            <m>\begin{bmatrix} 1 \amp \beta\alpha^2 \\ 0 \amp 1 \end{bmatrix}</m>.
+            Furthermore,
+            <md>
+                <mrow>\begin{bmatrix} 1 \amp \beta\alpha_1^2 \\ 0 \amp 1 \end{bmatrix} \begin{bmatrix} 1 \amp \beta\alpha_2^2 \\ 0 \amp 1 \end{bmatrix} = \begin{bmatrix} 1 \amp \beta(\alpha_1^2 + \alpha_2^2) \\ 0 \amp 1 \end{bmatrix}.</mrow>
+            </md>
+            Since <m>\beta \neq 0</m>, we can (§ 64<!-- XREF: ch4, § 64 -->) find marks
+            <m>\alpha_1</m> and <m>\alpha_2</m> in the field such that
+            <m>\beta(\alpha_1^2 + \alpha_2^2) = \kappa</m>, where <m>\kappa</m> is an
+            arbitrary mark <m>\neq 0</m>. Also
+            <md>
+                <mrow>\begin{bmatrix} 0 \amp 1 \\ -1 \amp 0 \end{bmatrix}^{-1} \begin{bmatrix} 1 \amp - \kappa \\ 0 \amp 1 \end{bmatrix} \begin{bmatrix} 0 \amp 1 \\ -1 \amp 0 \end{bmatrix} = \begin{bmatrix} 1 \amp 0 \\ \kappa \amp 1 \end{bmatrix}, \quad \begin{bmatrix} 0 \amp 1 \\ -1 \amp 0 \end{bmatrix} \equiv O_{1,3}^{-1,0}.</mrow>
+            </md>
+            Hence, if <m>p^n \gt 5</m>, we have reached from the
+            <m>O_{i,j}^{\alpha,\beta}</m> the substitutions
+            <md>
+                <mrow>\begin{bmatrix} 1 \amp \kappa \\ 0 \amp 1 \end{bmatrix}, \quad \begin{bmatrix} 1 \amp 0 \\ \kappa \amp 1 \end{bmatrix} \qquad (\kappa \text{ arbitrary}).</mrow>
+            </md>
+            By §§ 100 and 108<!-- XREF: ch6, §§ 100 and 108 -->, these substitutions
+            generate the group <m>LF(2, p^n)</m>. Hence the <m>O_{i,j}^{\alpha,\beta}</m>
+            from which they were derived generate the isomorphic
+            <!-- page 167 (PDF 183) -->
+            group <m>O'_1(3, p^n)</m>. Then, by the last section, all the
+            <m>O_{i,j}^{\alpha,\beta}</m> generate <m>O_1(3, p^n)</m>. For
+            <m>p^n = 5</m>, <m>i = 2</m>, we have
+            <md>
+                <mrow>R_{123} \equiv \begin{pmatrix} 1 \amp 1 \amp 2 \\ 1 \amp 2 \amp 1 \\ 2 \amp 1 \amp 1 \end{pmatrix} = \begin{bmatrix} 2 \amp 1 \\ 0 \amp 3 \end{bmatrix} = \begin{bmatrix} 1 \amp 3 \\ 0 \amp 1 \end{bmatrix} \begin{bmatrix} 2 \amp 0 \\ 0 \amp 2^{-1} \end{bmatrix}.</mrow>
+            </md>
+            Hence from <m>R_{123}</m> and
+            <m>\begin{bmatrix} 2 \amp 0 \\ 0 \amp 2^{-1} \end{bmatrix} \equiv O_{2,3}^{-1,0}</m>
+            we reach <m>\begin{bmatrix} 1 \amp 3 \\ 0 \amp 1 \end{bmatrix}</m>. It follows
+            as above that <m>R_{123}</m> and <m>O_{2,3}^{-1,0} \equiv C_2 C_3</m> and
+            <m>C_1 C_3</m> generate <m>O'_1(3, 5)</m>. The latter is extended to
+            <m>O_1(3, 5)</m> by any <m>O_{i,j}^{0, \pm 1}</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 180 -->
+    <section xml:id="ch12-art-180">
+        <title/>
+        <!-- Original: Theorem (§ 180) -->
+        <theorem xml:id="ch12-thm-180">
+            <statement>
+                <p>
+                    If <m>\alpha_1, \alpha_2, \dots, \alpha_m</m> be any set of solutions
+                    in the <m>GF[p^n]</m> of
+                    <md>
+                        <mrow>\alpha_1^2 + \alpha_2^2 + \cdots + \alpha_{m-1}^2 + \frac{1}{\mu} \alpha_m^2 = 1,</mrow>
+                    </md>
+                    there exists a substitution <m>S</m> derived from the
+                    generators<!-- Original: footnote 1) --><fn xml:id="ch12-fn-r123">For the case <m>p^n = 5</m>, <m>m \geqq 4</m>, <m>\mu =</m> not-square, it would appear that the generator <m>R_{123}</m> were necessary in addition to the <m>O_{i,j}^{\alpha,\beta}</m>. We can, however, express <m>R_{123}</m> in terms of the generators <m>O_{i,m}^{2,1}\colon \ \xi'_i = 2 \xi_i + \xi_m, \ \xi'_m = 3 \xi_i + 2 \xi_m</m>, leaving invariant <m>\xi_1^2 + \xi_2^2 + \cdots + \xi_{m-1}^2 + 3 \xi_m^2</m>. Indeed, <m>R_{123} = O_{1m} O_{2m} O_{3m}^{-1} O_{1m} O_{2m}^{-1} O_{3m}^{-1}</m>.<!-- The footnote prints the two displays O_{i,m}^{2,1} (a brace of two lines) and R_{123} = ... on lines of their own; a footnote can hold no display, so they are inline here --></fn>
+                    of <xref ref="ch12-art-173" text="custom">§ 173</xref> which replaces
+                    <m>\xi_1</m> by
+                    <m>\omega_1 \equiv \alpha_1 \xi_1 + \alpha_2 \xi_2 + \cdots + \alpha_m \xi_m</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The proposition having been proven for <m>m = 2</m> and <m>m = 3</m>, we will
+            give a proof by induction from <m>m - 1</m> to <m>m</m>, supposing
+            <m>m \gt 3</m>.
+        </p>
+        <p>
+            Consider first the case in which every sum of three of the terms
+            <m>\alpha_1^2, \alpha_2^2, \dots, \alpha_{m-1}^2, \frac{1}{\mu} \alpha_m^2</m>
+            is zero. These terms must all be equal and therefore
+            <md>
+                <mrow>m \alpha_1^2 = 1, \quad 3 \alpha_1^2 = 0, \quad \mu = \text{square}.</mrow>
+            </md>
+            Hence <m>p = 3</m>, while <m>m</m> is of the form <m>3k + 2</m> or
+            <m>3k + 1</m>.
+        </p>
+        <p>
+            If <m>m = 3k + 2</m>, we have <m>1 - \alpha_1^2 = \alpha_1^2 \neq 0</m>, so that
+            the theorem is reduced by <xref ref="ch12-art-174" text="custom">§ 174</xref>
+            to the case of <m>m - 1</m> indices.
+        </p>
+        <p>
+            If <m>m = 3k + 1</m>, we must have <m>\alpha_1^2 = 1</m>. But the product
+            <m>O_{1,2}^{\alpha,\beta} S</m> will replace <m>\xi_1</m> by
+            <m>\alpha'_1 \xi_1 + \cdots + \alpha'_m \xi_m</m>, where
+            <md>
+                <mrow>\alpha'_1 \equiv \alpha\alpha_1 - \beta\alpha_2, \quad \alpha'_2 \equiv \beta\alpha_1 + \alpha\alpha_2, \quad \alpha'_j \equiv \alpha_j \quad (j = 3, \dots, m).</mrow>
+            </md>
+            Of the <m>3^n \pm 1</m> sets of values in the <m>GF[3^n]</m> satisfying
+            <md>
+                <mrow>\alpha^2 + \beta^2 = 1,</mrow>
+            </md>
+            at most two give the same value to <m>\alpha'_1</m> and hence at most four make
+            <!-- The page sets the exponent 2 of alpha'_1 at the end of the line above, the base at the start of the next -->
+            <m>\alpha_1^{\prime 2} = 1</m>. Hence, if <m>n \gt 1</m>, we can avoid the case
+            <m>\alpha_1^2 = 1</m>. For <m>p^n = 3</m>, we may take
+            <!-- page 168 (PDF 184) -->
+            <md>
+                <mrow>S = C W_{1234} W_{1567} \dots W_{1\, 3k-1\, 3k\, 3k+1} K,</mrow>
+            </md>
+            where <m>C</m> and <m>K</m> denote products of an even number of the
+            <m>C_i</m> [compare the end of
+            <xref ref="ch12-art-175" text="custom">§ 175</xref>].
+        </p>
+        <p>
+            Suppose next that the above sums are not all zero, for
+            example<!-- Original: footnote 1) --><fn xml:id="ch12-fn-similar-case">The treatment for a case like <m>\alpha_1^2 + \alpha_2^2 + \alpha_3^2 \neq 0</m> is quite similar, taking <m>\mu = 1</m>.</fn>
+            <md>
+                <mrow>\alpha_1^2 + \alpha_2^2 + \frac{1}{\mu} \alpha_m^2 \neq 0.</mrow>
+            </md>
+        </p>
+        <p>
+            We have proven that, for every set of solutions of
+            <!-- Original: 152) -->
+            <md>
+                <mrow xml:id="ch12-eq-152" number="yes">\alpha^2 + \beta^2 + \frac{1}{\mu} \gamma^2 = 1,</mrow>
+            </md>
+            there exists a substitution <m>\Sigma</m> of the group,
+            <md>
+                <mrow>\xi'_1 = \alpha \xi_1 + \beta \xi_2 + \gamma \xi_m, \quad \xi'_2 = \alpha' \xi_1 + \beta' \xi_2 + \gamma' \xi_m, \quad \xi'_m = \alpha'' \xi_1 + \beta'' \xi_2 + \gamma'' \xi_m</mrow>
+            </md>
+            which therefore satisfies the relation
+            <xref ref="ch12-eq-152" text="custom">152)</xref> and the following:
+            <!-- The page sets the exponents 2 of alpha', beta', gamma', alpha'' directly above the primes -->
+            <md>
+                <mrow>\alpha^{\prime 2} + \beta^{\prime 2} + \frac{1}{\mu} \gamma^{\prime 2} = 1, \quad \alpha^2 + \alpha^{\prime 2} + \mu \alpha^{\prime\prime 2} = 1, \quad \alpha\beta + \alpha'\beta' + \mu \alpha''\beta'' = 0, \text{ etc.}</mrow>
+            </md>
+            If there be a substitution <m>S'</m> in our group which replaces <m>\xi_1</m> by
+            <md>
+                <mrow>\alpha'_1 \xi_1 + \alpha'_2 \xi_2 + \alpha'_m \xi_m + \sum_{j=3}^{m-1} \alpha_j \xi_j,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\alpha'_1 = \alpha \alpha_1 + \beta \alpha_2 + \frac{\gamma}{\mu} \alpha_m,</mrow>
+                <mrow>\alpha'_2 = \alpha' \alpha_1 + \beta' \alpha_2 + \frac{\gamma'}{\mu} \alpha_m,</mrow>
+                <mrow>\alpha'_m = \mu \alpha'' \alpha_1 + \mu \beta'' \alpha_2 + \gamma'' \alpha_m,</mrow>
+            </md>
+            then the group will contain <m>\Sigma S'</m> which replaces <m>\xi_1</m> by
+            <m>\omega_1</m>. The proposition is therefore true for the quantities
+            <m>\alpha_j</m> if true for <m>\alpha'_1</m>, <m>\alpha'_2</m>,
+            <m>\alpha'_m</m>, <m>\alpha_3, \alpha_4, \dots, \alpha_{m-1}</m>. We may thus
+            make our proof by induction from <m>m - 1</m> to <m>m</m> by showing that it is
+            possible to choose <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> among the sets of
+            solutions of <xref ref="ch12-eq-152" text="custom">152)</xref> in such a way
+            that <m>\alpha'_1 = 0</m>. We may suppose that <m>\alpha_1 \neq 0</m>, since
+            otherwise the proposition is already proven.
+        </p>
+        <p>
+            If <m>\alpha_1^2 + \alpha_2^2 = 0</m>, then <m>\alpha_2 \neq 0</m>. From
+            <m>\frac{1}{\mu} \alpha_m^2 = 1</m>, it follows that <m>\mu</m> is a square, say
+            <m>\mu = 1</m>. Then the values
+            <md>
+                <mrow>\alpha = \frac{- \alpha_m}{2 \alpha_1}, \quad \beta = \frac{- \alpha_m}{2 \alpha_2}, \quad \gamma = 1</mrow>
+            </md>
+            satisfy <xref ref="ch12-eq-152" text="custom">152)</xref> and make
+            <m>\alpha'_1 = 0</m>.
+        </p>
+        <p>
+            If <m>\alpha_1^2 + \alpha_2^2 \neq 0</m>, the condition
+            <xref ref="ch12-eq-152" text="custom">152)</xref> combines with
+            <m>\alpha'_1 = 0</m> to give a single condition for <m>\beta</m> and
+            <m>\gamma</m>:
+            <md>
+                <mrow>\left( \beta \alpha_2 + \frac{\gamma}{\mu} \alpha_m \right)^2 + \alpha_1^2 \left( \beta^2 + \frac{1}{\mu} \gamma^2 \right) = \alpha_1^2.</mrow>
+            </md>
+            <!-- page 169 (PDF 185) -->
+            Multiplying this by <m>\alpha_1^2 + \alpha_2^2</m>, it may be given the form
+            <md>
+                <mrow>\left\{ \beta (\alpha_1^2 + \alpha_2^2) + \frac{\alpha_2 \alpha_m}{\mu} \gamma \right\}^2 + \frac{\gamma^2 \alpha_1^2}{\mu} \left( \alpha_1^2 + \alpha_2^2 + \frac{\alpha_m^2}{\mu} \right) = \alpha_1^2 (\alpha_1^2 + \alpha_2^2).</mrow>
+            </md>
+            Since the coefficient of <m>\gamma^2</m> is not zero, this equation has in the
+            <m>GF[p^n]</m> (by § 64<!-- XREF: ch4, § 64 -->) <m>p^n \pm 1</m> sets of
+            solutions for <m>\gamma</m> and
+            <md>
+                <mrow>\left\{ \beta (\alpha_1^2 + \alpha_2^2) + \frac{\alpha_2 \alpha_m}{\mu} \gamma \right\}</mrow>
+            </md>
+            and hence as many sets of solutions <m>\beta</m>, <m>\gamma</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 181 -->
+    <section xml:id="ch12-art-181">
+        <title/>
+        <!-- The page prints this italic heading on a line of its own above "181."; it covers §§ 181-198, so it is set as the first paragraph of § 181 -->
+        <p>
+            <em>The structure of the first and second orthogonal groups</em>,
+            <xref ref="ch12-art-181" text="custom">§§ 181</xref><mdash/><xref ref="ch12-art-198" text="custom">198</xref>.
+        </p>
+        <p>
+            The group <m>O_{\mu}(m, p^n)</m> contains the substitutions
+            <md>
+                <mrow>O_{i,j}^{\varrho,\sigma}\colon \qquad \begin{cases} \xi'_i = \phantom{-} \varrho \xi_i + \sigma \xi_j \\ \xi'_j = - \dfrac{\sigma}{\lambda} \xi_i + \varrho \xi_j \end{cases} \qquad \left( \varrho^2 + \frac{1}{\lambda} \sigma^2 = 1 \right)</mrow>
+            </md>
+            leaving <m>\xi_i^2 + \lambda \xi_j^2</m> invariant, where <m>\lambda = 1</m> if
+            <m>i, j \lt m</m>, but <m>\lambda = \mu</m> if <m>i \lt j = m</m>. For
+            <m>i</m> and <m>j</m> fixed, while <m>\varrho</m>, <m>\sigma</m> take all
+            possible values in the field such that
+            <m>\varrho^2 + \frac{1}{\lambda} \sigma^2 = 1</m>, the substitutions
+            <m>O_{i,j}^{\varrho,\sigma}</m> form a subgroup denoted by <m>O_{i,j}</m>. Its
+            substitutions are commutative since the following product is unaltered if we
+            interchange <m>\varrho</m> with <m>\varrho'</m> and <m>\sigma</m> with
+            <m>\sigma'</m>:
+            <md>
+                <mrow>O_{i,j}^{\varrho',\sigma'} O_{i,j}^{\varrho,\sigma}\colon \qquad \begin{cases} \xi'_i = \left( \varrho\varrho' - \dfrac{\sigma\sigma'}{\lambda} \right) \xi_i + (\varrho\sigma' + \varrho'\sigma) \xi_j, \\ \xi'_j = - \left( \dfrac{\varrho\sigma' + \varrho'\sigma}{\lambda} \right) \xi_i + \left( \varrho\varrho' - \dfrac{\sigma\sigma'}{\lambda} \right) \xi_j. \end{cases}</mrow>
+            </md>
+            By § 64<!-- XREF: ch4, § 64 -->, the order of <m>O_{ij}</m> is
+            <m>p^n - \varepsilon_{ij}</m>, where <m>\varepsilon_{ij} = +1</m> or <m>-1</m>
+            according as <m>-1/\lambda</m> is a square or a not-square in the
+            <m>GF[p^n]</m>.
+        </p>
+        <p>
+            The squares of the substitutions of <m>O_{i,j}</m> form a commutative group
+            <m>Q_{i,j}</m>, composed of the substitutions,
+            <md>
+                <mrow>Q_{i,j}^{\varrho,\sigma} \equiv (O_{i,j}^{\varrho,\sigma})^2\colon \qquad \begin{cases} \xi'_i = (2 \varrho^2 - 1) \xi_i + 2 \varrho\sigma \xi_j, \\ \xi'_j = - \dfrac{2 \varrho\sigma}{\lambda} \xi_i + (2 \varrho^2 - 1) \xi_j. \end{cases}</mrow>
+            </md>
+            The order of <m>Q_{ij}</m> is <m>\frac{1}{2}(p^n - \varepsilon_{ij})</m>.
+            Indeed, the identity
+            <md>
+                <mrow>Q_{i,j}^{\varrho,\sigma} \equiv Q_{i,j}^{\varrho',\sigma'}</mrow>
+            </md>
+            holds if and only if <m>\varrho' = \pm \varrho</m>,
+            <m>\sigma' = \pm \sigma</m>.
+        </p>
+        <!-- page 170 (PDF 186) -->
+        <p>
+            Let <m>O_{i,j}^{\varrho,\sigma}</m> be a particular substitution which extends
+            <m>Q_{ij}</m> to <m>O_{ij}</m>, the values <m>\varrho</m>, <m>\sigma</m>
+            depending on <m>\lambda</m>. Consider the subgroup <m>O'_{\mu}(m, p^n)</m> of
+            <m>O_{\mu}(m, p^n)</m> generated by the substitutions
+            <md>
+                <mrow>Q_{i,j}^{\alpha,\beta}, \quad O_{i,j}^{\varrho,\sigma} \cdot O_{kl}^{\varrho,\sigma} \qquad (i, j, k, l = 1, \dots, m;\ i \neq j, k \neq l)</mrow>
+            </md>
+            where <m>\alpha</m>, <m>\beta</m> take all the values in the <m>GF[p^n]</m>
+            satisfying <m>\alpha^2 + \frac{1}{\lambda} \beta^2 = 1</m>, the generator
+            <m>R</m>, <m>W</m> or <m>V</m> being added in the exceptional cases of
+            <xref ref="ch12-art-173" text="custom">§ 173</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 182 -->
+    <section xml:id="ch12-art-182">
+        <title/>
+        <!-- Original: Theorem (§ 182) -->
+        <theorem xml:id="ch12-thm-182">
+            <statement>
+                <p>
+                    The order of <m>O'_{\mu}(m, p^n)</m> is at least half of the order of
+                    <m>O_{\mu}(m, p^n)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By the theorem of <xref ref="ch12-art-173" text="custom">§ 173</xref>, every
+            substitution of <m>O_{\mu}(m, p^n)</m> has the form
+            <md>
+                <mrow>S \equiv h_1 O_{i,j}^{\varrho,\sigma} h_2 O_{k,l}^{\varrho,\sigma} h_3 \dots</mrow>
+            </md>
+            where the <m>h_i</m> (and the <m>h'_i</m>, <m>h''</m>, <m>h</m>, <m>\dots</m>
+            below) are derived from the generators of <m>O'_{\mu}(m, p^n)</m>. For
+            <m>m \gt 2</m>, <m>O_{1,2}^{\gamma,\delta}</m> and
+            <m>O_{1,2}^{\gamma,-\delta} \equiv O_{2,1}^{\gamma,\delta}</m> are reciprocal.
+            Hence
+            <md>
+                <mrow>O_{i,j}^{\varrho,\sigma} = O_{i,j}^{\varrho,\sigma} \cdot O_{2,1}^{\varrho,\sigma} O_{1,2}^{\varrho,\sigma} = h_4 O_{1,2}^{\varrho,\sigma}.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>S = h'_1 O_{1,2}^{\varrho,\sigma} h'_2 O_{1,2}^{\varrho,\sigma} h'_3 \dots</mrow>
+            </md>
+            Furthermore, <m>O_{1,2}^{\varrho,\sigma}</m> is commutative with every
+            <m>Q_{1,2}^{\alpha,\beta}</m> and every <m>Q_{i,j}^{\alpha,\beta}</m>,
+            <m>i</m> and <m>j \gt 2</m>. Since the square of <m>O_{1,k}^{\varrho,\sigma}</m>
+            is <m>Q_{1,k}^{\varrho,\sigma}</m>, whose reciprocal is
+            <m>Q_{1,k}^{\varrho,-\sigma}</m>,
+            <md>
+                <mrow>O_{1,2}^{\varrho,\sigma} Q_{1,k}^{\alpha,\beta} \amp = O_{1,2}^{\varrho,\sigma} (O_{1,k}^{\varrho,\sigma})^2 Q_{1,k}^{\varrho,-\sigma} \cdot Q_{1,k}^{\alpha,\beta}</mrow>
+                <mrow>\amp = O_{1,2}^{\varrho,\sigma} O_{1,k}^{\varrho,\sigma} \cdot Q_{1,k}^{\varrho,-\sigma} Q_{1,k}^{\alpha,\beta} \cdot O_{1,k}^{\varrho,\sigma} = h' O_{1,k}^{\varrho,\sigma} = h'' O_{1,2}^{\varrho,\sigma}.</mrow>
+            </md>
+            Aside from the above exceptional cases, we may conclude that <m>S</m> is of
+            the form <m>h</m> or else <m>h \cdot O_{1,2}^{\varrho,\sigma}</m>. We treat next
+            the exceptional cases.
+        </p>
+        <p>
+            1<degree/>. For <m>p^n = 5</m>, <m>m \geqq 3</m>, <m>\mu = 1</m>, the additional
+            generator is <m>R_{123}</m>, and the only <m>Q_{i,j}^{\alpha,\beta}</m> are
+            <m>Q_{i,j}^{0,\pm 1} \equiv C_i C_j</m> and <m>Q_{i,j}^{\pm 1,0} = I</m>. Since
+            <md>
+                <mrow>O_{i,j}^{0,-1} \equiv T_{ij} C_i,</mrow>
+            </md>
+            where <m>T_{ij} \equiv (\xi_i \xi_j)</m>, is not in <m>Q_{ij}</m>, it may be
+            taken for <m>O_{i,j}^{\varrho,\sigma}</m>. To complete the proof that
+            <m>S = h</m> or <m>h O_{1,2}^{\varrho,\sigma}</m>, we note that
+            <md>
+                <mrow>T_{12} C_1 \cdot R_{123} = C_1 C_3 R_{123} \cdot T_{23} C_2 \cdot T_{12} C_1 \cdot C_1 C_3 \cdot T_{12} C_1.</mrow>
+            </md>
+        </p>
+        <p>
+            2<degree/>. For <m>p^n = 3</m>, <m>m \geqq 4</m>, <m>\mu = 1</m>, the additional
+            generator is <m>W_{1234}</m>. The remarks of 1<degree/> apply here, if we replace the
+            last formula by
+            <md>
+                <mrow>T_{12} C_1 \cdot W_{1234} = C_1 C_2 W_{1234}^2 T_{12} C_1.</mrow>
+            </md>
+        </p>
+        <p>
+            3<degree/>. For <m>p^n = 3</m>, <m>m \geqq 3</m>, <m>\mu = \nu = -1</m>, the additional
+            generator is <m>V_{12m}</m> and the only <m>O_{i,m}^{\alpha,\beta}</m>
+            <m>(\alpha^2 - \beta^2 = 1)</m> are <m>C_i C_m</m> and <m>I</m>, the only
+            <m>Q_{i,m}^{\alpha,\beta}</m> being <m>I</m>. We may take
+            <m>O_{i,j}^{\varrho,\sigma} \equiv T_{ij} C_i</m> <m>(i, j \lt m)</m> and
+            <m>O_{i,m}^{\varrho,\sigma} \equiv C_i C_m</m>. To complete our proof, we use
+            the formulae
+            <md>
+                <mrow>T_{12} C_1 V_{12m} = C_1 C_2 V_{12m}^2 T_{12} C_1, \quad C_1 C_m V_{12m} = V_{12m}^2 T_{12} C_2.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 171 (PDF 187) -->
+    <!-- Original: § 183 -->
+    <section xml:id="ch12-art-183">
+        <title/>
+        <!-- Original: Theorem (§ 183) -->
+        <theorem xml:id="ch12-thm-183">
+            <statement>
+                <p>
+                    The group <m>O'_1(3, p^n)</m> just defined is identical with the
+                    subgroup of <m>O_1(3, p^n)</m> of index two defined in
+                    <xref ref="ch12-art-178" text="custom">§ 178</xref>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            It is only necessary to show that every <m>Q_{i,j}^{a,b}</m> and every
+            <m>O_{i,j}^{\kappa,\sigma} O_{i,k}^{\kappa,\sigma}</m> are of the form
+            <m>X</m> or, if we prefer, <xref ref="ch12-eq-151" text="custom">151)</xref>.
+            We have
+            <md>
+                <mrow>O_{1,2}^{\kappa,\sigma} O_{2,3}^{\kappa,\sigma} \equiv \begin{pmatrix} \kappa \amp \sigma \amp 0 \\ - \kappa\sigma \amp \kappa^2 \amp \sigma \\ \sigma^2 \amp - \kappa\sigma \amp \kappa \end{pmatrix} \equiv \begin{bmatrix} \dfrac{\kappa + 1 + i\sigma}{2} \amp - \dfrac{\kappa - 1 + i\sigma}{2} \\ \dfrac{\kappa - 1 - i\sigma}{2} \amp \dfrac{\kappa + 1 - i\sigma}{2} \end{bmatrix},</mrow>
+            </md>
+            <md>
+                <mrow>T_{12} T_{13} \equiv \begin{bmatrix} \frac{1}{2}(1 - i) \amp - \frac{1}{2}(1 - i) \\ \frac{1}{2}(1 + i) \amp \frac{1}{2}(1 + i) \end{bmatrix}.</mrow>
+            </md>
+            In particular, we reach <m>T_{12} T_{13}</m> and <m>T_{12} T_{23}</m>. These
+            suffice to transform
+            <!-- As printed: the second factor is "O_2^{kappa,sigma}", with the subscript 2 alone (zoom p187o) -->
+            <m>O_{1,2}^{\kappa,\sigma} O_{2}^{\kappa,\sigma}</m> into
+            <m>O_{2,3}^{\kappa,\sigma} O_{3,1}^{\kappa,\sigma}</m> and
+            <m>O_{3,1}^{\kappa,\sigma} O_{1,2}^{\kappa,\sigma}</m>. Transforming these
+            products by <m>C_1 C_2</m>, <m>C_1 C_3</m> and <m>C_2 C_3</m>, we obtain every
+            <m>O_{i,j}^{\kappa,\sigma} O_{k,l}^{\kappa,\sigma}</m>, since <m>C_i</m>
+            transforms <m>O_{i,j}^{\kappa,\sigma}</m> into
+            <m>O_{j,i}^{\kappa,\sigma}</m>. Transforming <m>Q_{2,3}^{a,b}</m> (which is of
+            the form <m>X</m> by <xref ref="ch12-art-178" text="custom">§ 178</xref>) by
+            <m>T_{12} T_{13}</m> and <m>T_{12} T_{23}</m>, we obtain every
+            <m>Q_{i,j}^{a,b}</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 184 -->
+    <section xml:id="ch12-art-184">
+        <title/>
+        <!-- Original: Theorem (§ 184) -->
+        <theorem xml:id="ch12-thm-184">
+            <statement>
+                <p>
+                    The group <m>O'_{\nu}(3, p^n)</m> is of index two under the second
+                    orthogonal group <m>O_{\nu}(3, p^n)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Consider the substitutions, in which <m>\alpha^2 + \beta^2 = \nu</m>,
+            <md>
+                <mrow>O\colon \begin{cases} \xi'_1 = \alpha \xi_1 - \beta \xi_2 \\ \xi'_2 = \beta \xi_1 + \alpha \xi_2 \end{cases}, \qquad O^{-1}\colon \begin{cases} \xi'_1 = \phantom{-} \dfrac{\alpha}{\nu} \xi_1 + \dfrac{\beta}{\nu} \xi_2 \\ \xi'_2 = - \dfrac{\beta}{\nu} \xi_1 + \dfrac{\alpha}{\nu} \xi_2. \end{cases}</mrow>
+            </md>
+            Since <m>O</m> transforms <m>\xi_1^2 + \xi_2^2 + \nu \xi_3^2</m> into
+            <m>\nu (\xi_1^2 + \xi_2^2 + \xi_3^2)</m>, it transforms the group
+            <m>O_1(3, p^n)</m> of the latter into the group <m>O_{\nu}(3, p^n)</m> of the
+            former. But <m>O</m> is commutative with <m>O_{1,2}^{\varrho,\sigma}</m>. Hence
+            if <m>O_{1,2}^{\kappa,\tau}</m> serves to extend the subgroup
+            <m>O'_1(3, p^n)</m> to <m>O_1(3, p^n)</m>, there exists a subgroup <m>G</m> of
+            <m>O_{\nu}(3, p^n)</m> which <m>O_{1,2}^{\kappa,\tau}</m> extends to the latter.
+            We readily prove that <m>G</m> is identical with the <m>O'_{\nu}(3, p^n)</m>
+            defined in <xref ref="ch12-art-181" text="custom">§ 181</xref>. For example,
+            <m>O</m> transform
+            <m>O_{1,2}^{\kappa,\tau} O_{1,2}^{\varrho,\sigma} C_1 C_3</m> into
+            <m>O_{1,2}^{\kappa,\tau} C_1 C_3</m>, where
+            <md>
+                <mrow>\varrho \equiv (\alpha^2 - \beta^2)/\nu, \quad \sigma \equiv - 2 \alpha\beta/\nu, \quad \varrho^2 + \sigma^2 = 1.</mrow>
+            </md>
+            Here <m>O_{1,2}^{\varrho,\sigma}</m> is not a <m>Q_{1,2}</m> since
+            <m>(1 + \varrho)/2 \equiv \alpha^2/\nu</m> is a not-square. But
+            <m>C_1 C_3</m> is a <m>Q_{1,3}</m> in <m>O_1(3, p^n)</m>, but not in
+            <m>O_{\nu}(3, p^n)</m>. It follows that <m>G</m> contains the product
+            <m>O_{1,2}^{\kappa,\tau} C_1 C_3</m>, neither factor being a <m>Q</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 185 -->
+    <section xml:id="ch12-art-185">
+        <title/>
+        <p>
+            It will be shown in the following sections that <m>O'_{\mu}(m, p^n)</m> is not
+            identical with <m>O_{\mu}(m, p^n)</m> in the cases <m>m = 4, 5, 6</m> and
+            therefore, by <xref ref="ch12-art-182" text="custom">§ 182</xref>, that its
+            index under <m>O_{\mu}(m, p^n)</m> is exactly two. By
+            <xref ref="ch12-art-181" text="custom">§§ 181</xref><mdash/><xref ref="ch12-art-184" text="custom">184</xref>,
+            the same result is true for <m>m = 2</m> and <m>m = 3</m>. For
+            <!-- page 172 (PDF 188) -->
+            various reasons it would seem that the same result holds true when
+            <m>m \gt 6</m>, but no explicit investigation has yet been made. The
+            developments in
+            <xref ref="ch12-art-191" text="custom">§§ 191</xref><mdash/><xref ref="ch12-art-193" text="custom">193</xref>
+            are made on the assumption that this index is 2. Moreover, if this conjecture
+            prove false, very simple alterations would be necessary in the treatment.
+        </p>
+    </section>
+
+    <!-- Original: § 186 -->
+    <section xml:id="ch12-art-186">
+        <title/>
+        <p>
+            We continue the investigations begun in § 163<!-- XREF: ch11, § 163 --> on
+            the senary group <m>G'_{4,2}</m>, whose substitutions leave absolutely
+            invariant the Pfaffian <m>[1\ 2\ 3\ 4]</m>, viz.,
+            <md>
+                <mrow>F_4 \equiv Y_{12} Y_{34} - Y_{13} Y_{24} + Y_{14} Y_{23}.</mrow>
+            </md>
+            Denote by <m>G_6</m> the group of all substitutions of determinant unity in
+            the <m>GF[p^n]</m>, <m>p \gt 2</m>, which leave <m>F_4</m> absolutely
+            invariant. We will prove that <m>G_6</m> is holoedrically isomorphic with
+            <m>O_{\mu}(6, p^n)</m>, where <m>\mu = 1</m> or <m>\nu</m> according as
+            <m>p^n = 4l + 1</m> or <m>4l + 3</m>. Hence <m>G_6</m> has the order
+            (<xref ref="ch12-art-172" text="custom">§ 172</xref>)
+            <!-- Original: 153) -->
+            <md>
+                <mrow xml:id="ch12-eq-153" number="yes">(p^{4n} - 1) p^{3n} (p^{3n} - 1) p^{2n} (p^{2n} - 1) p^n.</mrow>
+            </md>
+            <!-- As printed: "G_{4,2}" here without the prime of G'_{4,2} above (zoom p188g) -->
+            It will therefore follow from the theorem of § 163<!-- XREF: ch11, § 163 -->
+            that <m>G_{4,2}</m> is a subgroup of index two under the group <m>G_6</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 187 -->
+    <section xml:id="ch12-art-187">
+        <title/>
+        <p>
+            Let <m>p^n = 4l + 1</m>, so that <m>-1</m> is the square of a mark <m>i</m>
+            belonging to the <m>GF[p^n]</m>. We make the following transformation of
+            indices:
+            <!-- Original: 154) -->
+            <md>
+                <mrow xml:id="ch12-eq-154" number="yes">\begin{aligned} \amp Y_{12} \equiv \xi_1 + i \xi_2, \amp \amp - Y_{13} \equiv \xi_3 + i \xi_4, \amp \amp Y_{14} \equiv \xi_5 + i \xi_6, \\ \amp Y_{34} \equiv \xi_1 - i \xi_2, \amp \amp Y_{24} \equiv \xi_3 - i \xi_4, \amp \amp Y_{23} \equiv \xi_5 - i \xi_6. \end{aligned}</mrow>
+            </md>
+            Then <m>F_4</m> takes the form
+            <md>
+                <mrow>\Psi \equiv \sum_{i=1}^{6} \xi_i^2.</mrow>
+            </md>
+            Hence <m>G_6</m> is holoedrically isomorphic with <m>O_1(6, p^n)</m>. By
+            § 164<!-- XREF: ch11, § 164 -->, the following substitution of <m>G_6</m>
+            (leaving four of the indices fixed):
+            <md>
+                <mrow>Y'_{13} = \tau Y_{13}, \quad Y'_{24} = \tau^{-1} Y_{24}</mrow>
+            </md>
+            belongs to the subgroup <m>G'_{4,2}</m> if and only if <m>\tau</m> be a square
+            in the field. Expressed in the new indices, it has the form
+            <!-- Original: 155) -->
+            <md>
+                <mrow xml:id="ch12-eq-155" number="yes">\begin{aligned} \xi'_3 \amp = \phantom{-} \frac{1}{2} (\tau + \tau^{-1}) \xi_3 + \frac{i}{2} (\tau - \tau^{-1}) \xi_4, \\ \xi'_4 \amp = - \frac{i}{2} (\tau - \tau^{-1}) \xi_3 + \frac{1}{2} (\tau + \tau^{-1}) \xi_4. \end{aligned}</mrow>
+            </md>
+            For <m>\tau</m> an arbitrary mark <m>\neq 0</m> of the field,
+            <xref ref="ch12-eq-155" text="custom">155)</xref> may be written
+            <!-- Original: 156) -->
+            <md>
+                <mrow xml:id="ch12-eq-156" number="yes">O_{3,4}^{\varrho,\sigma} \qquad \varrho \equiv \frac{1}{2} (\tau + \tau^{-1}), \ \sigma \equiv \frac{i}{2} (\tau - \tau^{-1}), \ \varrho^2 + \sigma^2 = 1.</mrow>
+            </md>
+            <!-- page 173 (PDF 189) -->
+            For <m>\tau = t^2</m>, <xref ref="ch12-eq-155" text="custom">155)</xref> may
+            be expressed in the form
+            <!-- Original: 157) -->
+            <md>
+                <mrow xml:id="ch12-eq-157" number="yes">Q_{3,4}^{\gamma,\delta} \qquad \gamma \equiv \frac{1}{2} (t + t^{-1}), \ \delta \equiv \frac{i}{2} (t - t^{-1}), \ \gamma^2 + \delta^2 = 1.</mrow>
+            </md>
+            For <m>\tau</m> a not-square, <xref ref="ch12-eq-155" text="custom">155)</xref>
+            is not of the form <xref ref="ch12-eq-157" text="custom">157)</xref>, since
+            that would require <m>\gamma^2 = (\tau + 1)^2 / 4\tau</m>. It follows that to
+            the subgroup <m>G'_{4,2}</m> of <m>G_6</m> of index two there corresponds a
+            subgroup <m>O</m> of <m>O_1(6, p^n)</m> of index two, where <m>O</m> is
+            extended to <m>O_1(6, p^n)</m> by any substitution
+            <m>O_{3,4}^{\varrho,\sigma}</m> not of the form <m>Q_{3,4}</m>. We proceed to
+            prove that <m>O</m> is identical with the group <m>O'_1(6, p^n)</m> defined in
+            <xref ref="ch12-art-181" text="custom">§ 181</xref>. We first show that
+            <m>O</m> contains all even substitutions on the six letters
+            <m>\xi_1, \dots, \xi_6</m>. Expressing the substitution
+            <md>
+                <mrow>(\xi_1 \xi_2 \xi_3)\colon \qquad \xi'_1 = \xi_2, \quad \xi'_2 = \xi_3, \quad \xi'_3 = \xi_1, \quad \xi'_i = \xi_i \qquad (i = 4, 5, 6)</mrow>
+            </md>
+            in terms of the indices <m>Y_{ij}</m>, it takes the form
+            <md>
+                <mrow>\begin{array}{r|cccccc} \amp Y_{12} \amp Y_{13} \amp Y_{14} \amp Y_{23} \amp Y_{24} \amp Y_{34} \\ \hline Y'_{12} = \amp -i/2 \amp -i/2 \amp 0 \amp 0 \amp i/2 \amp i/2 \\ Y'_{13} = \amp -1/2 \amp 1/2 \amp 0 \amp 0 \amp 1/2 \amp -1/2 \\ Y'_{14} = \amp 0 \amp 0 \amp 1 \amp 0 \amp 0 \amp 0 \\ Y'_{23} = \amp 0 \amp 0 \amp 0 \amp 1 \amp 0 \amp 0 \\ Y'_{24} = \amp 1/2 \amp 1/2 \amp 0 \amp 0 \amp 1/2 \amp 1/2 \\ Y'_{34} = \amp -i/2 \amp i/2 \amp 0 \amp 0 \amp -i/2 \amp i/2 \end{array}</mrow>
+            </md>
+            By inspection this substitution is the second compound of
+            <md>
+                <mrow>\begin{pmatrix} \frac{1}{2}(1 - i) \amp 0 \amp 0 \amp \frac{1}{2}(1 - i) \\ 0 \amp \frac{1}{2}(1 - i) \amp \frac{1}{2}(1 - i) \amp 0 \\ 0 \amp - \frac{1}{2}(1 + i) \amp \frac{1}{2}(1 + i) \amp 0 \\ - \frac{1}{2}(1 + i) \amp 0 \amp 0 \amp \frac{1}{2}(1 + i) \end{pmatrix}</mrow>
+            </md>
+            having determinant unity. Hence <m>O</m> contains the substitution
+            <m>(\xi_1 \xi_2 \xi_3)</m>. In the transformation of indices
+            <xref ref="ch12-eq-154" text="custom">154)</xref>, the pairs <m>\xi_1</m> and
+            <m>\xi_2</m>, <m>\xi_3</m> and <m>\xi_4</m>, <m>\xi_5</m> and <m>\xi_6</m> enter
+            symmetrically. Hence <m>O</m> contains the substitution
+            <m>(\xi_i \xi_j \xi_k)</m>, two of the distinct integers <m>i</m>, <m>j</m>,
+            <m>k</m>, each <m>\leqq 6</m>, being chosen from one of the above pairs. But the
+            <em>linear</em> substitution denoted by <m>(\xi_1 \xi_2 \xi_3)</m> transforms
+            <m>(\xi_1 \xi_2 \xi_5)</m> into <m>(\xi_1 \xi_5 \xi_3)</m>. Hence <m>O</m>
+            contains every cyclic substitution <m>(\xi_r \xi_s \xi_t)</m> on the six
+            indices and therefore every even permutation of the six
+            indices.<!-- Original: footnote 1) --><fn xml:id="ch12-fn-netto">Netto-Cole, <pubtitle>The theory of substitutions</pubtitle>, p. 35.</fn>
+        </p>
+        <!-- page 174 (PDF 190) -->
+        <p>
+            Having every <m>Q_{3,4}^{\gamma,\delta}</m>, <m>O</m> contains their
+            transformed <m>Q_{i,j}^{\gamma,\delta}</m> <m>(i \neq j)</m> by the even
+            substitution <m>(\xi_3 \xi_i)(\xi_4 \xi_j)</m>. By
+            § 164<!-- XREF: ch11, § 164 -->, Note, <m>O</m> contains the product
+            <m>O_{1,2}^{\varrho,\sigma} O_{3,4}^{\varrho,\sigma}</m> and therefore also
+            every <m>O_{i,j}^{\varrho,\sigma} O_{k,l}^{\varrho,\sigma}</m>, where
+            <m>i</m>, <m>j</m>, <m>k</m>, <m>l</m> are distinct. Hence <m>O</m> contains
+            <md>
+                <mrow>O_{1,2}^{\varrho,\sigma} O_{3,4}^{\varrho,\sigma} \cdot O_{4,3}^{\varrho,\sigma} O_{1,5}^{\varrho,\sigma} \equiv O_{1,2}^{\varrho,\sigma} O_{1,5}^{\varrho,\sigma}</mrow>
+            </md>
+            and therefore every <m>O_{i,j}^{\varrho,\sigma} O_{k,l}^{\varrho,\sigma}</m> in
+            which two of the subscripts are alike. For the case <m>p^n = 5</m>,
+            <m>i = 2</m>, there is an additional generator, viz., <m>R_{123}</m>.
+            Expressing <m>R_{123}</m> in the indices <m>Y_{ij}</m>, we obtain the
+            substitution
+            <md>
+                <mrow>\begin{pmatrix} 4 \amp 3 \amp 0 \amp 0 \amp 2 \amp 4 \\ 0 \amp 1 \amp 0 \amp 0 \amp 0 \amp 3 \\ 0 \amp 0 \amp 1 \amp 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp 1 \amp 2 \\ 0 \amp 0 \amp 0 \amp 0 \amp 0 \amp 4 \end{pmatrix}.</mrow>
+            </md>
+            By inspection, this is the second compound of the following substitution of
+            determinant unity with coefficients mod 5:
+            <md>
+                <mrow>\begin{pmatrix} 2 \amp 0 \amp 0 \amp 4 \\ 0 \amp 2 \amp 4 \amp 0 \\ 0 \amp 0 \amp 3 \amp 0 \\ 0 \amp 0 \amp 0 \amp 3 \end{pmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            The group <m>O</m> therefore contains all the generators of
+            <m>O'_1(6, p^n)</m>. Since <m>O</m> is of index 2 under <m>O_1(6, p^n)</m> and
+            <m>O'_1(6, p^n)</m> of index at most 2 under <m>O_1(6, p^n)</m>
+            (<xref ref="ch12-art-182" text="custom">§ 182</xref>), it follows that
+            <m>O \equiv O'_1(6, p^n)</m>. We have therefore, by
+            § 163<!-- XREF: ch11, § 163 -->, the theorem:
+        </p>
+        <!-- Original: unnumbered theorem in italics, introduced by "We have therefore, by § 163, the theorem:" (§ 187) -->
+        <theorem xml:id="ch12-thm-187">
+            <statement>
+                <p>
+                    For <m>p^n = 4l + 1</m>, the group <m>O'_1(6, p^n)</m> has a maximal
+                    invariant subgroup <m>\{I, T \equiv C_1 C_2 \dots C_6\}</m> of order
+                    two, the quotient-group being holoedrically isomorphic with the simple
+                    group <m>LF(4, p^n)</m>. <m>O'_1(6, p^n)</m> is of index two under the
+                    first orthogonal group <m>O_1(6, p^n)</m> and is extended to it by any
+                    <m>O_{i,j}^{\varrho,\sigma}</m> not a <m>Q_{ij}</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 188 -->
+    <section xml:id="ch12-art-188">
+        <title/>
+        <p>
+            Let <m>p^n = 4l + 3</m>, so that <m>-1</m> is a not-square in the
+            <m>GF[p^n]</m>. We make the following transformation of indices:
+            <!-- Original: 158) -->
+            <md>
+                <mrow xml:id="ch12-eq-158" number="yes">\begin{aligned} \amp Y_{12} \equiv \xi_1 - \alpha \xi_2 + \beta \xi_4, \amp \amp - Y_{13} \equiv \xi_3 - \beta \xi_2 - \alpha \xi_4, \amp \amp Y_{14} \equiv \xi_5 - \xi_6, \\ \amp Y_{34} \equiv \xi_1 + \alpha \xi_2 - \beta \xi_4, \amp \amp Y_{24} \equiv \xi_3 + \beta \xi_2 + \alpha \xi_4, \amp \amp Y_{23} \equiv \xi_5 + \xi_6, \end{aligned}</mrow>
+            </md>
+            where <m>\alpha</m> and <m>\beta</m> is a suitable set of solutions in the field
+            of
+            <!-- Original: 159) -->
+            <md>
+                <mrow xml:id="ch12-eq-159" number="yes">\alpha^2 + \beta^2 = -1.</mrow>
+            </md>
+            <!-- page 175 (PDF 191) -->
+            Under this transformation, <m>F_4</m> takes the form
+            <md>
+                <mrow>\Psi' \equiv \xi_1^2 + \xi_2^2 + \xi_3^2 + \xi_4^2 + \xi_5^2 - \xi_6^2.</mrow>
+            </md>
+            Hence <m>G_6</m> is holoedrically isomorphic with the second orthogonal group
+            <m>O_{-1}(6, p^n)</m>. Reversing equations
+            <xref ref="ch12-eq-158" text="custom">158)</xref>, we find
+            <!-- Original: 160) -->
+            <md>
+                <mrow xml:id="ch12-eq-160" number="yes">\begin{aligned} \amp 2 \xi_1 \equiv Y_{12} + Y_{34}, \amp \amp 2 \xi_2 \equiv \alpha Y_{12} - \alpha Y_{34} - \beta Y_{13} - \beta Y_{24}, \amp \amp 2 \xi_3 \equiv Y_{24} - Y_{13}, \\ \amp 2 \xi_5 \equiv Y_{14} + Y_{23}, \amp \amp 2 \xi_4 \equiv - \beta Y_{12} + \beta Y_{34} - \alpha Y_{13} - \alpha Y_{24}, \amp \amp 2 \xi_6 \equiv Y_{23} - Y_{14}. \end{aligned}</mrow>
+            </md>
+        </p>
+        <p>
+            The following substitution leaving <m>F_4</m> invariant,
+            <md>
+                <mrow>T_{\tau}\colon \qquad Y'_{14} = \tau Y_{14}, \quad Y'_{23} = \tau^{-1} Y_{23},</mrow>
+            </md>
+            becomes, when expressed in the new indices
+            <xref ref="ch12-eq-160" text="custom">160)</xref>,
+            <md>
+                <mrow>\xi'_5 \amp = \phantom{-} \frac{1}{2} (\tau + \tau^{-1}) \xi_5 - \frac{1}{2} (\tau - \tau^{-1}) \xi_6,</mrow>
+                <mrow>\xi'_6 \amp = - \frac{1}{2} (\tau - \tau^{-1}) \xi_5 + \frac{1}{2} (\tau + \tau^{-1}) \xi_6.</mrow>
+            </md>
+            It is always an <m>O_{5,6}</m>, but is of the form
+            <m>Q_{5,6}^{\gamma,\delta}</m> if and only if <m>\tau</m> be a square. It
+            follows that <m>O_{-1}(6, p^n)</m> contains a subgroup <m>O'</m> of index 2,
+            which is the form taken by <m>G_{4,2}</m> when expressed in terms of the
+            <m>\xi_i</m>. The subgroup <m>O'</m> may be extended to <m>O_{-1}(6, p^n)</m> by
+            the substitution <m>C_5 C_6</m>, the new form of <m>T_{-1}</m>.
+        </p>
+        <p>
+            We proceed to prove that <m>O'</m> is identical with the subgroup
+            <m>O'_{-1}(6, p^n)</m> defined in
+            <xref ref="ch12-art-181" text="custom">§ 181</xref>. Expressing the orthogonal
+            substitution <m>O_{2,4}^{\varrho,\sigma}</m> in the indices <m>Y_{ij}</m>, we
+            obtain the substitution, denoted for the moment
+            <m>\overline{O}_{2,4}^{\varrho,\sigma}</m>:
+            <md>
+                <mrow>\begin{array}{r|cccccc} \amp Y_{12} \amp Y_{13} \amp Y_{14} \amp Y_{23} \amp Y_{24} \amp Y_{34} \\ \hline Y'_{12} = \amp \frac{1}{2}(1 + \varrho) \amp - \frac{1}{2} \sigma \amp 0 \amp 0 \amp - \frac{1}{2} \sigma \amp \frac{1}{2}(1 - \varrho) \\ Y'_{13} = \amp \frac{1}{2} \sigma \amp \frac{1}{2}(1 + \varrho) \amp 0 \amp 0 \amp - \frac{1}{2}(1 - \varrho) \amp - \frac{1}{2} \sigma \\ Y'_{14} = \amp 0 \amp 0 \amp 1 \amp 0 \amp 0 \amp 0 \\ Y'_{23} = \amp 0 \amp 0 \amp 0 \amp 1 \amp 0 \amp 0 \\ Y'_{24} = \amp \frac{1}{2} \sigma \amp - \frac{1}{2}(1 - \varrho) \amp 0 \amp 0 \amp \frac{1}{2}(1 + \varrho) \amp - \frac{1}{2} \sigma \\ Y'_{34} = \amp \frac{1}{2}(1 - \varrho) \amp \frac{1}{2} \sigma \amp 0 \amp 0 \amp \frac{1}{2} \sigma \amp \frac{1}{2}(1 + \varrho) \end{array}</mrow>
+            </md>
+            For <m>\varrho \equiv 2 \gamma^2 - 1</m>, <m>\sigma \equiv 2 \gamma\delta</m>,
+            whence <m>O_{2,4}^{\varrho,\sigma} \equiv Q_{2,4}^{\gamma,\delta}</m>, we see
+            that <m>\overline{O}_{2,4}^{\varrho,\sigma}</m> is the second compound of the
+            substitution of determinant <m>(\gamma^2 + \delta^2)^2 = 1</m>
+            <md>
+                <mrow>\begin{pmatrix} \gamma \amp 0 \amp 0 \amp \delta \\ 0 \amp \gamma \amp - \delta \amp 0 \\ 0 \amp \delta \amp \gamma \amp 0 \\ - \delta \amp 0 \amp 0 \amp \gamma \end{pmatrix}.</mrow>
+            </md>
+            <!-- page 176 (PDF 192) -->
+            As shown above, <m>T_{-1}</m> corresponds to <m>C_5 C_6</m>. The product
+            <m>\overline{O}_{2,4}^{\varrho,\sigma} T_{-1}</m> is seen to be the second
+            compound of
+            <md>
+                <mrow>\begin{pmatrix} x \amp 0 \amp 0 \amp \dfrac{- \sigma}{2x} \\ 0 \amp - x \amp \dfrac{- \sigma}{2x} \amp 0 \\ 0 \amp \dfrac{\sigma}{2x} \amp - x \amp 0 \\ \dfrac{\sigma}{2x} \amp 0 \amp 0 \amp x \end{pmatrix} \qquad \left[ x^2 \equiv - \frac{1}{2} (1 + \varrho) \right].</mrow>
+            </md>
+            But <m>x</m> belongs to the <m>GF[p^n]</m>, in which <m>-1</m> is a not-square,
+            if and only if <m>\frac{1}{2}(1 + \varrho)</m> is a not-square, which occurs if
+            and only if <m>O_{2,4}^{\varrho,\sigma}</m> is not of the form
+            <m>Q_{2,4}^{\varrho,\sigma}</m>. Hence <m>O'</m> contains
+            <m>O_{2,4}^{\varrho,\sigma} C_5 C_6</m> if <m>O_{2,4}^{\varrho,\sigma}</m> is
+            not a <m>Q_{2,4}</m>, but not in the contrary case. As shown above,
+            <m>O'</m> contains every <m>Q_{2,4}^{\gamma,\delta}</m>. To prove that
+            <m>O'</m> contains all the generators of <m>O'_{-1}(6, p^n)</m>, it evidently
+            remains only to prove that <m>O'</m> contains all even substitutions on
+            <m>\xi_1</m>, <m>\xi_2</m>, <m>\xi_3</m>, <m>\xi_4</m>, <m>\xi_5</m>, and, if
+            <m>p^n = 3</m>, also <m>V_{1,2,6}</m>.
+        </p>
+        <p>
+            Expressing the linear substitution <m>(\xi_1 \xi_2 \xi_3)</m> in the indices
+            <m>Y_{ij}</m>, we get
+            <md>
+                <mrow>\begin{pmatrix} \frac{1}{2}(\alpha - \beta^2) \amp \frac{1}{2}(\alpha - \beta - \alpha\beta) \amp 0 \amp 0 \amp - \frac{1}{2}(\alpha + \beta + \alpha\beta) \amp - \frac{1}{2}(\alpha - \beta^2) \\ - \frac{1}{2}(1 + \alpha\beta) \amp - \frac{1}{2}(\beta + \alpha^2) \amp 0 \amp 0 \amp \frac{1}{2}(\beta - \alpha^2) \amp - \frac{1}{2}(1 - \alpha\beta) \\ 0 \amp 0 \amp 1 \amp 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp 1 \amp 0 \amp 0 \\ \frac{1}{2}(1 - \alpha\beta) \amp - \frac{1}{2}(\beta + \alpha^2) \amp 0 \amp 0 \amp \frac{1}{2}(\beta - \alpha^2) \amp \frac{1}{2}(1 + \alpha\beta) \\ \frac{1}{2}(\alpha + \beta^2) \amp - \frac{1}{2}(\alpha + \beta - \alpha\beta) \amp 0 \amp 0 \amp \frac{1}{2}(\alpha - \beta + \alpha\beta) \amp - \frac{1}{2}(\alpha + \beta^2) \end{pmatrix}.</mrow>
+            </md>
+            This substitution is the second compound of
+            <!-- Original: 161) -->
+            <md>
+                <mrow xml:id="ch12-eq-161" number="yes">\begin{pmatrix} x \amp 0 \amp 0 \amp y \\ 0 \amp z \amp w \amp 0 \\ 0 \amp - W \amp Z \amp 0 \\ - Y \amp 0 \amp 0 \amp X \end{pmatrix}</mrow>
+            </md>
+            having determinant unity, where
+            <md>
+                <mrow>x^2 \amp = \frac{\alpha - \beta - \alpha\beta}{2}, \amp z \amp = \frac{\alpha - \beta^2}{2x}, \amp w \amp = \frac{\alpha - \beta - \alpha\beta}{2x}, \amp y \amp = \frac{x(\alpha - \beta^2)}{\alpha - \beta - \alpha\beta},</mrow>
+                <mrow>X \amp = \frac{x(1 + \alpha\beta)}{\alpha - \beta - \alpha\beta}, \amp Z \amp = \frac{- \beta - \alpha^2}{2x}, \amp W \amp = \frac{1 + \alpha\beta}{2x}, \amp Y \amp = \frac{- x(\beta + \alpha^2)}{\alpha - \beta - \alpha\beta}.</mrow>
+            </md>
+            In order that <xref ref="ch12-eq-161" text="custom">161)</xref> shall belong to
+            the <m>GF[p^n]</m>, it is necessary and sufficient that <m>x</m> be a mark
+            <m>\neq 0</m> of the field. We proceed to prove that, for every set of
+            solutions in the field of <m>\alpha^2 + \beta^2 = -1</m>, the expression
+            <!-- page 177 (PDF 193) -->
+            <md>
+                <mrow>s \equiv \frac{1}{2} (\alpha - \beta - \alpha\beta)</mrow>
+            </md>
+            is a square in the field or else
+            zero.<!-- Original: footnote 1) --><fn xml:id="ch12-fn-s-zero">The case <m>s = 0</m> requires <m>1 + \alpha + \alpha^2 = 0</m>, and may thus be avoided.</fn>
+            Eliminating <m>\beta</m> between the two equations, we find
+            <md>
+                <mrow>1 + \alpha^2 + \left( \frac{\alpha - 2s}{1 + \alpha} \right)^2 = 0,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>(1 + \alpha + \alpha^2)^2 - 4 \alpha s + 4 s^2 = 0</mrow>
+            </md>
+            or
+            <md>
+                <mrow>(1 + \alpha + \alpha^2 + 2s)^2 = 4s (1 + \alpha)^2.</mrow>
+            </md>
+            Hence will <m>s</m> be a
+            square.<!-- Original: footnote 2) --><fn xml:id="ch12-fn-arbitrary-square"><!-- As printed: "for which" ends the line and the next begins "is an arbitrary square", with no symbol between (zoom p193fn) -->For <m>p^n = 3</m>, 7 or 11, there exist solutions of <m>\alpha^2 + \beta^2 = -1</m> for which is an <em>arbitrary</em> square in the field. Is this always true?</fn>
+            Solving, we find
+            <md>
+                <mrow>x \equiv s^{\frac{1}{2}} = \frac{1}{2} (1 + \alpha - \beta).</mrow>
+            </md>
+        </p>
+        <p>
+            The linear substitution <m>(\xi_2 \xi_4 \xi_5)</m> expressed in the indices
+            <m>Y_{ij}</m> takes the following form, say <m>V</m>:
+            <md>
+                <mrow>\begin{pmatrix} \frac{1}{2}(1 + \alpha\beta) \amp \frac{1}{2} \alpha^2 \amp \frac{1}{2} \beta \amp \frac{1}{2} \beta \amp \frac{1}{2} \alpha^2 \amp \frac{1}{2}(1 - \alpha\beta) \\ - \frac{1}{2} \beta^2 \amp \frac{1}{2}(1 - \alpha\beta) \amp \frac{1}{2} \alpha \amp \frac{1}{2} \alpha \amp - \frac{1}{2}(1 + \alpha\beta) \amp \frac{1}{2} \beta^2 \\ \frac{1}{2} \alpha \amp - \frac{1}{2} \beta \amp \frac{1}{2} \amp - \frac{1}{2} \amp - \frac{1}{2} \beta \amp - \frac{1}{2} \alpha \\ \frac{1}{2} \alpha \amp - \frac{1}{2} \beta \amp - \frac{1}{2} \amp \frac{1}{2} \amp - \frac{1}{2} \beta \amp - \frac{1}{2} \alpha \\ - \frac{1}{2} \beta^2 \amp - \frac{1}{2}(1 + \alpha\beta) \amp \frac{1}{2} \alpha \amp \frac{1}{2} \alpha \amp \frac{1}{2}(1 - \alpha\beta) \amp \frac{1}{2} \beta^2 \\ \frac{1}{2}(1 - \alpha\beta) \amp - \frac{1}{2} \alpha^2 \amp - \frac{1}{2} \beta \amp - \frac{1}{2} \beta \amp - \frac{1}{2} \alpha^2 \amp \frac{1}{2}(1 + \alpha\beta) \end{pmatrix}.</mrow>
+            </md>
+            The product <m>VE</m> will be simpler than <m>V</m>, if we take as <m>E</m>:
+            <md>
+                <mrow>\amp Y'_{12} = Y_{12} - \beta Y_{23}, \amp \amp Y'_{13} = Y_{13} - \alpha Y_{23}, \amp \amp Y'_{14} = Y_{14} - Y_{23} - \beta Y_{12} + \beta Y_{34} - \alpha Y_{13} - \alpha Y_{24}</mrow>
+                <mrow>\amp Y'_{34} = Y_{34} + \beta Y_{23}, \amp \amp Y'_{24} = Y_{24} - \alpha Y_{23}, \amp \amp Y'_{23} = Y_{23},</mrow>
+            </md>
+            which is recognized as the second compound of
+            <md>
+                <mrow>E' = \begin{pmatrix} 1 \amp - \alpha \amp \beta \amp 0 \\ 0 \amp 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 1 \amp 0 \\ 0 \amp - \beta \amp - \alpha \amp 1 \end{pmatrix}.</mrow>
+            </md>
+            <!-- page 178 (PDF 194) -->
+            The product <m>VE</m> has indeed the simple form <m>U \equiv</m>
+            <md>
+                <mrow>\begin{pmatrix} \frac{1}{2} \amp - \frac{1}{2} \amp \beta \amp 0 \amp - \frac{1}{2} \amp \frac{1}{2} \\ \frac{1}{2} \amp \frac{1}{2} \amp \alpha \amp 0 \amp - \frac{1}{2} \amp - \frac{1}{2} \\ 0 \amp 0 \amp 2 \amp 0 \amp 0 \amp 0 \\ \alpha/2 \amp - \beta/2 \amp - \frac{1}{2} \amp 1/2 \amp - \beta/2 \amp - \alpha/2 \\ 1/2 \amp - 1/2 \amp \alpha \amp 0 \amp 1/2 \amp - 1/2 \\ 1/2 \amp 1/2 \amp - \beta \amp 0 \amp 1/2 \amp 1/2 \end{pmatrix}</mrow>
+            </md>
+            which is seen by inspection to be the second compound of
+            <md>
+                <mrow>U' \equiv \begin{pmatrix} 1 \amp 0 \amp 0 \amp 1 \\ \frac{1}{2}(\alpha - \beta) \amp 1/2 \amp - 1/2 \amp \frac{1}{2}(\alpha + \beta) \\ - \frac{1}{2}(\alpha + \beta) \amp 1/2 \amp 1/2 \amp \frac{1}{2}(\alpha - \beta) \\ - 1 \amp 0 \amp 0 \amp 1 \end{pmatrix}.</mrow>
+            </md>
+            Hence <m>V \equiv U E^{-1}</m> is the second compound of
+            <m>V' \equiv U' E'^{-1}</m>:<!-- Original: footnote 1) --><fn xml:id="ch12-fn-reciprocal-e">The reciprocal of <m>E'</m> is given by changing the signs of <m>\alpha</m> and <m>\beta</m>.</fn>
+            <md>
+                <mrow>\begin{pmatrix} \frac{1}{2} \amp \frac{1}{2}(\alpha - \beta) \amp - \frac{1}{2}(\alpha + \beta) \amp \frac{1}{2} \\ \frac{1}{2}(\alpha - \beta) \amp \frac{1}{2} \amp - \frac{1}{2} \amp \frac{1}{2}(\alpha + \beta) \\ - \frac{1}{2}(\alpha + \beta) \amp \frac{1}{2} \amp \frac{1}{2} \amp \frac{1}{2}(\alpha - \beta) \\ - \frac{1}{2} \amp \frac{1}{2}(\alpha + \beta) \amp \frac{1}{2}(\alpha - \beta) \amp \frac{1}{2} \end{pmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            Having the linear substitutions <m>(\xi_1 \xi_2 \xi_3)</m> and
+            <m>(\xi_2 \xi_4 \xi_5)</m>, <m>O'</m> contains every even substitution on
+            <m>\xi_1, \dots, \xi_5</m>. It will suffice to prove this for <em>literal</em>
+            substitutions <m>(123)</m>, etc. Transforming <m>(245)</m> by <m>(123)</m> and
+            by <m>(123)^2</m>, we reach <m>(345)</m> and <m>(145)</m>. We then get
+            <md>
+                <mrow>(124) = (154)(245), \quad (314) = (132)^{-1} (124)(132),</mrow>
+                <mrow>(12)(34) = (124)(134), \ (12)(45) = (12)(34) \cdot (354).</mrow>
+            </md>
+            But <m>(123)</m>, <m>(12)(34)</m> and <m>(12)(45)</m> generate the alternating
+            group on five letters (Cf. §§ 265<mdash/>266<!-- XREF: ch18, §§ 265-266 -->).
+        </p>
+        <p>
+            For <m>p^n = 3</m>, <m>O'_{-1}(6, p^n)</m> requires an additional generator
+            <m>V_{126}</m>. Expressing the latter in terms of the indices <m>Y_{ij}</m>
+            defined by <xref ref="ch12-eq-158" text="custom">158)</xref>, where we may now
+            take <m>\alpha = \beta = +1</m>, it becomes <m>\overline{V}</m>:
+            <!-- page 179 (PDF 195) -->
+            <md>
+                <mrow>\begin{array}{r|cccccc} \amp Y_{12} \amp Y_{13} \amp Y_{14} \amp Y_{23} \amp Y_{24} \amp Y_{34} \\ \hline Y'_{12} = \amp 1 \amp 1 \amp 1 \amp -1 \amp 1 \amp -1 \\ Y'_{13} = \amp 1 \amp -1 \amp 1 \amp -1 \amp 1 \amp 0 \\ Y'_{14} = \amp 1 \amp 1 \amp -1 \amp -1 \amp 1 \amp 0 \\ Y'_{23} = \amp -1 \amp -1 \amp -1 \amp -1 \amp -1 \amp 0 \\ Y'_{24} = \amp 1 \amp 1 \amp 1 \amp -1 \amp -1 \amp 0 \\ Y'_{34} = \amp -1 \amp 0 \amp 0 \amp 0 \amp 0 \amp 0 \end{array}</mrow>
+            </md>
+            having determinant unity. <m>\overline{V}</m> is seen to be the second compound
+            of
+            <md>
+                <mrow>\begin{pmatrix} -1 \amp 0 \amp -1 \amp 1 \\ 0 \amp -1 \amp -1 \amp -1 \\ -1 \amp -1 \amp 0 \amp 0 \\ 1 \amp -1 \amp 0 \amp 0 \end{pmatrix}</mrow>
+            </md>
+            of determinant <m>+1</m>. Hence <m>O'</m> contains <m>V_{126}</m> when
+            <m>p^n = 3</m>.
+        </p>
+        <p>
+            Since <m>O'</m> contains the group <m>O'_{-1}(6, p^n)</m> but is of index 2
+            under <m>O_{-1}(6, p^n)</m>, it follows from
+            <xref ref="ch12-art-182" text="custom">§ 182</xref> that
+            <m>O' \equiv O'_{-1}(6, p^n)</m>. Applying § 163<!-- XREF: ch11, § 163 -->, we
+            have the theorem:
+        </p>
+        <!-- Original: unnumbered theorem in italics, introduced by "Applying § 163, we have the theorem:" (§ 188) -->
+        <theorem xml:id="ch12-thm-188">
+            <statement>
+                <p>
+                    For <m>p^n = 4l + 3</m>, the group <m>O'_{-1}(6, p^n)</m> is
+                    holoedrically isomorphic with the simple group <m>LF(4, p^n)</m> and is
+                    of index two under the second orthogonal group <m>O_{-1}(6, p^n)</m>,
+                    being extended to it by <m>C_5 C_6</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 189 -->
+    <section xml:id="ch12-art-189">
+        <title/>
+        <!-- Original: Theorem (§ 189) -->
+        <theorem xml:id="ch12-thm-189">
+            <statement>
+                <p>
+                    The subgroup <m>O'_1(5, p^n)</m> is of index two under
+                    <m>O_1(5, p^n)</m> and is holoedrically isomorphic with the simple
+                    Abelian group <m>A(4, p^n)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By § 161<!-- XREF: ch11, § 161 -->, <m>A(4, p^n)</m>, <m>p \gt 2</m> is
+            holoedrically isomorphic with the second compound <m>A_{4,2}</m> of the
+            quaternary special Abelian group. <m>A_{4,2}</m> leaves absolutely invariant
+            the Pfaffian <m>[1234]</m> and <m>Y_{12} + Y_{34}</m>. By the introduction of
+            the new indices (§ 162<!-- XREF: ch11, § 162 -->)
+            <md>
+                <mrow>Y \equiv \frac{1}{2} (Y_{12} - Y_{34}), \quad Z_1 \equiv \frac{1}{2} (Y_{12} + Y_{34}); \quad Y_{12} \equiv Z_1 + Y, \quad Y_{34} \equiv Z_1 - Y,</mrow>
+            </md>
+            <m>A_{4,2}</m> takes a form not involving <m>Z_1</m> and so becomes a quinary
+            group <m>Q</m> leaving absolutely invariant the quadratic function
+            <md>
+                <mrow>\Phi \equiv Y^2 + Y_{13} Y_{24} - Y_{14} Y_{23}.</mrow>
+            </md>
+            The group <m>G</m> of all quinary linear substitutions of determinant unity
+            which leave <m>\Phi</m> absolutely invariant will be proven holoedrically
+            isomorphic with <m>O_1(5, p^n)</m> and therefore
+            (<xref ref="ch12-art-172" text="custom">§ 172</xref>) of order
+            <md>
+                <mrow>(p^{4n} - 1) p^{3n} (p^{2n} - 1) p^n.</mrow>
+            </md>
+            <!-- page 180 (PDF 196) -->
+            Since <m>Q</m> is holoedrically isomorphic with <m>A(4, p^n)</m>, its order
+            is, by § 115<!-- XREF: ch7, § 115 -->, half of that of <m>O_1(5, p^n)</m>. To
+            complete the proof of the theorem, we then show that <m>Q</m> is holoedrically
+            isomorphic with a subgroup of <m>O_1(5, p^n)</m> containing all the generators
+            of the group <m>O'_1(5, p^n)</m> defined in
+            <xref ref="ch12-art-181" text="custom">§ 181</xref>.
+        </p>
+        <p>
+            Let first <m>-1</m> be the square of a mark <m>i</m> of the <m>GF[p^n]</m>.
+            Set
+            <!-- Original: 162) -->
+            <md>
+                <mrow xml:id="ch12-eq-162" number="yes">\begin{aligned} Y \equiv i \xi_2, \quad - Y_{13} \amp \equiv \xi_3 + i \xi_4, \amp Y_{14} \amp \equiv \xi_5 + i \xi_6, \\ Y_{24} \amp \equiv \xi_3 - i \xi_4, \amp Y_{23} \amp \equiv \xi_5 - i \xi_6, \end{aligned}</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>- \Phi \equiv \xi_2^2 + \xi_3^2 + \xi_4^2 + \xi_5^2 + \xi_6^2.</mrow>
+            </md>
+            Hence <m>G</m> is holoedrically isomorphic with <m>O_1(5, p^n)</m>.
+            Proceeding<!-- Original: footnote 1) --><fn xml:id="ch12-fn-comparing">Comparing the transformations of indices <xref ref="ch12-eq-154" text="custom">154)</xref> and <xref ref="ch12-eq-162" text="custom">162)</xref>, we note that they are identical as far as <m>\xi_3</m>, <m>\xi_4</m>, <m>\xi_5</m> and <m>\xi_6</m> are concerned.</fn>
+            as in <xref ref="ch12-art-187" text="custom">§ 187</xref>, we find that
+            <m>Q'</m> (<m>Q</m> expressed in the indices <m>\xi_i</m>) contains the
+            substitution <m>O_{3,4}^{\varrho,\sigma}</m> if and only if it be a
+            <m>Q_{3,4}</m>, also that <m>Q'</m> contains <m>(\xi_3 \xi_5 \xi_6)</m>. The
+            latter with <m>(\xi_2 \xi_3 \xi_4)</m> will generate all even substitutions on
+            <m>\xi_2, \dots, \xi_6</m> by the preceding section. But
+            <m>(\xi_2 \xi_3 \xi_4)</m> expressed in the indices <m>Y_{ij}</m> is
+            <md>
+                <mrow>\begin{array}{r|cccccc} \amp Y_{12} \amp Y_{13} \amp Y_{14} \amp Y_{23} \amp Y_{24} \amp Y_{34} \\ \hline Y'_{12} = \amp 1/2 \amp -i/2 \amp 0 \amp 0 \amp i/2 \amp 1/2 \\ Y'_{13} = \amp -1/2 \amp -i/2 \amp 0 \amp 0 \amp -i/2 \amp 1/2 \\ Y'_{14} = \amp 0 \amp 0 \amp 1 \amp 0 \amp 0 \amp 0 \\ Y'_{23} = \amp 0 \amp 0 \amp 0 \amp 1 \amp 0 \amp 0 \\ Y'_{24} = \amp -1/2 \amp i/2 \amp 0 \amp 0 \amp i/2 \amp 1/2 \\ Y'_{34} = \amp 1/2 \amp i/2 \amp 0 \amp 0 \amp -i/2 \amp 1/2 \end{array}</mrow>
+            </md>
+            This is seen to be the second compound of the following special Abelian
+            substitution:
+            <md>
+                <mrow>\begin{pmatrix} \frac{1}{2}(1 - i) \amp 0 \amp 0 \amp - \frac{1}{2}(1 + i) \\ 0 \amp \frac{1}{2}(1 + i) \amp \frac{1}{2}(1 - i) \amp 0 \\ 0 \amp - \frac{1}{2}(1 + i) \amp \frac{1}{2}(1 - i) \amp 0 \\ \frac{1}{2}(1 - i) \amp 0 \amp 0 \amp \frac{1}{2}(1 + i) \end{pmatrix}.</mrow>
+            </md>
+            It follows that <m>Q'</m> contains every <m>Q_{i,j}^{\gamma,\delta}</m>
+            <m>(i, j = 2, \dots 6;\ i \neq j)</m>. Also <m>Q'</m> contains
+            <m>O_{3,4}^{\varrho,\sigma} O_{5,6}^{\varrho,\sigma}</m> and hence every
+            <m>O_{i,j}^{\varrho,\sigma} O_{k,l}^{\varrho,\sigma}</m>. For <m>p^n = 5</m>, we
+            take <m>i = 2</m>. Expressing the additional generator <m>R_{345}</m> in the
+            indices <m>Y_{ij}</m>, we reach the substitution (mod 5)
+            <!-- page 181 (PDF 197) -->
+            <md>
+                <mrow>\begin{pmatrix} 1 \amp 0 \amp 0 \amp 0 \amp 0 \amp 0 \\ 0 \amp -1 \amp 3 \amp 3 \amp 1 \amp 0 \\ 0 \amp 0 \amp 1 \amp 0 \amp 2 \amp 0 \\ 0 \amp 0 \amp 0 \amp 1 \amp 2 \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp -1 \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp 0 \amp 1 \end{pmatrix}</mrow>
+            </md>
+            which is the second compound of the special Abelian substitution
+            <md>
+                <mrow>\begin{pmatrix} 3 \amp 1 \amp 0 \amp 0 \\ 0 \amp 2 \amp 0 \amp 0 \\ 0 \amp 0 \amp 3 \amp 1 \\ 0 \amp 0 \amp 0 \amp 2 \end{pmatrix}.</mrow>
+            </md>
+            Hence <m>Q'</m> coincides with <m>O'_1(5, p^n)</m>.
+        </p>
+        <p>
+            Consider next the case <m>-1</m> a not-square in the <m>GF[p^n]</m>. Set
+            <!-- Original: 163) -->
+            <md>
+                <mrow xml:id="ch12-eq-163" number="yes">\begin{aligned} Y \equiv \xi_5, \quad Y_{13} \amp \equiv \xi_1 - \alpha \xi_2 + \beta \xi_4, \amp - Y_{14} \amp \equiv \xi_3 - \beta \xi_2 - \alpha \xi_4, \\ Y_{24} \amp \equiv \xi_1 + \alpha \xi_2 - \beta \xi_4, \amp Y_{23} \amp \equiv \xi_3 + \beta \xi_2 + \alpha \xi_4, \end{aligned}</mrow>
+            </md>
+            <!-- As printed: "G_6 is holoedrically isomorphic with O_1(5, p^n)", where the group of the first case is G -->
+            where <m>\alpha^2 + \beta^2 = -1</m>. Then <m>\Phi</m> becomes
+            <m>\xi_1^2 + \xi_2^2 + \xi_3^2 + \xi_4^2 + \xi_5^2</m>. Hence <m>G_6</m> is
+            holoedrically isomorphic with <m>O_1(5, p^n)</m>. Reversing equations
+            <xref ref="ch12-eq-163" text="custom">163)</xref>, we get
+            <!-- Original: 164) -->
+            <md>
+                <mrow xml:id="ch12-eq-164" number="yes">\begin{aligned} \amp 2 \xi_1 = Y_{13} + Y_{24}, \amp \amp 2 \xi_2 = \alpha Y_{13} - \alpha Y_{24} - \beta Y_{14} - \beta Y_{23}, \amp \amp \xi_5 = Y, \\ \amp 2 \xi_3 = Y_{23} - Y_{14}, \amp \amp 2 \xi_4 = - \beta Y_{13} + \beta Y_{24} - \alpha Y_{14} - \alpha Y_{23}. \amp \amp \end{aligned}</mrow>
+            </md>
+        </p>
+        <p>
+            As in <xref ref="ch12-art-188" text="custom">§ 188</xref>, we find that
+            <m>Q_1</m> (<m>Q</m> expressed in the indices <m>\xi_i</m>) contains every
+            <m>Q_{2,4}^{\gamma,\delta}</m> and the linear substitution
+            <m>(\xi_1 \xi_2 \xi_3)</m> and consequently also
+            <m>Q_{1,4}^{\gamma,\delta}</m>, the transformed of the former by the latter.
+        </p>
+        <p>
+            Expressing in the indices <m>\xi_i</m> the following substitution of
+            <m>G_6</m>,
+            <md>
+                <mrow>K\colon \qquad Y'_{13} = - Y_{13}, \quad Y'_{24} = - Y_{24},</mrow>
+            </md>
+            we get <m>C_1 C_4 O_{2,4}^{\alpha^2 - \beta^2, 2\alpha\beta}</m>. This
+            <m>O_{2,4}</m> is not a <m>Q_{2,4}^{x,y}</m> since
+            <m>2x^2 - 1 = \alpha^2 - \beta^2</m> requires <m>x^2 = - \beta^2</m>. But
+            <m>C_1 C_4 = Q_{1,4}^{0,1}</m> belongs to <m>Q_1</m>. Since <m>K</m> does not
+            belong to <m>Q</m> (§ 164<!-- XREF: ch11, § 164 -->), it follows that
+            <m>O_{2,4}^{\varrho,\sigma}</m>
+            <md>
+                <mrow>\varrho \equiv \alpha^2 - \beta^2, \quad \sigma \equiv 2 \alpha\beta,</mrow>
+            </md>
+            extends <m>Q_1</m> to <m>O_1(5, p^n)</m>. If
+            <m>\overline{O}_{1,3}^{\varrho,\sigma}</m> denotes
+            <m>O_{1,3}^{\varrho,\sigma}</m> when expressed in the indices <m>Y_{ij}</m>, we
+            find that the product <m>K \overline{O}_{1,3}^{\varrho,\sigma}</m> has the form
+            <!-- page 182 (PDF 198) -->
+            <md>
+                <mrow>\begin{array}{r|cccc} \amp Y_{13} \amp Y_{14} \amp Y_{23} \amp Y_{24} \\ \hline Y'_{13} = \amp \beta^2 \amp - \alpha\beta \amp \alpha\beta \amp - \alpha^2 \\ Y'_{14} = \amp - \alpha\beta \amp - \beta^2 \amp - \alpha^2 \amp - \alpha\beta \\ Y'_{23} = \amp \alpha\beta \amp - \alpha^2 \amp - \beta^2 \amp \alpha\beta \\ Y'_{24} = \amp - \alpha^2 \amp - \alpha\beta \amp \alpha\beta \amp \beta^2 \end{array}</mrow>
+            </md>
+            and is the second compound of the special Abelian substitution
+            <md>
+                <mrow>\begin{pmatrix} \beta \amp \alpha \amp 0 \amp 0 \\ \alpha \amp - \beta \amp 0 \amp 0 \\ 0 \amp 0 \amp \beta \amp - \alpha \\ 0 \amp 0 \amp - \alpha \amp - \beta \end{pmatrix}.</mrow>
+            </md>
+            Hence <m>Q_1</m> contains
+            <m>O_{2,4}^{\varrho,\sigma} O_{1,3}^{\varrho,\sigma}</m>. We next show that
+            <m>Q_1</m> contains the linear substitution <m>(\xi_2 \xi_4 \xi_5)</m>, so that
+            with <m>(\xi_1 \xi_2 \xi_3)</m> <m>Q_1</m> will contain all even substitutions
+            on <m>\xi_1, \dots, \xi_5</m>. Expressing <m>(\xi_2 \xi_4 \xi_5)</m> in the
+            indices <m>Y_{ij}</m>, we get
+            <md>
+                <mrow>\begin{pmatrix} \dfrac{1}{2} \amp \dfrac{\alpha}{2} \amp \dfrac{- \beta}{2} \amp \dfrac{- \beta}{2} \amp \dfrac{- \alpha}{2} \amp \dfrac{1}{2} \\ \dfrac{\beta}{2} \amp \dfrac{1 + \alpha\beta}{2} \amp \dfrac{\alpha^2}{2} \amp \dfrac{\alpha^2}{2} \amp \dfrac{1 - \alpha\beta}{2} \amp \dfrac{- \beta}{2} \\ \dfrac{\alpha}{2} \amp \dfrac{- \beta^2}{2} \amp \dfrac{1 - \alpha\beta}{2} \amp \dfrac{- 1 - \alpha\beta}{2} \amp \dfrac{\beta^2}{2} \amp \dfrac{- \alpha}{2} \\ \dfrac{\alpha}{2} \amp \dfrac{- \beta^2}{2} \amp \dfrac{- 1 - \alpha\beta}{2} \amp \dfrac{1 - \alpha\beta}{2} \amp \dfrac{\beta^2}{2} \amp \dfrac{- \alpha}{2} \\ \dfrac{- \beta}{2} \amp \dfrac{1 - \alpha\beta}{2} \amp \dfrac{- \alpha^2}{2} \amp \dfrac{- \alpha^2}{2} \amp \dfrac{1 + \alpha\beta}{2} \amp \dfrac{\beta}{2} \\ \dfrac{1}{2} \amp \dfrac{- \alpha}{2} \amp \dfrac{\beta}{2} \amp \dfrac{\beta}{2} \amp \dfrac{\alpha}{2} \amp \dfrac{1}{2} \end{pmatrix}</mrow>
+            </md>
+            which is the second compound of the special Abelian substitution
+            <md>
+                <mrow>\begin{pmatrix} \frac{1}{2} \amp \frac{-1}{2} \amp \frac{-1}{2}(\alpha - \beta) \amp \frac{1}{2}(\alpha + \beta) \\ \frac{1}{2} \amp \frac{1}{2} \amp \frac{1}{2}(\alpha + \beta) \amp \frac{1}{2}(\alpha - \beta) \\ \frac{-1}{2}(\alpha - \beta) \amp \frac{1}{2}(\alpha + \beta) \amp \frac{1}{2} \amp \frac{-1}{2} \\ \frac{1}{2}(\alpha + \beta) \amp \frac{1}{2}(\alpha - \beta) \amp \frac{1}{2} \amp \frac{1}{2} \end{pmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            For <m>p^n = 3</m>, <m>O'_1(5, p^n)</m> requires an additional generator
+            <m>W_{1234}</m>. For <m>\alpha = \beta = 1</m>, the following substitution
+            <!-- page 183 (PDF 199) -->
+            <md>
+                <mrow>Y'_{13} = Y_{13} + Y_{23}, \quad Y'_{14} = Y_{14} + Y_{24}</mrow>
+            </md>
+            when expressed in the indices <m>\xi_1, \dots, \xi_5</m> becomes (mod 3)
+            <md>
+                <mrow>\begin{pmatrix} 1 \amp 2 \amp 2 \amp 2 \amp 0 \\ 1 \amp 1 \amp 2 \amp 1 \amp 0 \\ 1 \amp 1 \amp 1 \amp 2 \amp 0 \\ 1 \amp 2 \amp 1 \amp 1 \amp 0 \\ 0 \amp 0 \amp 0 \amp 0 \amp 1 \end{pmatrix} \equiv W_{1234} (\xi_2 \xi_3 \xi_4).</mrow>
+            </md>
+            In every case it follows that <m>Q_1</m> coincides with <m>O'_1(5, p^n)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 190 -->
+    <section xml:id="ch12-art-190">
+        <title/>
+        <!-- Original: Theorem (§ 190), with a footnote 1) on the word "Theorem" -->
+        <theorem xml:id="ch12-thm-190">
+            <statement>
+                <p>
+                    If <m>p^n = 4l + 1</m>,<!-- Original: footnote 1) on "Theorem." --><fn xml:id="ch12-fn-bulletin"><pubtitle>Bulletin Amer. Math. Soc.</pubtitle>, May, 1900; <pubtitle>Transactions</pubtitle>, July, 1900.</fn>
+                    <!-- The subscript of the first O' is nu (zoom p199nu) -->
+                    <m>O'_{\nu}(6, p^n)</m> is holoedrically isomorphic with the simple group
+                    <m>HA(4, p^{2n})</m>. If <m>p^n = 4l + 3</m>, <m>O'_1(6, p^n)</m> has the
+                    maximal invariant subgroup <m>\{I, C_1 C_2 C_3 C_4 C_5 C_6\}</m> of order
+                    2, the quotient-group being holoedrically isomorphic with
+                    <m>HA(4, p^{2n})</m>. In either case, <m>O'_{\mu}(6, p^n)</m> is of index
+                    2 under <m>O_{\mu}(6, p^n)</m> and is extended to the latter by any
+                    substitution <m>O_{ij}</m> not a <m>Q_{ij}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Consider the group <m>H'</m> of quaternary hyperabelian substitutions in the
+            <m>GF[p^{2n}]</m> of determinant unity. It has the order
+            <md>
+                <mrow>h' \equiv (p^{4n} - 1) p^{3n} (p^{3n} + 1) p^{2n} (p^{2n} - 1) p^n.</mrow>
+            </md>
+            The special Abelian group <m>SA(4, p^n)</m> is a subgroup of <m>H'</m>. Denote
+            their second compound groups by <m>A_{4,2}</m> and <m>H_{4,2}</m>
+            respectively. By § 161<!-- XREF: ch11, § 161 -->, <m>A_{4,2}</m> leaves
+            absolutely invariant the functions
+            <md>
+                <mrow>F_4 \equiv Y_{12} Y_{34} - Y_{13} Y_{24} + Y_{14} Y_{23}, \quad Z \equiv Y_{12} + Y_{34}.</mrow>
+            </md>
+        </p>
+        <p>
+            For an arbitrary mark <m>\omega \neq 0</m> in the <m>GF[p^{2n}]</m>, the
+            substitution
+            <md>
+                <mrow>\Omega \equiv \begin{pmatrix} \omega \amp 0 \amp 0 \amp 0 \\ 0 \amp \omega^{-p^n} \amp 0 \amp 0 \\ 0 \amp 0 \amp \omega^{-1} \amp 0 \\ 0 \amp 0 \amp 0 \amp \omega^{p^n} \end{pmatrix}</mrow>
+            </md>
+            is hyperabelian and of determinant unity. Its second compound is
+            <md>
+                <mrow>\Omega'\colon \begin{cases} Y'_{12} = \omega^{-p^n+1} Y_{12}, \quad Y'_{13} = Y_{13}, \quad Y'_{14} = \omega^{p^n+1} Y_{14}, \\ Y'_{34} = \omega^{p^n-1} Y_{34}, \quad Y'_{24} = Y_{24}, \quad Y'_{23} = \omega^{-p^n-1} Y_{23}. \end{cases}</mrow>
+            </md>
+            Taking <m>p \gt 2</m>, we introduce in place of <m>Y_{12}</m>, <m>Y_{34}</m> the
+            new indices
+            <!-- Original: 165) -->
+            <md>
+                <mrow xml:id="ch12-eq-165" number="yes">\xi_1 \equiv \frac{1}{2} (Y_{12} - Y_{34}), \quad \xi_6 \equiv \frac{-1}{2J} (Y_{12} + Y_{34}),</mrow>
+            </md>
+            where <m>J</m> is a mark of the <m>GF[p^{2n}]</m> satisfying the equation
+            <!-- Original: 166) -->
+            <md>
+                <mrow xml:id="ch12-eq-166" number="yes">J^{p^n - 1} = -1.</mrow>
+            </md>
+            <!-- page 184 (PDF 200) -->
+            Reversing relations <xref ref="ch12-eq-165" text="custom">165)</xref>, we find
+            <!-- Original: 167) -->
+            <md>
+                <mrow xml:id="ch12-eq-167" number="yes">Y_{12} \equiv \xi_1 - J \xi_6, \quad Y_{34} \equiv - \xi_1 - J \xi_6.</mrow>
+            </md>
+        </p>
+        <p>
+            Written in the new indices, the substitution <m>\Omega'</m> becomes
+            <md>
+                <mrow>\Omega''\colon \begin{cases} \xi'_1 = \Theta \xi_1 + J \varrho \xi_6, \quad Y'_{13} = Y_{13}, \quad Y'_{14} = \omega^{p^n+1} Y_{14}, \\ \xi'_6 = \dfrac{1}{J} \varrho \xi_1 + \Theta \xi_6, \quad Y'_{24} = Y_{24}, \quad Y'_{23} = \omega^{-p^n-1} Y_{23}, \end{cases}</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\Theta \equiv \frac{1}{2} (\omega^{p^n-1} + \omega^{-p^n+1}), \quad \varrho \equiv \frac{1}{2} (\omega^{p^n-1} - \omega^{-p^n+1}).</mrow>
+            </md>
+            The coefficients <m>\Theta</m>, <m>J\varrho</m>, <m>\varrho/J</m> belong to the
+            <m>GF[p^n]</m> since
+            <md>
+                <mrow>\Theta^{p^n} \equiv \Theta, \quad J^{p^n} = - J, \quad \varrho^{p^n} = - \varrho.</mrow>
+            </md>
+            Hence <m>\Omega''</m> belongs to the <m>GF[p^n]</m> and has determinant unity.
+        </p>
+        <p>
+            If, in § 162<!-- XREF: ch11, § 162 -->, we set <m>Y \equiv \xi_1</m>,
+            <m>Z_1 \equiv - J \xi_6</m>, we obtain the present transformation of indices
+            <xref ref="ch12-eq-165" text="custom">165)</xref>. Hence, if we express any
+            substitution <m>[\alpha]_2</m> of <m>A_{4,2}</m> in terms of the new indices, we
+            obtain a substitution, not involving <m>\xi_6</m>, the matrix of whose
+            coefficients is given in § 162<!-- XREF: ch11, § 162 -->. Hence
+            <m>A_{4,2}</m> is transformed into a group <m>A''</m> of substitutions belonging
+            to the <m>GF[p^n]</m> which do not involve <m>\xi_6</m> and which leave
+            absolutely invariant
+            <md>
+                <mrow>\xi_1^2 + Y_{13} Y_{24} - Y_{14} Y_{23}.</mrow>
+            </md>
+        </p>
+        <p>
+            In order that <m>A''</m> shall contain the substitution
+            <md>
+                <mrow>A\colon \qquad Y'_{14} = \omega^{p^n+1} Y_{14}, \quad Y'_{23} = \omega^{-p^n-1} Y_{23},</mrow>
+            </md>
+            it is necessary and sufficient (by § 164<!-- XREF: ch11, § 164 -->) that
+            <m>\omega^{p^n+1}</m> be a square in the <m>GF[p^n]</m> and hence that
+            <m>\omega</m> be a square in the <m>GF[p^{2n}]</m>,
+            <md>
+                <mrow>\omega^{(p^n+1)(p^n-1)/2} = +1.</mrow>
+            </md>
+            Hence the group <m>G''</m>, given by the extension of <m>A''</m> by
+            <m>\Omega''</m>, will contain
+            <md>
+                <mrow>K \equiv \Omega'' A^{-1}\colon \quad \xi'_1 = \Theta \xi_1 + J \varrho \xi_6, \quad \xi'_6 = \frac{1}{J} \varrho \xi_1 + \Theta \xi_6,</mrow>
+            </md>
+            if and only if <m>\omega</m> be a square in the <m>GF[p^{2n}]</m>. Now
+            <m>K</m> leaves <m>- \xi_1^2 + J^2 \xi_6^2</m> invariant and is therefore an
+            <m>O_{16}</m>. We proceed to prove that, <em>if</em> <m>\omega</m> <em>be a
+            square in the</em> <m>GF[p^{2n}]</m>, <em>every</em> <m>K</m> <em>is a</em>
+            <m>Q_{1,6}^{\alpha,\beta}</m> <em>and every</em>
+            <m>Q_{1,6}^{\alpha,\beta}</m> <em>is a</em> <m>K</m>, <em>where</em>
+            <m>\alpha</m>, <m>\beta</m> <em>belong to the</em> <m>GF[p^n]</m>. Let, in
+            fact,
+            <!-- Original: 168) -->
+            <md>
+                <mrow xml:id="ch12-eq-168" number="yes">\alpha \equiv \frac{1}{2} (\omega^{(p^n-1)/2} + \omega^{(-p^n+1)/2}), \quad \beta \equiv \frac{1}{2} J (\omega^{(p^n-1)/2} - \omega^{(-p^n+1)/2}).</mrow>
+            </md>
+            Since <m>\omega^{(p^{2n}-1)/2} = 1</m>, we see that <m>\alpha</m> and
+            <m>\beta</m> belong to the <m>GF[p^n]</m>. Also
+            <!-- Original: 169) -->
+            <md>
+                <mrow xml:id="ch12-eq-169" number="yes">\alpha^2 - \beta^2/J^2 = 1</mrow>
+            </md>
+            <!-- Original: 170) -->
+            <md>
+                <mrow xml:id="ch12-eq-170" number="yes">2 \alpha\beta = \frac{1}{2} J (\omega^{p^n-1} - \omega^{-p^n+1}), \quad 2 \alpha^2 - 1 = \frac{1}{2} (\omega^{p^n-1} + \omega^{-p^n+1}).</mrow>
+            </md>
+            Hence <m>K</m> has the form <m>Q_{1,6}^{\alpha,\beta}</m>, where <m>\alpha</m>,
+            <m>\beta</m> are defined by <xref ref="ch12-eq-168" text="custom">168)</xref>.
+        </p>
+        <!-- page 185 (PDF 201) -->
+        <p>
+            Given, inversely, a <m>Q_{1,6}^{\alpha,\beta}</m>, where <m>\alpha</m>,
+            <m>\beta</m> are marks of the <m>GF[p^n]</m> satisfying
+            <xref ref="ch12-eq-169" text="custom">169)</xref>, we can determine a square
+            <m>\omega</m> in the <m>GF[p^{2n}]</m> which satisfies
+            <xref ref="ch12-eq-170" text="custom">170)</xref>. In fact,
+            <xref ref="ch12-eq-170" text="custom">170)</xref> may be written in the solved
+            form
+            <md>
+                <mrow>\omega^{p^n-1} = 2 \alpha^2 - 1 + 2 \alpha\beta/J = \left( \alpha + \frac{\beta}{J} \right)^2, \quad \omega^{-p^n+1} = \left( \alpha - \frac{\beta}{J} \right)^2,</mrow>
+            </md>
+            of which the second follows from the first in virtue of
+            <xref ref="ch12-eq-169" text="custom">169)</xref>. That the first can be
+            satisfied by a square <m>\omega</m> in the <m>GF[p^{2n}]</m> follows from the
+            relation
+            <md>
+                <mrow>\left( \alpha + \frac{\beta}{J} \right)^{p^n+1} = \left( \alpha + \frac{\beta}{J^{p^n}} \right) \left( \alpha + \frac{\beta}{J} \right) = \alpha^2 - \frac{\beta^2}{J^2} = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            For <m>\omega</m> a not-square in the <m>GF[p^{2n}]</m>, <m>\Omega''</m> is the
+            product of an <m>O_{16}</m>, not a <m>Q_{16}</m> in the <m>GF[p^n]</m>, by the
+            substitution <m>A</m>, neither factor belonging separately to <m>G''</m>.
+        </p>
+        <p>
+            Under the transformation of indices
+            <xref ref="ch12-eq-165" text="custom">165)</xref>, <m>F_4</m> becomes
+            <md>
+                <mrow>\Psi \equiv - \xi_1^2 + J^2 \xi_6^2 - Y_{13} Y_{24} + Y_{14} Y_{23},</mrow>
+            </md>
+            where, by <xref ref="ch12-eq-166" text="custom">166)</xref>, <m>J^2</m> belongs
+            to the <m>GF[p^n]</m> but is a not-square in it.
+        </p>
+        <p>
+            We introduce in place of the <m>Y_{ij}</m> new indices such that
+            <md>
+                <mrow>Y_{13} Y_{24} - Y_{14} Y_{23} \equiv \xi_2^2 + \xi_3^2 + \xi_4^2 + \xi_5^2.</mrow>
+            </md>
+            <!-- A mark beside the upper limit 5 of the sum looks like a prime; read as a speck -->
+            Then <m>\Psi</m> becomes <m>J^2 \xi_6^2 - \sum_{i=1}^{5} \xi_i^2</m>.
+            Therefore, by <xref ref="ch12-art-189" text="custom">§ 189</xref>, <m>A''</m>
+            will be transformed into <m>O'_1(5, p^n)</m>.
+        </p>
+        <p>
+            For <m>-1</m> the square of a mark <m>i</m> in the <m>GF[p^n]</m>, we may take
+            <md>
+                <mrow>Y_{13} \equiv \xi_2 + i \xi_3, \quad Y_{24} \equiv \xi_2 - i \xi_3, \quad - Y_{14} \equiv \xi_4 + i \xi_5, \quad Y_{23} \equiv \xi_4 - i \xi_5.</mrow>
+            </md>
+            As in <xref ref="ch12-art-187" text="custom">§ 187</xref>, <m>A</m> becomes an
+            <m>O_{4,5}</m>, which is a <m>Q_{4,5}</m> if and only if <m>\omega</m> be a
+            square in the <m>GF[p^{2n}]</m>. Hence <m>G''</m> is isomorphic with a subgroup
+            of <m>O_{\nu}(6, p^n)</m>. The subgroup contains every <m>Q_{1,6}</m> and every
+            <m>O_{16} O_{45}</m>, neither factor a <m>Q</m>, but does not contain the
+            separate factors.
+        </p>
+        <p>
+            For <m>-1</m> a not-square, so that <m>p^n = 4l + 3</m>, we may take
+            <m>\omega</m> so that
+            <md>
+                <mrow>\omega^{p^n+1} = -1, \quad \omega^{(p^{2n}-1)/2} = -1.</mrow>
+            </md>
+            Then <m>A</m> multiplies <m>Y_{14}</m> and <m>Y_{23}</m> by <m>-1</m>. The
+            required transformation of indices, transforming <m>G''</m> into a subgroup of
+            <m>O_1(6, p^n)</m>, is the following:
+            <md>
+                <mrow>\begin{aligned} Y_{13} \amp \equiv \xi_2 - \alpha \xi_4 + \beta \xi_5, \amp - Y_{14} \amp \equiv \xi_3 - \beta \xi_4 - \alpha \xi_5, \\ Y_{24} \amp \equiv \xi_2 + \alpha \xi_4 - \beta \xi_5, \amp Y_{23} \amp \equiv \xi_3 + \beta \xi_4 + \alpha \xi_5. \end{aligned} \qquad (\alpha^2 + \beta^2 = -1)</mrow>
+            </md>
+            As in <xref ref="ch12-art-189" text="custom">§ 189</xref>, <m>A</m> becomes in
+            the new indices <m>C_3 C_4 O_{4,5}^{\alpha^2 - \beta^2, 2\alpha\beta}</m>, the
+            last factor being not of the form <m>Q_{4,5}</m>, while
+            <m>C_3 C_4 \equiv Q_{3,4}^{0,1}</m> belongs to <m>O'_1(5, p^n)</m>. Hence
+            <m>G''</m> is isomorphic with a subgroup of <m>O_1(6, p^n)</m>. The subgroup
+            contains every <m>Q_{16}</m> and every <m>O_{16} O_{45}</m>, neither factor
+            being a <m>Q</m>, but does not contain the factors separately.
+        </p>
+        <!-- page 186 (PDF 202) -->
+        <p>
+            It follows that <m>G''</m> is holoedrically isomorphic with
+            <m>O'_{\nu}(6, p^n)</m> or <m>O'_1(6, p^n)</m> according as
+            <m>p^n = 4l + 1</m> or <m>4l + 3</m>. But, for <m>p \gt 2</m>, the order of
+            the second compound <m>H_{4,2}</m> of <m>H'</m> is <m>\frac{1}{2} h'</m> and
+            therefore equals that of <m>O'_{\mu}(6, p^n)</m>. Hence <m>G''</m>,
+            <m>H_{4,2}</m> and <m>O'_{\mu}(6, p^n)</m> are holoedrically isomorphic.
+        </p>
+        <p>
+            By § 132<!-- XREF: ch9, § 132 -->, we pass from <m>H'</m> to the
+            quotient-group <m>HA(4, p^{2n})</m> by making the substitutions
+            <m>T_{\kappa}</m> (106)<!-- XREF: as printed "(106)"; probably formula 106) (ch9, near § 132), possibly page 106 --> correspond to the
+            identity. The corresponding substitutions of <m>H_{4,2}</m> are the identity
+            <m>I</m> if <m>p^n = 4l + 1</m>, but are <m>I</m> and the substitution
+            <m>T</m> changing the signs of the six indices if <m>p^n = 4l + 3</m>. Hence
+            <m>O'_{\nu}(6, p^n)</m> is holoedrically isomorphic with <m>HA(4, p^{2n})</m>
+            if <m>p^n = 4l + 1</m>; while, for <m>p^n = 4l + 3</m>,
+            <m>O'_1(6, p^n)</m> has the maximal invariant subgroup
+            <m>\{I, C_1 C_2 C_3 C_4 C_5 C_6\}</m> of order 2, the quotient-group being
+            isomorphic with <m>HA(4, p^{2n})</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 191 -->
+    <section xml:id="ch12-art-191">
+        <title/>
+        <p>
+            We proceed to determine the structure of the orthogonal subgroups
+            <m>O'_{\mu}(m, p^n)</m>, <m>m \geqq 7</m>. Every <m>m</m>-ary linear
+            homogeneous substitution is commutative with
+            <md>
+                <mrow>C \equiv C_1 C_2 \dots C_m\colon \qquad \xi'_i = - \xi_i \qquad (i = 1, \dots, m).</mrow>
+            </md>
+            <m>C</m> belongs to the group <m>O'_{\mu}(m, p^n)</m> only when <m>m</m> is
+            even and <m>\mu = 1</m> (see <xref ref="ch12-art-185" text="custom">§ 185</xref>).
+            Suppose that <m>O'_{\mu}(m, p^n)</m> has a self-conjugate subgroup <m>G</m>
+            containing a substitution <m>S</m> neither the identity <m>I</m> nor <m>C</m>:
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, m).</mrow>
+            </md>
+        </p>
+        <p>
+            Suppose first that <m>S</m> reduces to the form
+            <!-- Original: 171) -->
+            <md>
+                <mrow xml:id="ch12-eq-171" number="yes">\xi'_i = \alpha_{ii} \xi_i \qquad (i = 1, \dots, m)</mrow>
+            </md>
+            where <m>\alpha_{ii}^2 = 1</m>. Then <m>S</m> is merely a product of an even
+            number of the <m>C_i</m>, in which certain ones as <m>C_k</m> are lacking since
+            <m>S \neq C</m>. If <m>\mu = \nu</m> and therefore <m>m</m> even by hypothesis,
+            we may suppose that both <m>C_m</m> and <m>C_k</m> <m>(k \lt m)</m> are lacking,
+            since <m>C_i C_m</m> does not belong to <m>O'_{\nu}(m, p^n)</m>. But if
+            <m>S \equiv C_i C_j C_r C_s \dots</m>, its transformed by <m>T_{ij} T_{ik}</m>
+            (always in the main group) gives <m>S' \equiv C_k C_j C_r C_s \dots</m>, so that
+            <m>G</m> contains the product
+            <md>
+                <mrow>S' S^{-1} \equiv C_k C_i.</mrow>
+            </md>
+            From it we obtain in <m>G</m> the substitution <m>C_1 C_2</m> and are thus led
+            to the case treated in <xref ref="ch12-art-193" text="custom">§ 193</xref>.
+        </p>
+        <p>
+            Suppose, on the contrary, that <m>S</m> is not of the form
+            <xref ref="ch12-eq-171" text="custom">171)</xref>. We may assume that
+            <m>\alpha_{12}, \alpha_{13}, \dots, \alpha_{1m}</m> are not all zero. In fact,
+            either <m>S</m> or its reciprocal will have at least one
+            <m>\alpha_{ij} \neq 0</m> in which <m>i \lt j</m>. Transforming the one or the
+            other by <m>T_{1j} T_{1i}</m>, if <m>j \lt m</m>, we obtain a substitution in
+            <m>G</m> which replaces <m>\xi_1</m> by
+            <md>
+                <mrow>\alpha_{ii} \xi_1 + \alpha_{ij} \xi_i + \cdots.</mrow>
+            </md>
+            <!-- page 187 (PDF 203) -->
+            If <m>j = m</m>, we transform <m>S</m> by <m>T_{1k} T_{1i}</m> (<m>k</m> not 1,
+            <m>i</m> or <m>m</m>) and obtain a substitution in <m>G</m> which replaces
+            <m>\xi_1</m> by
+            <md>
+                <mrow>\alpha_{ii} \xi_1 + \cdots + \alpha_{im} \xi_m.</mrow>
+            </md>
+        </p>
+        <p>
+            From the resulting substitution <m>S</m> in which
+            <m>\alpha_{12}, \alpha_{13}, \dots, \alpha_{1m}</m> are not all zero, we derive
+            a substitution <m>S_1</m> belonging to <m>G</m> and having
+            <m>\alpha_{11}^2 + \alpha_{12}^2 \neq 1</m>. We get <m>S_1</m> immediately if
+            <m>\alpha_{11}^2 + \alpha_{1j}^2 \neq 1</m> for <m>j = 2, 3, \dots</m>, or
+            <m>m - 1</m>. In the contrary case, we have
+            <!-- Original: 172) -->
+            <md>
+                <mrow xml:id="ch12-eq-172" number="yes">\alpha_{11}^2 + \alpha_{12}^2 = 1, \quad \alpha_{12}^2 = \alpha_{13}^2 = \cdots = \alpha_{1\, m-1}^2.</mrow>
+            </md>
+            If <m>\alpha_{12} = 0</m>, then <m>\alpha_{11}^2 = 1</m> and therefore
+            <m>\alpha_{1m} = 0</m> by <xref ref="ch12-eq-147" text="custom">147)</xref>,
+            contrary to the assumption that <m>\alpha_{12}, \alpha_{13}, \dots, \alpha_{1m}</m>
+            are not all zero. Hence <m>\alpha_{12} \neq 0</m>. Transforming <m>S</m> by a
+            suitable product of the <m>C_i</m>, we can take
+            <md>
+                <mrow>\alpha_{12} = \alpha_{13} = \cdots = \alpha_{1\, m-1} \neq 0.</mrow>
+            </md>
+            Transforming<!-- Original: footnote 1) --><fn xml:id="ch12-fn-transformer">If the transformer does not belong to <m>O'_{\mu}(m, p^n)</m>, we afterwards transform by <m>O_{4,5}^{\alpha,\beta}</m>. Since the product <m>O_{2,3}^{\alpha,\beta} O_{4,5}^{\alpha,\beta}</m> belongs to the main group, the transformed substitution will belong to <m>G</m>. A like remark is to be understood throughout this section.</fn>
+            the resulting substitution by <m>O_{2,3}^{\alpha,\beta}</m>, we obtain a
+            substitution which replaces <m>\xi_1</m> by
+            <md>
+                <mrow>\alpha_{11} \xi_1 + (\alpha \alpha_{12} + \beta \alpha_{13}) \xi_2 + (- \beta \alpha_{12} + \alpha \alpha_{13}) \xi_3 + \alpha_{14} \xi_4 + \cdots + \alpha_{1m} \xi_m.</mrow>
+            </md>
+            If <m>p^n \gt 5</m>, we can determine <m>\alpha</m> and <m>\beta</m> in the
+            <m>GF[p^n]</m> such that
+            <md>
+                <mrow>\alpha^2 + \beta^2 = 1, \quad \alpha_{11}^2 + (\alpha \alpha_{12} + \beta \alpha_{13})^2 \neq 1.</mrow>
+            </md>
+            Indeed, since <m>\alpha_{12} = \alpha_{13} \neq 0</m>, and
+            <m>\alpha_{11}^2 + \alpha_{12}^2 = 1</m>, the second condition becomes
+            <m>2 \alpha\beta \neq 0</m>. But, of the <m>p^n - \varepsilon</m> sets of
+            solutions in the <m>GF[p^n]</m> of the first condition, where
+            <m>\varepsilon = \pm 1</m> according as <m>-1</m> is a square or a not-square in
+            the field, only four sets of solutions have either <m>\alpha</m> or
+            <m>\beta</m> equal zero. Hence, if <m>p^n \gt 5</m>, there exist other solutions.
+        </p>
+        <p>
+            For <m>p^n = 3</m>, we transform <m>S</m>, in which
+            <md>
+                <mrow>\alpha_{11} = 0, \ \alpha_{12} = \alpha_{13} = \alpha_{14} = \alpha_{15} = \pm 1,</mrow>
+            </md>
+            by <m>W_{3245}^2</m> and obtain a substitution in <m>G</m> which replaces
+            <m>\xi_1</m> by
+            <md>
+                <mrow>\pm \xi_3 + \alpha_{16} \xi_6 + \cdots + \alpha_{1m} \xi_m,</mrow>
+            </md>
+            for which therefore <m>\alpha_{11}^2 + \alpha_{12}^2 = 0</m>.
+        </p>
+        <p>
+            For <m>p^n = 5</m>, <m>S</m> has <m>\alpha_{11} = 0</m>,
+            <m>\alpha_{12}^2 = \alpha_{13}^2 = \alpha_{14}^2 = 1</m> in virtue of
+            <xref ref="ch12-eq-172" text="custom">172)</xref>. Transforming <m>S</m> by a
+            product of the <m>C_i</m>, we may take
+            <md>
+                <mrow>- \alpha_{12} = \alpha_{13} = \alpha_{14} = 1.</mrow>
+            </md>
+            The resulting substitution is transformed by <m>R_{234}</m> into a substitution
+            of <m>G</m> which replaces <m>\xi_1</m> by
+            <m>2 \xi_2 + 2 \xi_3 + \alpha_{15} \xi_5 + \cdots</m>, for which
+            <md>
+                <mrow>\alpha_{11}^2 + \alpha_{12}^2 = 4.</mrow>
+            </md>
+        </p>
+        <!-- page 188 (PDF 204) -->
+        <p>
+            Taking the reciprocal of the substitution of <m>G</m> which has
+            <md>
+                <mrow>\alpha_{11}^2 + \alpha_{12}^2 \neq 1,</mrow>
+            </md>
+            we obtain in <m>G</m> a substitution <m>S</m> in which
+            <m>\alpha_{11}^2 + \alpha_{21}^2 \neq 1</m>. Then <m>G</m> contains the product
+            <md>
+                <mrow>S_1 \equiv S^{-1} C_1 C_2 S \cdot C_1 C_2 \equiv S_{\alpha} C_1 C_2,</mrow>
+            </md>
+            where <m>S_{\alpha} \equiv S^{-1} C_1 C_2 S</m> is of period two and has the
+            form
+            <md>
+                <mrow>\xi'_i = \xi_i - 2 \alpha_{i1} \left( \sum_{j=1}^{m-1} \alpha_{j1} \xi_j + \mu \alpha_{m1} \xi_m \right) - 2 \alpha_{i2} \left( \sum_{j=1}^{m-1} \alpha_{j2} \xi_j + \mu \alpha_{m2} \xi_m \right)</mrow>
+                <mrow>(i = 1, 2, \dots, m).</mrow>
+            </md>
+            <m>S_1</m> is not the identity since <m>S</m> would then be commutative with
+            <m>C_1 C_2</m> and would therefore break up into the product of
+            <md>
+                <mrow>\xi'_1 = \alpha_{11} \xi_1 + \alpha_{12} \xi_2, \quad \xi'_2 = \alpha_{21} \xi_1 + \alpha_{22} \xi_2 \quad (\alpha_{11}^2 + \alpha_{21}^2 = 1)</mrow>
+            </md>
+            by a substitution on <m>\xi_3, \dots, \xi_m</m>.
+        </p>
+        <p>
+            We readily obtain the transformed <m>S_{\alpha'}</m> of <m>S_{\alpha}</m> by an
+            orthogonal substitution <m>O</m>, in which <m>i, j \lt k</m>:
+            <md>
+                <mrow>\xi'_i = \alpha \xi_i + \beta \xi_j + \gamma \xi_k, \quad \xi'_j = \alpha' \xi_i + \beta' \xi_j + \gamma' \xi_k, \quad \xi'_k = \alpha'' \xi_i + \beta'' \xi_j + \gamma'' \xi_k,</mrow>
+            </md>
+            where by <xref ref="ch12-eq-145" text="custom">145)</xref>
+            <!-- Original: 173) -->
+            <md>
+                <mrow xml:id="ch12-eq-173" number="yes">\alpha^2 + \beta^2 + \frac{1}{\lambda} \gamma^2 = 1 \quad (\lambda = 1 \text{ if } k \lt m;\ \lambda = \mu \text{ if } k = m).</mrow>
+            </md>
+            We have <m>S_{\alpha'} \equiv (SO)^{-1} C_1 C_2 (SO)</m>. But
+            <m>S' \equiv SO</m> has the coefficients
+            <md>
+                <mrow>\begin{cases} \alpha'_{il} \equiv \alpha \alpha_{il} + \beta \alpha_{jl} + \gamma \alpha_{kl} \\ \alpha'_{jl} \equiv \alpha' \alpha_{il} + \beta' \alpha_{jl} + \gamma' \alpha_{kl} \\ \alpha'_{kl} \equiv \alpha'' \alpha_{il} + \beta'' \alpha_{jl} + \gamma'' \alpha_{kl} \end{cases} \quad (l = 1, 2, \dots, m)</mrow>
+                <mrow>\alpha'_{sl} \equiv \alpha_{sl} \qquad (s = 1, \dots, m;\ s \neq i, j, k).</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\alpha_{i1}^2 + \alpha_{j1}^2 + \lambda \alpha_{k1}^2 \neq 0</m>, we can
+            find solutions in the <m>GF[p^n]</m> of
+            <xref ref="ch12-eq-173" text="custom">173)</xref>, which make
+            <m>\alpha'_{i1} = 0</m>. We suppose <m>\alpha_{i1} \neq 0</m>, the
+            transformation of <m>S_{\alpha}</m> being unnecessary if <m>\alpha_{i1}</m> be
+            already zero. Eliminating <m>\alpha</m> from
+            <xref ref="ch12-eq-173" text="custom">173)</xref> and
+            <!-- Original: 174) -->
+            <md>
+                <mrow xml:id="ch12-eq-174" number="yes">\alpha \alpha_{i1} + \beta \alpha_{j1} + \gamma \alpha_{k1} = 0,</mrow>
+            </md>
+            we find the single condition on <m>\beta</m> and <m>\gamma</m>,
+            <!-- Original: 175) -->
+            <md>
+                <mrow xml:id="ch12-eq-175" number="yes">\beta^2 (\alpha_{i1}^2 + \alpha_{j1}^2) + 2 \beta\gamma \alpha_{j1} \alpha_{k1} + \gamma^2 \left( \alpha_{k1}^2 + \frac{1}{\lambda} \alpha_{i1}^2 \right) = \alpha_{i1}^2.</mrow>
+            </md>
+            If <m>\alpha_{i1}^2 + \alpha_{j1}^2 = 0</m>, so that <m>\alpha_{j1} \neq 0</m>
+            and <m>\alpha_{k1} \neq 0</m>, this equation determines <m>\beta</m>, when
+            <m>\gamma</m> is assigned any value <m>\neq 0</m> in the field. Then
+            <xref ref="ch12-eq-174" text="custom">174)</xref> determines <m>\alpha</m> in
+            the field. But, if <m>\alpha_{i1}^2 + \alpha_{j1}^2</m> be <m>\neq 0</m>, we
+            multiply it into <xref ref="ch12-eq-175" text="custom">175)</xref>, which then
+            takes the form
+            <md>
+                <mrow>\{ \beta (\alpha_{i1}^2 + \alpha_{j1}^2) + \gamma \alpha_{j1} \alpha_{k1} \}^2 + \frac{1}{\lambda} \alpha_{i1}^2 (\alpha_{i1}^2 + \alpha_{j1}^2 + \lambda \alpha_{k1}^2) \gamma^2 = \alpha_{i1}^2 (\alpha_{i1}^2 + \alpha_{j1}^2).</mrow>
+            </md>
+            <!-- page 189 (PDF 205) -->
+            The coefficient of <m>\gamma^2</m> being not zero, this equation has solutions
+            for
+            <md>
+                <mrow>\{ \beta (\alpha_{i1}^2 + \alpha_{j1}^2) + \gamma \alpha_{j1} \alpha_{k1} \}, \quad \gamma</mrow>
+            </md>
+            in the field and hence solutions <m>\beta</m>, <m>\gamma</m>.
+        </p>
+        <p>
+            Transforming <m>S_{\alpha}</m> by the orthogonal substitution
+            <md>
+                <mrow>\xi'_i = \alpha \xi_i + \beta \xi_j + \gamma \xi_l + \delta \xi_k, \quad \xi'_j = \alpha' \xi_i + \beta' \xi_j + \gamma' \xi_l + \delta' \xi_k, \dots</mrow>
+            </md>
+            <!-- Original: 176) -->
+            <md>
+                <mrow xml:id="ch12-eq-176" number="yes">\alpha^2 + \beta^2 + \gamma^2 + \frac{1}{\lambda} \delta^2 = 1,</mrow>
+            </md>
+            we obtain as above a substitution <m>S_{\bar{\alpha}}</m> in which
+            <md>
+                <mrow>\bar{\alpha}_{i1} \equiv \alpha \alpha_{i1} + \beta \alpha_{j1} + \gamma \alpha_{l1} + \delta \alpha_{k1}.</mrow>
+            </md>
+            We proceed to show that solutions of
+            <xref ref="ch12-eq-176" text="custom">176)</xref> exist in the <m>GF[p^n]</m>
+            which make <m>\bar{\alpha}_{i1} = 0</m>. We may suppose that
+            <m>\alpha_{i1}</m>, <m>\alpha_{j1}</m>, <m>\alpha_{l1}</m> are not zero, since
+            otherwise the result follows by inspection. If either of the sums
+            <md>
+                <mrow>\alpha_{i1}^2 + \alpha_{j1}^2 + \alpha_{l1}^2, \quad \alpha_{i1}^2 + \alpha_{j1}^2 + \lambda \alpha_{k1}^2</mrow>
+            </md>
+            be not zero, the problem is solved as above. If both sums be zero, then
+            <md>
+                <mrow>\alpha_{l1}^2 = \lambda \alpha_{k1}^2, \quad \lambda = \text{square} = 1, \quad \alpha_{i1}^2 + \alpha_{j1}^2 + \alpha_{k1}^2 = 0.</mrow>
+            </md>
+            Then the following set of solutions of
+            <xref ref="ch12-eq-176" text="custom">176)</xref> will make
+            <m>\bar{\alpha}_{i1}</m> zero:
+            <md>
+                <mrow>\alpha = - \alpha_{j1}/\alpha_{l1}, \quad \beta = \alpha_{i1}/\alpha_{l1}, \quad \gamma = - \alpha_{k1}/\alpha_{l1}, \quad \delta = 1.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 192 -->
+    <section xml:id="ch12-art-192">
+        <title/>
+        <p>
+            Transforming <m>S_1 \equiv S_{\alpha} C_1 C_2</m> by <m>O_{534m}</m>,
+            <m>O_{634m}, \dots, O_{m-1\, 34m}</m> in succession, we obtain in <m>G</m> a
+            substitution <m>S'</m> in which <m>\alpha'_{51}, \alpha'_{61}, \dots,
+            \alpha'_{m-1\, 1}</m>, are all zero. Then by
+            <xref ref="ch12-eq-143" text="custom">143)</xref>,
+            <!-- The page sets the exponents 2 of the primed alphas directly above the primes -->
+            <md>
+                <mrow>\alpha_{11}^{\prime 2} + \alpha_{21}^{\prime 2} + \alpha_{31}^{\prime 2} + \alpha_{41}^{\prime 2} + \mu \alpha_{m1}^{\prime 2} = 1.</mrow>
+            </md>
+            Also
+            <md>
+                <mrow>\alpha_{11}^{\prime 2} + \alpha_{21}^{\prime 2} \equiv \alpha_{11}^2 + \alpha_{21}^2 \neq 1.</mrow>
+            </md>
+            Hence <m>\alpha_{31}^{\prime 2} + \alpha_{41}^{\prime 2} + \mu \alpha_{m1}^{\prime 2} \neq 0</m>,
+            so that we can transform <m>S'</m> by a suitable <m>O_{34m}</m> into
+            <m>S'' \equiv S_{\alpha''} C_1 C_2</m> in which
+            <md>
+                <mrow>\alpha''_{41} = \alpha''_{51} = \alpha''_{61} = \cdots = \alpha''_{m-1\, 1} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Transforming <m>S''</m> by <m>O_{j456}</m> <m>(j = 7, 8, \dots, m - 1)</m> in
+            succession, we can obtain a substitution <m>S_2 \equiv S_{\beta} C_1 C_2</m>
+            which leaves <m>\xi_7, \xi_8, \dots, \xi_{m-1}</m> fixed and has
+            <m>\beta_{41} = \beta_{51} = \beta_{61} = 0</m>. If <m>\beta_{42}</m>,
+            <m>\beta_{52}</m>, <m>\beta_{62}</m> are all not zero, we transform <m>S_2</m> by
+            <m>O_{456}</m> and obtain a substitution <m>S'_2</m> in which we can make
+            <m>\beta'_{62} = 0</m> except in the
+            case<!-- Original: footnote 1) --><fn xml:id="ch12-fn-beta-zero">If <m>\beta_{31} = 0</m> or <m>\beta_{m1} = 0</m>, we transform <m>S_2</m> by <m>O_{6345}</m> or <m>O_{6m45}</m> and make <m>\beta'_{62} = 0</m>.</fn>
+            <md>
+                <mrow>\beta_{42}^2 + \beta_{52}^2 + \beta_{62}^2 = 0, \quad \beta_{31} \neq 0, \quad \beta_{m1} \neq 0.</mrow>
+            </md>
+            <!-- page 190 (PDF 206) -->
+            In the latter case, we transform <m>S_2</m> by
+            <m>O_{3,m,4,5,6}^{a,b,c,d,e}</m> and require that
+            <md>
+                <mrow>\beta'_{62} \amp \equiv a \beta_{32} + b \beta_{m2} + c \beta_{42} + d \beta_{52} + e \beta_{62} = 0,</mrow>
+                <mrow>\beta'_{61} \amp \equiv a \beta_{31} + b \beta_{m1} = 0.</mrow>
+            </md>
+            Taking
+            <md>
+                <mrow>a = - b \beta_{m1}/\beta_{31}, \quad c = - d \beta_{52}/\beta_{42},</mrow>
+            </md>
+            the second condition becomes an identity and the first takes the form
+            <md>
+                <mrow>e \beta_{62} = b \beta, \quad \beta \equiv \frac{\beta_{m1}}{\beta_{31}} \beta_{32} - \beta_{m2}.</mrow>
+            </md>
+            The further condition <m>a^2 + \frac{1}{\mu} b^2 + c^2 + d^2 + e^2 = 1</m> then
+            becomes
+            <!-- Original: 177) -->
+            <md>
+                <mrow xml:id="ch12-eq-177" number="yes">d^2 \left( 1 + \frac{\beta_{52}^2}{\beta_{42}^2} \right) + b^2 \left( \frac{1}{\mu} + \frac{\beta_{m1}^2}{\beta_{31}^2} + \frac{\beta^2}{\beta_{62}^2} \right) = 1.</mrow>
+            </md>
+            Since <m>\beta_{11}^2 + \beta_{21}^2 \neq 1</m>,
+            <m>\beta_{11}^2 + \beta_{21}^2 + \beta_{31}^2 + \mu \beta_{m1}^2 = 1</m>, it
+            follows that
+            <!-- Original: 178) -->
+            <md>
+                <mrow xml:id="ch12-eq-178" number="yes">\frac{1}{\mu} + \frac{\beta_{m1}^2}{\beta_{31}^2} \neq 0.</mrow>
+            </md>
+            The coefficient of <m>b^2</m> is zero for at most two values of
+            <m>\beta_{62}</m>. In view of <xref ref="ch12-eq-178" text="custom">178)</xref>,
+            these two values of <m>\beta_{62}</m> can be avoided, if <m>p^n \gt 3</m>, by an
+            earlier transformation of <m>S_2</m> by <m>O_{456}</m>, an operation not
+            affecting the previous argument. Also the coefficient of <m>d^2</m> is not
+            zero. Hence <xref ref="ch12-eq-177" text="custom">177)</xref> has solutions
+            <m>d</m>, <m>b</m> in the field. The conditions
+            <m>\beta'_{62} = \beta'_{61} = 0</m> can thus be satisfied.
+        </p>
+        <p>
+            For <m>p^n = 3</m>, <xref ref="ch12-eq-178" text="custom">178)</xref> requires
+            <m>\mu = 1</m>. The coefficient of <m>b^2</m> in
+            <xref ref="ch12-eq-177" text="custom">177)</xref> is then zero only when
+            <m>\beta \neq 0</m>. If <m>\beta \neq 0</m>, we can determine <m>a</m> and
+            <m>b</m> (each <m>\neq 0</m>) such that
+            <md>
+                <mrow>a \beta_{32} + b \beta_{m2} = 1, \quad a \beta_{31} + b \beta_{m1} = 0.</mrow>
+            </md>
+            Since <m>a^2 = b^2 = 1</m>, <m>\mu = 1</m>, the remaining conditions become
+            <md>
+                <mrow>c \beta_{42} + d \beta_{52} + e \beta_{62} = -1, \quad c^2 + d^2 + e^2 = -1.</mrow>
+            </md>
+            These are satisfied modulo 3 by taking <m>c = \beta_{42}</m>,
+            <m>d = \beta_{52}</m>, <m>e = 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 193 -->
+    <section xml:id="ch12-art-193">
+        <title/>
+        <p>
+            We have thus reached in <m>G</m> a substitution <m>\Sigma</m> which leaves fixed
+            <m>\xi_6, \xi_7, \dots, \xi_{m-1}</m> and which is not the identity. If
+            <md>
+                <mrow>\Sigma \equiv C_1 C_2 C_3 C_4 C_5 C_m,</mrow>
+            </md>
+            we obtain from it the substitution <m>C_1 C_2</m> as at the beginning of
+            <xref ref="ch12-art-191" text="custom">§ 191</xref>. From the known structure of
+            the subgroup <m>O'_{\mu}(6, p^n)</m>, it follows that <m>G</m> contains all the
+            substitutions of this subgroup. Transforming these by suitable even
+            substitutions on the <m>\xi_i</m>, we obtain all the generators of
+            <m>O'_{\mu}(m, p^n)</m>, with which <m>G</m> therefore coincides.
+        </p>
+    </section>
+
+    <!-- Original: § 194 -->
+    <section xml:id="ch12-art-194">
+        <title/>
+        <p>
+            In stating our results concerning the structure of the orthogonal groups on
+            <m>m \neq 4</m> indices, we introduce permanent notations for the simple groups
+            reached. For the first orthogonal
+            <!-- page 191 (PDF 207) -->
+            group the case <m>m = 4</m> is shown in
+            <xref ref="ch12-art-195" text="custom">§§ 195</xref><mdash/><xref ref="ch12-art-196" text="custom">196</xref>
+            to be quite exceptional. We denote by <m>FO(m, p^n)</m> the first orthogonal
+            subgroup <m>O'_1(m, p^n)</m>, when <m>m</m> is odd, and the quotient-group of
+            <m>O'_1(m, p^n)</m> by its maximal self-conjugate subgroup <m>\{I, C\}</m>, when
+            <m>m</m> is even and <m>\gt 4</m>. By
+            <!-- As printed: "§ 72" (zoom p207s); the order formula is that of § 172 -->
+            § 72<!-- XREF: § 72 as printed (ch4); the order formula cited is that of § 172, ch12-art-172 -->,
+            <m>FO(m, p^n)</m> has the order
+            <md>
+                <mrow>FO[m, p^n] \equiv \frac{1}{2} (p^{n(m-1)} - 1) p^{n(m-2)} (p^{n(m-3)} - 1) p^{n(m-4)} \dots (p^{2n} - 1) p^n</mrow>
+            </md>
+            for <m>m</m> odd; while, for <m>m</m> even, <m>m \gt 4</m>,
+            <md>
+                <mrow>FO[m, p^n] \equiv \frac{1}{4} \left[ p^{n(m-1)} - \varepsilon^{\frac{m}{2}} p^{n \left( \frac{m}{2} - 1 \right)} \right] (p^{n(m-2)} - 1) p^{n(m-3)} \dots (p^{2n} - 1) p^n.</mrow>
+            </md>
+            The second orthogonal group on an even number <m>m \gt 4</m> of indices has a
+            simple subgroup<!-- Original: footnote 1) --><fn xml:id="ch12-fn-ns">In view of the not-square factor in its invariant, it first appeared in the literature with the notation <m>NS(m, p^n)</m>.</fn>
+            <m>SO(m, p^n)</m>, previously denoted by <m>O'_{\nu}(m, p^n)</m> of order
+            <md>
+                <mrow>SO[m, p^n] \equiv \frac{1}{2} \left[ p^{n(m-1)} + \varepsilon^{\frac{m}{2}} p^{n \left( \frac{m}{2} - 1 \right)} \right] (p^{n(m-2)} - 1) p^{n(m-3)} \dots (p^{2n} - 1) p^n.</mrow>
+            </md>
+            It will be shown in
+            <xref ref="ch12-art-197" text="custom">§§ 197</xref><mdash/><xref ref="ch12-art-198" text="custom">198</xref>
+            that this result holds true for
+            <m>m = 4</m><!-- Original: footnote 2) --><fn xml:id="ch12-fn-pn-three">This result is readily verified for the case <m>p^n = 3</m> not treated in <xref ref="ch12-art-197" text="custom">§§ 197</xref><mdash/><xref ref="ch12-art-198" text="custom">198</xref>.</fn>.
+            In both places, <m>\varepsilon</m> equals <m>\pm 1</m> according to the form
+            <m>4l \pm 1</m> of <m>p^n</m>.
+        </p>
+        <!-- Original: Theorem (§ 194), printed without a number: "Theorem. — ..." -->
+        <theorem xml:id="ch12-thm-194">
+            <statement>
+                <p>
+                    The first orthogonal group <m>O_1(m, p^n)</m> has for <m>m</m> even and
+                    <m>\gt 4</m> the factors of composition 2, <m>FO[m, p^n]</m>, 2 and for
+                    <m>m</m> odd the factors of composition 2, <m>FO[m, p^n]</m>, the case
+                    <m>m = 3</m>, <m>p^n = 3</m> being exceptional. The second orthogonal
+                    group <m>O_{\nu}(m, p^n)</m> on an even number <m>m \gt 2</m> of indices
+                    has the factors of composition 2, <m>SO[m, p^n]</m>. The orthogonal
+                    groups on 2 indices are commutative groups.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 195 -->
+    <section xml:id="ch12-art-195">
+        <title/>
+        <p>
+            In virtue of the identity
+            <md>
+                <mrow>\xi_1^2 + \xi_2^2 + \cdots + \xi_s^2 - \xi_{s+1}^2 - \xi_{s+2}^2 - \cdots - \xi_{2s}^2 \equiv \sum_{i=1}^{s} (\xi_i - \xi_{s+i})(\xi_i + \xi_{s+i}),</mrow>
+            </md>
+            it follows from <xref ref="ch12-art-169" text="custom">§ 169</xref> that the
+            group<!-- Original: footnote 3) --><fn xml:id="ch12-fn-lond">The structure of this group was first determined by the author without making use of its isomorphism with orthogonal groups, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 30, pp. 70<mdash/>98.</fn>
+            <m>L_{s, p^n}</m> of <m>2s</m>-ary linear homogeneous substitutions of
+            determinant unity in the <m>GF[p^n]</m>, <m>p \gt 2</m>, which leave
+            <m>\sum_{i=1}^{s} X_i Y_i</m> invariant is holoedrically isomorphic with
+            <m>O_1(2s, p^n)</m> if <m>-1</m> be a square in the <m>GF[p^n]</m>,
+            <m>p \gt 2</m>, or if <m>-1</m> be a not-square while <m>s</m> is even, but is
+            isomorphic with <m>O_{\nu}(2s, p^n)</m> if <m>-1</m> be a not-square while
+            <m>s</m> is odd. In particular, <m>L_{2, p^n}</m> is, for <m>p \gt 2</m>,
+            holoedrically isomorphic with <m>O_1(4, p^n)</m>. In determining the structure
+            of <m>L_{2, p^n}</m> we do not exclude the case <m>p = 2</m>.
+        </p>
+    </section>
+
+    <!-- page 192 (PDF 208) -->
+    <!-- Original: § 196 -->
+    <section xml:id="ch12-art-196">
+        <title/>
+        <!-- Original: Theorem (§ 196) -->
+        <theorem xml:id="ch12-thm-196">
+            <statement>
+                <p>
+                    The factors of composition of <m>L_{2, p^n}</m> are
+                    <md>
+                        <mrow>(\text{if } p \gt 2) \amp\amp 2, \ \frac{1}{2} (p^{2n} - 1) p^n, \ \frac{1}{2} (p^{2n} - 1) p^n, \ 2,</mrow>
+                        <mrow>(\text{if } p = 2) \amp\amp 2, \ (2^{2n} - 1) 2^n, \ (2^{2n} - 1) 2^n,</mrow>
+                    </md>
+                    except when <m>p^n = 2</m> or 3, when the composite numbers 6 and 12
+                    respectively are to be replaced by their prime factors.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To determine the quaternary substitutions leaving
+            <m>\xi_1 \eta_1 + \xi_2 \eta_2</m> absolutely invariant, consider the two pairs
+            of equations<!-- Original: footnote 1) --><fn xml:id="ch12-fn-ruled-surface">They give the two sets of generators on the ruled surface <m>\xi_1 \eta_1 + \xi_2 \eta_2 = 0</m>.</fn>,
+            <!-- Original: 179) -->
+            <md>
+                <mrow xml:id="ch12-eq-179" number="yes">\xi_1 + \kappa \xi_2 = 0, \quad \eta_2 - \kappa \eta_1 = 0,</mrow>
+            </md>
+            <!-- Original: 180) -->
+            <md>
+                <mrow xml:id="ch12-eq-180" number="yes">\xi_1 + \kappa \eta_2 = 0, \quad \xi_2 - \kappa \eta_1 = 0.</mrow>
+            </md>
+            The most general quaternary linear homogeneous substitution, leaving invariant
+            the pair of equations <xref ref="ch12-eq-179" text="custom">179)</xref>, for
+            every value of <m>\kappa</m> in the field, is readily seen to be
+            <!-- Original: 181) -->
+            <md>
+                <mrow xml:id="ch12-eq-181" number="yes">\begin{cases} \xi'_1 = \alpha \xi_1 + \gamma \eta_2, \quad \xi'_2 = - \gamma \eta_1 + \alpha \xi_2, \\ \eta'_1 = \delta \eta_1 - \beta \xi_2, \quad \eta'_2 = \phantom{-} \beta \xi_1 + \delta \eta_2, \end{cases}</mrow>
+            </md>
+            having the determinant <m>(\alpha\delta - \beta\gamma)^2</m>. For it we have
+            <md>
+                <mrow>\xi'_1 + \kappa \xi'_2 \amp = \alpha (\xi_1 + \kappa \xi_2) + \gamma (\eta_2 - \kappa \eta_1),</mrow>
+                <mrow>\eta'_2 - \kappa \eta'_1 \amp = \beta (\xi_1 + \kappa \xi_2) + \delta (\eta_2 - \kappa \eta_1).</mrow>
+            </md>
+            The group of the substitutions
+            <xref ref="ch12-eq-181" text="custom">181)</xref> is therefore simply
+            isomorphic with the binary group on the variables
+            <m>\xi_1 + \kappa \xi_2</m> and <m>\eta_2 - \kappa \eta_1</m>. Since the
+            transposition <m>(\xi_2 \eta_2)</m> transforms the pair of equations
+            <xref ref="ch12-eq-179" text="custom">179)</xref> into the pair
+            <xref ref="ch12-eq-180" text="custom">180)</xref>, we obtain the most general
+            linear homogeneous substitution, leaving invariant the pair of equations
+            <xref ref="ch12-eq-180" text="custom">180)</xref>, for every <m>\kappa</m>, if
+            we transform the set of substitutions
+            <xref ref="ch12-eq-181" text="custom">181)</xref> by <m>(\xi_2 \eta_2)</m>,
+            giving the set
+            <!-- Original: 182) -->
+            <md>
+                <mrow xml:id="ch12-eq-182" number="yes">\begin{cases} \xi'_1 = A \xi_1 + C \xi_2, \quad \xi'_2 = \phantom{-} B \xi_1 + D \xi_2, \\ \eta'_1 = D \eta_1 - B \eta_2, \quad \eta'_2 = - C \eta_1 + A \eta_2. \end{cases}</mrow>
+            </md>
+        </p>
+        <p>
+            The product of any substitution
+            <xref ref="ch12-eq-181" text="custom">181)</xref> by any substitution
+            <xref ref="ch12-eq-182" text="custom">182)</xref> gives
+            <!-- Original: 183) -->
+            <md>
+                <mrow xml:id="ch12-eq-183" number="yes">\begin{array}{r|cccc} \amp \xi_1 \amp \eta_1 \amp \xi_2 \amp \eta_2 \\ \hline \xi'_1 = \amp \alpha A \amp - \gamma C \amp \alpha C \amp \gamma A \\ \eta'_1 = \amp - \beta B \amp \delta D \amp - \beta D \amp - \delta B \\ \xi'_2 = \amp \alpha B \amp - \gamma D \amp \alpha D \amp \gamma B \\ \eta'_2 = \amp \beta A \amp - \delta C \amp \beta C \amp \delta A \end{array}</mrow>
+            </md>
+            <!-- page 193 (PDF 209) -->
+            The same result holds if the substitutions be compounded in reverse order, so
+            that the substitutions are commutative. Further, the only substitutions
+            belonging to both of the sets <xref ref="ch12-eq-181" text="custom">181)</xref>
+            and <xref ref="ch12-eq-182" text="custom">182)</xref> are seen to be
+            <!-- Original: 184) -->
+            <md>
+                <mrow xml:id="ch12-eq-184" number="yes">\xi'_1 = \alpha \xi_1, \quad \eta'_1 = \alpha \eta_1, \quad \xi'_2 = \alpha \xi_2, \quad \eta'_2 = \alpha \eta_2.</mrow>
+            </md>
+        </p>
+        <p>
+            The substitution <xref ref="ch12-eq-181" text="custom">181)</xref> leaves
+            <m>\xi_1 \eta_1 + \xi_2 \eta_2</m> absolutely invariant if and only if
+            <m>\alpha\delta - \beta\gamma = 1</m>. Hence there are
+            <m>(p^{2n} - 1) p^n</m> such substitutions. It follows that there are
+            <md>
+                <mrow>\{ (p^{2n} - 1) p^n \}^2, \amp\amp (\text{if } p = 2)</mrow>
+                <mrow>\frac{1}{2} \{ (p^{2n} - 1) p^n \}^2 \amp\amp (\text{if } p \gt 2)</mrow>
+            </md>
+            distinct substitutions <xref ref="ch12-eq-183" text="custom">183)</xref> for
+            which
+            <!-- Original: 185) -->
+            <md>
+                <mrow xml:id="ch12-eq-185" number="yes">\alpha\delta - \beta\gamma = 1, \quad AD - BC = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            The substitution <m>T_{2,\kappa}</m>, defined in
+            § 114<!-- XREF: ch7, § 114 -->, will be of the form
+            <xref ref="ch12-eq-183" text="custom">183)</xref> only if
+            <md>
+                <mrow>\alpha A = \delta D = 1, \quad \alpha D = \kappa, \quad \delta A = \kappa^{-1}, \quad \beta = \gamma = B = C = 0.</mrow>
+            </md>
+            Therefore <m>A = \alpha^{-1}</m>, <m>D = \kappa \alpha^{-1}</m>,
+            <m>\delta = \kappa^{-1} \alpha</m>, so that
+            <!-- As printed: no comma between the two equations -->
+            <md>
+                <mrow>\alpha\delta - \beta\gamma = \kappa^{-1} \alpha^2 \quad AD - BC = \kappa \alpha^{-2}.</mrow>
+            </md>
+        </p>
+        <p>
+            It will thus satisfy the relations
+            <xref ref="ch12-eq-185" text="custom">185)</xref> only when <m>\kappa</m> is a
+            square in the <m>GF[p^n]</m>. Hence there are at least
+            <m>\{ (p^{2n} - 1) p^n \}^2</m> substitutions
+            <xref ref="ch12-eq-183" text="custom">183)</xref> which satisfy the single
+            relation
+            <!-- Original: 186) -->
+            <md>
+                <mrow xml:id="ch12-eq-186" number="yes">(\alpha\delta - \beta\gamma)(AD - BC) = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            For <m>p \gt 2</m>, <m>L_{2, p^n}</m> is holoedrically isomorphic with
+            <m>O_1(4, p^n)</m> and therefore, by
+            <xref ref="ch12-art-172" text="custom">§ 172</xref>, has the order
+            <m>(p^{3n} - p^n)(p^{2n} - 1) p^n</m>. Hence <m>L_{2, p^n}</m> is composed of
+            the substitutions <xref ref="ch12-eq-183" text="custom">183)</xref> alone.
+            Those of these, substitutions which satisfy
+            <xref ref="ch12-eq-185" text="custom">185)</xref> form a subgroup
+            <m>L'_{2, p^n}</m> of index two. It is extended to the main group
+            <m>L_{2, p^n}</m> by a substitution <m>T_{2,\kappa}</m>.
+        </p>
+        <p>
+            For <m>p = 2</m>, the substitutions
+            <xref ref="ch12-eq-183" text="custom">183)</xref> which satisfy
+            <xref ref="ch12-eq-185" text="custom">185)</xref> form a subgroup
+            <m>L'_{2, 2^n}</m> of index two under <m>L_{2, 2^n}</m>. In fact, by
+            § 204<!-- XREF: ch13, § 204 -->, the order of <m>L_{2, 2^n}</m> is
+            <m>2(2^{2n} - 1)^2 2^{2n}</m>, which is double the order of
+            <m>L'_{2, 2^n}</m>. The transposition <m>(\xi_1 \eta_1)</m> serves to extend
+            <!-- As printed: "extend L_{2,2^n} to L_{2,2^n}", neither with a prime (zoom p209l1) -->
+            <m>L_{2, 2^n}</m> to <m>L_{2, 2^n}</m>; for, if
+            <xref ref="ch12-eq-183" text="custom">183)</xref> reduces to the form
+            <m>(\xi_1 \eta_1)</m>, then <m>\alpha A = \alpha C = \alpha B = 0</m>,
+            <m>\alpha D = 1</m>, whence <m>A = C = B = 0</m>.
+        </p>
+        <p>
+            For either <m>p \gt 2</m> or <m>p = 2</m>, the group
+            <!-- As printed: "L_{2,p^n}" without a prime (zoom p209l2) -->
+            <m>L_{2, p^n}</m> of the substitutions
+            <xref ref="ch12-eq-183" text="custom">183)</xref> satisfying
+            <xref ref="ch12-eq-185" text="custom">185)</xref> has an invariant subgroup
+            formed of the substitutions <xref ref="ch12-eq-181" text="custom">181)</xref>
+            which satisfy the relation <m>\alpha\delta - \beta\gamma = 1</m>. The
+            quotient-group is holoedrically isomorphic with the simple group
+            <m>LF(2, p^n)</m>. Indeed, it is clearly the quotient-group of the group of
+            substitutions <xref ref="ch12-eq-182" text="custom">182)</xref> satisfying
+            <m>AD - BC = 1</m> by the group of the substitutions
+            <xref ref="ch12-eq-184" text="custom">184)</xref>, <m>\alpha^2 = 1</m>, common
+            to the two sets <xref ref="ch12-eq-181" text="custom">181)</xref> and
+            <xref ref="ch12-eq-182" text="custom">182)</xref> under the conditions
+            <xref ref="ch12-eq-185" text="custom">185)</xref>.
+        </p>
+    </section>
+
+    <!-- page 194 (PDF 210) -->
+    <!-- Original: § 197 -->
+    <section xml:id="ch12-art-197">
+        <title/>
+        <!-- Original: Theorem (§ 197) -->
+        <theorem xml:id="ch12-thm-197">
+            <statement>
+                <p>
+                    For <m>p^n \gt 3</m>, the second orthogonal group <m>O_{\nu}(4, p^n)</m>
+                    is holoedrically isomorphic with the group <m>E_{4, p^n}</m> of
+                    quaternary linear substitutions in the <m>GF[p^n]</m> of determinant
+                    unity which leave absolutely invariant the function
+                    <md>
+                        <mrow>f \equiv \xi_1 \eta_1 + \xi_2 \eta_2 + \xi_1^2 + \lambda^2 \eta_1^2,</mrow>
+                    </md>
+                    in which <m>q \equiv \xi_1 \eta_1 + \xi_1^2 + \lambda^2 \eta_1^2</m> is
+                    irreducible in the field.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For <m>p^n = 3</m>, the theorem necessarily fails, since <m>q</m> then becomes
+            <m>(\xi_1 - \eta_1)^2</m>. For <m>p^n \gt 3</m>, there exists a quaternary
+            substitution in the <m>GF[p^n]</m> which transforms the invariant of the
+            orthogonal group,
+            <md>
+                <mrow>\Phi \equiv \xi_1^2 + \xi_2^2 + \xi_3^2 + \nu \xi_4^2 \qquad (\nu = \text{not-square})</mrow>
+            </md>
+            into the function
+            <m>f_1 \equiv \xi_1 \eta_1 + \xi_2 \eta_2 + \lambda \xi_1^2 + \lambda \eta_1^2</m>.
+            But, for any <m>p^n</m>, <m>f_1</m> is transformed into <m>\lambda^{-1} f</m> by
+            the substitution <m>\xi'_1 = \lambda^{-1} \xi_1</m>,
+            <m>\xi'_2 = \lambda^{-1} \xi_2</m>.
+        </p>
+        <p>
+            If <m>-1</m> be a not-square in the <m>GF[p^n]</m>, we may take
+            <m>\nu = -1</m>. Then the substitution of determinant <m>\alpha\beta</m>,
+            <md>
+                <mrow>\xi_1 = \alpha (\xi_1 - \eta_1), \quad \xi_2 = \beta (\xi_1 + \eta_1), \quad \xi_3 = \frac{1}{2} (\eta_2 + \xi_2), \quad \xi_4 = \frac{1}{2} (\eta_2 - \xi_2)</mrow>
+            </md>
+            converts <m>\Phi</m> into the function
+            <md>
+                <mrow>(2 \beta^2 - 2 \alpha^2) \xi_1 \eta_1 + \xi_2 \eta_2 + (\alpha^2 + \beta^2)(\xi_1^2 + \eta_1^2).</mrow>
+            </md>
+            Of the <m>p^n - 1</m> sets of solutions in the <m>GF[p^n]</m>, <m>p \gt 2</m>,
+            of <m>2 \beta^2 - 2 \alpha^2 = 1</m>, two sets make
+            <m>\alpha\beta = 0</m>.<!-- Original: footnote 1) --><fn xml:id="ch12-fn-two-square">According as 2 is a square or a not-square, the solutions are given by <m>\alpha = 0</m> or <m>\beta = 0</m> respectively.</fn>
+            Hence there are <m>p^n - 3</m> substitutions which reduce <m>\Phi</m> to
+            <m>f_1</m>. The irreducibility of <m>q</m> follows from that of
+            <m>\xi_1^2 + \xi_2^2</m>.
+        </p>
+        <p>
+            If <m>-1 = I^2</m>, where <m>I</m> belongs to the <m>GF[p^n]</m>, the
+            substitution
+            <md>
+                <mrow>\xi_1 = \frac{1}{2} (\xi_2 + \eta_2), \quad \xi_2 = \frac{I}{2} (- \xi_2 + \eta_2), \quad \xi_3 = \alpha (\xi_1 - \eta_1), \quad \xi_4 = \beta (\xi_1 + \eta_1)</mrow>
+            </md>
+            of determinant <m>I \alpha\beta</m> transforms <m>\Phi</m> into the function
+            <md>
+                <mrow>\xi_2 \eta_2 + (2 \nu \beta^2 - 2 \alpha^2) \xi_1 \eta_1 + (\alpha^2 + \nu \beta^2)(\xi_1^2 + \eta_1^2).</mrow>
+            </md>
+            Of the <m>p^n + 1</m> sets of solutions in the <m>GF[p^n]</m>,
+            <m>p \gt 2</m>, of <m>2 \nu \beta^2 - 2 \alpha^2 = 1</m>, two sets make
+            <m>\alpha\beta = 0</m>. Hence there are <m>p^n - 1</m> substitutions which
+            transform <m>\Phi</m> into <m>f_1</m>. The irreducibility of <m>q</m> now
+            follows from that of <m>\xi_3^2 + \nu \xi_4^2</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 198 -->
+    <section xml:id="ch12-art-198">
+        <title/>
+        <!-- Original: Theorem (§ 198) -->
+        <theorem xml:id="ch12-thm-198">
+            <statement>
+                <p>
+                    Whether <m>p = 2</m> or <m>p \gt 2</m>, the group <m>E_{4, p^n}</m>
+                    contains a subgroup <m>E'_{4, p^n}</m> of index two which is
+                    holoedrically isomorphic with <m>LF(2, p^{2n})</m>. According as
+                    <m>p = 2</m> or <m>p \gt 2</m>, <m>E'_{4, p^n}</m> is extended to
+                    <m>E_{4, p^n}</m> by <m>(\xi_1 \eta_1)</m> or <m>T_{2,\nu}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 195 (PDF 211) -->
+        <p>
+            Let <m>\sigma</m> be a root of the equation
+            <md>
+                <mrow>\sigma^2 + \sigma + \lambda^2 = 0,</mrow>
+            </md>
+            which is irreducible in the <m>GF[p^n]</m> in virtue of the irreducibility of
+            <m>q</m>. The second root is therefore <m>\sigma^{p^n} \equiv \bar{\sigma}</m>,
+            so that <m>\sigma \bar{\sigma} = \lambda^2</m>. The substitution
+            <md>
+                <mrow>Z\colon \qquad X = \xi_1 - \sigma \eta_1, \quad Y = \xi_1 - \bar{\sigma} \eta_1</mrow>
+            </md>
+            transforms the function <m>F \equiv XY + \xi_2 \eta_2</m> into <m>f</m>. Let
+            <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> be any set of marks in
+            the <m>GF[p^{2n}]</m> subject to the condition
+            <m>\alpha\delta - \beta\gamma = 1</m>. Then <m>F</m> is absolutely invariant
+            under the substitution [see <xref ref="ch12-eq-181" text="custom">181)</xref>]
+            <md>
+                <mrow>U\colon \ X' = \alpha X + \gamma \eta_2, \quad Y' = \delta Y - \beta \xi_2, \quad \xi'_2 = - \gamma Y + \alpha \xi_2, \quad \eta'_2 = \beta X + \delta \eta_2.</mrow>
+            </md>
+            If we regard<!-- Original: footnote 1) --><fn xml:id="ch12-fn-interpretation">This interpretation is not a necessary one in view of the later explicit calculations.</fn>
+            <m>\xi_1</m>, <m>\eta_1</m>, <m>\xi_2</m>, <m>\eta_2</m> to be arbitrary marks of
+            the <m>GF[p^n]</m>, <m>Y</m> will be conjugate to <m>X</m> with respect to the
+            <m>GF[p^n]</m>, while <m>F</m> will be absolutely invariant under the following
+            substitution conjugate to <m>U</m> [see
+            <xref ref="ch12-eq-182" text="custom">182)</xref>]
+            <md>
+                <mrow>\bar{U}\colon \ X' = \bar{\delta} X - \bar{\beta} \xi_2, \quad Y' = \bar{\alpha} Y + \bar{\gamma} \eta_2, \quad \xi'_2 = - \bar{\gamma} X + \bar{\alpha} \xi_2, \quad \eta'_2 = \bar{\beta} Y + \bar{\delta} \eta_2.</mrow>
+            </md>
+        </p>
+        <p>
+            If therefore the product <m>U \bar{U}</m> be expressed in terms of the indices
+            <m>\xi_1</m>, <m>\eta_1</m>, <m>\xi_2</m>, <m>\eta_2</m>, the resulting
+            substitution <m>W</m> will leave <m>f</m> absolutely invariant and have its
+            coefficients in the <m>GF[p^n]</m>. To give the explicit form of <m>W</m>, let
+            <m>U</m> and <m>\bar{U}</m> become <m>U_1</m> and <m>\bar{U}_1</m> when written
+            in the indices <m>\xi_i</m>, <m>\eta_i</m>. Since the reciprocal of <m>Z</m> is
+            <md>
+                <mrow>Z^{-1}\colon \quad (\bar{\sigma} - \sigma) \xi_1 = \bar{\sigma} X - \sigma Y, \quad (\bar{\sigma} - \sigma) \eta_1 = X - Y,</mrow>
+            </md>
+            we find for <m>U_1</m> the substitution
+            <md>
+                <mrow>\begin{array}{r|cccc} \amp \xi_1 \amp \eta_1 \amp \xi_2 \amp \eta_2 \\ \hline (\bar{\sigma} - \sigma) \xi'_1 = \amp \bar{\sigma} \alpha - \sigma \delta \amp \lambda^2 \delta - \lambda^2 \alpha \amp \sigma \beta \amp \bar{\sigma} \gamma \\ (\bar{\sigma} - \sigma) \eta'_1 = \amp \alpha - \delta \amp \bar{\sigma} \delta - \sigma \alpha \amp \beta \amp \gamma \\ \xi'_2 = \amp - \gamma \amp \bar{\sigma} \gamma \amp \alpha \amp 0 \\ \eta'_2 = \amp \beta \amp - \sigma \beta \amp 0 \amp \delta \end{array}</mrow>
+            </md>
+            The coefficients of <m>\bar{U}_1</m> are conjugate to the corresponding
+            coefficients of <m>U_1</m>. The product <m>W \equiv U_1 \bar{U}_1</m> is readily
+            found to be the substitution
+            <!-- page 196 (PDF 212) -->
+            <md>
+                <mrow>\begin{array}{r|cccc} \amp \xi_1 \amp \eta_1 \amp \xi_2 \amp \eta_2 \\ \hline \xi'_1 = \amp S \amp R \amp \kappa (\sigma \beta \bar{\alpha} - \bar{\sigma} \bar{\beta} \alpha) \amp \kappa (\bar{\sigma} \gamma \bar{\delta} - \sigma \bar{\gamma} \delta) \\ \eta'_1 = \amp P \amp Q \amp \kappa (\beta \bar{\alpha} - \bar{\beta} \alpha) \amp \kappa (\gamma \bar{\delta} - \delta \bar{\gamma}) \\ \xi'_2 = \amp - \bar{\alpha} \gamma - \alpha \bar{\gamma} \amp \sigma \alpha \bar{\gamma} + \bar{\sigma} \bar{\alpha} \gamma \amp \alpha \bar{\alpha} \amp - \gamma \bar{\gamma} \\ \eta'_2 = \amp \beta \bar{\delta} + \bar{\beta} \delta \amp - \sigma \beta \bar{\delta} - \bar{\sigma} \bar{\beta} \delta \amp - \beta \bar{\beta} \amp \delta \bar{\delta} \end{array}</mrow>
+            </md>
+            where <m>\kappa^{-1} \equiv \bar{\sigma} - \sigma</m> and
+            <!-- The first term of Q is printed with one bar over "sigma alpha" (zoom p212q1) -->
+            <md>
+                <mrow>S \amp \equiv \kappa (\bar{\sigma} \alpha \bar{\delta} - \sigma \delta \bar{\alpha} + \bar{\sigma} \gamma \bar{\beta} - \sigma \beta \bar{\gamma}), \amp R \amp \equiv \kappa (\lambda^2 \delta \bar{\alpha} - \lambda^2 \alpha \bar{\delta} + \sigma^2 \beta \bar{\gamma} - \bar{\sigma}^2 \bar{\beta} \gamma),</mrow>
+                <mrow>Q \amp \equiv \kappa (\overline{\sigma \alpha} \delta - \sigma \alpha \bar{\delta} - \bar{\sigma} \gamma \bar{\beta} + \sigma \beta \bar{\gamma}), \amp P \amp \equiv \kappa (\alpha \bar{\delta} - \delta \bar{\alpha} + \bar{\beta} \gamma - \beta \bar{\gamma}).</mrow>
+            </md>
+            Since every coefficient of <m>W</m> equals its own conjugate with respect to the
+            <m>GF[p^n]</m>, <m>W</m> belongs to that field.
+        </p>
+        <p>
+            As in <xref ref="ch12-art-196" text="custom">§ 196</xref>, the substitutions
+            <m>U</m> form a group <m>\{U\}</m> holoedrically isomorphic with the group of
+            binary linear substitutions of determinant unity in the <m>GF[p^{2n}]</m>. The
+            substitutions <m>W</m> form an isomorphic group <m>\{W\}</m> leaving <m>f</m>
+            absolutely invariant and therefore a subgroup of <m>E_{4, p^n}</m>. Indeed, if
+            we take <m>U \sim W</m> and <m>U' \sim W'</m>, then to <m>UU'</m> will
+            correspond
+            <md>
+                <mrow>U_1 U'_1 \cdot \overline{U_1 U'_1} \equiv U_1 U'_1 \bar{U}_1 \bar{U}'_1 = U_1 \bar{U}_1 \cdot U'_1 \bar{U}'_1 \equiv W W',</mrow>
+            </md>
+            since the set of substitutions <m>U</m> is commutative with the set
+            <m>\bar{U}</m> by <xref ref="ch12-art-196" text="custom">§ 196</xref>.
+            Moreover, an identity <m>U \bar{U} = U' \bar{U}'</m> or
+            <m>U'^{-1} U = \bar{U}' \bar{U}^{-1}</m> requires <m>U' = U</m> or
+            <m>CU</m>, where <m>C</m> merely changes the signs of the four indices. In fact,
+            the groups <m>\{U\}</m> and <m>\{\bar{U}\}</m> have in common only the identity
+            and <m>C</m>. Hence <m>CU</m> is the only substitution in addition to <m>U</m>
+            which corresponds to the product
+            <m>W \equiv U_1 \bar{U}_1 \equiv C U_1 \cdot C \bar{U}_1</m>. It follows that
+            the quotient-group of <m>\{U\}</m> by <m>\{I, C\}</m> is holoedrically
+            isomorphic both with the simple linear fractional group <m>LF(2, p^{2n})</m>
+            and with the group <m>\{W\}</m>. In particular, the order of <m>\{W\}</m> is
+            <m>\frac{1}{2} (p^{4n} - 1) p^{2n}</m> or <m>(2^{4n} - 1) 2^{2n}</m> according
+            as <m>p \gt 2</m> or <m>p = 2</m>. For <m>p \gt 2</m>, <m>p^n \gt 3</m>,
+            <m>E_{4, p^n}</m> has the order <m>(p^{3n} + p^n)(p^{2n} - 1) p^n</m>, being
+            holoedrically isomorphic with <m>O_{\nu}(4, p^n)</m>, whose order is given in
+            <xref ref="ch12-art-172" text="custom">§ 172</xref>. For <m>p = 2</m>,
+            <m>E_{4, 2^n}</m> is holoedrically isomorphic with the group leaving
+            <m>\xi_1 \eta_1 + \xi_2 \eta_2 + \lambda \xi_1^2 + \lambda \eta_1^2</m>
+            absolutely invariant, whose order is shown in § 204<!-- XREF: ch13, § 204 -->
+            to be <m>2(2^{4n} - 1) 2^{2n}</m>. Hence <m>\{W\}</m> is of index 2 under
+            <m>E_{4, p^n}</m>.
+        </p>
+        <p>
+            According as <m>p \gt 2</m> or <m>p = 2</m>, <m>\{W\}</m> is extended to
+            <m>E_{4, p^n}</m> by <m>T_{2,\kappa}</m> or <m>(\xi_1 \eta_1)</m>, where
+            <m>\kappa</m> is any not-square in the <m>GF[p^n]</m>. It is only necessary to
+            show that these substitutions are not of the form <m>W</m>. If
+            <m>(\xi_1 \eta_1)</m> were of the form <m>W</m>, then
+            <m>\gamma \bar{\gamma} = \beta \bar{\beta} = 0</m>, <m>S = Q = 0</m>. Hence
+            <m>\beta = \gamma = 0</m>,
+            <m>\bar{\sigma} \alpha \bar{\delta} = \sigma \delta \bar{\alpha}</m>,
+            <m>\bar{\sigma} \bar{\alpha} \delta = \sigma \alpha \bar{\delta}</m>. Hence would
+            <m>\sigma \delta \bar{\alpha}</m> and <m>\sigma \alpha \bar{\delta}</m>
+            <!-- page 197 (PDF 213) -->
+            and consequently also their product belong to the <m>GF[p^n]</m>. But
+            <m>\sigma^2 \alpha \bar{\alpha} \delta \bar{\delta}</m> belongs to that field
+            only when <m>\alpha</m> or <m>\delta</m> vanishes, so that
+            <m>\alpha\delta - \beta\gamma = 0</m>.
+        </p>
+        <p>
+            If <m>W</m> reduce to the form <m>T_{2,\kappa}</m>, then
+            <m>\alpha \bar{\alpha} = \kappa</m>, <m>\delta \bar{\delta} = \kappa^{-1}</m>,
+            <m>\beta = \gamma = 0</m>, <m>S = Q = 1</m>, <m>R = P = 0</m>. By the latter,
+            <!-- As printed: "S = I" (italic capital I; zoom p213i2), after "S = Q = 1" above -->
+            <m>\bar{\alpha} \delta = \alpha \bar{\delta}</m>. Then <m>S = I</m> gives
+            <m>\delta \bar{\alpha} = 1</m>. But
+            <m>\alpha \delta = \alpha\delta - \beta\gamma = 1</m>. Hence
+            <m>\alpha = \bar{\alpha}</m>, so that <m>\kappa = \alpha^2</m>, <m>\alpha</m>
+            belonging to the <m>GF[p^n]</m>.
+        </p>
+    </section>
+
 </chapter>
