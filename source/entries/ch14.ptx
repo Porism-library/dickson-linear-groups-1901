@@ -226,7 +226,7 @@
             <xref ref="ch14-eq-232" text="custom">232)</xref>. The structure of the group
             <m>G_q</m>, <m>q \gt 2</m>, is therefore completely determined. The result is
             essentially different from that for the case <m>q = 2</m> (see
-            § 195<!-- XREF: ch12, § 195 (ch12-art-195) -->).
+            <xref ref="ch12-art-195" text="custom">§ 195</xref>).
         </p>
     </section>
 </chapter>
