@@ -36,7 +36,7 @@
             </statement>
         </theorem>
         <p>
-            <!-- The page sets "=" under ">" in "m ≧ 3"; written \geqq (as ch10) -->
+            <!-- The page sets "=" above ">" in "m ≧ 3"; written \geqq (as ch10) -->
             We first prove that, if <m>m \geqq 3</m>, <m>f</m> can be transformed into a
             quadratic form having <m>\alpha_{11} = 0</m>. If every <m>\alpha_{ij}</m>
             <m>(i, j = 1, \dots, m;\ i \lt j)</m> were zero, <m>f</m> would reduce modulo
@@ -168,7 +168,7 @@
             we must have <m>\lambda_1 = \lambda</m> or <m>\lambda + 1</m>. Hence all
             irreducible quadratic forms in two variables of the <m>GF[2^n]</m> can be
             transformed linearly into each other. Applying, finally, the transformation
-            <!-- As printed: "ξ'_m = δ^{-1/4} ξ'_m", with a prime on the right-hand ξ_m too; and "(i = 1, . ., m - 2)" with two dots, written \dots -->
+            <!-- As printed: "ξ'_m = δ^{-1/4} ξ'_m", with a prime on the right-hand ξ_m too -->
             <md>
                 <mrow>\xi'_{m-1} = \delta^{\frac{1}{4}} \xi_{m-1}, \quad \xi'_m = \delta^{-\frac{1}{4}} \xi'_m, \quad \xi'_i = \xi_i \quad (i = 1, \dots, m - 2)</mrow>
             </md>
