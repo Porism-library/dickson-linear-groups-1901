@@ -1,7 +1,162 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="errata" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Errata</title>
-    <p>
-        Not yet transcribed (printed pages 312).
-    </p>
+    <!-- page 312 (PDF 328) -->
+    <!-- The errata begin below the end of the index on this page. Each line of the
+         original is one row; the ditto marks are printed as ",," and kept as such.
+         Every page number refers to the book's own pages (PDF page = printed page + 16). -->
+    <tabular halign="left">
+        <!-- XREF: page 14 (PDF 30), line 12 -->
+        <row>
+            <cell>Page</cell>
+            <cell halign="right">14,</cell>
+            <cell>line</cell>
+            <cell>12, read <m>GF[p^m]</m> for <m>GF[p^n]</m>.</cell>
+        </row>
+        <!-- XREF: page 17 (PDF 33), line 31 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">17,</cell>
+            <cell>,,</cell>
+            <cell>31, read <m>y=x^{p^{nm_1}-1}</m> for <m>y=x^{p^{nm_1}}-1</m>.</cell>
+        </row>
+        <!-- XREF: page 20 (PDF 36), line 21 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">20,</cell>
+            <cell>,,</cell>
+            <cell>21, read <m>q_i</m> for <m>qi</m>.</cell>
+        </row>
+        <!-- XREF: page 48 (PDF 64), line 2 of § 67 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">48,</cell>
+            <cell>,,</cell>
+            <cell>2 of § 67, read number of squares.</cell>
+        </row>
+        <!-- XREF: page 71 (PDF 87), line 5 of Ex. 6 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">71,</cell>
+            <cell>,,</cell>
+            <cell>5 of Ex. 6, read <m>\lambda^{-1}\lambda_1</m> for <m>\lambda^{-1}\lambda</m>.</cell>
+        </row>
+        <!-- XREF: page 78 (PDF 94), line 15 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">78,</cell>
+            <cell>,,</cell>
+            <cell>15, read <m>B_{r,s,\lambda}</m> for <m>B_{r,s\lambda}</m>.</cell>
+        </row>
+        <!-- XREF: page 93 (PDF 109), lines 6 and 2 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">93,</cell>
+            <cell>,,</cell>
+            <cell>6, read <m>\gamma'_{12}</m>, <m>\alpha'_{1m}</m>; line 2, read <m>M_1</m> for <m>M_j</m>.</cell>
+        </row>
+        <!-- XREF: page 95 (PDF 111), line 30 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">95,</cell>
+            <cell>,,</cell>
+            <cell>30, read <m>\alpha_{21}</m> for <m>a_{21}</m>.</cell>
+        </row>
+        <!-- XREF: page 102 (PDF 118), lines 17 and 16 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">102,</cell>
+            <cell>,,</cell>
+            <cell>17, read <m>T^{-1}_{m-1,\,\delta_{1\,m-1}}</m>; line 16, read <m>T_{m,\,\alpha_{1m}}</m>.</cell>
+        </row>
+        <!-- XREF: page 113 (PDF 129), line 3 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">113,</cell>
+            <cell>,,</cell>
+            <cell>3, read <m>j_1</m> for <m>j</m>.</cell>
+        </row>
+        <!-- XREF: page 132 (PDF 148), lines 28 and 33 -->
+        <!-- The page prints only bare rules here: one long rule after "read", and two short
+             rules separated by a gap after "for" (a fraction bar to be drawn whole, not
+             broken). Lengths are approximate. -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">132,</cell>
+            <cell>,,</cell>
+            <cell>28 and line 33, read <m>\rule{3.5em}{0.4pt}</m> for <m>\rule{1.5em}{0.4pt}\quad\rule{1.5em}{0.4pt}</m>.</cell>
+        </row>
+        <!-- XREF: page 139 (PDF 155), line 8 -->
+        <!-- The relation sign is the old form of the not-equal sign (= crossed by a vertical stroke). -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">139,</cell>
+            <cell>,,</cell>
+            <cell>8, read <m>\bar{\alpha}_{11}^{p^s+1}\neq 1</m>.</cell>
+        </row>
+        <!-- XREF: page 152 (PDF 168), line 5 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">152,</cell>
+            <cell>,,</cell>
+            <cell>5, read 139) for 139,.</cell>
+        </row>
+        <!-- XREF: page 172 (PDF 188), line 16, and page 175 (PDF 191), line 14 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">172,</cell>
+            <cell>,,</cell>
+            <cell>16, p. 175, l. 14, read <m>G'_{4,\,2}</m> for <m>G_{4,\,2}</m>.</cell>
+        </row>
+        <!-- XREF: page 189 (PDF 205), line 3 of § 192 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">189,</cell>
+            <cell>,,</cell>
+            <cell>3 of § 192, delete comma before <q>are</q>.</cell>
+        </row>
+        <!-- XREF: page 209 (PDF 225), line 1 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">209,</cell>
+            <cell>,,</cell>
+            <cell>1, for hyperabelian read hypoabelian.</cell>
+        </row>
+        <!-- XREF: page 221 (PDF 237), line 14 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">221,</cell>
+            <cell>,,</cell>
+            <cell>14, for <m>\{L\}</m> read <m>\{B\}</m>.</cell>
+        </row>
+        <!-- XREF: page 227 (PDF 243), no line given -->
+        <!-- As printed: the line gives no line number and ends with "+" and no full stop. -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">227,</cell>
+            <cell/>
+            <cell>read <m>Y_{is}\equiv y_s+y'_sK_i+y''_sK_i^2+\cdots+</m></cell>
+        </row>
+        <!-- XREF: page 267 (PDF 283), line 10 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">267,</cell>
+            <cell>line</cell>
+            <cell>10, for <m>G_{\delta_{\mp}}</m> read <m>G_{d_{\mp}}</m>.</cell>
+        </row>
+        <!-- XREF: page 272 (PDF 288), line 3 from bottom -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">272,</cell>
+            <cell>,,</cell>
+            <cell>3 from bottom, delete <q>an</q>.</cell>
+        </row>
+        <!-- XREF: page 300 (PDF 316), line 16 -->
+        <row>
+            <cell halign="right">,,</cell>
+            <cell halign="right">300,</cell>
+            <cell>,,</cell>
+            <cell>16, for <m>S_{\alpha}^{-1}</m> read <m>S_{\alpha-1}</m>.</cell>
+        </row>
+    </tabular>
 </appendix>
