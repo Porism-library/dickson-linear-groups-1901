@@ -1,7 +1,119 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
+    <!-- page iii (PDF 9) -->
     <p>
-        Not yet transcribed (printed pages iii-iv).
+        Since the appearance in 1870 of the great work of Camille Jordan<!-- A speck over the o of "Jordan" (PDF 9); the name is unaccented everywhere else -->
+        on substitutions and their applications, there have been many important
+        additions to the theory of finite groups. The books of Netto, Weber
+        and Burnside have brought up to date the theory of abstract and
+        substitution groups. On the analytic side, the theory of linear groups
+        has received much attention in view of their frequent occurrence in
+        mathematical problems both of theory and of application. The theory
+        of collineation groups will be treated in a forthcoming volume by
+        Loewy. There remains the subject of linear groups in a finite field
+        (including linear congruence groups) having immediate application in
+        many problems of geometry and function-theory and furnishing a
+        natural method for the investigation of extensive classes of important
+        groups. The present volume is intended as an introduction to this
+        subject. While the exposition is restricted to groups in a finite field
+        (endliche Körper), the method of investigation is applicable to groups
+        in an infinite field; corresponding theorems for continuous and collineation
+        groups may often be enunciated without modification of the text.
+    </p>
+    <p>
+        The earlier chapters of the text are devoted to an elementary
+        exposition of the theory of Galois Fields chiefly in their abstract
+        form. The conception of an abstract field is introduced by means of
+        the simplest example, that of the classes of residues with respect to
+        a prime modulus. For any prime number <m>p</m> and positive integer <m>n</m>,
+        there exists one and but one Galois Field of order <m>p^n</m>. In view of
+        the theorem of Moore that every finite field may be represented as
+        a Galois Field, our investigations acquire complete generality when
+        we take as basis the general Galois Field. It was found to be
+        impracticable to attempt to indicate the sources of the individual
+        theorems and conceptions of the theory. Aside from the independent
+        discovery of theorems by different writers and a general lack of
+        reference to earlier papers, the later writers have given wide generalizations
+        of the results of earlier investigators. It will suffice to give
+        the following list of references on Galois Fields and higher irreducible
+        congruences:
+    </p>
+    <!-- The list is set with hanging indents and no markers; its last items are on page iv (PDF 10) -->
+    <p>
+        <ul marker="">
+            <li>
+                Galois, <articletitle>Sur la théorie des nombres</articletitle>, <pubtitle>Bulletin des sciences mathématiques</pubtitle> de M. Férussac, 1830; <pubtitle>Journ. de mathématiques</pubtitle>, 1846.
+            </li>
+            <li>
+                Schönemann, <pubtitle>Crelle</pubtitle>, vol. 31 (1846), pp. 269<mdash/>325.
+            </li>
+            <!-- page iv (PDF 10) -->
+            <li>
+                Dedekind, <pubtitle>Crelle</pubtitle>, vol. 54 (1857), pp. 1<mdash/>26.
+            </li>
+            <li>
+                Serret, <pubtitle>Journ. de math.</pubtitle>, 1873, p. 301, p. 437; <pubtitle>Algèbre supérieure</pubtitle>.
+            </li>
+            <li>
+                Jordan, <pubtitle>Traité des substitutions</pubtitle>, pp. 14<mdash/>18, pp. 156<mdash/>161.
+            </li>
+            <li>
+                Pellet, <pubtitle>Comptes Rendus</pubtitle>, vol. 70, p. 328, vol. 86, p. 1071, vol. 90, p. 1339,
+                vol. 93, p. 1065; <pubtitle>Bull. Soc. Math. de France</pubtitle>, vol. 17, p. 156.
+            </li>
+            <li>
+                Moore, <pubtitle>Bull. Amer. Math. Soc.</pubtitle>, Dec., 1893; <pubtitle>Congress Mathematical
+                Papers</pubtitle>.
+            </li>
+            <li>
+                Dickson, <pubtitle>Bull. Amer. Math. Soc.</pubtitle>, vol. 3, pp. 381<mdash/>389; vol. 6, pp. 203<mdash/>204.
+            </li>
+            <!-- The next line continues Dickson's references but is printed flush with the names, as an item of its own -->
+            <li>
+                <pubtitle>Annals of Math.</pubtitle>, vol. 11, pp. 65<mdash/>120; Chicago Univ. <pubtitle>Record</pubtitle>, 1896, p. 318.
+            </li>
+            <li>
+                Borel et Drach, <pubtitle>Théorie des nombres et algèbre supérieure</pubtitle>, 1895.
+            </li>
+        </ul>
+    </p>
+    <p>
+        The second part of the book is intended to give an elementary
+        exposition of the more important results concerning linear groups in
+        a Galois Field. The linear groups investigated by Galois, Jordan
+        and Serret were defined for the field of integers taken modulo <m>p</m>; the
+        general Galois Field enters only incidentally in their investigations.
+        The linear fractional group in a general Galois Field was partially
+        investigated by Mathieu, and exhaustively by Moore, Burnside and
+        Wiman. The work of Moore first emphasized the importance of
+        employing in group problems the general Galois Field in place of the
+        special field of integers, the results being almost as simple and the
+        investigations no more complicated. In this way the systems of linear
+        groups studied by Jordan have all be generalized by the author and
+        in the investigation of new systems the Galois Field has been
+        employed ab initio.
+    </p>
+    <p>
+        The method of presentation employed in the text often differs
+        greatly from that of the original papers; the new proofs are believed
+        to be much simpler than the old. For example, the structure of all
+        linear homogeneous groups on six or fewer indices which are defined
+        by a quadratic invariant is determined by setting up their isomorphism
+        with groups of known structure. Then the structure of the corresponding
+        groups on <m>m</m> indices, <m>m \gt 6</m>, follows without the difficult calculations
+        of the published investigations. In view of the importance
+        thus placed upon the isomorphisms holding between various linear
+        groups, the theory of the compounds of a linear group has been
+        developed at length and applied to the question of isomorphisms.
+        Again, it was found practicable to treat together the two (generalized)
+        hypoabelian groups. The identity from the group standpoint of the
+        problem of the trisection of the periods of a hyperelliptic function
+        of four periods and the problem of the determination of the 27 straight
+        lines on a general cubic surface is developed in <xref ref="ch19" text="custom">Chapter XIV</xref> by an
+        analysis involving far less calculation than the proof by Jordan.
+    </p>
+    <p>
+        <em>Chicago</em>, November, 1900.
     </p>
 </preface>
