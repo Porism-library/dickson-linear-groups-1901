@@ -1,8 +1,2176 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. Classification and determination of irreducible quantics -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 19 (PDF 35): the chapter begins below the end of Chapter II -->
+    <!-- The heading prints "CHAPTER III. CLASSIFICATION AND DETERMINATION OF IRREDUCIBLE QUANTICS." in capitals -->
     <title>Classification and determination of irreducible quantics</title>
-    <p>
-        Not yet transcribed (printed pages 19-44).
-    </p>
+    <!-- The running head prints "CLASSIFICATION AND DETERMINATION, etc." -->
+    <shorttitle>Classification and determination, etc.</shorttitle>
+
+    <!-- Original: § 29 -->
+    <section xml:id="ch3-art-29">
+        <title/>
+        <!-- Original: Definition (§ 29) -->
+        <definition xml:id="ch3-def-29">
+            <statement>
+                <p>
+                    An <m>IQ[m, p^n]</m>, as <m>F(x)</m>, is said <em>to belong to an
+                    exponent <m>e</m></em> if <m>e</m> be the least positive integer for
+                    which <m>F(x)</m> divides <m>x^e - 1</m> in the <m>GF[p^n]</m>.
+                    [Compare <xref ref="ch3-art-32" text="custom">§ 32</xref>.]
+                </p>
+            </statement>
+        </definition>
+        <!-- page 20 (PDF 36) -->
+        <!-- Original: unheaded statement in italics, page 20 -->
+        <theorem xml:id="ch3-thm-29-divide">
+            <statement>
+                <p>
+                    The exponent <m>e</m> to which <m>F(x)</m> belongs must divide
+                    <m>p^{nm} - 1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For, if
+            <md>
+                <mrow>p^{nm} - 1 = ke + r,</mrow>
+            </md>
+            <!-- The page sets "=" above "<" (0 ≦ r); written \leqq, as in ch2 -->
+            where <m>0 \leqq r \lt e</m>, then <m>F(x)</m>, dividing <m>x^e - 1</m>, must
+            divide <m>x^{ke} - 1</m> and, by § 23<!-- XREF: ch2, § 23 -->, also
+            <m>x^{ke+r} - 1</m>. It must therefore divide their difference,
+            <md>
+                <mrow>x^{ke} (x^r - 1).</mrow>
+            </md>
+            Hence must <m>r</m> be zero.
+        </p>
+        <p>
+            Furthermore, <m>e</m> must not divide <m>p^{nt} - 1</m>, for
+            <m>t \lt m</m>; for, if so, <m>x^e - 1</m> and hence also <m>F(x)</m> would
+            divide <m>x^{p^{nt}} - x</m>, so that the degree of <m>F(x)</m> would be a
+            divisor of <m>t</m>.
+        </p>
+        <p>
+            An integer which divides <m>a^m - 1</m> but not <m>a^t - 1</m>,
+            <m>t \lt m</m>, is said to be <em>a proper divisor</em> of <m>a^m - 1</m>.
+            We may state the result:
+        </p>
+        <!-- Original: unheaded statement in italics, page 20 -->
+        <theorem xml:id="ch3-thm-29-proper">
+            <statement>
+                <p>
+                    The exponent to which an <m>IQ[m, p^n]</m> belongs is a proper divisor
+                    of <m>(p^n)^m - 1</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 30 -->
+    <section xml:id="ch3-art-30">
+        <title/>
+        <!-- Original: Theorem (§ 30) -->
+        <theorem xml:id="ch3-thm-30">
+            <statement>
+                <p>
+                    The number <m>N_{m,p^n}^{(e)}</m> of <m>IQ[m, p^n]</m> which belong to
+                    an exponent <m>e</m>, a proper divisor of <m>(p^n)^m - 1</m>, is
+                    <m>\Phi(e)/m</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>q_1, q_2, \dots, q_s</m> be the distinct prime factors of <m>e</m>.
+            Proceeding as in § 26<!-- XREF: ch2, § 26 -->, we rid <m>x^e - 1</m> of those
+            of its factors which are irreducible in the <m>GF[p^n]</m> and belong to an
+            exponent <m>\lt e</m>. We obtain the expression
+            <!-- The products are printed with an italic capital Pi; written \prod -->
+            <!-- As printed: "q^i" (the i raised) in the first factor of the denominator. Errata (p. 312, PDF 328): "Page 20, line 21, read q_i for qi." -->
+            <md>
+                <mrow>\frac{(x^e - 1) \prod \left(x^{\frac{e}{q_i q_j}} - 1\right) \cdots}{\prod \left(x^{\frac{e}{q^i}} - 1\right) \prod \left(x^{\frac{e}{q_i q_j q_k}} - 1\right) \cdots}</mrow>
+            </md>
+            which is therefore the product of the irreducible factors of <m>x^e - 1</m>
+            belonging to the exponent <m>e</m>. Each of them is an irreducible factor of
+            <md>
+                <mrow>x^{p^{nm}} - x</mrow>
+            </md>
+            and hence of degree <m>m</m> or a divisor of <m>m</m>. Since each belongs to
+            an exponent which is a proper divisor of <m>(p^n)^m - 1</m>, the degree must
+            be <m>m</m>.
+        </p>
+        <p>
+            The degree of the above function is clearly
+            <md>
+                <mrow>e - \sum \frac{e}{q_i} + \sum \frac{e}{q_i q_j} - \sum \frac{e}{q_i q_j q_k} + \cdots + (-1)^s \frac{e}{q_1 q_2 \cdots q_s}</mrow>
+                <mrow>= e \left(1 - \frac{1}{q_1}\right) \left(1 - \frac{1}{q_2}\right) \cdots \left(1 - \frac{1}{q_s}\right) = \Phi(e).</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>m \cdot N_{m,p^n}^{(e)} = \Phi(e).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 31 -->
+    <section xml:id="ch3-art-31">
+        <title/>
+        <!-- Original: Theorem (§ 31) -->
+        <theorem xml:id="ch3-thm-31">
+            <statement>
+                <p>
+                    If <m>F(x)</m> and <m>\varphi(x)</m> belong to and are irreducible in
+                    the <m>GF[p^n]</m> and are of the respective degrees <m>m</m> and
+                    <m>t</m>, a divisor of <m>m</m>, the roots of the congruence
+                    <!-- Original: 10) -->
+                    <!-- The relation sign is faint on the page; read as "≡" -->
+                    <md>
+                        <mrow xml:id="ch3-eq-10" number="yes">\varphi(X) \equiv 0 \quad [\operatorname{mod} F(x)]</mrow>
+                    </md>
+                    are
+                    <md>
+                        <mrow>X_1, \quad X_1^{p^n}, \quad X_1^{p^{2n}}, \dots, X_1^{p^{n(t-1)}}</mrow>
+                    </md>
+                    if <m>X_1</m> be one root of <xref ref="ch3-eq-10" text="custom">10)</xref>
+                    necessarily belonging to the <m>GF[p^{nm}]</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 21 (PDF 37) -->
+        <p>
+            By § 24<!-- XREF: ch2, § 24 --> we have in the <m>GF[p^n]</m> the identity
+            <md>
+                <mrow>\varphi(X^{p^{nr}}) = \{\varphi(X)\}^{p^{nr}}.</mrow>
+            </md>
+            Hence, if <m>X_1</m> be a root of <xref ref="ch3-eq-10" text="custom">10)</xref>,
+            so is every <m>X_1^{p^{nr}}</m>. Since <m>\varphi(X)</m> is an
+            <m>IQ[t, p^n]</m>, we have (§ 23<!-- XREF: ch2, § 23 -->) in the
+            <m>GF[p^n]</m>,
+            <md>
+                <mrow>X_1^{p^{nt}} - X_1 \equiv \varphi(X_1) \cdot \psi(X_1) \equiv 0 \quad [\operatorname{mod} F(x)].</mrow>
+            </md>
+            Hence, <m>m</m> being a multiple of <m>t</m>,
+            <md>
+                <mrow>X_1^{p^{nm}} \equiv X_1 \quad [\operatorname{mod} F(x)].</mrow>
+            </md>
+            We next prove that the above <m>t</m> powers of <m>X_1</m> are distinct
+            modulo <m>F(x)</m>. Indeed, if
+            <md>
+                <mrow>X_1^{p^{na}} \equiv X_1^{p^{nb}} \quad [\operatorname{mod} F(x)]</mrow>
+            </md>
+            for <m>a \lt b \lt t</m>, we would have, upon raising it to the power
+            <m>p^{n(m-a)}</m>,
+            <md>
+                <mrow>X_1^{p^{nm}} \equiv X_1 \equiv X_1^{p^{n(m+b-a)}} \quad [\operatorname{mod} F(x)],</mrow>
+            </md>
+            so that, by § 25<!-- XREF: ch2, § 25 -->, <m>m + b - a</m> would be divisible
+            by <m>m</m>. Hence <m>b = a</m>.
+        </p>
+        <!-- Original: Corollary (§ 31) -->
+        <corollary xml:id="ch3-cor-31">
+            <statement>
+                <p>
+                    We have in the <m>GF[p^{nm}]</m> the decomposition
+                    <md>
+                        <mrow>\varphi(X) \equiv (X - X_1)(X - X_1^{p^n}) \dots (X - X_1^{p^{n(t-1)}}).</mrow>
+                    </md>
+                    In particular, <m>F(x) = 0</m> has in the <m>GF[p^{nm}]</m> the
+                    distinct roots
+                    <md>
+                        <mrow>x, \quad x^{p^n}, \dots, x^{p^{n(m-1)}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 32 -->
+    <section xml:id="ch3-art-32">
+        <title/>
+        <!-- Original: Theorem (§ 32) -->
+        <theorem xml:id="ch3-thm-32">
+            <statement>
+                <p>
+                    If <m>F(x)</m> be an <m>IQ[m, p^n]</m> belonging to the exponent
+                    <m>e</m>, every root of <m>F(x) = 0</m> in the <m>GF[p^{nm}]</m>
+                    belongs to the exponent <m>e</m>, and inversely.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We may define the <m>GF[p^{nm}]</m> by means of <m>F(x)</m>. In it, all the
+            roots of <m>F(x) = 0</m> satisfy the equation <m>x^e - 1 = 0</m>, but do not
+            <em>all</em> satisfy <m>x^f - 1 = 0</m> for <m>f \lt e</m>. But, <m>p^n</m>
+            being relatively prime to <m>e</m>, a divisor of <m>p^{nm} - 1</m>, it follows
+            from the corollary of <xref ref="ch3-art-31" text="custom">§ 31</xref> that
+            the roots of <m>F(x) = 0</m> in the <m>GF[p^{nm}]</m> all belong
+            <!-- As printed: "te" for "to" -->
+            te the same exponent. This common exponent is therefore <m>e</m>.
+        </p>
+        <p>
+            In particular, for <m>e = p^{nm} - 1</m>, the roots of <m>F(x) = 0</m> are
+            primitive roots in the <m>GF[p^{nm}]</m>. Such a quantic <m>F(x)</m> will be
+            called a <em>primitive irreducible quantic</em> of degree <m>m</m> in the
+            <m>GF[p^n]</m> and will be referred to as a <m>PIQ[m, p^n]</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 33 -->
+    <section xml:id="ch3-art-33">
+        <title/>
+        <!-- Original: Theorem (§ 33) -->
+        <theorem xml:id="ch3-thm-33">
+            <statement>
+                <p>
+                    If <m>e</m> be a prime number, the function
+                    <md>
+                        <mrow>V \equiv \frac{x^e - 1}{x - 1} \equiv x^{e-1} + \cdots + x + 1</mrow>
+                    </md>
+                    is irreducible with respect to every prime modulus <m>p</m> which is a
+                    primitive root of <m>e</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By hypothesis, <m>p</m> belongs to the exponent <m>e - 1</m> modulo <m>e</m>,
+            so that <m>e</m> is a proper divisor of <m>p^{e-1} - 1</m>. Hence, by
+            <xref ref="ch3-art-30" text="custom">§ 30</xref> for <m>n = 1</m>,
+            <m>m = e - 1</m>, the number of irreducible factors of <m>V</m> is
+            <m>\dfrac{\Phi(e)}{e-1} = 1</m>.
+        </p>
+        <!-- page 22 (PDF 38) -->
+        <!-- Original: Note (§ 33) -->
+        <note xml:id="ch3-note-33">
+            <p>
+                If <m>a</m> be a primitive root of <m>e</m>, then
+                <m>a + ke \; (k = 0, \pm 1, \pm 2, \dots)</m> are also primitive roots of
+                <m>e</m>. By the theorem of Dirichlet, this arithmetical progression
+                contains an infinity of prime numbers. With respect to any such prime
+                <m>p</m>, <m>V</m> is irreducible modulo <m>p</m>. À fortiori, <m>V</m>
+                is algebraically irreducible.
+            </p>
+        </note>
+    </section>
+
+    <!-- Original: § 34 -->
+    <section xml:id="ch3-art-34">
+        <title/>
+        <!-- The page prints this italic heading on a line of its own above "34."; it covers §§ 34-38, so it is set as the first paragraph of § 34 -->
+        <p>
+            <em>Determination of <m>IQ[m, p^n]</m> whose degree <m>m</m> contains no prime
+            factors other than those of <m>p^n - 1</m></em>,
+            <xref ref="ch3-art-34" text="custom">§§ 34</xref><mdash/><xref ref="ch3-art-38" text="custom">38</xref>.
+        </p>
+        <!-- Original: Theorem (§ 34) -->
+        <theorem xml:id="ch3-thm-34">
+            <statement>
+                <p>
+                    Let <m>F_1(x), F_2(x), \dots, F_N(x)</m> denote the <m>IQ[m, p^n]</m>
+                    which belong to an exponent
+                    <md>
+                        <mrow>e \equiv (p^{nm} - 1)/d,</mrow>
+                    </md>
+                    and let <m>\lambda</m> be an integer relatively prime to <m>d</m> and
+                    containing no prime factors other than those occurring in
+                    <m>p^{nm} - 1</m>. With the exception of the case in which
+                    <m>\lambda</m> is a multiple of 4 while <m>p^{nm}</m> is of the form
+                    <m>4l - 1</m>, all of the <m>IQ[\lambda m, p^n]</m> which belong to the
+                    exponent <m>e\lambda</m> are given by the <m>N</m> quantics
+                    <m>F_1(x^\lambda), \dots, F_N(x^\lambda)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By definition, <m>\lambda</m> contains no prime factor other than those
+            occurring in <m>e</m>. Hence <m>e\lambda</m> and <m>e</m> contain exactly the
+            same prime factors, so that
+            <md>
+                <mrow>\frac{\Phi(e\lambda)}{e\lambda} = \frac{\Phi(e)}{e}.</mrow>
+            </md>
+            By <xref ref="ch3-art-30" text="custom">§ 30</xref>, we have
+            <md>
+                <mrow>N \equiv N_{m,p^n}^{(e)} = \frac{\Phi(e)}{m}.</mrow>
+            </md>
+            If we suppose satisfied the conditions (obtained below) under which
+            <m>e\lambda</m> shall be a proper divisor of <m>(p^n)^{m\lambda} - 1</m>, we
+            will have
+            <md>
+                <mrow>N_{m\lambda,p^n}^{(e\lambda)} \equiv \frac{\Phi(e\lambda)}{m\lambda} = \frac{\Phi(e)}{m} = N.</mrow>
+            </md>
+            Since <m>e</m> divides <m>p^{nm} - 1</m>, the irreducible factors of
+            <!-- The page sets "=" above "<" (≦ m); written \leqq -->
+            <m>x^e - 1</m> are of degree <m>\leqq m</m> (§ 25<!-- XREF: ch2, § 25 -->).
+            Hence, in the notation of the theorem,
+            <md>
+                <mrow>x^e - 1 = F_1(x) F_2(x) \dots F_N(x) \cdot Q(x)</mrow>
+            </md>
+            where the irreducible factors of <m>Q(x)</m> either belong to an exponent
+            <m>\lt e</m> or else are of degree <m>\lt m</m>. Therefore
+            <md>
+                <mrow>x^{e\lambda} - 1 = F_1(x^\lambda) F_2(x^\lambda) \dots F_N(x^\lambda) \cdot Q(x^\lambda),</mrow>
+            </md>
+            where every irreducible factor of <m>Q(x^\lambda)</m> is of degree
+            <m>\lt \lambda m</m> or else belongs to an exponent <m>\lt e\lambda</m>.
+            Since there are exactly <m>N</m> irreducible factors of degree
+            <m>m\lambda</m> which belong to the exponent <m>e\lambda</m>, they must be
+            identical with <m>F_1(x^\lambda), \dots, F_N(x^\lambda)</m>.
+        </p>
+        <p>
+            Calling <m>\nu</m> the least integer such that <m>p^{n\nu} - 1</m> is
+            divisible by <m>e\lambda</m>, we seek the conditions under which
+            <m>\nu = m\lambda</m>. Since <m>m</m> is by hypothesis the least integer for
+            which <m>p^{nm} - 1</m> is divisible by <m>e</m>, <m>\nu</m> must be a
+            multiple of <m>m</m>. For, if <m>\nu = qm + r</m>,
+            <!-- The page sets "=" above "<" (0 ≦ r); written \leqq -->
+            <m>0 \leqq r \lt m</m>, then <m>e</m> divides <m>p^{n(qm+r)} - 1</m> and
+            <m>p^{nmq} - 1</m> and hence also their difference
+            <m>p^{nmq}(p^{nr} - 1)</m>,
+            <!-- page 23 (PDF 39) -->
+            which requires <m>r = 0</m>. Having <m>\nu = qm</m>, we inquire under what
+            conditions does <m>q = \lambda</m>? Since
+            <!-- Original: 11) -->
+            <md>
+                <mrow xml:id="ch3-eq-11" number="yes">\frac{p^{n\nu} - 1}{e\lambda} \equiv \frac{d}{\lambda} \cdot \frac{p^{nmq} - 1}{p^{nm} - 1},</mrow>
+            </md>
+            it follows that <m>\lambda</m> divides <m>(p^{nmq} - 1)/(p^{nm} - 1)</m>.
+            Raising to the power <m>q</m> the identity
+            <m>p^{nm} \equiv 1 + (p^{nm} - 1)</m>, we find
+            <!-- Original: 12) -->
+            <!-- As printed: no "+" between the last "\cdots" and (p^{nm}-1)^{q-1} -->
+            <md>
+                <mrow xml:id="ch3-eq-12" number="yes">\frac{p^{nmq} - 1}{p^{nm} - 1} \equiv q + \frac{q(q-1)}{1 \cdot 2} (p^{nm} - 1) + \cdots + C_{q,k} (p^{nm} - 1)^{k-1} + \cdots (p^{nm} - 1)^{q-1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let <m>\theta</m> be a prime factor of <m>\lambda</m> and <m>\theta^a</m> the
+            highest power of <m>\theta</m> contained in <m>\lambda</m>. Since
+            <m>\theta</m> divides <m>p^{nm} - 1</m> and the left member of
+            <xref ref="ch3-eq-12" text="custom">12)</xref>, it must divide <m>q</m>.
+            Further, if <m>\theta \gt 2</m>, <m>\theta^a</m> divides <m>q</m>. Indeed, the
+            ratio of the <m>k^{\text{th}}</m> term of
+            <xref ref="ch3-eq-12" text="custom">12)</xref> to the first term <m>q</m> can
+            be written
+            <md>
+                <mrow>\frac{(q-1)(q-2) \dots (q-k+1)}{1 \cdot 2 \dots (k-1)} \cdot \left(\frac{p^{nm} - 1}{\theta}\right)^{k-1} \cdot \frac{\theta^{k-1}}{k},</mrow>
+            </md>
+            of which the first two factors are integers, while the third factor
+            <!-- The page sets "=" above ">" here and in "k ≧ 2", "k ≧ 3"; written \geqq -->
+            <md>
+                <mrow>\frac{\{1 + (\theta - 1)\}^{k-1}}{k} \geqq \frac{1 + (k-1)(\theta - 1)}{k} \equiv 1 + \frac{(k-1)(\theta - 2)}{k}</mrow>
+            </md>
+            is <m>\gt 1</m> if <m>k \geqq 2</m>. Hence the irreducible fraction equal to
+            <m>\theta^{k-1}/k</m> has the factor <m>\theta</m> in its numerator. Hence
+            the terms of <xref ref="ch3-eq-12" text="custom">12)</xref> beginning with the
+            second contain <m>\theta</m> to a higher power than the first term <m>q</m>.
+            Since <m>\theta^a</m> divides <m>\lambda</m>, which divides the left member of
+            <xref ref="ch3-eq-12" text="custom">12)</xref>, it follows that
+            <m>\theta^a</m> divides the first term <m>q</m> on the right. Hence, if
+            <m>\lambda</m> be odd or the double of an odd number, <m>q</m> is divisible
+            by <m>\lambda</m>. Inversely, if <m>q</m> be divisible by <m>\lambda</m>,
+            <m>\lambda</m> being odd or the double of an odd number, the above argument
+            shows that the right member of <xref ref="ch3-eq-12" text="custom">12)</xref>
+            will contain the factor <m>\lambda</m> and therefore that the left member of
+            <xref ref="ch3-eq-11" text="custom">11)</xref> will be an integer. In order
+            that <m>\nu</m> be the least integer for which this can happen, we must have
+            <m>q = \lambda</m>.
+        </p>
+        <p>
+            If <m>\lambda</m> be a multiple of 4, <m>p^{nm} - 1</m> is even by
+            hypothesis. Then <m>\theta = 2</m> will be a factor of <m>q</m> as before. The
+            ratio of the second term of <xref ref="ch3-eq-12" text="custom">12)</xref> to
+            the first term will be divisible by 2 if, and only if, <m>p^{nm} - 1</m> be a
+            multiple of 4; the ratio of the <m>k^{\text{th}}</m> term to the first will,
+            for <m>k \geqq 3</m>, contain the factor 2. Hence, if <m>p^{nm}</m> be of the
+            form <m>4l + 1</m>, we can conclude that <m>q = \lambda</m>. [The case
+            <m>p^{nm} = 4l - 1</m> leads to the entirely different theorem of
+            <xref ref="ch3-art-36" text="custom">§ 36</xref>.]
+        </p>
+    </section>
+
+    <!-- Original: § 35 -->
+    <section xml:id="ch3-art-35">
+        <title/>
+        <p>
+            Let <m>\varrho</m> be a primitive root in the <m>GF[p^n]</m>. The function
+            <m>x - \varrho^t</m> belongs to the exponent <m>(p^n - 1)/d</m> where
+            <m>d</m> is the greatest common divisor of <m>t</m> and <m>p^n - 1</m>.
+            Applying the theorem <xref ref="ch3-art-34" text="custom">§ 34</xref> for
+            <m>m = 1</m>, we have the result:
+        </p>
+        <!-- Original: unheaded statement in italics, pages 23-24 -->
+        <theorem xml:id="ch3-thm-35">
+            <statement>
+                <p>
+                    If <m>\lambda</m> be any integer containing no prime factor not
+                    occurring in <m>p^n - 1</m> and if <m>t</m> be an integer prime to
+                    <m>\lambda</m>, the <m>IQ[\lambda, p^n]</m> belonging
+                    <!-- page 24 (PDF 40) -->
+                    to the exponent <m>\lambda (p^n - 1)/d</m>, <m>d</m> being the
+                    greatest common divisor of <m>t</m> and <m>p^n - 1</m>, are the
+                    binomials <m>x^\lambda - \varrho^t</m>, the case <m>p^n = 4l - 1</m>,
+                    <m>\lambda = 4\lambda_1</m> being excluded.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Inversely, <em>we obtain by this theorem every binomial irreducible in the
+            <m>GF[p^n]</m></em>. In the first place, <m>\lambda</m> and <m>t</m> must
+            have no factor in common, since otherwise <m>x^\lambda - \varrho^t</m> would be
+            algebraically reducible. On the other hand, if <m>\lambda</m> contains a prime
+            factor <m>\theta</m>, not a factor of <m>p^n - 1</m>, we can determine
+            (§ 7, Note<!-- XREF: ch1, § 7, Note -->) an integer <m>\theta_1</m>, such that
+            <md>
+                <mrow>\theta \theta_1 \equiv 1 \quad [\operatorname{mod} p^n - 1].</mrow>
+            </md>
+            Since <m>\varrho^{\theta\theta_1} = \varrho</m>, it follows that
+            <m>\varrho^{\theta_1 t} \equiv \alpha</m> is a root of
+            <md>
+                <mrow>x^\theta - \varrho^t = 0.</mrow>
+            </md>
+            Hence <m>x - \alpha</m> is a factor of <m>x^\theta - \varrho^t</m>, so that
+            <m>x^{\lambda/\theta} - \alpha</m> divides <m>x^\lambda - \varrho^t</m>.
+        </p>
+        <!-- Original: Example (§ 35) -->
+        <example xml:id="ch3-example-35">
+            <p>
+                For <m>p^n = 7</m>, we may take <m>\varrho = 5</m>. Then for
+                <m>\lambda = 2</m> and <m>t = 1, 3, 5</m>, we obtain the irreducible
+                binomials <m>x^2 - 5</m>, <m>x^2 + 1</m>, <m>x^2 - 3</m> belonging to the
+                exponents 12, 4, 12 respectively. For <m>\lambda = 3</m> and
+                <m>t = 1, 2, 4, 5</m> respectively, we obtain the binomials
+                <md>
+                    <mrow>x^3 - 5, \quad x^3 - 4, \quad x^3 - 2, \quad x^3 - 3</mrow>
+                </md>
+                irreducible modulo 7 and belonging to the respective exponents 18, 9, 9,
+                18.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 36 -->
+    <section xml:id="ch3-art-36">
+        <title/>
+        <!-- Original: Theorem (§ 36) -->
+        <theorem xml:id="ch3-thm-36">
+            <statement>
+                <!-- The page sets "=" above ">" in "i ≧ 2" and, more faintly, in "j ≧ 2"; written \geqq -->
+                <p>
+                    Let <m>p^n = 2^i t - 1</m>, <m>i \geqq 2</m>, <m>t</m> odd;
+                    <m>\lambda = 2^j s</m>, <m>j \geqq 2</m>, <m>s</m> odd; let <m>k</m> be
+                    the smaller of the integers <m>i</m> and <m>j</m>; finally, let
+                    <m>m</m> be odd. Then if, in the <m>N</m> quantics <m>IQ[m, p^n]</m>
+                    belonging to the exponent
+                    <md>
+                        <mrow>e = (p^{nm} - 1)/d,</mrow>
+                    </md>
+                    we replace <m>x</m> by <m>x^\lambda</m>, where
+                    <m>\lambda \equiv 2^j s</m> is prime to <m>d</m> and contains no prime
+                    factors other than those occurring in <m>p^{nm} - 1</m>, we obtain
+                    <m>N</m> quantics of degree <m>m\lambda</m> each decomposing into
+                    <m>2^{k-1}</m> quantics irreducible in the <m>GF[p^n]</m>, so that we
+                    obtain all of the <m>2^{k-1} N</m> quantics
+                    <md>
+                        <mrow>IQ\left[\frac{m\lambda}{2^{k-1}}, \ p^n\right]</mrow>
+                    </md>
+                    belonging to the exponent <m>e\lambda</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            If <m>\nu</m> denote the least integer such that <m>p^{n\nu} - 1</m> is
+            divisible by <m>e\lambda</m>, we find as in
+            <xref ref="ch3-art-34" text="custom">§ 34</xref> that <m>\nu = qm</m>. In
+            the present case, <m>q</m> is even; for, if <m>q</m> be odd, <m>\nu</m> would
+            be odd and <m>p^{n\nu} - 1</m> the double of an odd number, whereas
+            <m>\lambda</m> is divisible by 4. By the restrictions on <m>p^n</m> and
+            <m>m</m>,
+            <!-- Original: 13) -->
+            <md>
+                <mrow xml:id="ch3-eq-13" number="yes">p^{nm} = 2^i \tau - 1 \quad (\tau \text{ odd}).</mrow>
+            </md>
+            Raising this identity to the power <m>q</m>, we find
+            <!-- Original: 14) -->
+            <md>
+                <mrow xml:id="ch3-eq-14" number="yes">\frac{p^{nmq} - 1}{p^{nm} - 1} = \frac{2^i \tau}{2^i \tau - 2} \left[-q + \frac{q(q-1)}{1 \cdot 2} 2^i \tau - \cdots \pm C_{q,l} 2^{i(l-1)} \tau^{l-1} \mp \dots\right].</mrow>
+            </md>
+            <!-- page 25 (PDF 41) -->
+            The ratio of the <m>l^{\text{th}}</m> term within the parenthesis to the first
+            term is
+            <!-- The i of the exponent i(l-1) in the last factor is damaged in the print (a blot); read as i, as in 14) -->
+            <md>
+                <mrow>\mp \frac{(q-1)(q-2) \dots (q-l+1)}{1 \cdot 2 \dots (l-1)} \tau^{l-1} \cdot \frac{2^{i(l-1)}}{l},</mrow>
+            </md>
+            <!-- The page sets "=" above ">" in "l ≧ 2" and "=" above "<" in "j ≦ i" (twice); written \geqq, \leqq -->
+            where the first and second factors are integers, while the third factor,
+            being <m>\gt 1</m> for <m>l \geqq 2</m>, equals an irreducible fraction with
+            an <em>even</em> numerator. Hence the first term contains 2 to a lower power
+            than the remaining terms in the above parenthesis. In order that
+            <m>p^{n\nu} - 1</m> shall be divisible by <m>e\lambda</m>, formula
+            <xref ref="ch3-eq-11" text="custom">11)</xref> requires that <m>\lambda</m>
+            shall divide the left member of <xref ref="ch3-eq-14" text="custom">14)</xref>.
+            Hence <m>2^j</m> must divide the first term of the right member and
+            consequently also <m>2^{i-1} q</m>. Hence the even integer <m>q</m> must
+            contain 2 to the power 1 or <m>j - i + 1</m> according as <m>j \leqq i</m> or
+            <m>j \gt i</m>. Furthermore, by <xref ref="ch3-art-34" text="custom">§ 34</xref>,
+            <m>q</m> must contain every odd factor of <m>\lambda</m>. Hence, if
+            <m>\nu</m> be the least possible integer,
+            <md>
+                <mrow>q = \frac{\lambda}{2^{j-1}} \quad \text{or} \quad q = \frac{\lambda}{2^{i-1}}</mrow>
+            </md>
+            according as <m>j \leqq i</m> or <m>j \gt i</m>, i. e., according as
+            <m>k = j</m> or <m>k = i</m>. Hence
+            <md>
+                <mrow>q = \frac{\lambda}{2^{k-1}}, \quad \nu = \frac{m\lambda}{2^{k-1}}.</mrow>
+            </md>
+        </p>
+        <p>
+            As at the beginning of <xref ref="ch3-art-34" text="custom">§ 34</xref>, we
+            have
+            <md>
+                <mrow>N \equiv N_{m,p^n}^{(e)} = \frac{\Phi(e)}{m} = \frac{\Phi(e\lambda)}{m\lambda} = \frac{1}{2^{k-1}} \frac{\Phi(e\lambda)}{\nu},</mrow>
+            </md>
+            so that the number of <m>IQ[\nu, p^n]</m> belonging to the exponent
+            <m>e\lambda</m> is <m>2^{k-1} N</m>.
+        </p>
+        <p>
+            By hypothesis,
+            <md>
+                <mrow>x^e - 1 \equiv F_1(x) F_2(x) \dots F_N(x) \cdot Q(x),</mrow>
+            </md>
+            where the irreducible factors of <m>Q(x)</m> in the <m>GF[p^n]</m> belong to
+            exponents <m>\lt e</m> or are of degree <m>\lt m</m>. The irreducible factors
+            of <m>Q(x^\lambda)</m> are therefore of degree <m>\lt \lambda m</m> or else
+            belong to exponents <m>\lt \lambda e</m>. Hence the irreducible factors of
+            degree <m>\lambda m</m> of the expression <m>x^{e\lambda} - 1</m> must, if
+            they belong to the exponent <m>e\lambda</m>, be factors of
+            <m>F_1(x^\lambda), \dots, F_N(x^\lambda)</m>. Since the combined degree of the
+            latter is <m>Nm\lambda \equiv 2^{k-1} \nu N</m>, and since there are exactly
+            <m>2^{k-1} N</m> irreducible quantics of degree <m>\nu</m> belonging to the
+            exponent <m>e\lambda</m>, it follows that each <m>F_i(x^\lambda)</m> is the
+            product of <m>2^{k-1}</m> irreducible quantics of degree <m>\nu</m>.
+        </p>
+        <!-- Original: Corollary (§ 36) -->
+        <corollary xml:id="ch3-cor-36">
+            <statement>
+                <p>
+                    Since the distinct functions of degree <m>m = 1</m> which belong to the
+                    exponent <m>e = (p^n - 1)/d</m> are given by the formula
+                    <md>
+                        <mrow>x - \varrho^{ad},</mrow>
+                    </md>
+                    <m>\varrho</m> being a fixed primitive root in the <m>GF[p^n]</m> and
+                    <m>a</m> being any integer prime to <m>e</m>, it follows that
+                    <m>x^\lambda - \varrho^{ad}</m> decomposes in the <m>GF[p^n]</m> into
+                    <m>2^{k-1}</m> irreducible factors of degree <m>\lambda/2^{k-1}</m>
+                    belonging to the exponent
+                    <!-- page 26 (PDF 42) -->
+                    <m>e\lambda</m>, provided <m>p^n</m> and <m>\lambda</m> are subject to
+                    the conditions given in the main theorem.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 37 -->
+    <section xml:id="ch3-art-37">
+        <title/>
+        <p>
+            Since irreducible binomials are lacking in the case treated in the last
+            section, we proceed to set up trinomial <m>IQ[\lambda, p^n]</m>. It is,
+            however, not necessary to suppose that <m>\lambda</m> is a multiple of 4. We
+            suppose merely that
+            <!-- The page sets "=" above ">" (i ≧ 2); written \geqq -->
+            <md>
+                <mrow>p^n = 2^i t - 1 \quad (t \text{ odd}, \ i \geqq 2)</mrow>
+            </md>
+            and that <m>\lambda</m> is an <em>even</em> integer containing no prime factor
+            not occurring in <m>p^n - 1</m>. Set
+            <!-- In § 37 this letter is an italic v (round, with a curl at the top right), not the Greek ν of §§ 34-36; kept as v -->
+            <md>
+                <mrow>v = 2^{i-1} \lambda,</mrow>
+            </md>
+            so that <m>v</m> is divisible by <m>2^i</m>. If <m>\varrho</m> be a primitive
+            root in the <m>GF[p^n]</m> and if <m>s</m> be any integer prime to
+            <m>\lambda</m> and hence also to <m>v</m>, then <m>x - \varrho^s</m> belongs to
+            the exponent <m>(p^n - 1)/d</m>, where <m>d</m> is the greatest common divisor
+            of <m>s</m> and <m>p^n - 1</m>, and <m>v</m> is prime to <m>d</m>. Hence
+            (<xref ref="ch3-art-36" text="custom">§ 36</xref>), the binomial
+            <m>x^v - \varrho^s</m> decomposes into <m>2^{i-1}</m> irreducible quantics of
+            degree <m>\lambda</m>. We proceed to determine them.
+        </p>
+        <p>
+            Since <m>2^{i-1}</m> and <m>(p^n - 1)/2</m> are relatively prime, we can
+            determine (§ 7, Note<!-- XREF: ch1, § 7, Note -->) two integers <m>l_1</m> and
+            <m>h_1</m> such that
+            <md>
+                <mrow>l_1 2^{i-1} - h_1 (p^n - 1)/2 = 1.</mrow>
+            </md>
+            Multiplying this equation by the even integer <m>s + (p^n - 1)/2</m>, we
+            obtain two integers <m>l</m> and <m>h</m> for which
+            <md>
+                <mrow>l 2^i - h(p^n - 1) = s + (p^n - 1)/2.</mrow>
+            </md>
+            Since the <m>(p^n - 1)/2</m> power of the primitive root <m>\varrho</m> is
+            <m>-1</m>, we have
+            <md>
+                <mrow>x^v - \varrho^s \equiv x^{\lambda 2^{i-1}} + \varrho^{l 2^i}.</mrow>
+            </md>
+        </p>
+        <!-- Original: unheaded statement in italics, page 26 -->
+        <theorem xml:id="ch3-thm-37">
+            <statement>
+                <p>
+                    In the <m>GF[p^n]</m> we have the decomposition
+                    <!-- Original: 15) -->
+                    <md>
+                        <mrow xml:id="ch3-eq-15" number="yes">x^{\lambda 2^{i-1}} + \varrho^{l 2^i} \equiv \prod_{j=1}^{2^{i-1}} (x^\lambda - \xi_j \varrho^l x^{\lambda/2} - \varrho^{2l}),</mrow>
+                    </md>
+                    where the <m>\xi_j</m> are marks of the <m>GF[p^n]</m> determined as the
+                    roots of the equation
+                    <!-- The upper limit is printed 2^{i-2} with "-1" set lower, on the line of the 2: read 2^{i-2} - 1 -->
+                    <md>
+                        <mrow>E(\xi) \equiv \xi^{2^{i-1}} + 2^{i-1} \sum_{k=1}^{2^{i-2}-1} \frac{(2^{i-1} - k - 1)!}{k! \, (2^{i-1} - 2k)!} \xi^{2^{i-1} - 2k} + 2 = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In fact, by Waring's formula<!-- Original: footnote 1) --><fn xml:id="ch3-fn-waring">Serret, <pubtitle>Cours d'Algèbre Supérieure</pubtitle>, I, p. 449.</fn>,
+            the sum of the <m>(2^{i-1})^{\text{st}}</m> powers of the roots <m>u</m> and
+            <m>\dfrac{-1}{u}</m> of the quadratic
+            <md>
+                <mrow>X^2 - \xi X - 1 = 0</mrow>
+            </md>
+            is found to be <m>E(\xi)</m>. Expressed otherwise, if
+            <m>\xi \equiv u - \dfrac{1}{u}</m>, then
+            <md>
+                <mrow>u^{2^{i-1}} + u^{-2^{i-1}} = E(\xi).</mrow>
+            </md>
+            <!-- page 27 (PDF 43) -->
+            Hence, if <m>\xi_j \equiv u_j - \dfrac{1}{u_j}</m> is a root of
+            <m>E(\xi) = 0</m>, we have
+            <md>
+                <mrow>u_j^{2^i} + 1 = 0.</mrow>
+            </md>
+            Then, since <m>p^n + 1 = 2^i t</m>, <m>t</m> odd, we have
+            <md>
+                <mrow>u_j^{p^n+1} + 1 = 0, \quad u_j^{p^n} = -1/u_j.</mrow>
+            </md>
+        </p>
+        <p>
+            Applying § 24<!-- XREF: ch2, § 24 -->, we have modulo <m>p</m>,
+            <!-- As printed: the first u^{p^n} after the first "≡" has no subscript j -->
+            <md>
+                <mrow>\xi_j^{p^n} \equiv \left(u_j - \frac{1}{u_j}\right)^{p^n} \equiv u^{p^n} - 1/u_j^{p^n} = -\frac{1}{u_j} + u_j \equiv \xi_j,</mrow>
+            </md>
+            so that every root<!-- Original: footnote 1) --><fn xml:id="ch3-fn-serret-roots">For another proof see Serret, <pubtitle>Cours d'Algèbre supérieure</pubtitle>, II, pp. 160<mdash/>3. Compare § 82<!-- XREF: ch5, § 82 --> below.</fn>
+            of <m>E(\xi) = 0</m> belongs to the <m>GF[p^n]</m>. Hence
+            <md>
+                <mrow>u^{2^{i-1}} + u^{-2^{i-1}} \equiv \prod_{j=1}^{2^{i-1}} (\xi - \xi_j).</mrow>
+            </md>
+            Substituting in this identity
+            <md>
+                <mrow>u = \frac{x^{\lambda/2}}{\varrho^l}, \quad \xi \equiv u - \frac{1}{u} = \frac{x^\lambda - \varrho^{2l}}{\varrho^l x^{\lambda/2}},</mrow>
+            </md>
+            and clearing the equation of fractions, we obtain formula
+            <xref ref="ch3-eq-15" text="custom">15)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 38 -->
+    <section xml:id="ch3-art-38">
+        <title/>
+        <p>
+            As a simple example, let <m>p^n = 7 = 2^3 - 1</m>, <m>\lambda = 4</m>. The
+            binomials
+            <md>
+                <mrow>x^{16} - 5^s \quad (s = 1, 3, 5)</mrow>
+            </md>
+            can be readily decomposed into irreducible quartics. The congruence
+            <md>
+                <mrow>E(\xi) \equiv \xi^4 + 4\xi^2 + 2 \equiv 0 \pmod{7}</mrow>
+            </md>
+            has the roots <m>\pm 1</m> and <m>\pm 3</m>. Further
+            <md>
+                <mrow>x^{16} - 5^s \equiv x^{16} + 5^{s+3} = x^{16} + 5^{2l} \quad (s + 3 = 2l = 4, 6, 8).</mrow>
+            </md>
+        </p>
+        <p>
+            Since <m>5^{l \cdot 2^3} \equiv 5^{2l} \pmod{7}</m>, equation
+            <xref ref="ch3-eq-15" text="custom">15)</xref> becomes
+            <!-- As printed: the parenthesis opened before x^4 is not closed -->
+            <md>
+                <mrow>x^{16} + 5^{2l} \equiv \prod_{j=1}^{4} (x^4 - \xi_j 5^l x^2 - 5^{2l} \pmod{7},</mrow>
+            </md>
+            holding for <m>l = 4, 2, 3</m>. Taking each in turn, we have modulo 7:
+            <!-- As printed: "≡" in the first line, "=" in the second and third -->
+            <md>
+                <mrow>x^{16} + 4 \equiv (x^4 - x^2 - 4)(x^4 + x^2 - 4)(x^4 - 2x^2 - 4)(x^4 + 2x^2 - 4),</mrow>
+                <mrow>x^{16} + 2 = (x^4 - 2x^2 - 2)(x^4 + 2x^2 - 2)(x^4 - 4x^2 - 2)(x^4 + 4x^2 - 2),</mrow>
+                <mrow>x^{16} + 1 = (x^4 - x^2 - 1)(x^4 + x^2 - 1)(x^4 - 4x^2 - 1)(x^4 + 4x^2 - 1).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 28 (PDF 44) -->
+    <!-- Original: § 39 -->
+    <section xml:id="ch3-art-39">
+        <title/>
+        <!-- The page prints this italic heading on a line of its own above "39."; it covers §§ 39-46, so it is set as the first paragraph of § 39 -->
+        <p>
+            <em>Determination and classification</em><!-- Original: footnote 1) --><fn xml:id="ch3-fn-classification">For the case <m>n = 1</m>, Serret, <pubtitle>Journal de Mathématiques</pubtitle>, 1873, p. 301; <pubtitle>Algèbre</pubtitle>, II, ch. IV. For general <m>n</m>, Dickson, <pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 1897, pp. 384<mdash/>389.</fn>
+            <em>of the <m>IQ[p^s, p^n]</m></em>,
+            <xref ref="ch3-art-39" text="custom">§§ 39</xref><mdash/><xref ref="ch3-art-46" text="custom">46</xref>.
+        </p>
+        <p>
+            Consider for positive integers <m>\mu</m> the auxiliary quantics
+            <!-- Original: 16) -->
+            <md>
+                <mrow xml:id="ch3-eq-16" number="yes">X_\mu \equiv x^{p^{n\mu}} - \mu x^{p^{n(\mu-1)}} + \cdots + (-1)^k C_{\mu,k} x^{p^{n(\mu-k)}} + \cdots + (-1)^\mu x,</mrow>
+            </md>
+            where <m>C_{\mu,k}</m> denotes the number of combinations of <m>\mu</m> things
+            <m>k</m> at a time. Since <m>C_{p^r,k}</m> is a multiple of <m>p</m>, if
+            <m>0 \lt k \lt p^r</m>, we have
+            <!-- Original: 17) -->
+            <md>
+                <mrow xml:id="ch3-eq-17" number="yes">X_{p^r} \equiv x^{p^{np^r}} - x \pmod{p}.</mrow>
+            </md>
+            Hence, by § 26<!-- XREF: ch2, § 26 -->, the product of all the
+            <m>IQ[p^s, p^n]</m> is given by
+            <!-- Original: 18) -->
+            <md>
+                <mrow xml:id="ch3-eq-18" number="yes">V_{p^s,p^n} \equiv X_{p^s} / X_{p^{s-1}}.</mrow>
+            </md>
+        </p>
+        <p>
+            We derive a simple expression for the quotient
+            <xref ref="ch3-eq-18" text="custom">18)</xref> as follows. From
+            <md>
+                <mrow>C_{\mu,k} + C_{\mu,k-1} = C_{\mu+1,k},</mrow>
+            </md>
+            we deduce at once the congruence
+            <!-- Original: 19) -->
+            <md>
+                <mrow xml:id="ch3-eq-19" number="yes">X_{\mu+1} \equiv X_\mu^{p^n} - X_\mu \pmod{p}.</mrow>
+            </md>
+            Multiplying together the congruences (for <m>i = 1, 2, \dots, v</m>)
+            <md>
+                <mrow>X_{u+i} \equiv X_{u+i-1}^{p^n} - X_{u+i-1} \pmod{p},</mrow>
+            </md>
+            and dividing the resulting formula by the product
+            <md>
+                <mrow>X_{u+1} X_{u+2} \dots X_{u+v-1},</mrow>
+            </md>
+            we find
+            <!-- Original: 20) -->
+            <md>
+                <mrow xml:id="ch3-eq-20" number="yes">X_{u+v} \equiv X_u \prod_{i=u}^{u+v-1} (X_i^{p^n-1} - 1) \pmod{p}.</mrow>
+            </md>
+            Taking <m>u = p^{s-1}</m>, <m>u + v = p^s</m>, we find from
+            <xref ref="ch3-eq-18" text="custom">18)</xref> and
+            <xref ref="ch3-eq-20" text="custom">20)</xref> the result
+            <!-- Original: 21) -->
+            <!-- The subscript of V is set almost on the line ("Vp^s, p^n"); written V_{p^s,p^n} as in 18) -->
+            <md>
+                <mrow xml:id="ch3-eq-21" number="yes">V_{p^s,p^n} \equiv \prod_{i=p^{s-1}}^{p^s-1} (X_i^{p^n-1} - 1).</mrow>
+            </md>
+            Further, if <m>\nu_1, \nu_2, \dots, \nu_{p^n-1}</m> denote the marks
+            <m>\neq 0</m> of the <m>GF[p^n]</m>, we have
+            <md>
+                <mrow>X_i^{p^n-1} - 1 = \prod_{j=1}^{p^n-1} (X_i - \nu_j).</mrow>
+            </md>
+            Since <m>X_i - \nu_j</m> is of degree <m>p^{ni}</m> in <m>x</m>, it must
+            decompose in the <m>GF[p^n]</m> into <m>p^{ni-s}</m> factors each an
+            <m>IQ[p^s, p^n]</m>.
+        </p>
+    </section>
+
+    <!-- page 29 (PDF 45) -->
+    <!-- Original: § 40 -->
+    <section xml:id="ch3-art-40">
+        <title/>
+        <p>
+            For <m>s = 1</m>, there are <m>p - 1</m> factors in the product
+            <xref ref="ch3-eq-21" text="custom">21)</xref>, given by
+            <m>i = 1, 2, \dots, p - 1</m>. The irreducible factors of
+            <m>X_i^{p^n-1} - 1</m> are then said to form together the
+            <m>i^{\text{th}}</m> <em>class</em> of <m>IQ[p, p^n]</m>. Consider first
+            <md>
+                <mrow>X_1 - \nu \equiv x^{p^n} - x - \nu,</mrow>
+            </md>
+            which is the product of <m>p^{n-1}</m> <m>IQ[p, p^n]</m> of the <em>first
+            class</em>. To decompose it, consider the equation
+            <!-- Original: 22) -->
+            <md>
+                <mrow xml:id="ch3-eq-22" number="yes">\eta^{p^{n-1}} + \eta^{p^{n-2}} + \cdots + \eta^p + \eta = c.</mrow>
+            </md>
+            It follows at once that
+            <md>
+                <mrow>c^p - c \equiv \eta^{p^n} - \eta \pmod{p}.</mrow>
+            </md>
+            Hence every root <m>\eta</m> of <xref ref="ch3-eq-22" text="custom">22)</xref>
+            belongs to the <m>GF[p^n]</m> if, and only if, <m>c</m> be an integer.
+            Setting in <xref ref="ch3-eq-22" text="custom">22)</xref>
+            <md>
+                <mrow>c = \lambda \nu, \quad \eta = (\lambda x)^p - \lambda x,</mrow>
+            </md>
+            where <m>\lambda</m> belongs to the <m>GF[p^n]</m>, we find
+            <md>
+                <mrow>\lambda (x^{p^n} - x - \nu) \equiv 0 \pmod{p}.</mrow>
+            </md>
+            We have therefore in the <m>GF[p^n]</m> the
+            decomposition<!-- Original: footnote 1) --><fn xml:id="ch3-fn-mathieu">For the case <m>\nu = 0</m>, this decomposition was given without proof by Mathieu, <pubtitle>Journal de Mathématiques</pubtitle>, (2) vol. 6, 1861, p. 280.</fn>
+            <!-- Original: 23) -->
+            <md>
+                <mrow xml:id="ch3-eq-23" number="yes">\lambda (x^{p^n} - x - \nu) \equiv \prod_{j=1}^{p^{n-1}} (\lambda^p x^p - \lambda x - \beta_j),</mrow>
+            </md>
+            where the <m>\beta_j</m> are the roots of
+            <!-- Original: 24) -->
+            <md>
+                <mrow xml:id="ch3-eq-24" number="yes">\eta^{p^{n-1}} + \eta^{p^{n-2}} + \cdots + \eta^p + \eta = \lambda \nu,</mrow>
+            </md>
+            <m>\lambda</m> or <m>\nu</m> being determined so that <m>\lambda\nu</m> is an
+            integer. We have therefore the theorem:
+        </p>
+        <!-- Original: statement in italics run into the paragraph after "the theorem:", page 29 -->
+        <theorem xml:id="ch3-thm-40">
+            <statement>
+                <!-- The page prints "≠" as "=" crossed by a vertical stroke; written \neq -->
+                <p>
+                    The quantic <m>\lambda^p x^p - \lambda x - \beta</m> is an
+                    <m>IQ[p, p^n]</m> if, and only if,
+                    <md>
+                        <mrow>B \equiv \beta^{p^{n-1}} + \beta^{p^{n-2}} + \cdots + \beta^p + \beta \neq 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: Corollary (§ 40) -->
+        <corollary xml:id="ch3-cor-40">
+            <statement>
+                <p>
+                    If <m>b</m> is an integer not divisible by the prime <m>p</m>,
+                    <m>x^p - x - b</m> is irreducible in the <m>GF[p^n]</m> if, and only if,
+                    <m>n</m> is not divisible by <m>p</m>; in particular, it is always
+                    irreducible modulo <m>p</m>.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            In fact, the condition becomes in this case
+            <!-- The page prints "≢" as "≡" crossed by a vertical stroke; written \not\equiv -->
+            <md>
+                <mrow>B \equiv nb \not\equiv 0 \pmod{p}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 41 -->
+    <section xml:id="ch3-art-41">
+        <title/>
+        <p>
+            The decomposition <xref ref="ch3-eq-23" text="custom">23)</xref> may be given
+            a more explicit form useful below. If <m>\beta</m> be one root of
+            <xref ref="ch3-eq-24" text="custom">24)</xref>, then is also
+            <!-- Original: 25) -->
+            <md>
+                <mrow xml:id="ch3-eq-25" number="yes">\beta_j \equiv \alpha^p - \alpha + \beta,</mrow>
+            </md>
+            for every mark <m>\alpha</m> in the <m>GF[p^n]</m>. Indeed, we have
+            <md>
+                <mrow>\beta_j^{p^{n-1}} + \cdots + \beta_j^p + \beta_j = \alpha^{p^n} - \alpha + \beta^{p^{n-1}} + \cdots + \beta^p + \beta = \lambda \nu.</mrow>
+            </md>
+        </p>
+        <!-- page 30 (PDF 46) -->
+        <p>
+            Further, the formula <xref ref="ch3-eq-25" text="custom">25)</xref> furnishes
+            all the roots of <xref ref="ch3-eq-24" text="custom">24)</xref>. For, if
+            <md>
+                <mrow>\alpha^p - \alpha + \beta = \alpha_1^p - \alpha_1 + \beta,</mrow>
+            </md>
+            then
+            <md>
+                <mrow>(\alpha - \alpha_1)^p \equiv (\alpha - \alpha_1) \quad [\operatorname{mod} p],</mrow>
+            </md>
+            so that <m>\alpha = \alpha_1 +</m> an integer. Hence there are
+            <m>p^n/p \equiv p^{n-1}</m> distinct expressions <m>\alpha^p - \alpha</m> and
+            hence as many roots <m>\beta_j</m>. Hence
+            <!-- Original: 23₁) -->
+            <!-- The product sign is an italic capital Pi with no limits; written \prod -->
+            <md>
+                <mrow xml:id="ch3-eq-23-1">(\lambda x)^{p^n} - \lambda x - (\beta^{p^{n-1}} + \cdots + \beta^p + \beta) \equiv \prod [(\lambda x - \alpha_i)^p - (\lambda x - \alpha_i) - \beta], \tag*{$23_1$)}</mrow>
+            </md>
+            the product extending over <m>p^{n-1}</m> marks <m>\alpha_i</m> of the
+            <m>GF[p^n]</m> no two of which differ by an integer.
+        </p>
+    </section>
+
+    <!-- Original: § 42 -->
+    <section xml:id="ch3-art-42">
+        <title/>
+        <p>
+            Consider an irreducible factor <m>x^p - x - \beta</m> of
+            <m>x^{p^n} - x - 1</m>, where therefore
+            <md>
+                <mrow>\beta^{p^{n-1}} + \beta^{p^{n-2}} + \cdots + \beta^p + \beta = 1.</mrow>
+            </md>
+            Denote by <m>I</m> one root of the equation
+            <md>
+                <mrow>x^p - x - \beta = 0.</mrow>
+            </md>
+            Its remaining roots are <m>I + 1, I + 2, \dots, I + p - 1</m>.
+        </p>
+        <p>
+            Then by <xref ref="ch3-eq-23-1" text="custom"><m>23_1</m>)</xref> every root
+            of every <m>IQ[p, p^n]</m> of the first class is a linear function of
+            <m>I</m>, viz., <m>\lambda x - \alpha_i = I + i</m>, <m>i =</m> integer:
+            <!-- Original: 26) -->
+            <md>
+                <mrow xml:id="ch3-eq-26" number="yes">x = (I + i + \alpha_i)/\lambda,</mrow>
+            </md>
+            the coefficients <m>1/\lambda</m> and <m>(i + \alpha_i)/\lambda</m> being
+            marks of the <m>GF[p^n]</m>.
+        </p>
+        <p>
+            Inversely, every such linear function containing <m>I</m> is the root of an
+            <m>IQ[p, p^n]</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 43 -->
+    <section xml:id="ch3-art-43">
+        <title/>
+        <p>
+            Consider an <m>IQ[p, p^n]</m> of class <m>\mu</m>. Its roots belong to the
+            <m>GF[p^{np}]</m> and are therefore functions of <m>I</m> of the form
+            <md>
+                <mrow>f(I) \equiv \sum_{j=0}^{p-1} \alpha_j I^j,</mrow>
+            </md>
+            <!-- As printed: "QF[p^n]" for "GF[p^n]" -->
+            where the <m>\alpha_j</m> belong to the <m>QF[p^n]</m>. By
+            <xref ref="ch3-art-39" text="custom">§ 39</xref>, <m>f(I)</m> will be a root
+            of
+            <!-- Original: 27) -->
+            <md>
+                <mrow xml:id="ch3-eq-27" number="yes">X_\mu = \sigma,</mrow>
+            </md>
+            if <m>\sigma</m> be suitable chosen in the <m>GF[p^n]</m>. But, by
+            <xref ref="ch3-art-42" text="custom">§ 42</xref>,
+            <md>
+                <mrow>I^{p^n} = I + 1.</mrow>
+            </md>
+            Hence, by § 24<!-- XREF: ch2, § 24 -->, we have for any integer <m>m</m>,
+            <md>
+                <mrow>[f(I)]^{p^{nm}} = f(I^{p^{nm}}) = f(I + m).</mrow>
+            </md>
+            Substituting <m>f(I)</m> in equation
+            <xref ref="ch3-eq-27" text="custom">27)</xref>, <m>X_\mu</m> being given by
+            <xref ref="ch3-eq-16" text="custom">16)</xref>, we find
+            <md>
+                <mrow>f(I + \mu) - \mu f(I + \mu - 1) + \cdots + (-1)^k C_{\mu,k} f(I + \mu - k) + \cdots + (-1)^\mu f(I) = \sigma.</mrow>
+            </md>
+            The degree of this equation in <m>I</m> being less than <m>p</m>, it must be
+            an identity. But its first member is the <m>\mu^{\text{th}}</m> difference of
+            the polynomial <m>f(I)</m> with respect to the constant difference unity
+            attributed to <m>I</m>.
+            <!-- page 31 (PDF 47) -->
+            <!-- The page prints "≠" as "=" crossed by a vertical stroke; written \neq -->
+            Since it reduces to the constant <m>\sigma \neq 0</m>, the degree of
+            <m>f(I)</m> is exactly
+            <m>\mu</m><!-- Original: footnote 1) --><fn xml:id="ch3-fn-boole">Boole, <pubtitle>Calculus of Finite Differences</pubtitle>, p. 5 and p. 19, formula 3).</fn>.
+            Hence
+            <md>
+                <mrow>\alpha_\mu = \frac{\sigma}{\mu!}, \quad \alpha_{\mu+1} = \alpha_{\mu+2} = \cdots = \alpha_{p-1} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            We have therefore proved that <em>the roots of every <m>IQ[p, p^n]</m> of class
+            <m>\mu</m> are integral functions of <m>I</m> of degree <m>\mu</m></em>.
+        </p>
+    </section>
+
+    <!-- Original: § 44 -->
+    <section xml:id="ch3-art-44">
+        <title/>
+        <p>
+            We can readily obtain a formula including all <m>IQ[p, p^n]</m>. In the above
+            expression <m>f(I)</m>, let the <m>\alpha_j</m> be arbitrary such, however,
+            that <m>f(I)</m> does not reduce to <m>\alpha_0</m>. To set up the equation
+            of which <m>f(I)</m> is a root, consider the <m>p</m> equations
+            <md>
+                <mrow>I^\lambda [f(I) - \xi] = 0 \qquad (\lambda = 0, 1, \dots, p - 1).</mrow>
+            </md>
+            Reducing the exponents of <m>I</m> below <m>p</m> by using the identity
+            <md>
+                <mrow>I^p = I + \beta,</mrow>
+            </md>
+            we obtain the series of equations
+            <md>
+                <mrow>(\alpha_0 - \xi) + \alpha_1 I + \alpha_2 I^2 + \cdots + \alpha_{p-1} I^{p-1} = 0,</mrow>
+                <mrow>\beta \alpha_{p-1} + (\alpha_0 - \xi + \alpha_{p-1}) I + \alpha_1 I^2 + \cdots + \alpha_{p-2} I^{p-1} = 0,</mrow>
+                <mrow>\cdots \cdots \cdots \cdots \cdots \cdots \cdots \cdots \cdots \cdots</mrow>
+                <mrow>\beta \alpha_1 + (\beta \alpha_2 + \alpha_1) I + (\beta \alpha_3 + \alpha_2) I^2 + \cdots + (\alpha_0 - \xi + \alpha_{p-1}) I^{p-1} = 0.</mrow>
+            </md>
+            Eliminating <m>I^0, I^1, \dots, I^{p-1}</m> from these <m>p</m> equations, we
+            reach the required irreducible quantic <m>F(\xi)</m>,
+            <md>
+                <mrow>\begin{vmatrix} \alpha_0 - \xi \amp \alpha_1 \amp \alpha_2 \amp \dots \amp \alpha_{p-2} \amp \alpha_{p-1} \\ \beta \alpha_{p-1} \amp \alpha_0 + \alpha_{p-1} - \xi \amp \alpha_1 \amp \dots \amp \alpha_{p-3} \amp \alpha_{p-2} \\ \beta \alpha_{p-2} \amp \beta \alpha_{p-1} + \alpha_{p-2} \amp \alpha_0 + \alpha_{p-1} - \xi \amp \dots \amp \alpha_{p-4} \amp \alpha_{p-3} \\ \dots \amp \dots \amp \dots \amp \dots \amp \dots \amp \dots \\ \beta \alpha_2 \amp \beta \alpha_3 + \alpha_2 \amp \beta \alpha_4 + \alpha_3 \amp \dots \amp \alpha_0 + \alpha_{p-1} - \xi \amp \alpha_1 \\ \beta \alpha_1 \amp \beta \alpha_2 + \alpha_1 \amp \beta \alpha_3 + \alpha_2 \amp \dots \amp \beta \alpha_{p-1} + \alpha_{p-2} \amp \alpha_0 + \alpha_{p-1} - \xi \end{vmatrix}</mrow>
+            </md>
+        </p>
+        <p>
+            Setting <m>\alpha_{\mu+1} = \alpha_{\mu+2} = \cdots = \alpha_{p-1} = 0</m> and
+            giving to <m>\alpha_0, \alpha_1, \dots, \alpha_{\mu-1}</m> all possible values
+            in the <m>GF[p^n]</m> and to <m>\alpha_\mu</m> every value <m>\neq 0</m>, we
+            obtain <m>p^{n\mu}(p^n - 1)</m> irreducible quantics of class <m>\mu</m>.
+            Since <m>f(I + m)</m> leads to the same determinant as <m>f(I)</m>, if
+            <m>m</m> be an integer, the number of distinct <m>IQ[p, p^n]</m> of class
+            <m>\mu</m> is <m>p^{n\mu-1}(p^n - 1)</m>, a result also following from
+            <xref ref="ch3-art-39" text="custom">§ 39</xref>.
+        </p>
+        <p>
+            For <m>\mu = 1</m>, we find that
+            <md>
+                <mrow>\frac{-F(\xi)}{\alpha_1^p} \equiv \left(\frac{\xi}{\alpha_1} - \frac{\alpha_0}{\alpha_1}\right)^p - \left(\frac{\xi}{\alpha_1} - \frac{\alpha_0}{\alpha_1}\right) - \beta,</mrow>
+            </md>
+            so that we may derive a new proof of formula
+            <xref ref="ch3-eq-23-1" text="custom"><m>23_1</m>)</xref>.
+        </p>
+        <!-- page 32 (PDF 48) -->
+        <p>
+            An interesting type of <m>IQ[p, p^n]</m> of class <m>p - 1</m> is given by
+            setting every <m>\alpha_j = 0</m> except <m>\alpha_0</m> and
+            <m>\alpha_{p-1}</m>; viz.,
+            <!-- The first relation sign is faint on the page; read as "≡" -->
+            <md>
+                <mrow>F(\xi) \equiv (\xi - \alpha_0 - \alpha_{p-1})^p + \alpha_{p-1} (\xi - \alpha_0 - \alpha_{p-1})^{p-1} - \beta^{p-1} \alpha_{p-1}^p.</mrow>
+            </md>
+            Multiplying this by <m>\xi - \alpha_0 - \alpha_{p-1}</m> and setting
+            <m>F(\xi) = 0</m>, we find that <m>\xi^p</m> is a linear fractional function
+            of <m>\xi</m>. But, by <xref ref="ch3-art-31" text="custom">§ 31</xref>, the
+            roots of <m>F(\xi) = 0</m> may be expressed in the form
+            <md>
+                <mrow>\xi, \quad \xi^{p^n}, \quad \xi^{p^{2n}}, \dots, \xi^{p^{n(p-1)}}.</mrow>
+            </md>
+            Hence its roots are all linear fractional functions of one of them.
+        </p>
+        <p>
+            This result also follows from the fact that
+            <md>
+                <mrow>f(I) \equiv \alpha_0 + \alpha_{p-1} (I + \beta)/I, \quad I^p = I + \beta,</mrow>
+            </md>
+            so that each root is a linear fractional function of <m>I</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 45 -->
+    <section xml:id="ch3-art-45">
+        <title/>
+        <p>
+            Formula <xref ref="ch3-eq-19" text="custom">19)</xref> expresses the fact that
+            <m>X_\mu</m> becomes <m>X_{\mu+1}</m> when <m>x</m> is changed into
+            <m>x^{p^n} - x</m>. Further, if we set <m>X_0 \equiv x</m>,
+            <xref ref="ch3-eq-19" text="custom">19)</xref> holds true for <m>\mu = 0</m>;
+            viz.,
+            <md>
+                <mrow>X_1 \equiv X_0^{p^n} - X_0.</mrow>
+            </md>
+            Hence in order to change <m>x</m> into <m>x^{p^n} - x</m> in any formula
+            involving the <m>X_\mu</m>, we have merely to advance the subscripts of each
+            <m>X_\mu</m> by unity. Applying this operation to formula
+            <xref ref="ch3-eq-21" text="custom">21)</xref>, we have the theorem:
+        </p>
+        <!-- Original: unheaded statement in italics, page 32 -->
+        <theorem xml:id="ch3-thm-45">
+            <statement>
+                <p>
+                    If <m>F(x)</m>, an <m>IQ[p^s, p^n]</m>, divides <m>X_i^{p^n-1} - 1</m>
+                    for <m>i \lt p^s - 1</m>, then <m>F(x^{p^n} - x)</m> decomposes into
+                    <m>p^n</m> <m>IQ[p^s, p^n]</m>, each one being a factor of
+                    <m>X_{i+1}^{p^n-1} - 1</m>; but if <m>F(x)</m> divides
+                    <m>X_{p^s-1}^{p^n-1} - 1</m>, then <m>F(x^{p^n} - x)</m> decomposes
+                    into <m>p^{n-1}</m> factors each an <m>IQ[p^{s+1}, p^n]</m> which
+                    divides <m>X_{p^s}^{p^n-1} - 1</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 46 -->
+    <section xml:id="ch3-art-46">
+        <title/>
+        <p>
+            As an example under the second part of the last theorem, consider the
+            <m>IQ[p, p^n]</m> of class <m>p - 1</m> given at the end of
+            <xref ref="ch3-art-44" text="custom">§ 44</xref>. From it we obtain the
+            <m>IQ[p^2, p^n]</m>,
+            <!-- As printed: F(x^p - x), with x^p - x inside, where the theorem of § 45 has x^{p^n} - x -->
+            <md>
+                <mrow>F(x^p - x) \equiv (x^p - x - \alpha_0 - \alpha_{p-1})^p + \alpha_{p-1} (x^p - x - \alpha_0 - \alpha_{p-1})^{p-1} - \beta^{p-1} \alpha_{p-1}^p,</mrow>
+            </md>
+            where <m>\alpha_0</m>, <m>\alpha_{p-1}</m>, <m>\beta</m> are arbitrary marks of
+            the <m>GF[p^n]</m> such that
+            <md>
+                <mrow>\alpha_{p-1} \neq 0, \quad \beta^{p^{n-1}} + \beta^{p^{n-2}} + \cdots + \beta^p + \beta \neq 0.</mrow>
+            </md>
+        </p>
+        <p>
+            For an <m>IQ[p^3, p]</m> see Serret, <pubtitle>Cours d'Algèbre
+            supérieure</pubtitle>, II, p. 209.
+        </p>
+    </section>
+
+    <!-- Original: § 47 -->
+    <section xml:id="ch3-art-47">
+        <title/>
+        <!-- The page prints this italic heading on a line of its own above "47."; it covers §§ 47-49, so it is set as the first paragraph of § 47 -->
+        <p>
+            <em>Miscellaneous theorems on irreducible quantics</em>,
+            <xref ref="ch3-art-47" text="custom">§§ 47</xref><mdash/><xref ref="ch3-art-49" text="custom">49</xref>.
+        </p>
+        <!-- Original: Theorem (§ 47) -->
+        <theorem xml:id="ch3-thm-47">
+            <statement>
+                <p>
+                    An <m>IQ[m, p^d]</m> is irreducible in the <m>GF[p^{nd}]</m> if
+                    <m>n</m> be prime to <m>m</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 33 (PDF 49) -->
+        <p>
+            The given quantic being <m>F(x)</m>, the roots of <m>F(x) = 0</m> are
+            <md>
+                <mrow>x, \quad x^{p^d}, \quad x^{p^{2d}}, \dots, x^{p^{d(m-1)}}</mrow>
+            </md>
+            all belonging to the <m>GF[p^{dm}]</m>. If <m>F(x)</m> be reducible in the
+            <m>GF[p^{dn}]</m>, the root <m>x</m> will satisfy an <m>IQ[t, p^{dn}]</m>,
+            <m>t \lt m</m>, of the form
+            <md>
+                <mrow>(X - x)(X - x^{p^{dn}})(X - x^{p^{2dn}}) \dots (X - x^{p^{dn(t-1)}}) = 0.</mrow>
+            </md>
+            Its constant term must be a mark of the <m>GF[p^{dn}]</m>, so that
+            <md>
+                <mrow>[x^{1 + p^{dn} + p^{2dn} + \cdots + p^{dn(t-1)}}]^{(p^{dn} - 1)} \equiv x^{p^{tdn} - 1} = 1,</mrow>
+            </md>
+            in virtue of the single relation <m>F(x) = 0</m>. But this requires that
+            <m>tn</m> shall be a multiple of <m>m</m>, and therefore that <m>t</m> be a
+            multiple of <m>m</m>, in contradiction with <m>t \lt m</m>. In fact, by
+            § 23<!-- XREF: ch2, § 23 -->, <m>F(x)</m> divides in the <m>GF[p^d]</m> the
+            function <m>x^{p^{kd}} - x</m> if, and only if, <m>k</m> be a multiple of
+            <m>m</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 48 -->
+    <section xml:id="ch3-art-48">
+        <title/>
+        <!-- Original: Theorem (§ 48). The footnote mark is printed after the heading "Theorem."; PreTeXt allows no footnote there, so it hangs on the first word of the statement -->
+        <theorem xml:id="ch3-thm-48">
+            <statement>
+                <p>
+                    An<!-- Original: footnote 1) --><fn xml:id="ch3-fn-pellet-48">For the case <m>n = 1</m>, this theorem and the corollary of <xref ref="ch3-art-49" text="custom">§ 49</xref> were stated without proof by Pellet, <pubtitle>Comptes Rendus</pubtitle>, vol. 70 (1870), pp. 328<mdash/>330.</fn>
+                    <m>IQ[\mu, p^n]</m> decomposes in the <m>GF[p^{n\nu}]</m> into
+                    <m>\delta</m> factors each an
+                    <m>IQ\left[\dfrac{\mu}{\delta}, p^{n\nu}\right]</m>, <m>\delta</m> being
+                    the greatest common divisor of <m>\mu</m> and <m>\nu</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The given quantic being <m>F(x)</m>, the roots of <m>F(x) = 0</m> in the
+            <m>GF[p^{n\mu}]</m> are
+            <md>
+                <mrow>x, \quad x^{p^n}, \quad x^{p^{2n}}, \dots, x^{p^{n(\mu-1)}} \quad [x^{p^{n\mu}} \equiv x].</mrow>
+            </md>
+        </p>
+        <p>
+            They may be separated into <m>\delta</m> sets each of <m>\mu/\delta</m>
+            roots,
+            <md>
+                <mrow>x^{p^{ni}}, \quad x^{p^{n(\delta+i)}}, \quad x^{p^{n(2\delta+i)}}, \dots, x^{p^{n\left[\left(\frac{\mu}{\delta} - 1\right)\delta + i\right]}}</mrow>
+            </md>
+            for <m>i = 0, 1, \dots, \delta - 1</m>. A symmetric function of the roots in
+            one set is unaltered upon being raised to the power <m>p^{n\delta}</m> and
+            therefore belongs to the <m>GF[p^{n\delta}]</m>. The roots of the general set
+            therefore satisfy an equation
+            <md>
+                <mrow>F_i(X) \equiv (X - x^{p^{ni}})(X - x^{p^{n(\delta+i)}}) \dots = 0,</mrow>
+            </md>
+            with coefficients belonging to the <m>GF[p^{n\delta}]</m> and à fortiori to
+            the <m>GF[p^{n\nu}]</m>. If
+            <md>
+                <mrow>F_0(X) \equiv X^{\mu/\delta} + A_1 X^{\mu/\delta - 1} + A_2 X^{\mu/\delta - 2} + \dots</mrow>
+            </md>
+            then
+            <md>
+                <mrow>F_i(X) \equiv X^{\mu/\delta} + A_1^{p^{ni}} X^{\mu/\delta - 1} + A_2^{p^{ni}} X^{\mu/\delta - 2} + \dots.</mrow>
+            </md>
+        </p>
+        <p>
+            We next prove that the <m>F_i(X)</m> are irreducible in the
+            <m>GF[p^{n\delta}]</m>. Suppose, on the contrary, that in the latter field,
+            <md>
+                <mrow>F_0(X) \equiv f_0(X) \cdot \varphi_0(X).</mrow>
+            </md>
+            Then
+            <md>
+                <mrow>F_i(X) \equiv f_i(X) \cdot \varphi_i(X),</mrow>
+            </md>
+            <!-- page 34 (PDF 50) -->
+            the coefficients of <m>f_{i+1}(X)</m> being the power <m>p^n</m> of the
+            corresponding ones of <m>f_i(X)</m>, those of <m>f_0</m> being the power
+            <m>p^n</m> of those of <m>f_{\delta-1}</m>. The coefficients of the product
+            <m>f_0 f_1 \dots f_{\delta-1}</m> are consequently unchanged when we replace
+            the coefficients of <m>f_0</m> by their <m>(p^n)^{\text{th}}</m> powers and
+            are therefore unaltered upon being raised to the power <m>p^n</m>. Hence that
+            product belongs to the <m>GF[p^n]</m>, so that <m>F(x)</m> would be reducible
+            in that field, contrary to hypothesis.
+        </p>
+        <p>
+            Since the degree <m>\mu/\delta</m> of <m>F_i(X)</m>, an
+            <m>IQ[\mu/\delta, p^{n\delta}]</m>, is relatively prime to <m>\nu/\delta</m>,
+            <m>F_i(X)</m> is irreducible in the <m>GF[p^{n\nu}]</m> by
+            <xref ref="ch3-art-47" text="custom">§ 47</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 49 -->
+    <section xml:id="ch3-art-49">
+        <title/>
+        <!-- Original: Theorem (§ 49) -->
+        <theorem xml:id="ch3-thm-49">
+            <statement>
+                <p>
+                    If <m>F(\xi)</m> be an <m>IQ[m, p^n]</m> in which the coefficient
+                    <m>\alpha</m> of <m>\xi^{m-1}</m> is such that in the <m>GF[p^n]</m>
+                    <md>
+                        <mrow>\alpha + \alpha^p + \alpha^{p^2} + \cdots + \alpha^{p^{n-1}} \neq 0,</mrow>
+                    </md>
+                    then <m>F(\xi^p - \xi)</m> is an <m>IQ[mp, p^n]</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            If <m>x</m> be one root of <m>F(\xi) = 0</m>, its roots are
+            <md>
+                <mrow>x, \quad x^{p^n}, \quad x^{p^{2n}}, \dots, x^{p^{n(m-1)}}.</mrow>
+            </md>
+        </p>
+        <p>
+            By the hypothesis concerning the coefficient
+            <md>
+                <mrow>\alpha \equiv -x - x^{p^n} - \cdots - x^{p^{n(m-1)}},</mrow>
+            </md>
+            we have
+            <!-- As printed: "+ — ··· — +" between x^{p^2} and the last term -->
+            <md>
+                <mrow>x + x^p + x^{p^2} + - \cdots - + x^{p^{nm-1}} \neq 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, by <xref ref="ch3-art-40" text="custom">§ 40</xref>,
+            <m>\xi^p - \xi - x</m> is irreducible in the <m>GF[p^{nm}]</m>. The same holds
+            for each of the quantics
+            <md>
+                <mrow>X_i \equiv \xi^p - \xi - x^{p^{ni}} \quad (i = 0, 1, \dots, m - 1).</mrow>
+            </md>
+        </p>
+        <p>
+            Consider the function belonging to the <m>GF[p^n]</m>,
+            <md>
+                <mrow>F(\xi^p - \xi) \equiv \prod_{i=0}^{m-1} X_i.</mrow>
+            </md>
+            By § 22<!-- XREF: ch2, § 22 -->, it has in the <m>GF[p^{nm}]</m> no
+            irreducible factors other than the <m>X_i</m>. Hence if
+            <m>F(\xi^p - \xi)</m> have a factor <m>f(\xi)</m> belonging to and
+            irreducible in the <m>GF[p^n]</m>, <m>f(\xi)</m> must be in the
+            <m>GF[p^{nm}]</m> a product of the <m>X_i</m>,
+            <md>
+                <mrow>f(\xi) \equiv X_r X_s X_t \dots,</mrow>
+            </md>
+            an identity in virtue of <m>F(x) = 0</m>. Replacing <m>x</m> by
+            <m>x^{p^n}</m>, another root of <m>F(x) = 0</m>, and therefore <m>X_i</m> by
+            <m>X_{i+1}</m> <m>(i \lt m)</m> and <m>X_m</m> by <m>X_0</m>, we obtain from
+            the above identity,
+            <md>
+                <mrow>f(\xi) \equiv X_{r+1} X_{s+1} X_{t+1} \cdots.</mrow>
+            </md>
+            Hence <m>f(\xi)</m> contains every factor <m>X_i</m> and therefore coincides
+            with <m>F(\xi^p - \xi)</m>. The latter function is therefore irreducible in
+            the <m>GF[p^n]</m>.
+        </p>
+        <!-- page 35 (PDF 51) -->
+        <!-- Original: Corollary (§ 49) -->
+        <corollary xml:id="ch3-cor-49">
+            <statement>
+                <p>
+                    If <m>F(\xi)</m> be an <m>IQ[m, p]</m> in which the coefficient of
+                    <m>\xi^{m-1}</m> is not zero, <m>F(\xi^p - \xi)</m> is an
+                    <m>IQ[mp, p]</m>.
+                </p>
+            </statement>
+        </corollary>
+        <!-- Original: Examples (§ 49) -->
+        <example xml:id="ch3-example-49">
+            <p>
+                The following congruences are irreducible:
+                <md>
+                    <mrow>(x^2 - x)^2 + (x^2 - x) + 1 \equiv x^4 + x + 1 \equiv 0 \pmod{2},</mrow>
+                    <mrow>(x^3 - x)^2 + (x^3 - x) - 1 \equiv x^6 + x^4 + x^3 + x^2 - x - 1 \equiv 0 \pmod{3}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 50 -->
+    <section xml:id="ch3-art-50">
+        <title/>
+        <!-- The page prints this italic heading on a line of its own above "50."; it covers §§ 50-58, so it is set as the first paragraph of § 50 -->
+        <p>
+            <em>Primitive roots and primitive irreducible quantics</em>,
+            <xref ref="ch3-art-50" text="custom">§§ 50</xref><mdash/><xref ref="ch3-art-58" text="custom">58</xref>.
+        </p>
+        <!-- Original: Theorem (§ 50) -->
+        <theorem xml:id="ch3-thm-50">
+            <statement>
+                <p>
+                    If <m>R</m> be a primitive root of the <m>GF[p^{nm}]</m> and
+                    <m>m_1</m> a divisor of <m>m</m>, any <m>IQ[m_1, p^n]</m> belonging to
+                    an exponent <m>e</m> may be exhibited as a product
+                    <!-- Original: 28) -->
+                    <md>
+                        <mrow xml:id="ch3-eq-28" number="yes">\varphi(X) \equiv \prod_{i=0}^{m_1-1} (X - R^{tp^{ni}}),</mrow>
+                    </md>
+                    where <m>t</m> is a multiple of <m>d \equiv (p^{nm} - 1)/e</m> such that
+                    <m>\dfrac{t}{d}</m> is prime to <m>e</m>. Inversely, if <m>e</m> be a
+                    proper divisor of <m>(p^n)^{m_1} - 1</m> and <m>t</m> be a multiple of
+                    <m>d</m> and <m>\dfrac{t}{d}</m> be prime to <m>e</m>, the above product
+                    gives an <m>IQ[m_1, p^n]</m> belonging to the exponent <m>e</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Suppose first that <m>\varphi(X)</m> is an <m>IQ[m_1, p^n]</m> belonging to
+            the exponent <m>e</m>, where <m>m_1</m> is a divisor of <m>m</m>. By
+            § 23<!-- XREF: ch2, § 23 -->, <m>\varphi(X)</m> divides
+            <m>X^{p^{nm}} - X</m> in the <m>GF[p^n]</m>, so that any root <m>X_1</m> of
+            <m>\varphi(X) = 0</m> belongs to the <m>GF[p^{nm}]</m>. We may therefore set
+            <m>X_1 = R^t</m>. Then, by <xref ref="ch3-art-31" text="custom">§ 31</xref>,
+            we have the decomposition <xref ref="ch3-eq-28" text="custom">28)</xref>.
+            Since <m>\varphi(X)</m> belongs to the exponent <m>e</m>,
+            <m>X_1 \equiv R^t</m> must belong to the exponent <m>e</m>
+            (<xref ref="ch3-art-32" text="custom">§ 32</xref>). Hence <m>t</m> must be a
+            multiple of <m>d \equiv (p^{nm} - 1)/e</m> and <m>\dfrac{t}{d}</m> be prime
+            to <m>e</m>.
+        </p>
+        <p>
+            To establish the inverse, we first prove that <m>R^t</m> belongs to the
+            exponent <m>e</m>. Since <m>et</m> is assumed to be a multiple of
+            <m>p^{nm} - 1</m>, we have <m>R^{et} = 1</m>. If <m>R^{tj} = 1</m>,
+            <m>tj</m> is divisible by <m>p^{nm} - 1</m>. Set <m>t = dd'</m>, so that
+            <m>d'</m> is prime to <m>e</m>. Then must
+            <md>
+                <mrow>jd' \cdot (p^{nm} - 1)/e \equiv 0 \pmod{p^{nm} - 1}.</mrow>
+            </md>
+            Hence must <m>jd'</m>, and therefore, <m>j</m> be divisible by <m>e</m>.
+            Hence
+            <md>
+                <mrow>R^t, \quad R^{tp^n}, \quad R^{tp^{2n}}, \dots, R^{tp^{n(m_1-1)}}</mrow>
+            </md>
+            all belong to the exponent <m>e</m>. Upon raising these marks to the power
+            <m>p^n</m>, they are merely permuted. Hence any symmetric function of them,
+            and consequently <m>\varphi(X)</m> defined by
+            <xref ref="ch3-eq-28" text="custom">28)</xref>, belongs to the
+            <m>GF[p^n]</m>. Furthermore, <m>\varphi(X)</m> is irreducible in the
+            <m>GF[p^n]</m>; for, if
+            <!-- As printed: a superscript 1 (not a prime) on φ and on m, three times; "=" above ">" in "m¹ ≧ 1" written \geqq -->
+            <m>\varphi^1(X)</m> be an irreducible factor of degree <m>m^1 \geqq 1</m>, it
+            belongs to the exponent <m>e</m>. Then by
+            <xref ref="ch3-art-29" text="custom">§ 29</xref>, <m>e</m> would be a proper
+            divisor of <m>(p^n)^{m^1} - 1</m>, so that <m>m^1 = m_1</m>.
+        </p>
+        <!-- page 36 (PDF 52) -->
+        <!-- Original: Corollary (§ 50) -->
+        <corollary xml:id="ch3-cor-50">
+            <statement>
+                <p>
+                    Every <m>PIQ[m, p^n]</m> is given by the formula
+                    <md>
+                        <mrow>F_t(x) \equiv (x - R^t)(x - R^{tp^n}) \dots (x - R^{tp^{n(m-1)}}),</mrow>
+                    </md>
+                    where <m>t</m> is an integer relatively prime to <m>p^{nm} - 1</m>.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            <!-- The last "≡" is faint on the page -->
+            Evidently <m>F_t \equiv F_{tp^n} \equiv F_{tp^{2n}} \equiv \cdots</m>
+        </p>
+    </section>
+
+    <!-- Original: § 51 -->
+    <section xml:id="ch3-art-51">
+        <title/>
+        <p>
+            The determination of a primitive root in the <m>GF[p^{nm}]</m> is one of the
+            most important as well as most difficult problems in the theory. Special
+            methods of procedure are illustrated in
+            <xref ref="ch3-art-54" text="custom">§§ 54</xref><mdash/><xref ref="ch3-art-57" text="custom">57</xref>.
+            We may determine simultaneously all the <m>PIQ[m, p^n]</m> and therefore all
+            the primitive roots of the <m>GF[p^{nm}]</m> by the following method of
+            undetermined coefficients.
+        </p>
+        <p>
+            The roots of <m>F_t(x) = 0</m> are the <m>t^{\text{th}}</m> powers of the
+            roots of <m>F_1(x) = 0</m>. Hence the equations
+            <md>
+                <mrow>F_t(x) = 0, \quad F_1\left(x^{\frac{1}{t}}\right) = 0</mrow>
+            </md>
+            are equivalent in the <m>GF[p^{nm}]</m>. Since <m>t</m> is prime to
+            <m>p^{nm} - 1</m>, we may determine <m>t'</m> by the congruence
+            <md>
+                <mrow>tt' \equiv 1 \pmod{p^{nm} - 1}.</mrow>
+            </md>
+            Hence <m>F_1\left(x^{\frac{1}{t}}\right) = 0</m> and <m>F_1(x^{t'}) = 0</m>
+            are equivalent equations in virtue of <m>x^{p^{nm}} = x</m>. By
+            <xref ref="ch3-art-30" text="custom">§ 30</xref>, the product of all the
+            <m>PIQ[m, p^n]</m> is given thus:
+            <!-- Original: 29) -->
+            <!-- The inner products are printed with an italic capital Pi; written \prod -->
+            <md>
+                <mrow xml:id="ch3-eq-29" number="yes">\prod_t F_t(x) \equiv \frac{(x^{p^{nm}-1} - 1) \prod \left(x^{\frac{p^{nm}-1}{q_i q_j}} - 1\right) \cdots}{\prod \left(x^{(p^{nm}-1)/q_j} - 1\right) \cdots}</mrow>
+            </md>
+            where <m>q_1, q_2, \dots</m> denote the distinct prime factors of
+            <m>p^{nm} - 1</m>.
+        </p>
+        <p>
+            But
+            <md>
+                <mrow>\prod_t F_t(x) = 0, \quad \prod_{t'} F_1(x^{t'}) = 0</mrow>
+            </md>
+            are equivalent if <m>t</m> and <m>t'</m> each run through the integers less
+            than and relatively prime to <m>p^{nm} - 1</m>, which give distinct functions
+            <m>F(x)</m>. Giving <m>F_1(x)</m> the undetermined form
+            <md>
+                <mrow>F_1(x) \equiv x^m + ax^{m-1} + bx^{m-2} + \cdots,</mrow>
+            </md>
+            and forming the product of the <m>\dfrac{1}{m} \Phi(p^{nm} - 1)</m> distinct
+            quantics <m>F_1(x^{t'})</m>, the result may be identified with the above
+            fractional expression in <m>x</m>, giving a series of conditions for the
+            coefficients <m>a, b, \dots</m> The examples which follow will serve to make
+            clear the method.
+        </p>
+    </section>
+
+    <!-- Original: § 52 -->
+    <section xml:id="ch3-art-52">
+        <title/>
+        <p>
+            For <m>p^n = 3</m>, <m>m = 2</m>, we have <m>p^{nm} - 1 = 2^3</m>. The
+            integers less than and prime to <m>2^3</m> are 1, 3, 5, 7. But
+            <md>
+                <mrow>F_3(x) = F_1(x), \quad F_7(x) = F_{3 \cdot 5}(x) = F_5(x).</mrow>
+            </md>
+            <!-- page 37 (PDF 53) -->
+            Hence
+            <md>
+                <mrow>F_1(x) F_5(x) \equiv \frac{x^8 - 1}{x^4 - 1} = x^4 + 1.</mrow>
+            </md>
+            Since <m>5 \cdot 5 \equiv 1 \pmod{2^3}</m>, <m>F_5(x) = 0</m> and
+            <m>F_1(x^5) = 0</m> are equivalent in the <m>GF[3^2]</m>. Let
+            <md>
+                <mrow>F_1(x) \equiv x^2 + ax + b.</mrow>
+            </md>
+            If <m>x</m> be a primitive root in the <m>GF[3^2]</m>, <m>x^8 = 1</m>,
+            <m>x^4 = -1</m>. Hence
+            <md>
+                <mrow>F_1(x^5) \equiv x^{10} + ax^5 + b = x^2 - ax + b.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>(x^2 + ax + b)(x^2 - ax + b) \equiv x^4 + 1,</mrow>
+            </md>
+            giving
+            <md>
+                <mrow>a^2 \equiv 2b, \quad b^2 \equiv 1 \pmod{3}.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence <m>b \equiv -1</m>, <m>a \equiv \pm 1 \pmod{3}</m>, so that the two
+            <m>PIQ[2, 3]</m> are <m>x^2 \pm x - 1</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 53 -->
+    <section xml:id="ch3-art-53">
+        <title/>
+        <p>
+            For <m>p^n = 5</m>, <m>m = 2</m>, we have
+            <md>
+                <mrow>\prod_t F_t(x) \equiv \frac{(x^{24} - 1)(x^4 - 1)}{(x^{12} - 1)(x^8 - 1)} = \frac{x^{12} + 1}{x^4 + 1} = x^8 - x^4 + 1.</mrow>
+            </md>
+            The eight integers <m>\tau</m> less than and prime to 24 are
+            <md>
+                <mrow>1, 5; \quad 7, 11 \equiv 5 \cdot 7; \quad 13, 17 \equiv 5 \cdot 13; \quad 19, 23 \equiv 5 \cdot 19 \pmod{24}.</mrow>
+            </md>
+            Each pair of integers furnishes a single <m>F_t(x)</m>. For each of the
+            eight values of <m>\tau</m>, we have <m>\tau^2 \equiv 1 \pmod{24}</m>. Hence
+            <m>F_\tau(x) = 0</m> is identical with <m>F_1(x^\tau) = 0</m> in the
+            <m>GF[5^2]</m>. For a primitive root <m>x</m>, we have
+            <m>x^{12} \equiv -1</m>. We have therefore in the field,
+            <md>
+                <mrow>F_1(x) \equiv x^2 + ax + b, \qquad F_1(x^{13}) \equiv x^2 - ax + b,</mrow>
+                <mrow>x^2 F_1(x^{11}) \equiv bx^2 - ax + 1, \quad x^2 F_1(x^{23}) \equiv bx^2 + ax + 1.</mrow>
+            </md>
+            The product of these four quadratics is therefore identical modulo 5 with
+            <md>
+                <mrow>b^2 (x^8 - x^4 + 1).</mrow>
+            </md>
+            It follows that <m>b^2 \equiv -1 \pmod{5}</m> and, by subsequent expansion,
+            <md>
+                <mrow>2a^2 \equiv b \pmod{5}.</mrow>
+            </md>
+            Hence the four <m>PIQ[2, 5]</m> are <m>x^2 + ax + 2a^2</m>, viz.,
+            <!-- Original: 30) -->
+            <md>
+                <mrow xml:id="ch3-eq-30" number="yes">x^2 \pm x + 2, \quad x^2 \pm 2x - 2.</mrow>
+            </md>
+        </p>
+        <p>
+            Another method of solving this example is to require that
+            <m>x^2 + ax + b</m> shall divide <m>x^8 - x^4 + 1</m> modulo 5. We reduce the
+            latter function by means of the relation
+            <md>
+                <mrow>x^2 = -ax - b \quad [a^4 \equiv b^4 \equiv 1 \pmod{5}],</mrow>
+            </md>
+            and find, modulo 5, that
+            <md>
+                <mrow>x^8 - x^4 + 1 \equiv (-a^5 b - ab^3) x - a^4 b^2 - a^2 b^3 + 2.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>b^2 \equiv -1, \quad 2a^2 \equiv b \pmod{5}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 38 (PDF 54) -->
+    <!-- Original: § 54 -->
+    <section xml:id="ch3-art-54">
+        <title/>
+        <p>
+            The eight <m>PIQ[4, 3]</m> are the factors of
+            <!-- Original: 31) -->
+            <md>
+                <mrow xml:id="ch3-eq-31" number="yes">\frac{(x^{80} - 1)(x^8 - 1)}{(x^{40} - 1)(x^{16} - 1)} \equiv x^{32} - x^{24} + x^{16} - x^8 + 1.</mrow>
+            </md>
+            It suffices, however, in view of
+            <xref ref="ch3-art-50" text="custom">§ 50</xref>, to determine a primitive
+            root <m>\varrho</m> of the <m>GF[3^4]</m>. To get an <m>IQ[4, 3]</m>, we
+            employ the theorem of <xref ref="ch3-art-37" text="custom">§ 37</xref> for
+            <m>\lambda = 4</m>, <m>i = 2</m>, <m>\varrho = 2</m>, <m>l = 1</m>, giving the
+            decomposition
+            <!-- The relation sign is faint on the page; read as "≡". The product sign is an italic capital Pi; written \prod -->
+            <md>
+                <mrow>x^8 + 1 \equiv \prod (x^4 \pm x^2 - 1) \pmod{3}.</mrow>
+            </md>
+            Hence a root <m>i</m> of the irreducible congruence
+            <md>
+                <mrow>x^4 - x^2 - 1 \equiv 0 \pmod{3}</mrow>
+            </md>
+            belongs to the exponent 16. If then we find a mark <m>\sigma</m> belonging to
+            the exponent 5, <m>\varrho \equiv i\sigma</m> will, by
+            § 14<!-- XREF: ch1, § 14 -->, be a primitive root of <m>x^{80} = 1</m>. We
+            readily verify that the fifth power of <m>i^2 \pm i</m> is congruent to unity
+            modulo 3. To find the irreducible congruence satisfied by the primitive root
+            <m>\varrho = i(i^2 \pm i)</m>, we form its powers,
+            <md>
+                <mrow>\varrho^2 = \mp i^3 \mp i - 1, \quad \varrho^3 = \mp i^2 - i \pm 1, \quad \varrho^4 = \mp i^3 - i^2 \mp i + 1.</mrow>
+            </md>
+            Eliminating the powers of <m>i</m>, we have
+            <md>
+                <mrow>\varrho^4 \pm \varrho^3 + \varrho^2 \mp \varrho - 1 \equiv 0 \pmod{3}.</mrow>
+            </md>
+            The product of the two <m>PIQ[4, 3]</m> thus reached is
+            <m>\varrho^8 + \varrho^6 + \varrho^4 + 1</m>. Since the expression
+            <xref ref="ch3-eq-31" text="custom">31)</xref> contains only exponents which
+            are multiples of 4, we would expect the new factor
+            <m>\varrho^8 - \varrho^6 + \varrho^4 + 1</m>. In fact, the product of these
+            two quantics of degree 8 gives
+            <!-- As printed: "ρ^16 + ρ^12 - ρ^4 + 1" here, but "ρ^16 - ρ^12 + ρ^4 + 1" in the display that follows -->
+            <m>\varrho^{16} + \varrho^{12} - \varrho^4 + 1</m>, which divides
+            <xref ref="ch3-eq-31" text="custom">31)</xref> giving the quotient
+            <md>
+                <mrow>\varrho^{16} - \varrho^{12} + \varrho^4 + 1 \equiv (\varrho^8 + \varrho^4 + \varrho^2 + 1)(\varrho^8 + \varrho^4 - \varrho^2 + 1).</mrow>
+            </md>
+            We therefore have two new <m>PIQ[4, 3]</m> given by the decomposition
+            <md>
+                <mrow>\varrho^8 - \varrho^6 + \varrho^4 + 1 \equiv (\varrho^4 + \varrho^3 - 1)(\varrho^4 - \varrho^3 - 1).</mrow>
+            </md>
+            Since <m>\varrho^8 + \varrho^4 \pm \varrho^2 + 1</m> is derived from
+            <m>\varrho^8 \pm \varrho^6 + \varrho^4 + 1</m> upon replacing <m>\varrho</m> by
+            <m>\dfrac{1}{\varrho}</m> in the latter and multiplying by <m>\varrho^8</m>, we
+            find
+            <!-- The product signs are an italic capital Pi; written \prod -->
+            <md>
+                <mrow>\varrho^8 + \varrho^4 + \varrho^2 + 1 = \prod (\varrho^4 \pm \varrho^3 - \varrho^2 \mp \varrho - 1),</mrow>
+                <mrow>\varrho^8 + \varrho^4 - \varrho^2 + 1 = \prod (\varrho^4 \mp \varrho - 1).</mrow>
+            </md>
+            Hence the eight <m>PIQ[4, 3]</m> are
+            <md>
+                <mrow>\varrho^4 \pm \varrho^3 - 1, \quad \varrho^4 \pm \varrho - 1, \quad \varrho^4 + \varepsilon \varrho^3 \pm \varrho^2 - \varepsilon \varrho - 1 \quad (\varepsilon = \pm 1).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 55 -->
+    <section xml:id="ch3-art-55">
+        <title/>
+        <p>
+            To obtain a primitive root <m>\varrho</m> of the <m>GF[5^4]</m>, we define the
+            latter by means of a root <m>i</m> of the irreducible congruence
+            <md>
+                <mrow>x^4 \equiv 2 \pmod{5}.</mrow>
+            </md>
+            Indeed, by <xref ref="ch3-art-35" text="custom">§ 35</xref>,
+            <m>x^4 - 3^3</m> is an <m>IQ[4, 5]</m> belonging to the exponent 16. Since
+            <m>5^4 - 1 = 16 \cdot 3 \cdot 13</m>, we seek marks belonging to the
+            exponents 3
+            <!-- page 39 (PDF 55) -->
+            and 13. We verify at once that <m>2i^2 + 2</m> belongs to the exponent 3. To
+            find the most general mark <m>\eta</m> which belongs to the exponent 13, we
+            simplify the calculations by first determining the marks
+            <md>
+                <mrow>\eta_1 \equiv ai^3 + bi^2 + ci + d</mrow>
+            </md>
+            of the <m>GF[5^4]</m> for which <m>\eta_1^{26} = 1</m>. Then either
+            <m>(+\eta_1)^{13}</m> or <m>(-\eta_1)^{13}</m> equals unity. Now
+            <md>
+                <mrow>\eta_1^{25} \amp \equiv ai^{75} + bi^{50} + ci^{25} + d</mrow>
+                <mrow>\amp \equiv a 2^{18} i^3 + b 2^{12} i^2 + c 2^6 i + d</mrow>
+                <mrow>\amp \equiv -ai^3 + bi^2 - ci + d.</mrow>
+            </md>
+            The condition <m>\eta_1^{26} = 1</m> thus gives
+            <md>
+                <mrow>(bi^2 + d)^2 - (ai^3 + ci)^2 \equiv 1.</mrow>
+            </md>
+            Reducing by <m>i^4 \equiv 2</m>, we obtain the conditions, modulo 5,
+            <md>
+                <mrow>-2a^2 - c^2 + 2bd \equiv 0, \quad -4ac + 2b^2 + d^2 \equiv 1.</mrow>
+            </md>
+            For <m>a \equiv 0</m>, the only solutions are seen to be
+            <md>
+                <mrow>b^2 \equiv 1, \quad d^2 \equiv -1, \quad c^2 \equiv \pm 1; \quad b \equiv c \equiv 0, \quad d \equiv \pm 1.</mrow>
+            </md>
+            Hence <m>\pm i^2 + ci \pm 2</m> (<m>c = 1, 2, 3</m> or 4), or else the
+            negative of this expression, belongs to the exponent 13. We may verify that
+            <m>i^2 + i + 3</m> belongs to the exponent 13. We may therefore take
+            <md>
+                <mrow>\varrho = i(2i^2 + 2)(i^2 + i + 3) \equiv 3i^3 + 2i^2 + 4.</mrow>
+            </md>
+            Then
+            <md>
+                <mrow>\varrho^2 \equiv -i^3 - i^2 - i - 1, \quad \varrho^3 \equiv i^3 - 2i^2 + i + 1, \quad \varrho^4 \equiv -i^3 + i + 2.</mrow>
+            </md>
+            Hence we obtain the following <m>PIQ[4, 5]</m> satisfied by the primitive
+            root <m>\varrho</m>,
+            <md>
+                <mrow>\varrho^4 - \varrho^3 - \varrho - 2 \equiv 0 \pmod{5}.</mrow>
+            </md>
+        </p>
+        <p>
+            This quartic can be decomposed into the two <m>PIQ[2, 5^2]</m>,
+            <md>
+                <mrow>(x - \varrho)(x - \varrho^{25}), \quad (x - \varrho^5)(x - \varrho^{125}).</mrow>
+            </md>
+            But
+            <md>
+                <mrow>\varrho^5 \equiv 4i^3 + 3i^2 + 4, \quad \varrho^{25} \equiv 2i^3 + 2i^2 + 4, \quad \varrho^{125} \equiv i^3 + 3i^2 + 4.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>(x - \varrho)(x - \varrho^{25}) \equiv x^2 - x(-i^2 + 3) + 3i^2 + 4,</mrow>
+                <mrow>(x - \varrho^5)(x - \varrho^{125}) \equiv x^2 - x(i^2 + 3) - 3i^2 + 4.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 56 -->
+    <section xml:id="ch3-art-56">
+        <title/>
+        <p>
+            The determination of primitive roots in the <m>GF[5^6]</m> and in the
+            <m>GF[5^3]</m> may be made to depend upon the congruence
+            <!-- Original: 32) -->
+            <!-- As printed: the terms x and x^2 in the order "x^3 + x + x^2" -->
+            <md>
+                <mrow xml:id="ch3-eq-32" number="yes">x^6 + x^5 + x^4 + x^3 + x + x^2 + 1 \equiv 0 \pmod{5},</mrow>
+            </md>
+            which, by <xref ref="ch3-art-33" text="custom">§ 33</xref>, is irreducible.
+            The root <m>x</m> belongs to the exponent 7. The general mark of the
+            <m>GF[5^6]</m> may be expressed in the form
+            <md>
+                <mrow>\sigma \equiv \sum_{i=0}^{5} c_i x^i \quad (\text{each } c_i \text{ an integer}).</mrow>
+            </md>
+            <!-- page 40 (PDF 56) -->
+            It will belong to the included field <m>GF[5^3]</m> if, and only if,
+            <m>\sigma^{125} = \sigma</m>. Applying <m>x^7 \equiv 1</m>, we have (mod 5)
+            <md>
+                <mrow>\sigma^{125} \equiv \sum_{i=0}^{5} c_i x^{125i} \equiv \sum_{i=1}^{5} c_i x^{7-i} + c_0.</mrow>
+            </md>
+            Applying <xref ref="ch3-eq-32" text="custom">32)</xref>, this becomes
+            <md>
+                <mrow>(c_0 - c_1) - c_1 x + (c_5 - c_1) x^2 + (c_4 - c_1) x^3 + (c_3 - c_1) x^4 + (c_2 - c_1) x^5.</mrow>
+            </md>
+            The conditions that this shall be identical with <m>\sigma</m> are
+            <md>
+                <mrow>c_1 \equiv 0, \quad c_2 \equiv c_5, \quad c_3 \equiv c_4 \pmod{5}.</mrow>
+            </md>
+            Hence the <m>5^3</m> marks of the <m>GF[5^3]</m> are given by
+            <!-- Original: 33) -->
+            <md>
+                <mrow xml:id="ch3-eq-33" number="yes">c_0 + c_2 (x^2 + x^5) + c_3 (x^3 + x^4) \quad [c_0, c_2, c_3 = 0, 1, 2, 3, 4].</mrow>
+            </md>
+            Since
+            <md>
+                <mrow>(x^2 + x^5)^5 \equiv x^3 + x^4,</mrow>
+            </md>
+            we infer that <m>\tau \equiv x^2 + x^5</m> defines the <m>GF[5^3]</m>. In
+            fact, we find
+            <md>
+                <mrow>\tau^5 \equiv x^3 + x^4, \quad \tau^{25} \equiv x + x^6, \quad \tau^{30} \equiv x^5 + x^4 + x^3 + x^2,</mrow>
+            </md>
+            and finally that <m>\tau^{31} = 1</m>. Hence
+            <m>\lambda \equiv 2(x^2 + x^5)</m> belongs to the exponent <m>4 \cdot 31</m>
+            and is therefore a primitive root in the <m>GF[5^3]</m>. We derive at once
+            the <m>PIQ[3, 5]</m> satisfied by <m>\lambda</m>, viz.,
+            <md>
+                <mrow>2\lambda^3 = \lambda^2 + \lambda + 1 \pmod{5}.</mrow>
+            </md>
+        </p>
+        <p>
+            We next verify that <m>x - 2</m> belongs to the exponent
+            <m>2^3 \cdot 3^2 \cdot 31</m>, so that <m>\varrho \equiv x(x - 2)</m> belongs
+            to the exponent
+            <md>
+                <mrow>5^6 - 1 \equiv 2^3 \cdot 3^2 \cdot 7 \cdot 31,</mrow>
+            </md>
+            so that <m>\varrho</m> is a primitive root in the <m>GF[5^6]</m>. We have
+            <md>
+                <mrow>(x - 2)^{126} \equiv (x^6 - 2)(x - 2) \equiv -2(x + x^6) \equiv -2\tau^{25}.</mrow>
+            </md>
+            But <m>\tau^{25}</m> belongs to the exponent 31. Hence the exponent of
+            <m>x - 2</m> contains the factor 31 and, moreover, the factor <m>2^3</m>,
+            since
+            <md>
+                <mrow>(x - 2)^{\frac{1}{2}(5^6 - 1)} = (x - 2)^{126 \cdot 31 \cdot 2} \equiv (-2)^{62} \equiv -1 \pmod{5}.</mrow>
+            </md>
+            We next prove that the power <m>2^3 \cdot 3^2 \cdot 31</m> of <m>x - 2</m>
+            gives unity. Indeed,
+            <md>
+                <mrow>(x - 2)^{15} \equiv (x^5 - 2)^3 \equiv 2x^5 - x^3 + x + 2 \pmod{5},</mrow>
+            </md>
+            and, by a slight calculation,
+            <md>
+                <mrow>(x - 2)^{18} = 2x^5 + x^4 + x^3 + 2x^2 + 4.</mrow>
+            </md>
+            This being of the form <xref ref="ch3-eq-33" text="custom">33)</xref>, we have
+            <md>
+                <mrow>(x - 2)^{2^3 \cdot 3^2 \cdot 31} \equiv [(x - 2)^{18}]^{124} \equiv 1 \pmod{5}.</mrow>
+            </md>
+            For the same reason,
+            <md>
+                <mrow>(x - 2)^{2^3 \cdot 3 \cdot 31} \equiv [(x - 2)^6]^{124} \equiv (2x^5 - x^4 - x^3 - x^2 + 2x + 3)^{124} \neq 1.</mrow>
+            </md>
+        </p>
+        <!-- page 41 (PDF 57) -->
+        <p>
+            To determine the <m>PIQ[6, 5]</m> satisfied by the primitive root
+            <m>\varrho \equiv x^2 - 2x</m>, we form the powers,
+            <!-- The 4 of x^4 in the first line has a broken crossbar; read as 4 -->
+            <md>
+                <mrow>\varrho^3 \equiv -2x^5 + x^4 + x^3 - x^2 - x - 1; \quad \varrho^5 \equiv x^3 - 2x^5,</mrow>
+                <mrow>\varrho^4 \equiv -x^5 + 2x^4 + x^3 + x^2 + 2x + 3, \quad \varrho^6 \equiv 2x^5 - x^4 + x^3 + x^2 + x - 1.</mrow>
+            </md>
+            We derive at once the required congruence
+            <md>
+                <mrow>\varrho^6 - \varrho^5 + \varrho^4 - \varrho^3 + 2\varrho + 2 \equiv 0 \pmod{5}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 57 -->
+    <section xml:id="ch3-art-57">
+        <title/>
+        <p>
+            We can set up the <m>PIQ[2, 2^3]</m> and <m>PIQ[6, 2]</m> by means of the
+            theorem:
+        </p>
+        <!-- Original: statement in italics after "the theorem:", page 41; the quadratic 34) begins it -->
+        <theorem xml:id="ch3-thm-57">
+            <statement>
+                <p>
+                    <!-- Original: 34) -->
+                    <md>
+                        <mrow xml:id="ch3-eq-34" number="yes">\lambda^2 x^2 + \lambda x + \beta</mrow>
+                    </md>
+                    is a <m>PIQ[2, 2^3]</m> if, and only if, <m>\beta</m> is a root of
+                    <!-- Original: 35) -->
+                    <md>
+                        <mrow xml:id="ch3-eq-35" number="yes">j^3 \equiv j^2 + 1 \pmod{2}</mrow>
+                    </md>
+                    and <m>\lambda</m> is any mark except zero and <m>\beta^4</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By <xref ref="ch3-art-40" text="custom">§ 40</xref>, the quadratic
+            <xref ref="ch3-eq-34" text="custom">34)</xref> is an <m>IQ[2, 2^3]</m> for
+            every mark <m>\lambda \neq 0</m> in the <m>GF[2^3]</m> and for every root
+            <m>\beta</m> of the congruence
+            <md>
+                <mrow>\beta^4 + \beta^2 + \beta + 1 \equiv (\beta + 1)(\beta^3 + \beta^2 + 1) \equiv 0 \pmod{2}.</mrow>
+            </md>
+            Defining the <m>GF[2^3]</m> by means of the irreducible congruence
+            <xref ref="ch3-eq-35" text="custom">35)</xref>, we may take
+            <m>\beta = 1</m>, <m>j</m>, <m>j^2</m> or <m>j^4</m>. We first find the
+            exponent <m>e_\beta</m> to which belongs a root <m>\xi</m> of the congruence
+            <md>
+                <mrow>\xi^2 \equiv \xi + \beta \pmod{2}.</mrow>
+            </md>
+            Since <m>\xi</m> belongs to the <m>GF[2^{2 \cdot 3}]</m>, <m>e_\beta</m> is a
+            divisor of <m>2^6 - 1 \equiv 3^2 \cdot 7</m>. But
+            <md>
+                <mrow>\xi^3 = \xi(\beta + 1) + \beta, \quad \xi^7 = \xi(\beta^3 + \beta + 1) + \beta^3 + \beta, \quad \xi^9 = \xi(\beta + 1)(\beta^3 + \beta^2 + 1) + \beta.</mrow>
+            </md>
+            Hence for <m>\beta = 1</m>, <m>e_\beta = 3</m>; for a root <m>\beta</m> of
+            <xref ref="ch3-eq-35" text="custom">35)</xref>, we find
+            <md>
+                <mrow>\xi^9 = \beta, \quad \xi^{21} = \xi^{18} \cdot \xi^3 = \xi + \beta^3, \quad \xi^7 = \xi(\beta^2 + \beta) + \beta^2 + \beta + 1,</mrow>
+            </md>
+            so that <m>e_\beta = 2^6 - 1</m>. The theorem is therefore proven for the case
+            <m>\lambda = 1</m>.
+        </p>
+        <p>
+            Setting <m>\xi = \lambda x</m>, it follows that, for <m>\beta \neq 1</m>,
+            <m>x</m> belongs to the exponent <m>2^6 - 1</m> unless <m>x^9 = 1</m>, which
+            occurs only when <m>\lambda^2 = \beta</m>, i. e., <m>\lambda = \beta^4</m>. We
+            therefore reach all <m>\frac{1}{2} \Phi(2^6 - 1) \equiv 18</m>
+            <m>PIQ[2, 2^3]</m>. Half of them are given in the left members of the
+            identities below. To pick out a set of three whose product gives a
+            <m>PIQ[6, 2]</m>, we select three which are like functions of respectively
+            <m>j, j^2, j^4</m>, the latter being the roots of
+            <xref ref="ch3-eq-35" text="custom">35)</xref>. We thus find
+            <md>
+                <mrow>(x^2 + x + j)(x^2 + x + j^2)(x^2 + x + j^4) = x^6 + x^5 + x^3 + x^2 + 1,</mrow>
+                <mrow>(j^6 x^2 + j^3 x + j)(j^5 x^2 + j^6 x + j^2)(j^3 x^2 + j^5 x + j^4) = x^6 + x^5 + x^4 + x + 1,</mrow>
+                <mrow>(j^6 x^2 + j^3 x + j^4)(j^5 x^2 + j^6 x + j)(j^3 x^2 + j^5 x + j^2) = x^6 + x^5 + 1.</mrow>
+            </md>
+            <!-- page 42 (PDF 58) -->
+            Replacing <m>x</m> by <m>\dfrac{1}{x}</m> and multiplying by <m>x^6</m>, we
+            find
+            <md>
+                <mrow>x^6 + x^4 + x^3 + x + 1, \quad x^6 + x^5 + x^2 + x + 1, \quad x^6 + x + 1,</mrow>
+            </md>
+            which with the above three sextics give the six existing <m>PIQ[6, 2]</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 58 -->
+    <section xml:id="ch3-art-58">
+        <title/>
+        <!-- Original: Theorem (§ 58) -->
+        <theorem xml:id="ch3-thm-58">
+            <statement>
+                <p>
+                    The necessary and sufficient conditions that <m>x^p - x - \alpha</m>
+                    shall be a <m>PIQ[p, p]</m> are that <m>\alpha</m> be a primitive root
+                    modulo <m>p</m> and that a root of <m>y^p \equiv y + 1 \pmod{p}</m>
+                    belong to the exponent <m>(p^p - 1)/(p - 1)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            If <m>\alpha</m> be an integer not divisible by <m>p</m>, the congruence
+            <md>
+                <mrow>x^p \equiv x + \alpha \pmod{p}</mrow>
+            </md>
+            is irreducible by <xref ref="ch3-art-40" text="custom">§ 40</xref>. The
+            product of its roots is
+            <!-- The first relation sign is faint on the page; read as "=" -->
+            <md>
+                <mrow>x x^p x^{p^2} \dots x^{p^{p-1}} = x^{\frac{p^p - 1}{p - 1}} = \alpha.</mrow>
+            </md>
+            Setting <m>x = \alpha y</m>, we find that
+            <md>
+                <mrow>y^p \equiv y + 1 \pmod{p}.</mrow>
+            </md>
+            Hence if <m>x</m> belong to the exponent <m>p^p - 1</m>, then <m>\alpha</m> is
+            a primitive root modulo <m>p</m> and <m>y</m> belongs to the exponent
+            <m>(p^p - 1)/(p - 1)</m>. The inverse is true by
+            § 14<!-- XREF: ch1, § 14 -->, since <m>p - 1</m> and
+            <m>(p^p - 1)/(p - 1)</m> are relatively prime.
+        </p>
+    </section>
+
+    <!-- Original: § 59. EXERCISES ON CHAPTER III. -->
+    <section xml:id="ch3-art-59">
+        <title>Exercises on Chapter III</title>
+        <!-- Original: Ex. 1. -->
+        <exercise xml:id="ch3-ex-1">
+            <statement>
+                <p>
+                    If <m>\varrho</m> be a root of one of the <m>PIQ[2, 5]</m> of
+                    <xref ref="ch3-art-53" text="custom">§ 53</xref>, then
+                    <m>x^3 - \varrho</m> is an <m>IQ[3, 5^2]</m>. Eliminate <m>\varrho</m>
+                    and derive the following <m>IQ[6, 5]</m>:
+                    <md>
+                        <mrow>x^6 \pm x^3 + 2, \quad x^6 \pm 2x^3 - 2.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 2. (Moore). -->
+        <exercise xml:id="ch3-ex-2">
+            <title>Moore</title>
+            <statement>
+                <p>
+                    If <m>x</m> be a root of the irreducible congruence
+                    <md>
+                        <mrow>x^6 - 2x^3 - 2 \equiv 0 \pmod{5},</mrow>
+                    </md>
+                    a mark <m>c_0 + c_1 x + c_2 x^2 + c_3 x^3 + c_4 x^4 + c_5 x^5</m> of the
+                    <m>GF[5^6]</m> will belong to the included field <m>GF[5^3]</m> if and
+                    only if
+                    <md>
+                        <mrow>c_3 \equiv 0, \quad c_4 \equiv 3c_1 + 4c_2, \quad c_5 \equiv 2c_1 + 3c_2 \pmod{5}.</mrow>
+                    </md>
+                    Show that <m>\varphi \equiv x + x^2 + 2x^4</m> is a primitive root of the
+                    <m>GF[5^3]</m> and that it satisfies the congruence
+                    <m>\varphi^3 \equiv 2\varphi + 3 \pmod{5}</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 3. (Pellet). -->
+        <exercise xml:id="ch3-ex-3">
+            <title>Pellet</title>
+            <statement>
+                <p>
+                    If <m>\gamma</m> belong to the <m>GF[p^n]</m> and <m>m</m> be the least
+                    integer for which <m>\gamma^{p^m} = \gamma</m>, then
+                    <m>x^p - x - \gamma</m> is irreducible in the field if neither
+                    <m>n/m</m> nor
+                    <m>\gamma + \gamma^p + \gamma^{p^2} + \cdots + \gamma^{p^{m-1}}</m> be
+                    divisible by <m>p</m>; in the contrary case it decomposes in the field
+                    into linear factors. Prove this theorem equivalent to that of
+                    <xref ref="ch3-art-40" text="custom">§ 40</xref> for
+                    <m>\lambda = 1</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 4. (Pellet). -->
+        <exercise xml:id="ch3-ex-4">
+            <title>Pellet</title>
+            <statement>
+                <p>
+                    If <m>p</m> be a prime number which is a primitive root of the prime
+                    number <m>n</m>, <m>\dfrac{(x^p - x)^n - 1}{x^p - x - 1}</m> is
+                    irreducible modulo <m>p</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 5. -->
+        <exercise xml:id="ch3-ex-5">
+            <statement>
+                <p>
+                    Show that the theorems of
+                    <xref ref="ch3-art-34" text="custom">§ 34</xref> and
+                    <xref ref="ch3-art-36" text="custom">§ 36</xref> may be combined into
+                    the theorem stated without proof by Pellet:
+                </p>
+                <!-- page 43 (PDF 59) -->
+                <p>
+                    If in an <m>IQ[\nu_1, p^\nu]</m> belonging to the exponent <m>n</m>, we
+                    replace <m>x</m> by <m>x^\lambda</m>, where <m>\lambda</m> contains only
+                    the prime factors of <m>n</m>, the resulting quantic decomposes into
+                    <m>\dfrac{1}{n} D 2^{k-1}</m> quantics
+                    <m>IQ\left[\dfrac{\lambda n \nu_1}{D 2^{k-1}}, p^\nu\right]</m>
+                    belonging to the exponent <m>\lambda n</m>, where <m>D</m> is the
+                    greatest common divisor of <m>\lambda n</m> and <m>p^{\nu\nu_1} - 1</m>
+                    and where <m>2^{k-1}</m> is the highest power of 2 dividing the
+                    numerators of each of the fractions <m>\dfrac{p^{\nu\nu_1} + 1}{2}</m>
+                    and <m>\dfrac{\lambda n}{2D}</m> when reduced to their simplest form.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 6. (Schönemann). -->
+        <exercise xml:id="ch3-ex-6">
+            <title>Schönemann</title>
+            <statement>
+                <p>
+                    If <m>F(x, \alpha)</m> be an <m>IQ[m, p^n]</m> in which the coefficient
+                    of at least one power of <m>x</m> satisfies the equation
+                    <m>c^{p^\nu - 1} \equiv 1</m> if, and only if, <m>\nu = n</m> or a
+                    multiple of <m>n</m>, the product
+                    <md>
+                        <mrow>F(x, \alpha) \cdot F(x, \alpha^p) \dots F(x, \alpha^{p^{n-1}})</mrow>
+                    </md>
+                    gives an <m>IQ[mn, p]</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 7. (Schönemann). -->
+        <exercise xml:id="ch3-ex-7">
+            <title>Schönemann</title>
+            <statement>
+                <p>
+                    Generalize the theorem of
+                    <xref ref="ch3-art-33" text="custom">§ 33</xref> as follows:
+                </p>
+                <p>
+                    If <m>p</m> belong to the exponent <m>t</m> modulo <m>e</m>, <m>e</m>
+                    being prime, <m>(x^e - 1)/(x - 1)</m> decomposes modulo <m>p</m> into
+                    <m>(e - 1)/t</m> quantics irreducible modulo <m>p</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 8. -->
+        <exercise xml:id="ch3-ex-8">
+            <statement>
+                <p>
+                    Prove that <m>x^5 - x + 1</m> is a <m>PIQ[5, 3]</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 9. (Pellet). -->
+        <exercise xml:id="ch3-ex-9">
+            <title>Pellet</title>
+            <statement>
+                <p>
+                    If <m>e</m> be the exponent to which belongs
+                    <!-- As printed: the base is an italic i (not x) -->
+                    <md>
+                        <mrow>i^{1 + p + p^2 + \cdots + p^{\nu - 1}}</mrow>
+                    </md>
+                    the product of the roots of an irreducible congruence of degree
+                    <m>\nu</m>, <m>F(x) \equiv 0 \pmod{p}</m>, and if <m>\lambda</m> be a
+                    prime divisor of <m>e</m>, then
+                    <ol marker="1)">
+                        <li>
+                            <m>F(x^\lambda)</m> is irreducible modulo <m>p</m> if
+                            <m>\lambda</m> does not divide <m>(p - 1)/e</m>;
+                        </li>
+                        <li>
+                            <m>F(x^\lambda)</m> decomposes into <m>\lambda</m> irreducible
+                            factors of degree <m>\nu</m> if <m>\lambda</m> divides
+                            <m>(p - 1)/e</m>. According as <m>\lambda</m> divides or does not
+                            divide <m>e</m>, all of these factors belong or do not belong to
+                            the same exponent.
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 10. -->
+        <exercise xml:id="ch3-ex-10">
+            <statement>
+                <p>
+                    Using Jordan's irreducible congruence
+                    <md>
+                        <mrow>x^9 \equiv x + 1 \pmod{2},</mrow>
+                    </md>
+                    show that <m>x</m> belongs to the exponent 73 and
+                    <m>x + x^4 + x^6 + x^7 + x^8</m> to the exponent 7. The product
+                    <m>y \equiv x(x + x^4 + x^6 + x^7 + x^8)</m> belongs to the exponent
+                    <m>2^9 - 1</m> and is therefore a primitive root of the
+                    <m>GF[2^9]</m>. Verify that it satisfies the congruence
+                    <md>
+                        <mrow>y^9 + y^8 + y^4 + y^3 + y^2 + y + 1 \equiv 0 \pmod{2}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 11. -->
+        <exercise xml:id="ch3-ex-11">
+            <statement>
+                <p>
+                    If the <m>GF[3^2]</m> be defined by <m>i^2 \equiv i + 1 \pmod{3}</m>,
+                    the 16 <m>PIQ[2, 3^2]</m> are given by the decomposition of the
+                    <m>PIQ[4, 3]</m> of <xref ref="ch3-art-54" text="custom">§ 54</xref>;
+                    for example,
+                    <md>
+                        <mrow>x^4 \pm x - 1 \equiv \{x^2 \pm (i + 1) x - i\} \{x^2 \mp (i + 1) x + i - 1\},</mrow>
+                        <mrow>x^4 \mp x^3 - 1 \equiv \{x^2 \pm (i - 1) x + i\} \{x^2 \mp ix - i + 1\}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- page 44 (PDF 60) -->
+        <!-- Original: Ex. 12. (Mathieu). -->
+        <exercise xml:id="ch3-ex-12">
+            <title>Mathieu</title>
+            <statement>
+                <p>
+                    <!-- As printed: "GH[p^{nm}]" for "GF[p^{nm}]" -->
+                    If <m>H</m> belong to the <m>GH[p^{nm}]</m>, we have the decomposition
+                    <!-- The product sign is an italic capital Pi; written \prod -->
+                    <md>
+                        <mrow>H(Z^{p^{nm}} - Z) \amp = \prod \{(HZ)^{p^{n(m-1)}} + (HZ)^{p^{n(m-2)}} + \cdots</mrow>
+                        <mrow>\amp \qquad + (HZ)^{p^n} + HZ + \mu\},</mrow>
+                    </md>
+                    where <m>\mu</m> runs through the series of marks of the
+                    <m>GF[p^n]</m>.
+                </p>
+            </statement>
+        </exercise>
+    </section>
+
+    <!-- Original: § 60 -->
+    <section xml:id="ch3-art-60">
+        <title/>
+        <p>
+            <em>Table of primitive irreducible
+            quantics</em><!-- Original: footnote 1) --><fn xml:id="ch3-fn-jordan-table">A table of irreducible quantics (not all primitive) is given by Jordan, <pubtitle>Comptes Rendus</pubtitle>, 72 (1871), pp. 283<mdash/>290. His quantic <m>x^8 + x^3 + x^2 + x + 1</m> is divisible by <m>x^3 + x^2 + 1</m> modulo 2, while <m>x^3 + x + 2</m> is divisible by <m>x - 5</m> mod 11.</fn>.
+            When more than one <m>PIQ[m, p]</m> is known, we choose that one
+            <m>x^m \equiv \alpha x^r + \beta x^{r-1} + \dots \pmod{p}</m> in which the
+            exponent <m>r</m> is as small as possible.
+        </p>
+        <!-- The table has no caption; the page sets it as lines of congruences after a label "Modulo p:", continuation lines indented under the first congruence. It is set as a bare tabular so that footnote 2), on "Modulo 7", can stay where it is printed (as a table note, since PreTeXt allows no footnote in a table) -->
+        <tabular halign="center">
+            <col halign="left"/>
+            <col halign="left"/>
+            <row>
+                <cell>Modulo 2:</cell>
+                <cell><m>x^2 \equiv x + 1</m>, <m>x^3 \equiv x + 1</m>, <m>x^4 \equiv x + 1</m>, <m>x^5 \equiv x^2 + 1</m>, <m>x^6 \equiv x + 1</m>,</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell><m>x^7 \equiv x + 1</m>, <m>x^8 \equiv x^4 + x^3 + x^2 + 1</m>, <m>x^9 \equiv x^8 + x^4 + x^3 + x^2 + x + 1</m>.</cell>
+            </row>
+            <row>
+                <cell>Modulo 3:</cell>
+                <cell><m>x^2 \equiv 2x + 1</m>, <m>x^3 \equiv x + 2</m>, <m>x^4 \equiv 2x^3 + 2x^2 + x + 1</m>, <m>x^5 \equiv x + 2</m>.</cell>
+            </row>
+            <row>
+                <cell>Modulo 5:</cell>
+                <cell><m>x^2 \equiv 2x + 2</m>, <m>x^3 \equiv 2x + 3</m>, <m>x^4 \equiv x^2 + x + 2</m>, <m>x^5 \equiv x + 2</m>,</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell><m>x^6 \equiv x^5 - x^4 + x^3 - 2x - 2</m>.</cell>
+            </row>
+            <row>
+                <cell>Modulo<!-- Original: footnote 2), set at the foot of the page; a table note here, since PreTeXt allows no footnote in a table --><tn>Serret, <pubtitle>Cours d'Algèbre supérieure</pubtitle>, II, pp. 181<mdash/>189.</tn> 7:</cell>
+                <cell><m>x^2 \equiv x - 3</m>, <m>x^3 \equiv x - 2</m>, <m>x^4 \equiv 2x^3 + 2x + 2</m>, <m>x^5 \equiv 6x + 3</m>,</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell><m>x^6 \equiv -x^5 - x^4 - x^3 - x^2 - x - 3</m>, <m>x^7 \equiv x + 3</m>.</cell>
+            </row>
+            <row>
+                <cell>Modulo 11:</cell>
+                <cell><m>x^2 \equiv 4x - 2</m>.</cell>
+            </row>
+        </tabular>
+    </section>
 </chapter>
