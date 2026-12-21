@@ -1,0 +1,39 @@
+entry: ch1
+decisions:
+  - pdf_page: 21
+    where: "§ 5, display of the formal laws of addition"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints a semicolon after u_j + u_i (zoomed at 300 dpi); the comma is replaced by a semicolon."
+  - pdf_page: 22
+    where: "§ 6, display 4₁)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page labels the display 4₁) with a subscript 1. \\tag{4_1} puts a bare _ in text mode; now \\tag{$4_1$}."
+  - pdf_page: 25
+    where: "§ 7, Note and the italic statement that follows it"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt does not allow a theorem inside a note. The Note introduces the statement ('we obtain the following theorem:'), which is set as its own theorem right after it. The chapter does the same in § 15, and a comment already records that the statement ends the Note."
+  - pdf_page: 25
+    where: "§ 8, reference to §§ 19—27"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch2 is now transcribed (ch2-art-19 … ch2-art-27 exist). The XREF comment is replaced by two xrefs, following the book's pattern for ranges: <xref ch2-art-19>§§ 19</xref><mdash/><xref ch2-art-27>27</xref>."
+  - pdf_page: 29
+    where: "§ 18, the line before the display W_k(x) = 0"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints a period after k ≦ n, though the sentence continues (§ 11 has a comma here). Kept as printed, with a comment saying so."
+  - pdf_page: 29
+    where: "§ 18, footnote 1, 'Another proof is given in § 23'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch2-art-23 now exists, so the XREF comment is replaced by <xref ref=\"ch2-art-23\" text=\"custom\">§ 23</xref>."
+summary: "Five of six findings fixed: the semicolon in the § 5 laws, the period printed after k ≦ n in § 18, a \\tag that would not typeset for display 4₁), and two references to ch2 made live now that ch2 is transcribed. The finding about the scope of the § 7 Note is rejected because PreTeXt cannot nest a theorem in a note and the current layout matches the chapter's pattern."
