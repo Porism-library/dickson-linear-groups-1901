@@ -1,8 +1,866 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IV. Miscellaneous properties of Galois fields -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 44 (PDF 60): the chapter begins below the end of Chapter III (§ 60 and its two footnotes belong to ch3) -->
     <title>Miscellaneous properties of Galois fields</title>
-    <p>
-        Not yet transcribed (printed pages 44-54).
-    </p>
+
+    <!-- Original: § 61 -->
+    <section xml:id="ch4-art-61">
+        <title/>
+        <!-- The page prints this italic heading on a line of its own above "61."; it covers §§ 61-63, so it is set as the first paragraph of § 61 -->
+        <p>
+            <em>Squares, not-squares, <m>m^{\text{th}}</m> powers in a Galois Field</em>,
+            <xref ref="ch4-art-61" text="custom">§§ 61</xref><mdash/><xref ref="ch4-art-63" text="custom">63</xref>.
+        </p>
+        <p>
+            Every mark of the <m>GF[2^n]</m> satisfies the equation <m>x^{2^n} = x</m>, so
+            that <m>x</m> is the square of the mark <m>x^{2^{n-1}}</m>. Every mark has one and
+            only one square root, since <m>-1 = +1</m> in the <m>GF[2^n]</m>.
+        </p>
+        <p>
+            In the <m>GF[p^n]</m>, <m>p \gt 2</m>, a mark may or may not be the square
+            of a mark belonging to the field, and is called <em>a square</em> or <em>a
+            not-square</em> respectively. If <m>\varrho</m> be a primitive root of the
+            <m>GF[p^n]</m>, so that
+            <!-- Original: 36) -->
+            <md>
+                <mrow xml:id="ch4-eq-36" number="yes">\varrho^{p^n-1} = 1, \quad \varrho^{(p^n-1)/2} = -1,</mrow>
+            </md>
+            the even powers of <m>\varrho</m> are squares, <m>\varrho^{2h} = (\pm \varrho^h)^2</m>;
+            while the odd powers are not-squares. In fact, <m>\varrho^{2h+1} = x^2</m> would
+            require
+            <md>
+                <mrow>\varrho^{(2h+1)(p^n-1)/2} \equiv \varrho^{h(p^n-1)} \cdot \varrho^{(p^n-1)/2} = -1 = x^{p^n-1} = +1.</mrow>
+            </md>
+            Hence there are <m>(p^n - 1)/2</m> squares and as many not-squares in the
+            <m>GF[p^n]</m>. Furthermore, the product or quotient of two squares or of
+            two not-squares is again a square; but the product or quotient of a
+            square by a not-square, or <em>vice versa</em>, is a not-square.
+        </p>
+    </section>
+
+    <!-- page 45 (PDF 61) -->
+    <!-- Original: § 62 -->
+    <section xml:id="ch4-art-62">
+        <title/>
+        <!-- Original: Theorem (§ 62), run-in "Theorem. —" -->
+        <theorem xml:id="ch4-thm-62">
+            <statement>
+                <p>
+                    The not-squares of any <m>GF[p^n]</m>, <m>p \gt 2</m>, are
+                    not-squares or squares in the <m>GF[p^{nm}]</m> according as <m>m</m> is
+                    odd or even.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            If <m>\sigma</m> be a primitive root of the <m>GF[p^{nm}]</m>, then
+            <m>\varrho \equiv \sigma^u</m>, where <m>u \equiv (p^{nm} - 1)/(p^n - 1)</m>, is a
+            primitive root of the <m>GF[p^n]</m>. Hence the marks <m>\neq 0</m> of the
+            <m>GF[p^n]</m> are given by the formula
+            <!-- The letter here (and in "uv" below) has the same shape as the nu of § 64; written \nu -->
+            <md>
+                <mrow>\varrho^{\nu} \equiv \sigma^{u \nu} \quad (\nu = 1, 2, \dots, p^n - 1).</mrow>
+            </md>
+            Let <m>\varrho^{\nu}</m> be a not-square in the <m>GF[p^n]</m>, so that
+            <m>\nu</m> is odd. It will be a not-square or a square in the
+            <m>GF[p^{nm}]</m> according as <m>u \nu</m> is odd or even, i. e., according
+            as <m>u</m> is odd or even. But
+            <md>
+                <mrow>u \equiv (p^{nm} - 1)/(p^n - 1) = \sum_{i=0}^{m-1} p^{ni} = \text{sum of } m \text{ odd terms.}</mrow>
+            </md>
+            Hence <m>u</m> is odd or even according as <m>m</m> is odd or even.
+        </p>
+    </section>
+
+    <!-- Original: § 63 -->
+    <section xml:id="ch4-art-63">
+        <title/>
+        <!-- Original: Theorem (§ 63), run-in "Theorem. —" -->
+        <theorem xml:id="ch4-thm-63">
+            <statement>
+                <p>
+                    If <m>d</m> be the greatest common divisor of <m>m</m> and
+                    <m>p^n - 1</m>, there exist exactly <m>(p^n - 1)/d</m> marks
+                    <m>\neq 0</m> in the <m>GF[p^n]</m> which are <m>m^{\text{th}}</m>
+                    powers in the field.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            If <m>\mu \neq 0</m> be the <m>m^{\text{th}}</m> power of some mark <m>\nu</m>
+            of the field, we find, upon raising <m>\mu = \nu^m</m> to the power
+            <m>(p^n - 1)/d</m> and noting that the power <m>p^n - 1</m> of the mark
+            <m>\nu^{m/d} \neq 0</m> is 1, the equation
+            <!-- Original: 37) -->
+            <md>
+                <mrow xml:id="ch4-eq-37" number="yes">\mu^{(p^n-1)/d} = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Inversely, there are <m>(p^n - 1)/d</m> roots of
+            <xref ref="ch4-eq-37" text="custom">37)</xref> in the <m>GF[p^n]</m> by
+            § 16<!-- XREF: ch1, § 16 --> and each root is an <m>m^{\text{th}}</m> power in
+            the <m>GF[p^n]</m>. To prove the last statement, we note first that such a root
+            <m>\mu</m> is a <m>d^{\text{th}}</m> power. In fact, the roots of
+            <xref ref="ch4-eq-37" text="custom">37)</xref> may be exhibited as follows:
+            <md>
+                <mrow>\varrho^{di} \quad \left(i = 0, 1, \dots, \frac{p^n - 1}{d} - 1\right),</mrow>
+            </md>
+            where <m>\varrho</m> is a primitive root of the <m>GF[p^n]</m>. That these roots
+            are distinct is shown by supposing
+            <!-- The page sets "=" above "<" (zoom p61leq); written \leqq (as ch10, ch11) -->
+            <md>
+                <mrow>\varrho^{di} = \varrho^{dj} \quad (j \leqq i \lt (p^n - 1)/d).</mrow>
+            </md>
+            Then
+            <md>
+                <mrow>\varrho^{dj}(\varrho^{d(i-j)} - 1) = 0 \quad [d(i - j) \lt p^n - 1].</mrow>
+            </md>
+            Hence <m>i - j = 0</m>. We next prove that <m>\mu \equiv \varrho^{di}</m> is an
+            <m>m^{\text{th}}</m> power. Since <m>m/d</m> is relatively prime to
+            <m>p^n - 1</m>, we can determine integers <m>l</m> and <m>t</m> satisfying the
+            equation
+            <md>
+                <mrow>t(p^n - 1) + lm/d = 1.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\varrho = (\varrho^l)^{m/d} \cdot (\varrho^{p^n-1})^t = \varrho^{lm/d}.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>\mu = \varrho^{di} = (\varrho^{li})^m.</mrow>
+            </md>
+        </p>
+        <!-- Original: Corollary (§ 63), run-in "Corollary. —"; its statement is set upright on the page -->
+        <corollary xml:id="ch4-cor-63">
+            <statement>
+                <p>
+                    Every mark of the <m>GF[p^n]</m> will be an <m>m^{\text{th}}</m> power
+                    in the field if, and only if, <m>d = 1</m>. Extraction of the
+                    <m>m^{\text{th}}</m> root of an
+                    <!-- page 46 (PDF 62) -->
+                    <em>arbitrary</em> mark of the <m>GF[p^n]</m> is possible if, and only
+                    if, <m>m</m> be relatively prime to <m>p^n - 1</m>. With this condition
+                    satisfied, there exists but one <m>m^{\text{th}}</m> root of each mark.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 64 -->
+    <section xml:id="ch4-art-64">
+        <title/>
+        <!-- The page prints this italic heading on lines of its own above "64."; it covers §§ 64-67, so it is set as the first paragraph of § 64 -->
+        <p>
+            <em>Number of solutions of certain quadratic equations in a Galois Field</em>,
+            <xref ref="ch4-art-64" text="custom">§§ 64</xref><mdash/><xref ref="ch4-art-67" text="custom">67</xref>.
+        </p>
+        <!-- Original: Theorem (§ 64), run-in "Theorem.1) —"; the footnote mark stands on the word "Theorem", and is hung on the start of the statement, since a theorem here has no title -->
+        <theorem xml:id="ch4-thm-64">
+            <statement>
+                <p>
+                    <!-- Original: footnote 1) --><fn xml:id="ch4-fn-jordan">The theorems of <xref ref="ch4-art-64" text="custom">§§ 64</xref><mdash/><xref ref="ch4-art-67" text="custom">67</xref> are immediate generalizations of Nos. 197<mdash/>200 of Jordan's <pubtitle>Traité des substitutions</pubtitle>.</fn>If
+                    <m>\nu = +1</m> or <m>-1</m> according as <m>-\alpha_1 \alpha_2</m> is a
+                    square or a not-square in the <m>GF[p^n]</m>, <m>p \gt 2</m>, the equation
+                    belonging to the field,
+                    <md>
+                        <mrow>\alpha_1 \xi_1^2 + \alpha_2 \xi_2^2 = \varkappa \quad (\alpha_1 \neq 0, \quad \alpha_2 \neq 0),</mrow>
+                    </md>
+                    has <m>p^n - \nu</m> or <m>p^n + (p^n - 1)\nu</m> sets of solutions
+                    according as <m>\varkappa \neq 0</m> or <m>\varkappa = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Setting <m>\alpha_1 \xi_1 \equiv \eta</m>, the equation becomes
+            <md>
+                <mrow>\eta^2 + \alpha_1 \alpha_2 \xi_2^2 = \alpha_1 \varkappa.</mrow>
+            </md>
+            1<degree/>. If <m>-\alpha_1 \alpha_2 = \lambda^2</m>, a square <m>\neq 0</m> in the
+            <m>GF[p^n]</m>, we set
+            <md>
+                <mrow>\eta + \lambda \xi_2 = \varrho, \quad \eta - \lambda \xi_2 = \sigma,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\eta = \frac{1}{2}(\varrho + \sigma), \quad \xi_2 = \frac{1}{2\lambda}(\varrho - \sigma).</mrow>
+            </md>
+            The equation becomes
+            <md>
+                <mrow>\varrho \sigma = \alpha_1 \varkappa.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\varkappa \neq 0</m>, we can give to <m>\sigma</m> any one of the
+            <m>p^n - 1</m> marks <m>\neq 0</m> in the <m>GF[p^n]</m>, when the
+            corresponding value of <m>\varrho</m> is determined by the equation. There are
+            in this case <m>p^n - 1</m> sets of solutions <m>\xi_1</m>, <m>\xi_2</m> in the
+            field of the given equation.
+        </p>
+        <p>
+            If <m>\varkappa = 0</m>, there are evidently <m>1 + 2(p^n - 1)</m> sets of
+            solutions.
+        </p>
+        <p>
+            2<degree/>. If <m>-\alpha_1 \alpha_2</m> be a not-square in the <m>GF[p^n]</m>, the
+            equation
+            <md>
+                <mrow>\varphi^2 = -\alpha_1 \alpha_2</mrow>
+            </md>
+            is irreducible in the field. If one root be <m>i</m>, the other is
+            <m>i^{p^n} \equiv -i</m> by the corollary of § 31<!-- XREF: ch3, § 31, corollary -->.
+            We therefore have the identity
+            <md>
+                <mrow>\eta^2 + \alpha_1 \alpha_2 \xi_2^2 = (\eta + i \xi_2)(\eta + i^{p^n} \xi_2) = (\eta + i \xi_2)^{p^n+1}.</mrow>
+            </md>
+            We are thus led to determine the number of roots in the <m>GF[p^{2n}]</m> of the
+            equation in the unknown <m>Z \equiv \eta + i \xi_2</m>,
+            <!-- Original: 38) -->
+            <md>
+                <mrow xml:id="ch4-eq-38" number="yes">Z^{p^n+1} = \alpha_1 \varkappa.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>\varkappa = 0</m>, we have <m>Z = 0</m> and hence a single set of
+            solutions <m>\xi_1 = 0</m>, <m>\xi_2 = 0</m>.
+        </p>
+        <p>
+            If <m>\varkappa \neq 0</m>, let <m>R</m> be a primitive root of the
+            <m>GF[p^{2n}]</m>. We may set <m>\alpha_1 \varkappa \equiv R^k</m>, whence
+            <md>
+                <mrow>R^{k(p^n-1)} = (\alpha_1 \varkappa)^{p^n-1} = 1,</mrow>
+            </md>
+            so that <m>k(p^n - 1)</m> is divisible by <m>p^{2n} - 1</m>, the exponent to
+            which <m>R</m> belongs. We may therefore set <m>k = l(p^n + 1)</m>, <m>l</m>
+            being an integer.
+            <!-- page 47 (PDF 63) -->
+            Since <m>Z</m> belongs to the <m>GF[p^{2n}]</m>, we may set
+            <m>Z \equiv R^t</m>. The equation <xref ref="ch4-eq-38" text="custom">38)</xref>
+            becomes
+            <md>
+                <mrow>R^{t(p^n+1)} = R^{l(p^n+1)}.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>t(p^n + 1) \equiv l(p^n + 1) \quad [\operatorname{mod} p^{2n} - 1].</mrow>
+            </md>
+            This congruence has <m>p^n + 1</m> distinct solutions for <m>t</m>, viz.,
+            <md>
+                <mrow>t \equiv l, \quad l + (p^n - 1), \quad l + 2(p^n - 1), \dots, l + p^n(p^n - 1).</mrow>
+            </md>
+            The corresponding values of <m>R^t \equiv Z \equiv \eta + i \xi_2</m> give
+            <m>p^n + 1</m> distinct sets of solutions <m>\xi_1</m>, <m>\xi_2</m> of the
+            given equation.
+        </p>
+    </section>
+
+    <!-- Original: § 65 -->
+    <section xml:id="ch4-art-65">
+        <title/>
+        <!-- Original: Theorem (§ 65), run-in "Theorem. —" -->
+        <theorem xml:id="ch4-thm-65">
+            <statement>
+                <p>
+                    The number of sets of solutions <m>(\xi_1, \xi_2, \dots, \xi_{2m})</m>
+                    in the <m>GF[p^n]</m>, <m>p \gt 2</m>, of the equation
+                    <md>
+                        <mrow>\alpha_1 \xi_1^2 + \alpha_2 \xi_2^2 + \cdots + \alpha_{2m} \xi_{2m}^2 = \varkappa,</mrow>
+                    </md>
+                    <!-- The subscript is j (zoom p63alj) -->
+                    where every <m>\alpha_j</m> is a mark <m>\neq 0</m> in the field, is
+                    <md>
+                        <mrow>p^{n(2m-1)} - \nu p^{n(m-1)} \qquad\qquad (\textit{if } \varkappa \neq 0)</mrow>
+                        <mrow>p^{n(2m-1)} + \nu(p^{nm} - p^{n(m-1)}) \quad (\textit{if } \varkappa = 0),</mrow>
+                    </md>
+                    where <m>\nu</m> is <m>+1</m> or <m>-1</m> according as
+                    <m>(-1)^m \alpha_1 \alpha_2 \dots \alpha_{2m}</m> is a square or a not-square
+                    in the field.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By <xref ref="ch4-art-64" text="custom">§ 64</xref>, the theorem is true if
+            <m>m = 1</m>. To prove the theorem by induction, we suppose it true for
+            equations in <m>2(m - 1)</m> variables. The proposed equation is equivalent to
+            the system of two equations
+            <md>
+                <mrow>\alpha_1 \xi_1^2 + \alpha_2 \xi_2^2 = \eta, \quad \alpha_3 \xi_3^2 + \cdots + \alpha_{2m} \xi_{2m}^2 = \varkappa - \eta.</mrow>
+            </md>
+            1<degree/>. Let <m>\varkappa \neq 0</m>. For each of the <m>p^n - 2</m> values of
+            <m>\eta</m> different from <m>\varkappa</m> and 0, the first equation has
+            <m>p^n - \lambda</m> sets of solutions, while by hypothesis the second has
+            <m>p^{n(2m-3)} - \mu p^{n(m-2)}</m>, where <m>\lambda = \pm 1</m> according as
+            <m>-\alpha_1 \alpha_2</m> is a square or a not-square, and <m>\mu = \pm 1</m>
+            according as <m>(-1)^{m-1} \alpha_3 \alpha_4 \dots \alpha_{2m}</m> is a square
+            or a not-square. For the value <m>\eta = 0</m>, they have respectively
+            <m>p^n + (p^n - 1)\lambda</m> and <m>p^{n(2m-3)} - \mu p^{n(m-2)}</m> sets of
+            solutions. Finally, for <m>\eta = \varkappa</m>, they have respectively
+            <m>p^n - \lambda</m> and <m>p^{n(2m-3)} + \mu(p^{n(m-1)} - p^{n(m-2)})</m> sets of
+            solutions. The total number of sets of solutions is therefore
+            <!-- As printed: the second line has no ")" before its closing "]" (zoom p63disp). The relation sign of the third line is a worn three-bar sign (zoom p63eq), read as \equiv -->
+            <md>
+                <mrow>(p^n - 2)(p^n - \lambda)(p^{n(2m-3)} - \mu p^{n(m-2)}) + [p^n + (p^n - 1)\lambda][p^{n(2m-3)} - \mu p^{n(m-2)}]</mrow>
+                <mrow>\quad + (p^n - \lambda)[p^{n(2m-3)} + \mu(p^{n(m-1)} - p^{n(m-2)}]</mrow>
+                <mrow>\quad \equiv p^{n(m-1)}(p^{nm} - \lambda \mu).</mrow>
+            </md>
+            By <xref ref="ch4-art-61" text="custom">§ 61</xref>, <m>\lambda \mu = \nu</m>.
+            Hence the induction is complete.
+        </p>
+        <p>
+            2<degree/>. Let <m>\varkappa = 0</m>. Separating the two cases <m>\eta \neq 0</m> and
+            <m>\eta = 0</m>, we find the total number of solutions to be
+            <!-- As printed: the exponent of the third line reads "n(2m-1" with no closing parenthesis (zoom p63exp) -->
+            <md>
+                <mrow>(p^n - 1)(p^n - \lambda)(p^{n(2m-3)} - \mu p^{n(m-2)})</mrow>
+                <mrow>\quad + [p^n + \lambda(p^n - 1)][p^{n(2m-3)} + \mu(p^{n(m-1)} - p^{n(m-2)})]</mrow>
+                <mrow>\quad \equiv p^{n(2m-1} + \lambda \mu(p^{nm} - p^{n(m-1)}).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 48 (PDF 64) -->
+    <!-- Original: § 66 -->
+    <section xml:id="ch4-art-66">
+        <title/>
+        <!-- Original: Theorem (§ 66), run-in "Theorem.—" -->
+        <theorem xml:id="ch4-thm-66">
+            <statement>
+                <p>
+                    The number of sets of solutions in the <m>GF[p^n]</m>, <m>p \gt 2</m>, of
+                    the equation
+                    <md>
+                        <mrow>\alpha_1 \xi_1^2 + \alpha_2 \xi_2^2 + \cdots + \alpha_{2m+1} \xi_{2m+1}^2 = \varkappa,</mrow>
+                    </md>
+                    where each <m>\alpha_j</m> is a mark <m>\neq 0</m> in the field and
+                    <m>\varkappa</m> belongs to the field, is <m>p^{2nm} + \omega p^{nm}</m>,
+                    where <m>\omega = +1</m>, <m>-1</m> or 0 according as
+                    <m>(-1)^m \varkappa \alpha_1 \alpha_2 \dots \alpha_{2m+1}</m> is a square, a
+                    not-square or zero in the field.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Consider the equivalent system of equations
+            <md>
+                <mrow>\alpha_1 \xi_1^2 = \eta, \quad \alpha_2 \xi_2^2 + \cdots + \alpha_{2m+1} \xi_{2m+1}^2 = \varkappa - \eta.</mrow>
+            </md>
+            The first equation has one solution if <m>\eta = 0</m>. If <m>\eta \neq 0</m>,
+            it has two or no solutions according as <m>\alpha_1 \eta</m> is a square or a
+            not-square. Let <m>\mu = 0</m> if <m>\varkappa = 0</m>, and <m>\mu = \pm 1</m>
+            according as <m>\alpha_1 \varkappa</m> is a square or a not-square. We may
+            express the number of solutions of the second equation by
+            <xref ref="ch4-art-65" text="custom">§ 65</xref>, if we set <m>\nu = \pm 1</m>
+            according as <m>(-1)^m \alpha_2 \dots \alpha_{2m+1}</m> is a square or a
+            not-square. Evidently we have <m>\mu \nu = \omega</m>.
+        </p>
+        <p>
+            According as <m>\mu = 0</m>, <m>+1</m>, or <m>-1</m>, the total number of sets
+            of solutions of the pair of equations is respectively
+            <!-- As printed: in the first and second lines "\nu(p^{nm} - p^{n(m-1)}]" has no ")" before "]" (zooms p64l1, p64r1). The relation sign of the third line is faint, read as \equiv like the others (zoom p64r2) -->
+            <md>
+                <mrow>1[p^{n(2m-1)} + \nu(p^{nm} - p^{n(m-1)}] + 2\left(\frac{p^n - 1}{2}\right)[p^{n(2m-1)} - \nu p^{n(m-1)}] \equiv p^{2nm},</mrow>
+                <mrow>1[p^{n(2m-1)} - \nu p^{n(m-1)}] + 2[p^{n(2m-1)} + \nu(p^{nm} - p^{n(m-1)}]</mrow>
+                <mrow>\quad + 2\left(\frac{p^n - 3}{2}\right)[p^{n(2m-1)} - \nu p^{n(m-1)}] \equiv p^{2nm} + \nu p^{nm},</mrow>
+                <mrow>1[p^{n(2m-1)} - \nu p^{n(m-1)}] + 2\left(\frac{p^n - 1}{2}\right)[p^{n(2m-1)} - \nu p^{n(m-1)}] \equiv p^{2nm} - \nu p^{nm}.</mrow>
+            </md>
+            In each of the three cases, we have enumerated separately the number of
+            solutions arising when <m>\eta = 0</m>, when <m>\eta = \varkappa</m> and when
+            <m>\eta</m> is one of the values <m>\neq 0</m> for which the first equation has
+            solutions (viz., two).
+        </p>
+    </section>
+
+    <!-- Original: § 67 -->
+    <section xml:id="ch4-art-67">
+        <title/>
+        <!-- Original: Theorem (§ 67), run-in "Theorem. —" -->
+        <theorem xml:id="ch4-thm-67">
+            <statement>
+                <!-- As printed: "the number of square τ²" (singular) -->
+                <p>
+                    If <m>S</m> denote the number of
+                    squares<!-- Original: footnote 1) --><fn xml:id="ch4-fn-zero-square">The mark zero is not reckoned as a square.</fn>
+                    <m>\sigma^2</m> in the <m>GF[p^n]</m> for which <m>\sigma^2 + 1</m> is a
+                    square and <m>N</m> the number of square <m>\tau^2</m> for which
+                    <m>\tau^2 + 1</m> is a not-square, we have
+                    <md>
+                        <mrow>S = \frac{1}{4}(p^n - 5), \quad N = \frac{1}{4}(p^n - 1), \quad \text{if } -1 = \text{square};</mrow>
+                        <mrow>S = \frac{1}{4}(p^n - 3), \quad N = \frac{1}{4}(p^n + 1), \quad \text{if } -1 = \text{not-square}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Indeed, the number of sets of solutions <m>\xi</m>, <m>\eta</m> in the
+            <m>GF[p^n]</m> of the equation
+            <md>
+                <mrow>\eta^2 = \xi^2 + 1</mrow>
+            </md>
+            is always <m>p^n - 1</m> (by <xref ref="ch4-art-64" text="custom">§ 64</xref>).
+            These solutions are of three kinds:
+            <md>
+                <mrow>1^{\circ}.\ \xi = 0, \qquad \eta = \pm 1;</mrow>
+                <mrow>2^{\circ}.\ \xi^2 = -1, \quad \eta = 0,</mrow>
+            </md>
+            occurring when <m>-1</m> is a square;
+            <md>
+                <mrow>3^{\circ}.\ \xi^2 = \alpha \neq 0, \quad \eta^2 = \alpha + 1 \neq 0,</mrow>
+            </md>
+            giving <m>4S</m> sets of solutions <m>\xi</m>, <m>\eta</m>.
+            <!-- page 49 (PDF 65) -->
+            Hence, if <m>-1</m> be a square, we have
+            <md>
+                <mrow>p^n - 1 = 2 + 2 + 4S, \quad N + S + 1 = \frac{1}{2}(p^n - 1).</mrow>
+            </md>
+            If <m>-1</m> be a not-square, we have
+            <md>
+                <mrow>p^n - 1 = 2 + 4S, \quad N + S = \frac{1}{2}(p^n - 1).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 68 -->
+    <section xml:id="ch4-art-68">
+        <title/>
+        <!-- The page prints this italic heading on lines of its own above "68."; it covers §§ 68-71, so it is set as the first paragraph of § 68 -->
+        <p>
+            <em>Additive-groups in the <m>GF[p^n]</m> and their multiplier Galois
+            Fields</em><!-- Original: footnote 1) --><fn xml:id="ch4-fn-moore-papers">Moore, <pubtitle>Mathematical Papers</pubtitle>, Congress of 1893, p. 214, p. 216; <pubtitle>Math. Ann.</pubtitle> vol. 55, § 12.</fn>,
+            <xref ref="ch4-art-68" text="custom">§§ 68</xref><mdash/><xref ref="ch4-art-71" text="custom">71</xref>.
+        </p>
+        <p>
+            A set of <m>m</m> marks <m>\lambda_1, \lambda_2, \dots, \lambda_m</m> belonging
+            to the <m>GF[p^n]</m> and linearly independent with respect to the
+            <m>GF[p]</m> give rise to <m>p^m</m> distinct marks of the larger field,
+            <!-- Original: 39) -->
+            <md>
+                <mrow xml:id="ch4-eq-39" number="yes">c_1 \lambda_1 + c_2 \lambda_2 + \cdots + c_m \lambda_m \quad (\text{every } c_i = 0, 1, \dots, p - 1).</mrow>
+            </md>
+            Indeed, an identity between two of the marks
+            <xref ref="ch4-eq-39" text="custom">39)</xref> would contradict the linear
+            independence of <m>\lambda_1, \lambda_2, \dots, \lambda_m</m>. Since the
+            <em>sum</em> of any two of these <m>p^m</m> marks
+            <xref ref="ch4-eq-39" text="custom">39)</xref> may be expressed as one of the
+            set, they are said to form <em>an additive-group</em>
+            <m>[\lambda_1, \lambda_2, \dots, \lambda_m]</m> <em>of rank</em> <m>m</m>
+            <em>with respect to the</em> <m>GF[p]</m> and the marks
+            <m>\lambda_1, \lambda_2, \dots, \lambda_m</m> are said to form its
+            <em>basis-system</em>. In particular, the <m>GF[p^n]</m> may be exhibited as an
+            additive-group of rank <m>n</m> (§ 10<!-- XREF: ch1, § 10 -->).
+        </p>
+        <p>
+            These conceptions are capable of the following direct generalization. Any
+            <m>m</m> marks <m>\lambda_1, \lambda_2, \dots, \lambda_m</m> of the
+            <m>GF[p^{nr}]</m> are called linearly independent with respect to the
+            <m>GF[p^r]</m> if the equation
+            <md>
+                <mrow>\gamma_1 \lambda_1 + \gamma_2 \lambda_2 + \cdots + \gamma_m \lambda_m = 0,</mrow>
+            </md>
+            in which the <m>\gamma_i</m> are marks of the <m>GF[p^r]</m>, can be satisfied
+            only in case every <m>\gamma_i = 0</m>. [See
+            <xref ref="ch4-art-72" text="custom">§ 72</xref>]. A system of <m>m</m>
+            linearly independent marks gives rise to <m>p^{rm}</m> distinct marks of the
+            <m>GF[p^{nr}]</m>
+            <md>
+                <mrow>\gamma_1 \lambda_1 + \gamma_2 \lambda_2 + \cdots + \gamma_m \lambda_m</mrow>
+            </md>
+            <!-- As printed: "th" for "the" (zoom p65th) -->
+            by letting th <m>\gamma_i</m>'s run independently through the series of the
+            marks of the <m>GF[p^r]</m>. These <m>p^{rm}</m> marks are said to form an
+            <em>additive-group</em> <m>[\lambda_1, \lambda_2, \dots, \lambda_m]</m>
+            <em>of rank</em> <m>m</m> <em>with respect to the</em> <m>GF[p^r]</m>, the
+            marks <m>\lambda_1, \dots, \lambda_m</m> forming its <em>basis-system</em>.
+        </p>
+        <p>
+            If <m>\lambda_{m+1}</m> be any mark of <m>GF[p^{nr}]</m> not in the
+            additive-group <m>[\lambda_1, \dots, \lambda_m]</m> of rank <m>m</m> with
+            respect to the <m>GF[p^r]</m>, then the <m>m + 1</m> marks
+            <m>\lambda_1, \dots, \lambda_m, \lambda_{m+1}</m> are linearly independent with
+            respect to the <m>GF[p^r]</m> and therefore define an additive-group
+            <m>[\lambda_1, \dots, \lambda_m, \lambda_{m+1}]</m> of rank <m>m + 1</m> with
+            respect to the <m>GF[p^r]</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 69 -->
+    <section xml:id="ch4-art-69">
+        <title/>
+        <!-- Original: Theorem (§ 69), run-in "Theorem. —" -->
+        <theorem xml:id="ch4-thm-69">
+            <statement>
+                <p>
+                    Within the <m>GF[p^{nr}]</m> the number of additive-groups
+                    <m>[\lambda_1, \dots, \lambda_m]</m> of rank <m>m</m> with respect to the
+                    <m>GF[p^r]</m> is
+                    <md>
+                        <mrow>\frac{(p^{nr} - 1)(p^{nr} - p^r) \dots (p^{nr} - p^{(m-1)r})}{(p^{mr} - 1)(p^{mr} - p^r) \dots (p^{mr} - p^{(m-1)r})}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 50 (PDF 66) -->
+        <p>
+            We first prove that the numerator expresses the number of sets of <m>m</m>
+            marks <m>\lambda_1, \lambda_2, \dots, \lambda_m</m> of the <m>GF[p^{nr}]</m>
+            linearly independent with respect to the <m>GF[p^r]</m>. For <m>\lambda_1</m>
+            we may take any one of the <m>p^{nr} - 1</m> marks <m>\neq 0</m> of the
+            <m>GF[p^{nr}]</m>; for <m>\lambda_2</m> any one of the <m>p^{nr} - p^r</m> marks
+            not of the form <m>\varrho_1 \lambda_1</m>, where <m>\varrho_1</m> belongs to the
+            <m>GF[p^r]</m>; for <m>\lambda_3</m> any one of the <m>p^{nr} - p^{2r}</m> marks
+            not of the form <m>\varrho_1 \lambda_1 + \varrho_2 \lambda_2</m>, where
+            <m>\varrho_1</m> and <m>\varrho_2</m> belong to the <m>GF[p^r]</m>; etc.
+        </p>
+        <p>
+            We next show that the denominator expresses the number of these sets of
+            <m>m</m> independent marks which generate the same additive-group
+            <m>[\lambda_1, \lambda_2, \dots, \lambda_m]</m>. In fact, we may use as a
+            basis-system for the latter any set of <m>m</m> marks
+            <m>\lambda'_1, \lambda'_2, \dots, \lambda'_m</m> chosen as follows.
+            <m>\lambda'_1</m> may be chosen in <m>p^{mr} - 1</m> ways:
+            <md>
+                <mrow>\lambda'_1 = \sum_{i=1}^{m} \gamma_{1i} \lambda_i,</mrow>
+            </md>
+            each <m>\gamma_{1i}</m> being arbitrary in the <m>GF[p^r]</m> provided not all
+            are simultaneously zero. <m>\lambda'_2</m> may be chosen in
+            <m>p^{mr} - p^r</m> ways, viz.,
+            <md>
+                <mrow>\lambda'_2 = \sum_{i=1}^{m} \gamma_{2i} \lambda_i,</mrow>
+            </md>
+            the <m>\gamma_{2i}</m> being taken arbitrarily in the <m>GF[p^r]</m> but so as
+            to exclude the <m>p^r</m> sets of values which make
+            <m>\lambda'_2 = \varrho \lambda'_1</m>, viz.,
+            <md>
+                <mrow>\gamma_{2i} = \varrho \gamma_{1i} \quad (i = 1, 2, \dots, m),</mrow>
+            </md>
+            where <m>\varrho</m> runs through the series of marks of the <m>GF[p^r]</m>;
+            etc.
+        </p>
+    </section>
+
+    <!-- Original: § 70 -->
+    <section xml:id="ch4-art-70">
+        <title/>
+        <p>
+            If the <m>p^m</m> marks <m>c_1 \lambda_1 + \cdots + c_m \lambda_m</m> of the
+            additive-group <m>[\lambda_1, \dots, \lambda_m]</m> of rank <m>m</m> with
+            respect to the <m>GF[p]</m> are multiplied by any particular mark
+            <m>\mu \neq 0</m> of the <m>GF[p^n]</m>, the resulting <m>p^m</m> marks
+            constitute the additive-group
+            <md>
+                <mrow>\mu [\lambda_1, \dots, \lambda_m] \equiv [\mu \lambda_1, \dots, \mu \lambda_m]</mrow>
+            </md>
+            likewise of rank <m>m</m> with respect to the <m>GF[p]</m>. We will say that
+            <m>[\mu \lambda_1, \dots, \mu \lambda_m]</m> is derived from
+            <m>[\lambda_1, \dots, \lambda_m]</m> by multiplication by <m>\mu</m>. In
+            particular, we seek those multipliers <m>\mu = \varkappa</m> which do not alter
+            <m>[\lambda_1, \dots, \lambda_m]</m>, such a mark being called <em>a multiplier
+            of the additive-group</em> <m>[\lambda_1, \dots, \lambda_m]</m>. If
+            <m>\varkappa_1</m> and <m>\varkappa_2</m> be multipliers, then will evidently the
+            product <m>\varkappa_1 \varkappa_2</m> be a multiplier. To prove that
+            <m>\mu \equiv \varkappa_1 + \varkappa_2</m> will also be a multiplier, we
+            observe first that <m>[\mu \lambda_1, \dots, \mu \lambda_m]</m> is an
+            additive-group included within <m>[\lambda_1, \dots, \lambda_m]</m>, since
+            <m>\varkappa_1</m> and <m>\varkappa_2</m> are multipliers of the latter, and
+            further that it is of rank <m>m</m> if <m>\mu \neq 0</m>. Hence
+            <m>\varkappa_1 + \varkappa_2</m> is a multiplier unless it be zero. Hence the
+            multipliers <m>\varkappa</m> together with the mark zero constitute an
+            additive, as well as a multiplicative, group and therefore constitute a Galois
+            Field <m>GF[p^k]</m> included within
+            <!-- page 51 (PDF 67) -->
+            the fundamental <m>GF[p^n]</m>. It is called <em>the multiplier Galois
+            Field</em> of the additive-group <m>[\lambda_1, \dots, \lambda_m]</m>. Every
+            <!-- The prime of k' is covered by a blot (zoom p67kp); read k' from the next sentence -->
+            <m>GF[p^{k'}]</m> included within the <m>GF[p^k]</m> is called <em>a multiplier
+            Galois Field</em> of the additive-group. By § 23<!-- XREF: ch2, § 23 -->,
+            <m>k'</m> is a divisor of <m>k</m> and <m>k</m> a divisor of <m>n</m>.
+        </p>
+        <!-- Original: unlabelled statement set in italics (§ 70), followed by "In proof," -->
+        <theorem xml:id="ch4-thm-70">
+            <statement>
+                <p>
+                    The additive-group <m>[\lambda_1, \dots, \lambda_m]</m> of rank <m>m</m>
+                    with respect to the <m>GF[p]</m> may be exhibited as an additive-group
+                    <m>[\lambda'_1, \dots, \lambda'_{m'}]</m> of rank <m>m' = m/k'</m> with
+                    respect to any multiplier <m>GF[p^{k'}]</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In proof, let <m>\gamma_1, \gamma_2, \dots, \gamma_{m'}</m> run independently
+            through the series of marks of the <m>GF[p^{k'}]</m>. Taking <m>\lambda'_1</m>
+            to be any particular mark <m>\lambda \neq 0</m> in
+            <m>[\lambda_1, \dots, \lambda_m]</m>, the <m>p^{k'}</m> marks
+            <m>\gamma_1 \lambda'_1</m> are all distinct and all belong to
+            <m>[\lambda_1, \dots, \lambda_m]</m>. Taking <m>\lambda'_2</m> any mark in
+            <m>[\lambda_1, \dots, \lambda_m]</m> different from the
+            <m>\gamma_1 \lambda'_1</m>, the <m>p^{2k'}</m> marks
+            <m>\gamma_1 \lambda'_1 + \gamma_2 \lambda'_2</m> are all distinct and all belong
+            to <m>[\lambda_1, \dots, \lambda_m]</m>. Proceeding similarly, we obtain
+            ultimately a set of <m>p^{m'k'}</m> distinct marks
+            <m>\gamma_1 \lambda'_1 + \gamma_2 \lambda'_2 + \cdots + \gamma_{m'} \lambda'_{m'}</m>
+            giving all the marks of <m>[\lambda_1, \dots, \lambda_m]</m>. In particular,
+            <m>p^m = p^{k'm'}</m>, so that <m>k'</m> divides <m>m</m>.
+        </p>
+        <!-- Original: Corollary I. (§ 70), no dash; statement set upright -->
+        <corollary xml:id="ch4-cor-70-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    Since <m>k</m> is a particular <m>k'</m>, <m>k</m> divides <m>m</m>.
+                </p>
+            </statement>
+        </corollary>
+        <!-- Original: Corollary II. (§ 70), no dash; statement set upright -->
+        <corollary xml:id="ch4-cor-70-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    Within the <m>GF[p^n]</m> the number <m>A(p, n, m, k)</m> of
+                    additive-groups of rank <m>m</m> with respect to the <m>GF[p]</m> which
+                    have the <m>GF[p^k]</m> as <em>a</em> multiplier Galois Field equals the
+                    total number of additive-groups of rank <m>m/k</m> with respect to the
+                    <m>GF[p^k]</m>:
+                    <md>
+                        <mrow>A(p, n, m, k) = \frac{(p^n - 1)(p^n - p^k)(p^n - p^{2k}) \dots (p^n - p^{m-k})}{(p^m - 1)(p^m - p^k)(p^m - p^{2k}) \dots (p^m - p^{m-k})}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 71 -->
+    <section xml:id="ch4-art-71">
+        <title/>
+        <!-- The statement of § 71 is set upright, with no heading: kept as a paragraph -->
+        <p>
+            If <m>k</m> be a divisor of <m>m</m> and <m>n</m> and if
+            <m>h_1, h_2, \dots, h_t</m> are the prime factors occurring in both <m>m</m> and
+            <m>n</m> to a higher power than in <m>k</m>, there are in the <m>GF[p^n]</m>
+            exactly
+            <md>
+                <mrow>A(p, n, m, k) - \sum_{i=1}^{t} A(p, n, m, k h_i) + \sum_{i, j}^{1, \dots, t} A(p, n, m, k h_i h_j) - \cdots</mrow>
+                <mrow>\qquad\qquad + (-1)^t A(p, n, m, k h_1 \dots h_t)</mrow>
+            </md>
+            additive-groups of rank <m>m</m> with respect to the <m>GF[p]</m> which have
+            the <m>GF[p^k]</m> as <em>the</em> multiplier Galois Field.
+        </p>
+        <p>
+            Indeed, from the <m>A(p, n, m, k)</m> additive-groups having the
+            <m>GF[p^k]</m> as <em>a</em> multiplier Galois Field, we must eliminate those
+            having a larger multiplier Galois Field. It suffices to eliminate those having
+            the <m>GF[p^{kh_i}]</m>, for <m>i = 1, 2, \dots</m>, or <m>t</m>, as <em>a</em>
+            multiplier Galois Field. But the <m>A(p, n, m, kh_1)</m> additive-groups with
+            the <m>GF[p^{kh_1}]</m> and the <m>A(p, n, m, kh_2)</m> additive-groups with
+            the <m>GF[p^{kh_2}]</m> are not distinct but have in common
+            <m>A(p, n, m, kh_1 h_2)</m> additive-groups each with the
+            <m>GF[p^{kh_1 h_2}]</m> as <em>a</em> multiplier Galois Field. By this
+            principle, we readily determine the number of distinct additive-groups among
+            the sets of <m>A(p, n, m, kh_i)</m> with the <m>GF[p^{kh_i}]</m> as multiplier
+            Galois Fields. Subtracting this number from <m>A(p, n, m, k)</m>, we obtain the
+            required number.
+        </p>
+    </section>
+
+    <!-- page 52 (PDF 68) -->
+    <!-- Original: § 72 -->
+    <section xml:id="ch4-art-72">
+        <title/>
+        <!-- Original: Theorem (§ 72), run-in "Theorem." with no dash -->
+        <theorem xml:id="ch4-thm-72">
+            <statement>
+                <p>
+                    The marks <m>\lambda_1, \lambda_2, \dots, \lambda_m</m> of the
+                    <m>GF[p^{nm}]</m> are linearly independent with respect to the
+                    <m>GF[p^n]</m> if and only if the following
+                    determinant<!-- Original: footnote 1) --><fn xml:id="ch4-fn-moore-determinant">Its decomposition into linear factors is given by Moore, <articletitle>A two-fold generalization of Fermat's theorem</articletitle>, <pubtitle>Bull. Amer. Math. Soc.</pubtitle>, vol. 2 (1896).</fn>
+                    is not zero in the <m>GF[p^{nm}]</m>:
+                    <md>
+                        <mrow>\left| \lambda_j^{p^{ni}} \right| \equiv \begin{vmatrix} \lambda_1 \amp \lambda_2 \amp \dots\dots\ \lambda_m \\ \lambda_1^{p^n} \amp \lambda_2^{p^n} \amp \dots\dots\ \lambda_m^{p^n} \\ \lambda_1^{p^{2n}} \amp \lambda_2^{p^{2n}} \amp \dots\dots\ \lambda_m^{p^{2n}} \\ \cdots \amp \cdots \amp \cdots\cdots\cdots \\ \lambda_1^{p^{n(m-1)}} \amp \lambda_2^{p^{n(m-1)}} \amp \dots\ \lambda_m^{p^{n(m-1)}} \end{vmatrix}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            First, if <m>\lambda_1, \lambda_2, \dots, \lambda_m</m> be linearly dependent,
+            i. e., if a relation
+            <md>
+                <mrow>\gamma_1 \lambda_1 + \gamma_2 \lambda_2 + \cdots + \gamma_m \lambda_m = 0</mrow>
+            </md>
+            holds, the coefficients <m>\gamma_j</m> being marks of the <m>GF[p^n]</m> not
+            all zero, then will the determinant <m>|\lambda|</m> vanish.
+        </p>
+        <p>
+            Secondly, if the determinant vanish, set
+            <md>
+                <mrow>\lambda_i \equiv \sum_{j=0}^{m-1} \mu_{ij} R^j \quad (i = 1, 2, \dots, m),</mrow>
+            </md>
+            where <m>R</m> is a primitive root of the <m>GF[p^{nm}]</m> and therefore
+            satisfies an equation of degree <m>m</m> belonging to and irreducible in the
+            <m>GF[p^n]</m>, and where the <m>\mu_{ij}</m> belong to the latter field. Then
+            <md>
+                <mrow>\left| \lambda_j^{p^{ni}} \right| = \left| \mu_{ij} \right| \cdot \left| R^{j p^{ni}} \right| \quad (j = 1, \dots, m;\ i = 0, \dots, m - 1),</mrow>
+            </md>
+            where the determinant in <m>R</m>, when written in full,
+            is<!-- Original: footnote 2) --><fn xml:id="ch4-fn-baltzer">Baltzer, <pubtitle>Determinanten</pubtitle>, p. 85.</fn>
+            <md>
+                <mrow>\begin{vmatrix} 1 \amp 1 \amp \dots\ 1 \\ R \amp R^{p^n} \amp \dots\ R^{p^{n(m-1)}} \\ R^2 \amp R^{2p^n} \amp \dots\ R^{2p^{n(m-1)}} \\ \cdots \amp \cdots \amp \cdots\cdots\cdots \\ R^{m-1} \amp R^{(m-1)p^n} \amp \dots\ R^{(m-1)p^{n(m-1)}} \end{vmatrix} \equiv \prod_{\substack{s, t \\ s \gt t}}^{0, \dots, m-1} \left(R^{p^{ns}} - R^{p^{nt}}\right)</mrow>
+            </md>
+            and therefore is not zero in the <m>GF[p^{nm}]</m>. Hence, if
+            <m>|\lambda| = 0</m>, then must <m>|\mu| = 0</m>, so that between the
+            <m>\lambda_i</m> exists a linear relation with coefficients belonging to the
+            <m>GF[p^n]</m> and not all zero.
+        </p>
+    </section>
+
+    <!-- Original: § 73 -->
+    <section xml:id="ch4-art-73">
+        <title/>
+        <p>
+            If <m>\lambda</m> be a mark of the <m>GF[p^{nm}]</m>, the marks
+            <md>
+                <mrow>\lambda, \quad \lambda^{p^n}, \quad \lambda^{p^{2n}}, \dots, \lambda^{p^{n(m-1)}} \quad (\lambda^{p^{nm}} = \lambda)</mrow>
+            </md>
+            are said to be <em>conjugate with respect to the</em> <m>GF[p^n]</m>. Any
+            symmetric function of them is unaltered upon being raised to the power
+            <m>p^n</m> and
+            <!-- page 53 (PDF 69) -->
+            hence belongs to the <m>GF[p^n]</m>. Hence the <m>m</m> conjugate marks are the
+            roots of an equation of degree <m>m</m> with coefficients in the
+            <m>GF[p^n]</m>.
+        </p>
+        <p>
+            By § 31<!-- XREF: ch3, § 31 -->, the roots of an equation of degree <m>m</m>
+            belonging to and irreducible in the <m>GF[p^n]</m> are conjugate with respect
+            to the <m>GF[p^n]</m>.
+        </p>
+        <p>
+            In particular, the marks <m>A</m>, <m>A^{p^n}</m> of the <m>GF[p^{2n}]</m> are
+            conjugate with respect to the <m>GF[p^n]</m>. The conjugate <m>A^{p^n}</m> of
+            <m>A</m> will be designated by <m>\bar{A}</m>. Evidently <m>\bar{A} = A</m> if,
+            and only if, <m>A</m> belongs to the <m>GF[p^n]</m>. The following relations
+            are proven at once:
+            <!-- The bar over "BA" is one bar over both letters, as over "AB" (zoom p69bar) -->
+            <md>
+                <mrow>\overline{AB} = \bar{A} \cdot \bar{B} = \overline{BA}, \quad \overline{A^t} = (\bar{A})^t, \quad \overline{A + B} = \bar{A} + \bar{B}, \quad \overline{(A/B)} = \bar{A}/\bar{B}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 74 -->
+    <section xml:id="ch4-art-74">
+        <title/>
+        <!-- Original: § 74, run-in italic heading "Newton's identities." followed by an italic statement -->
+        <theorem xml:id="ch4-thm-74">
+            <title>Newton's identities</title>
+            <statement>
+                <p>
+                    If <m>S_t</m> denote the sum of the <m>t^{\text{th}}</m> powers of the
+                    roots of the equation
+                    <md>
+                        <mrow>f(x) \equiv x^m + a_1 x^{m-1} + a_2 x^{m-2} + \cdots + a_{m-1} x + a_m = 0,</mrow>
+                    </md>
+                    in which the coefficients <m>a_i</m> belong to the <m>GF[p^n]</m>, then
+                    <!-- Original: 40), printed against the third line -->
+                    <md>
+                        <mrow>0 = S_1 + a_1</mrow>
+                        <mrow>0 = S_2 + a_1 S_1 + 2a_2</mrow>
+                        <mrow xml:id="ch4-eq-40" number="yes">0 = S_3 + a_1 S_2 + a_2 S_1 + 3a_3</mrow>
+                        <mrow>\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                        <mrow>0 = S_{m-1} + a_1 S_{m-2} + a_2 S_{m-3} + \cdots + a_{m-2} S_1 + (m - 1) a_{m-1}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            These identities follow as in algebra upon equating the coefficients of like
+            powers of <m>x</m> in the following identity, in which
+            <m>\alpha_1, \dots, \alpha_m</m> are the roots of <m>f(x) = 0</m>:
+            <!-- Original: 41), printed against the first line -->
+            <md>
+                <mrow xml:id="ch4-eq-41" number="yes">f'(x) \equiv \sum_{i=1}^{m} \frac{f(x)}{x - \alpha_i} = m x^{m-1} + (m - 1) a_1 x^{m-2}</mrow>
+                <mrow>\qquad\qquad + (m - 2) a_2 x^{m-3} + \cdots + a_{m-1}.</mrow>
+            </md>
+        </p>
+        <p>
+            This identity, evidently true for <m>m = 1</m>, may be proven by simple
+            induction<!-- Original: footnote 1) --><fn xml:id="ch4-fn-derivatives">Since equations in the <m>GF[p^n]</m> are not algebraic identities, we avoid the consideration of derivatives. We might, however, employ Weber's definition (<pubtitle>Algebra</pubtitle>, I, § 13) of the derivatives of a polynomial in <m>x</m> for the derivatives up to the <m>p^{\text{th}}</m>, but not for the higher derivatives on account of the denominators <m>\Pi(m)</m>.</fn>.
+            Supposing it true for a particular <m>m</m>, we have proven it true for the
+            value <m>m + 1</m>. Let
+            <md>
+                <mrow>F(x) \equiv f(x) \cdot (x - \alpha_{m+1}) \equiv x^{m+1} + (a_1 - \alpha_{m+1}) x^m + (a_2 - a_1 \alpha_{m+1}) x^{m-1} + \cdots</mrow>
+                <mrow>\qquad\qquad + (a_m - a_{m-1} \alpha_{m+1}) x - a_m \alpha_{m+1}.</mrow>
+            </md>
+            Multiplying <xref ref="ch4-eq-41" text="custom">41)</xref> by
+            <m>x - \alpha_{m+1}</m> and adding <m>f(x)</m> to the left member and
+            <!-- As printed: "te" for "the" (zoom p69te) -->
+            <m>x^m + \cdots + a_m</m> to te right member, we find
+            <md>
+                <mrow>\sum_{i=1}^{m} \frac{F(x)}{x - \alpha_i} + \frac{F(x)}{x - \alpha_{m+1}} = (m + 1) x^m + m(a_1 - \alpha_{m+1}) x^{m-1}</mrow>
+                <mrow>\qquad + (m - 1)(a_2 - a_1 \alpha_{m+1}) x^{m-2} + \cdots + 2(a_{m-1} - a_{m-2} \alpha_{m+1}) x</mrow>
+                <mrow>\qquad + (a_m - a_{m-1} \alpha_{m+1}).</mrow>
+            </md>
+            <!-- page 54 (PDF 70) -->
+            Hence if <xref ref="ch4-eq-41" text="custom">41)</xref> be true for
+            <m>f(x) = 0</m> with the roots <m>\alpha_1, \dots, \alpha_m</m>, a like formula
+            is true for the equation <m>F(x) = 0</m> with the roots
+            <m>\alpha_1, \dots, \alpha_m, \alpha_{m+1}</m>.
+        </p>
+        <p>
+            Forming the sums
+            <md>
+                <mrow>\sum_{i=1}^{m} f(\alpha_i), \quad \sum_{i=1}^{m} \alpha_i f(\alpha_i), \quad \sum_{i=1}^{m} \alpha_i^2 f(\alpha_i), \quad \dots</mrow>
+            </md>
+            we derive the new identities,
+            <!-- Original: 42), printed against the second line -->
+            <md>
+                <mrow>0 = S_m + a_1 S_{m-1} + a_2 S_{m-2} + \cdots + m a_m,</mrow>
+                <mrow xml:id="ch4-eq-42" number="yes">0 = S_{m+1} + a_1 S_m + a_2 S_{m-1} + \cdots + a_m S_1,</mrow>
+                <mrow>0 = S_{m+2} + a_1 S_{m+1} + a_2 S_m + \cdots + a_m S_2,</mrow>
+                <mrow>\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+            </md>
+        </p>
+        <!-- Original: Corollary (§ 74), run-in "Corollary. —"; its statement is set upright on the page -->
+        <corollary xml:id="ch4-cor-74">
+            <statement>
+                <p>
+                    If <m>f(x) = 0</m> have a double root <m>\alpha</m>, the right member of
+                    <xref ref="ch4-eq-41" text="custom">41)</xref> must vanish for
+                    <m>x = \alpha</m>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 75 -->
+    <section xml:id="ch4-art-75">
+        <title/>
+        <!-- Original: Theorem (§ 75), run-in "Theorem. —" -->
+        <theorem xml:id="ch4-thm-75">
+            <statement>
+                <p>
+                    If <m>t</m> be a positive integer and
+                    <m>u_0, u_1, \dots, u_{p^n-1}</m> denote the marks of the
+                    <m>GF[p^n]</m>, then
+                    <!-- Original: 43) -->
+                    <md>
+                        <mrow xml:id="ch4-eq-43" number="yes">\sum_{i=0}^{p^n-1} u_i^t = \begin{cases} \phantom{-}0 \amp \textit{for } t \lt p^n - 1 \\ -1 \amp \textit{for } t = p^n - 1. \end{cases}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In fact, the marks <m>u_i</m> are the roots in the <m>GF[p^n]</m> of the
+            equation
+            <md>
+                <mrow>x^{p^n} - x = 0.</mrow>
+            </md>
+            Applying to the latter the identities
+            <xref ref="ch4-eq-40" text="custom">40)</xref>, we find
+            <md>
+                <mrow>S_i = 0 \quad (i = 1, 2, \dots, p^n - 2), \quad S_{p^n-1} - (p^n - 1) = 0.</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
