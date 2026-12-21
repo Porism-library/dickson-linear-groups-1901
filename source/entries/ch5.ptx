@@ -289,7 +289,7 @@
         </p>
         <p>
             If <xref ref="ch5-eq-49" text="custom">49)</xref> be irreducible in the
-            <m>GF[p^n]</m>, we have (§ 31, corollary<!-- XREF: ch3, § 31, corollary (ch3-art-31) -->)
+            <m>GF[p^n]</m>, we have (<xref ref="ch3-cor-31" text="custom">§ 31, corollary</xref>)
             <md>
                 <mrow>Y_2^{p^n} = Y_1, \quad Y_1^{p^n} = Y_2,</mrow>
             </md>
@@ -316,7 +316,7 @@
         <!-- Original: Remark 1. — -->
         <remark xml:id="ch5-rem-82-1">
             <p>
-                We have shown in § 37<!-- XREF: ch3, § 37 (ch3-art-37) --> that
+                We have shown in <xref ref="ch3-art-37" text="custom">§ 37</xref> that
                 <m>\Phi_{2^i-1}(\xi, 1)</m> completely decomposes in the <m>GF[p^n]</m> into
                 linear factors, if <m>p^n = 2^i t - 1</m>, <m>t</m> odd and <m>i \gt 1</m>.
             </p>
