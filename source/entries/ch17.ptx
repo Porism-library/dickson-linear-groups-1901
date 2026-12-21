@@ -1,8 +1,2018 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XII. Subgroups of the linear fractional group LF(2, p^n) -->
 <chapter xml:id="ch17" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Subgroups of the linear fractional group LF(2, p^n)</title>
-    <p>
-        Not yet transcribed (printed pages 260-287).
-    </p>
+    <!-- page 260 (PDF 276) -->
+    <!-- The heading prints "SUBGROUPS OF THE LINEAR FRACTIONAL GROUP LF (2, p^n).2)"; its footnote hangs on the first words of § 239, since a title can hold no footnote -->
+    <title>Subgroups of the linear fractional group <m>LF(2, p^n)</m></title>
+    <!-- The running head prints "SUBGROUPS OF THE LINEAR FRACTIONAL GROUP LF(2, p^n)." (p. 261) -->
+    <shorttitle>Subgroups of the linear fractional group LF(2, pⁿ)</shorttitle>
+
+    <!-- Original: § 239 -->
+    <section xml:id="ch17-art-239">
+        <title/>
+        <p>
+            In<!-- Original: footnote 2) on the chapter heading --><fn xml:id="ch17-fn-heading">Moore, <pubtitle>Mathematical Papers Chicago Congress of 1893</pubtitle>, pp. 208<mdash/>242, <pubtitle>Math. Ann.</pubtitle>, vol. 55 (56?); Wiman, <pubtitle>Sweedish Acad.</pubtitle>, vol. 25 (1899), pp. 1<mdash/>47; Burnside, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 25 (1894), p. 132. The work of Galois, Mathieu and Gierster is cited in the exposition for <m>n = 1</m> in Klein-Fricke, <pubtitle>Modulfunctionen</pubtitle> I, p. 411 and pp. 419<mdash/>491.</fn>
+            § 108<!-- XREF: ch6, § 108 --> was defined the group of linear fractional
+            substitutions
+            <md>
+                <mrow>S\colon \qquad z' = \frac{\alpha z + \beta}{\gamma z + \delta} \qquad (\Delta \equiv \alpha \delta - \beta \gamma \neq 0)</mrow>
+            </md>
+            on an arbitrary variable <m>z</m> with coefficients in the <m>GF[p^n]</m>. We
+            proceed to represent it as a permutation-group on <m>p^n + 1</m> letters. Suppose
+            <m>z</m> runs through the series of marks of the <m>GF[p^n]</m>. For
+            <m>\gamma = 0</m>, <m>z'</m> will also run through the series of marks. For
+            <m>\gamma \neq 0</m>, the value <m>z = -\delta/\gamma</m> gives
+            <m>z' = \frac{-\Delta/\gamma}{0}</m>, so that <m>z'</m> can not be determined as
+            a mark of the field. We may, however, obtain a set of elements which are merely
+            permuted by <m>S</m> by adjoining to the series of marks a new element
+            <m>\infty \equiv \frac{\mu}{0}</m>, necessarily the same for every mark
+            <m>\mu \neq 0</m>, since <m>\frac{1}{0} \equiv \frac{\mu \cdot 1}{\mu \cdot 0} = \frac{\mu}{0}</m>,
+            and assumed to combine with the marks <m>\lambda \neq 0</m> of the field
+            according to the laws
+            <md>
+                <mrow>\infty + \lambda = \lambda + \infty = \infty, \quad \lambda \infty = \infty \lambda = \infty, \quad \lambda/\infty = 0, \quad \infty/\lambda = \infty,</mrow>
+            </md>
+            while the indeterminate fraction
+            <m>\frac{\alpha \infty + \beta}{\gamma \infty + \delta}</m> is assumed to equal
+            <m>\alpha/\gamma</m>. Setting henceforth <m>s \equiv p^n</m>, the group
+            <m>LF(2, s)</m> of linear fractional substitutions of determinant unity in the
+            <m>GF[s]</m> may therefore be
+            <!-- page 261 (PDF 277) -->
+            represented concretely as a permutation-group <m>G_{M(s)}^{s+1}</m> on
+            <m>s + 1</m> letters and having the order
+            <!-- Original: 247) -->
+            <md>
+                <mrow xml:id="ch17-eq-247" number="yes">M(s) \equiv \frac{s (s^2 - 1)}{2;\, 1} \quad (2;\ 1 \text{ according as } p \gt 2;\ p = 2).</mrow>
+            </md>
+            The group of all substitutions <m>S</m> has the order <m>(2;\, 1)\, M(s)</m>. For
+            <m>p \gt 2</m>, it may be represented as a permutation-group
+            <m>G_{2 M(s)}^{s+1}</m>. For <m>p = 2</m>, it is the former group.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 239) -->
+        <theorem xml:id="ch17-thm-239-doubly-transitive">
+            <statement>
+                <p>
+                    The group <m>G_{M(s)}^{s+1}</m> is doubly transitive.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            It is only necessary to prove that a substitution <m>T</m> with coefficients in
+            the field and of determinant unity may be found which will replace two arbitrary
+            distinct elements <m>\rho</m>, <m>\sigma</m> by the elements <m>0</m>,
+            <m>\infty</m>. If both <m>\rho</m> and <m>\sigma</m> are marks of the field, we
+            may take as <m>T</m>
+            <md>
+                <mrow>z' = \frac{\kappa (z - \rho)}{z - \sigma}, \quad \kappa \equiv \frac{1}{\rho - \sigma}.</mrow>
+            </md>
+            If <m>\rho</m> is a mark and <m>\sigma = \infty</m>, we may take <m>T</m> to be
+            <m>z' = z - \rho</m>.
+        </p>
+        <p>
+            The inverse of <m>S \equiv \left(\frac{\alpha,\ \beta}{\gamma,\ \delta}\right)</m>
+            of determinant unity is
+            <m>S^{-1} \equiv \left(\frac{\delta,\ -\beta}{-\gamma,\ \alpha}\right)</m>, so that
+            <m>S</m> is of period two if and only if <m>\alpha + \delta = 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 240 -->
+    <section xml:id="ch17-art-240">
+        <title/>
+        <p>
+            A substitution <m>S</m>, not the identity, of the group
+            <m>G_{M(s)}^{s+1}</m> leaves fixed at most two elements. The fixed elements are
+            given by the equation
+            <!-- Original: 248) -->
+            <md>
+                <mrow xml:id="ch17-eq-248" number="yes">\gamma z^2 + (\delta - \alpha) z - \beta = 0.</mrow>
+            </md>
+            By § 15<!-- XREF: ch1, § 15 -->, it has at most two roots in the field
+            <m>GF[s]</m> unless <m>\gamma = \beta = 0</m>, <m>\alpha = \delta</m>, when
+            <m>S</m> is the identity. Now <m>S</m> leaves <m>\infty</m> fixed only when
+            <m>\infty = \alpha/\gamma</m>, whence <m>\gamma = 0</m>. The other fixed elements
+            are given by <m>(\delta - \alpha) z - \beta = 0</m>, which, for
+            <m>S \neq I</m>, is satisfied only by <m>z = \infty</m> or <m>z =</m> mark
+            according as <m>\delta - \alpha = 0</m> or <m>\neq 0</m>.
+        </p>
+        <p>
+            If <m>S</m> leaves fixed two distinct elements <m>z_1</m> and <m>z_2</m>, it can
+            be transformed by a suitably chosen substitution <m>T</m> of the group into a
+            substitution with the fixed elements <m>0</m> and <m>\infty</m>, having therefore
+            the form
+            <md>
+                <mrow>\Sigma\colon \qquad z' = \frac{a z}{b} \qquad (a b = 1).</mrow>
+            </md>
+            Its period is a divisor of <m>\frac{1}{2} (p^n - 1)</m> or <m>p^n - 1</m>
+            according as <m>p \gt 2</m> or <m>p = 2</m>.
+        </p>
+        <p>
+            If <m>S</m> leaves fixed a single element <m>z_1 \equiv z_2</m>, it can be
+            transformed into
+            <md>
+                <mrow>z' = z + \beta \qquad (\beta \text{ in field})</mrow>
+            </md>
+            leaving fixed the single element <m>\infty</m>. Its period is therefore
+            <m>p</m>. But the condition for a double root of
+            <xref ref="ch17-eq-248" text="custom">248)</xref> is
+            <!-- No period is printed after "= 4" -->
+            <m>(\alpha + \delta)^2 = 4</m>
+        </p>
+        <p>
+            If <m>S</m> leaves no element fixed, the quadratic
+            <xref ref="ch17-eq-248" text="custom">248)</xref> is irreducible in the
+            <m>GF[p^n]</m>. By the corollary of § 31<!-- XREF: ch3, § 31, Corollary -->, its
+            roots <m>z_1</m> and <m>z_2</m> are
+            <!-- page 262 (PDF 278) -->
+            marks of the <m>GF[p^{2 n}]</m> conjugate with respect to the <m>GF[p^n]</m>.
+            Now <m>S</m> multiplies the function <m>(z - z_1) \div (z - z_2)</m> by the
+            constant <m>a/b</m>, where
+            <md>
+                <mrow>a \equiv \alpha - \gamma z_1, \quad b \equiv \alpha - \gamma z_2.</mrow>
+            </md>
+            The product <m>a b</m> reduces to <m>\alpha \delta - \beta \gamma = 1</m>. Also
+            <m>a</m> and <m>b</m> are conjugate (§ 73<!-- XREF: ch4, § 73 -->). Hence
+            <md>
+                <mrow>a^{-1} = b = a^{p^n}, \quad a^{p^n + 1} = 1.</mrow>
+            </md>
+            Hence <m>S</m> can be transformed into a substitution of the form
+            <m>\Sigma</m>, whose period is a divisor of <m>\frac{1}{2} (p^n + 1)</m> or
+            <m>p^n + 1</m> according as <m>p \gt 2</m> or <m>p = 2</m>.
+        </p>
+        <p>
+            In particular, the substitutions of period <m>p</m> are characterized by the
+            invariant <m>(\alpha + \delta)^2 = 4</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 241 -->
+    <section xml:id="ch17-art-241">
+        <!-- The article opens with an italic run-in heading, set here as its title -->
+        <title>Commutative subgroups of order <m>p^n</m></title>
+        <p>
+            The substitutions
+            <md>
+                <mrow>S_\mu \equiv \left(\frac{1,\ \mu}{0,\ 1}\right), \qquad \mu \text{ in the } GF[p^n],</mrow>
+            </md>
+            form a commutative subgroup <m>G_s^{(\infty)}</m> of order <m>s \equiv p^n</m>,
+            containing all the substitutions of <m>G_{M(s)}</m> leaving the single element
+            <m>\infty</m> fixed and containing no other substitutions. Each of its
+            substitutions except the identity is of period <m>p</m>. Hence there are
+            <m>(p^n - 1)/(p - 1)</m> cyclic subgroups <m>G_p</m> of order <m>p</m> in the
+            <m>G_s^{(\infty)}</m>. To determine the conjugacy of these substitutions and
+            subgroups under <m>G_{M(s)}</m>, we transform <m>S_\mu</m> <m>(\mu \neq 0)</m> by
+            <m>V = \left(\frac{\alpha,\ \beta}{\gamma,\ \delta}\right)</m> and (see formula of
+            composition at end of § 108<!-- XREF: ch6, § 108 -->) obtain the
+            substitution<!-- Original: footnote 1) --><fn xml:id="ch17-fn-order-factors">This order of the factors of a product is employed by Wiman, the reverse order by Moore.</fn>
+            <md>
+                <mrow>V^{-1} S_\mu V = \left(\frac{1 - \alpha \gamma \mu,\ \ \alpha^2 \mu}{-\gamma^2 \mu,\ \ 1 + \alpha \gamma \mu}\right).</mrow>
+            </md>
+            This substitution belongs to <m>G_s^{(\infty)}</m> if, and only if,
+            <m>\gamma = 0</m>, when it becomes <m>S_{\alpha^2 \mu}</m>. In particular,
+            <m>S_\mu</m> is transformed into itself only by the substitutions
+            <m>\left(\frac{1,\ \beta}{0,\ 1}\right)</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 241) -->
+        <theorem xml:id="ch17-thm-241-self-conjugate">
+            <statement>
+                <p>
+                    Within <m>G_{M(s)}</m> any substitution <m>S_\mu</m> <m>(\mu \neq 0)</m> is
+                    self-conjugate in exactly the <m>G_s^{(\infty)}</m>, while the
+                    <m>G_s^{(\infty)}</m> is self-conjugate in exactly the
+                    <m>G_{\frac{s (s-1)}{2;\, 1}}^{(\infty)}</m> composed of all the
+                    substitutions leaving the element <m>\infty</m> invariant, viz.,
+                    <m>\left(\frac{\alpha,\ \beta}{0,\ \alpha^{-1}}\right)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            As to the order of the latter group, <m>\beta</m> may be any mark of the
+            <m>GF[p^n]</m> and <m>\alpha</m> any mark <m>\neq 0</m>; but <m>-\alpha</m>,
+            <m>-\beta</m> gives the same substitution as <m>+\alpha</m>, <m>+\beta</m>.
+        </p>
+        <!-- page 263 (PDF 279) -->
+        <p>
+            Within <m>G_{M(s)}</m>, <m>S_\mu</m> is conjugate only with the substitutions
+            <m>S_{\alpha^2 \mu}</m>. Hence the <m>s - 1</m> substitutions, not the identity,
+            of <m>G_s^{(\infty)}</m> are all conjugate if <m>p = 2</m>, but separate into two
+            sets of <m>\frac{1}{2} (s - 1)</m> conjugate substitutions if <m>p \gt 2</m>. The
+            <m>p - 1</m> substitutions of a cyclic group <m>G_p</m> generated by
+            <m>S_\mu</m> belong half to one and half to the other set if <m>p \gt 2</m> and
+            <m>n</m> be odd, but all belong to the same set if <m>n</m> be even
+            (§ 62<!-- XREF: ch4, § 62 -->).
+        </p>
+        <p>
+            In place of <m>\infty</m> the fixed element may be any one of the <m>p^n</m>
+            marks of the <m>GF[p^n]</m>. Since <m>G_{M(s)}</m> permutes the <m>p^n + 1</m>
+            elements <m>\kappa</m> transitively, it contains <m>p^n + 1</m> conjugate
+            commutative groups <m>G_s^{(\kappa)}</m>. This result also follows from the
+            numerical identity
+            <md>
+                <mrow>\frac{s (s^2 - 1)}{2;\, 1} \div \frac{s (s - 1)}{2;\, 1} = s + 1 \equiv p^n + 1.</mrow>
+            </md>
+            Each <m>G_s^{(\kappa)}</m> is <em>defined</em> by any one of its substitutions
+            not the identity as <em>the</em> group in which that substitution is
+            self-conjugate. These <m>p^n + 1</m> groups have therefore no substitution in
+            common except the identity and contain in all <m>p^{2 n} - 1</m> distinct
+            substitutions of period <m>p</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 242 -->
+    <section xml:id="ch17-art-242">
+        <!-- The article opens with an italic run-in heading, set here as its title -->
+        <title>Cyclic subgroups of order <m>\frac{s - 1}{2;\, 1}</m></title>
+        <p>
+            If <m>\rho</m> be a primitive root of the <m>GF[p^n]</m>, the substitution
+            <md>
+                <mrow>P = \left(\frac{\rho,\ 0}{0,\ \rho^{-1}}\right)</mrow>
+            </md>
+            generates a cyclic group of order <m>\frac{1}{2} (p^n - 1)</m> if
+            <m>p \gt 2</m>, but of order <m>p^n - 1</m> if <m>p = 2</m>. It contains all the
+            substitutions
+            <md>
+                <mrow>\Sigma = \left(\frac{a,\ 0}{0,\ a^{-1}}\right) \qquad (a \text{ in the } GF[p^n]).</mrow>
+            </md>
+            Since it contains all the substitutions which leave fixed the elements
+            <m>\infty</m> and <m>0</m> and no other substitutions, it will be denoted by
+            <m>G_{\frac{s-1}{2;\, 1}}^{(\infty, 0)}</m>. Any new substitution transforming this
+            cyclic group into itself must interchange the elements <m>\infty</m> and
+            <m>0</m> and hence have the form
+            <md>
+                <mrow>B = \left(\frac{0,\ \beta}{-\beta^{-1},\ 0}\right).</mrow>
+            </md>
+            Inversely, every <m>B</m> transforms <m>\Sigma</m> into its reciprocal
+            <m>\Sigma^{-1}</m>. These <m>\frac{s - 1}{2;\, 1}</m> substitutions <m>B</m> of
+            period two together with the substitutions <m>\Sigma</m> form a
+            dihedron-group<!-- Original: footnote 1) --><fn xml:id="ch17-fn-dihedron">See the definition given in <xref ref="ch17-art-245" text="custom">§ 245</xref>.</fn>
+            <m>G_{2 \frac{s-1}{2;\, 1}}^{(\infty, 0)}</m>, which is the largest subgroup of
+            <m>G_{M(s)}</m> within which the above cyclic group is self-conjugate.
+        </p>
+        <!-- page 264 (PDF 280) -->
+        <p>
+            Since <m>\infty</m>, <m>0</m> form only one of the
+            <m>\frac{1}{2} p^n (p^n + 1)</m> pairs of the <m>p^n + 1</m> elements,
+            <m>G_{M(s)}</m> contains exactly <m>\frac{1}{2} p^n (p^n + 1)</m> conjugate
+            cyclic groups <m>G_{\frac{s-1}{2;\, 1}}^{(\kappa, \lambda)}</m>, each
+            self-conjugate in exactly a dihedron
+            <m>G_{2 \frac{s-1}{2;\, 1}}^{(\kappa, \lambda)}</m>. Each of these cyclic groups is
+            <em>defined</em> by any one of its substitutions not the identity as <em>the
+            largest</em> cyclic group containing that substitution. These
+            <m>\frac{1}{2} p^n (p^n + 1)</m> groups have therefore no substitution in common
+            except the identity and contain in all <m>\frac{1}{4} s (s + 1)(s - 3)</m> or
+            <m>\frac{1}{2} s (s + 1)(s - 2)</m> substitutions (not the identity) according as
+            <m>p \gt 2</m> or <m>p = 2</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 243 -->
+    <section xml:id="ch17-art-243">
+        <!-- The article opens with an italic run-in heading, set here as its title -->
+        <title>Cyclic subgroups of order <m>\frac{s + 1}{2;\, 1}</m></title>
+        <p>
+            By <xref ref="ch10-art-144" text="custom">§ 144</xref>, <m>LF(2, p^n)</m> is holoedrically isomorphic
+            with the group <m>H \equiv HO(2, p^{2 n})</m> of binary hyperorthogonal
+            substitutions of determinant unity in the <m>GF[p^{2 n}]</m> when taken
+            fractionally, viz.,
+            <md>
+                <mrow>V = \left(\frac{A,\ \ B}{-\bar{B},\ \ \bar{A}}\right) \qquad (A \bar{A} + B \bar{B} = 1),</mrow>
+            </md>
+            where <m>\bar{A} \equiv A^{p^n}</m> is the conjugate of <m>A</m> with respect to
+            the <m>GF[p^n]</m>. The reciprocal of <m>V</m> is, by
+            <xref ref="ch10-art-142" text="custom">§ 142</xref>,
+            <md>
+                <mrow>V^{-1} = \left(\frac{\bar{A},\ \ -B}{\bar{B},\ \ A}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>J</m> be a primitive root of <m>J^{p^n + 1} = 1</m>, so that
+            <m>\bar{J} = J^{-1}</m>, the following substitution of <m>H</m>,
+            <md>
+                <mrow>Q = \left(\frac{J,\ 0}{0,\ \bar{J}}\right)</mrow>
+            </md>
+            generates a cyclic group <m>G_{\frac{s+1}{2;\, 1}}</m> composed of the
+            substitutions
+            <md>
+                <mrow>Q^g = \left(\frac{J^g,\ 0}{0,\ \bar{J}^g}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            Any substitution <m>V</m> of <m>H</m> transforms <m>Q^g</m> into
+            <md>
+                <mrow>V^{-1} Q^g V = \left(\frac{A \bar{A} J^g + B \bar{B} \bar{J}^g,\ \ -A B (J^g - \bar{J}^g)}{-\bar{A} \bar{B} (J^g - \bar{J}^g),\ \ A \bar{A} \bar{J}^g + B \bar{B} J^g}\right).</mrow>
+            </md>
+            This substitution belongs to the cyclic group generated by <m>Q</m> if and only
+            if <m>A B = 0</m>. Two cases arise.
+        </p>
+        <p>
+            If <m>B = 0</m>, then <m>A \bar{A} = 1</m> so that
+            <m>V = \left(\frac{A,\ 0}{0,\ \bar{A}}\right)</m> belongs to the cyclic group and
+            evidently transforms every <m>Q^g</m> into itself.
+        </p>
+        <!-- page 265 (PDF 281) -->
+        <p>
+            If <m>A = 0</m>, then <m>B \bar{B} = 1</m>, so that
+            <m>V = \left(\frac{0,\ B}{-\bar{B},\ 0}\right)</m>. The latter transforms
+            <m>Q^g</m> into <m>\left(\frac{\bar{J}^g,\ 0}{0,\ J^g}\right) \equiv Q^{-g}</m>,
+            which is distinct from <m>Q^g</m> unless the latter be of period two.
+        </p>
+        <p>
+            The largest subgroup of <m>H</m> within which the cyclic group
+            <m>G_{\frac{s+1}{2;\, 1}}</m> is self-conjugate is therefore a dihedron-group of
+            order <m>2 \cdot \frac{s + 1}{2;\, 1}</m>. Hence <m>H</m>, and consequently also
+            <m>G_{M(s)}</m>, contains
+            <md>
+                <mrow>\frac{s (s^2 - 1)}{2;\, 1} \div 2\, \frac{s + 1}{2;\, 1} = \frac{1}{2} s (s - 1)</mrow>
+            </md>
+            cyclic groups conjugate with <m>G_{\frac{s+1}{2;\, 1}}</m>. Each of these is
+            <em>defined</em> by any substitution lying in it (the identity excepted) as
+            <em>the largest</em> cyclic group containing that substitution. The
+            <m>\frac{1}{2} s (s - 1)</m> groups have therefore only the identity in common and
+            contain in all <m>\frac{1}{4} s (s - 1)^2</m> or <m>\frac{1}{2} s^2 (s - 1)</m>
+            further substitutions according as <m>p \gt 2</m> or <m>p = 2</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 244 -->
+    <section xml:id="ch17-art-244">
+        <title/>
+        <p>
+            To verify that we have now enumerated all the individual operators of
+            <m>G_{M(s)}</m> and consequently all the largest cyclic subgroups, we note that
+            <md>
+                <mrow>1 + (s^2 - 1) + \frac{1}{4} s (s + 1)(s - 3) + \frac{1}{4} s (s - 1)^2 = \frac{1}{2} s (s^2 - 1), \quad p \gt 2;</mrow>
+                <mrow>1 + (s^2 - 1) + \frac{1}{2} s (s + 1)(s - 2) + \frac{1}{2} s^2 (s - 1) = s (s^2 - 1), \quad p = 2.</mrow>
+            </md>
+        </p>
+        <p>
+            It was shown that if any substitution <m>S</m> of a cyclic
+            <m>G_{\frac{s+1}{2;\, 1}}</m> be of period <m>\gt 2</m> (viz.,
+            <m>S \neq S^{-1}</m>), then <m>S</m> is transformed into itself by no substitutions
+            of <m>G_{M(s)}</m> other than those of the cyclic <m>G_{\frac{s+1}{2;\, 1}}</m>.
+            Hence the latter is the largest commutative subgroup of <m>G_{M(s)}</m> which
+            contains the substitution <m>S</m>. A commutative subgroup containing an operator
+            of period <m>\gt 2</m> and different from <m>p</m> is therefore a cyclic group. A
+            commutative group containing an operator of period <m>p</m> contains only
+            operators of period <m>p</m> (<xref ref="ch17-art-241" text="custom">§ 241</xref>).
+            Hence if a commutative subgroup of <m>G_{M(s)}</m>, <m>p \gt 2</m>, contains an
+            operator of period <m>\gt 2</m>, it contains at most one operator of period 2.
+        </p>
+    </section>
+
+    <!-- Original: § 245 -->
+    <section xml:id="ch17-art-245">
+        <!-- The article opens with an italic run-in heading, set here as its title -->
+        <title>Cyclic and dihedron groups and their subgroups</title>
+        <p>
+            The abstract dihedron-group <m>G_{2k}</m> may be generated by operators
+            <m>A</m>, <m>B</m> subject only to the generational relations
+            <md>
+                <mrow>A^k = I, \quad B^2 = I, \quad A B = B A^{-1}.</mrow>
+            </md>
+            <!-- page 266 (PDF 282) -->
+            From the latter two follow the relations (holding for any integer <m>r</m>)
+            <md>
+                <mrow>B^{-1} A^r B = A^{-r}, \quad A^{-r} B A^r = B A^{2r}.</mrow>
+            </md>
+            The cyclic subgroup <m>G_k</m> generated by <m>A</m> is therefore self-conjugate
+            under <m>G_{2k}</m>. The latter is said to have the <em>cyclic base</em>
+            <m>G_k</m>. The <m>k</m> operators
+            <md>
+                <mrow>B A^i \qquad (i = 0, 1, \dots, k - 1)</mrow>
+            </md>
+            are of period two. For <m>k</m> odd, they are all conjugate under <m>G_{2k}</m>
+            since <m>B</m> transforms <m>B A</m> into <m>B A^{-1} \equiv B A^{k-1}</m>, which
+            belongs to the series <m>B, B A^2, B A^4, \dots</m> For <m>k</m> even, they form
+            two sets of conjugate operators
+            <!-- Original: 249), a single label for both lines -->
+            <md>
+                <mrow xml:id="ch17-eq-249" number="yes">\begin{array}{l} B, \quad B A^2, \quad B A^4, \dots, B A^{k-2}; \\ B A, \quad B A^3, \quad B A^5, \dots, B A^{k-1}. \end{array}</mrow>
+            </md>
+            According as <m>k</m> is odd or even, they generate cyclic groups <m>G_2</m>
+            forming one set or two sets of conjugate subgroups.
+        </p>
+        <p>
+            For every divisor <m>d</m> of <m>k</m>, <m>G_k</m> contains a single cyclic
+            subgroup <m>G_d</m>, which is formed by the operators
+            <md>
+                <mrow>A^\delta, \quad A^{2 \delta}, \quad A^{3 \delta}, \dots, A^{d \delta} \equiv I \qquad (\delta \equiv k/d).</mrow>
+            </md>
+            If <m>\mu</m> be a given one of the integers <m>1, 2, \dots, \delta</m>, the
+            following <m>d</m> operators
+            <md>
+                <mrow>B A^{\mu + \delta}, \quad B A^{\mu + 2 \delta}, \quad B A^{\mu + 3 \delta}, \dots, B A^{\mu + d \delta} \equiv B A^\mu</mrow>
+            </md>
+            extend the cyclic group <m>G_d</m> to the same dihedron <m>G_{2d}</m>. There are
+            exactly <m>\delta</m> such dihedron-groups. If <m>k</m> be odd, these
+            <m>G_{2d}</m> are all conjugate under <m>G_{2k}</m>. If <m>\delta</m> be odd, but
+            <m>k</m> be even, the exponents <m>\mu</m>, <m>\mu + \delta</m>,
+            <m>\mu + 2 \delta, \dots</m> are alternately even and odd, so that each
+            <m>G_{2d}</m> contains operators of both of the sets
+            <xref ref="ch17-eq-249" text="custom">249)</xref>; the groups <m>G_{2d}</m> are
+            therefore all conjugate under <m>G_{2k}</m>. If <m>\delta</m> be even and hence
+            <m>k</m> even, the exponents are all even or all odd, so that the operators all
+            belong to a single one of the two sets
+            <xref ref="ch17-eq-249" text="custom">249)</xref>; the groups <m>G_{2d}</m> thus
+            belong to two distinct systems of conjugate subgroups of <m>G_{2k}</m>.
+        </p>
+        <p>
+            If <m>d \gt 2</m>, <m>G_{2d}</m> has a single cyclic <m>G_d</m> and <m>G_{2k}</m>
+            a single cyclic <m>G_k</m>, so that the above process furnishes every dihedron
+            subgroup <m>G_{2d}</m> of <m>G_{2k}</m>. The theorem stated below therefore
+            follows if <m>d \gt 2</m>.
+        </p>
+        <p>
+            We consider next the case <m>d = 2</m>, <m>k</m> even and <m>\gt 2</m>. The only
+            operators of period two in <m>G_{2k}</m> are then <m>A^{k/2}</m> and
+            <md>
+                <mrow>B A^i \qquad (i = 0, 1, \dots, k - 1).</mrow>
+            </md>
+            Hence any dihedron <m>G_4</m> must contain two operators <m>B A^r</m>,
+            <m>B A^s</m> <m>(r \neq s)</m> and therefore their product
+            <m>B A^r B A^s \equiv A^{s-r}</m>. Hence every <m>G_4</m> must contain
+            <m>A^{k/2}</m> and may therefore be based on the subgroup <m>G_2</m> of
+            <m>G_k</m>. The theorem then follows as before. The <m>k/2</m> possible groups
+            <m>G_4</m> in <m>G_{2k}</m> are given by the formula
+            <md>
+                <mrow>\{I, \quad A^{k/2}, \quad B A^r, \quad B A^{r + k/2}\} \quad \left(r = 0, 1, \dots, \frac{k}{2} - 1\right).</mrow>
+            </md>
+        </p>
+        <!-- page 267 (PDF 283) -->
+        <!-- Original: Theorem (§ 245) -->
+        <theorem xml:id="ch17-thm-245">
+            <statement>
+                <p>
+                    For every divisor <m>d</m> of <m>k</m> the dihedron <m>G_{2k}</m> contains
+                    exactly <m>k/d</m> dihedrons <m>G_{2d}</m> forming one system or two
+                    systems of conjugate subgroups according as <m>k/d</m> is odd or even.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 246 -->
+    <section xml:id="ch17-art-246">
+        <!-- The article opens with an italic run-in heading, set here as its title -->
+        <title>Cyclic and dihedron subgroups of <m>G_{M(s)}</m> whose cyclic bases are subgroups of the cyclic <m>G_{\frac{s \mp 1}{2;\, 1}}</m></title>
+        <p>
+            By <xref ref="ch17-art-242" text="custom">§§ 242</xref><mdash/><xref ref="ch17-art-243" text="custom">243</xref>,
+            <m>G_{M(s)}</m> contains <m>\frac{1}{2} s (s \pm 1)</m> conjugate cyclic
+            subgroups <m>G_{\frac{s \mp 1}{2;\, 1}}</m> each self-conjugate in a dihedron
+            subgroup <m>G_{2 \frac{s \mp 1}{2;\, 1}}</m>, but self-conjugate in no larger
+            subgroup of <m>G_{M(s)}</m>. Hence these dihedrons are all conjugate under the
+            main group.<!-- Original: footnote 1) --><fn xml:id="ch17-fn-commutative-transformed">For every operator commutative with a group <m>G</m> is transformed into an operator commutative with <m>G'</m> by the operator which transforms <m>G</m> into <m>G'</m>.</fn>
+            Let <m>d_\mp</m> be any divisor of <m>\frac{s \mp 1}{2;\, 1}</m> and denote the
+            quotient by <m>\delta_\mp</m>. <m>G_{M(s)}</m> contains
+            <m>\frac{1}{2} s (s \pm 1)</m> conjugate cyclic groups <m>G_{\delta_\mp}</m>,
+            each of which is (<xref ref="ch17-art-245" text="custom">§ 245</xref>) the cyclic
+            base for <m>\delta_\mp</m> dihedron subgroups <m>G_{2 d_\mp}</m>. Under
+            <m>G_{2 \frac{s \mp 1}{2;\, 1}}</m> they form one system or two systems of
+            conjugate subgroups according as <m>\delta_\mp</m> is odd or even.
+        </p>
+        <p>
+            For <m>d_\mp \gt 2</m>, two subgroups <m>G_{2 d_\mp}</m> of
+            <m>G_{2 \frac{s \mp 1}{2;\, 1}}</m> are conjugate within the latter if conjugate
+            within <m>G_{M(s)}</m>; indeed, the transforming substitution must be commutative
+            with <m>G_{d_\mp}</m>, the only cyclic group of order <m>d_\mp</m> in either
+            <m>G_{2 d_\mp}</m>, and therefore commutative with the cyclic
+            <m>G_{\frac{s \mp 1}{2;\, 1}}</m> determined by it.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 246); its first word "Hence" is italic too -->
+        <theorem xml:id="ch17-thm-246-dihedrons">
+            <statement>
+                <p>
+                    Hence if <m>d_\mp</m> be any divisor <m>\gt 2</m> of
+                    <m>\frac{s \mp 1}{2;\, 1}</m> and the quotient be <m>\delta_\mp</m>,
+                    <m>G_{M(s)}</m> contains in all <m>M(s)/2 d_\mp</m> dihedron
+                    <m>G_{2 d_\mp}</m> forming one system or two systems of conjugate groups
+                    according as <m>\delta_\mp</m> is odd or even. In the former case, a
+                    <m>G_{2 d_\mp}</m> is self-conjugate only under itself; in the latter case,
+                    self-conjugate under a dihedron <m>G_{2 \cdot 2 d_\mp}</m>. These
+                    <m>G_{2 d_\mp}</m> are all conjugate within <m>G_{(2;\, 1) M(s)}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For <m>d_\mp = 2</m>, we have <m>p \gt 2</m> since <m>s - 1</m> is not divisible
+            by 2 for <m>p = 2</m>. Then <m>s \equiv p^n</m> is of the form <m>4h \pm 1</m>
+            according as the Jacobi-Legendre symbol
+            <m>\left(\frac{-1}{s}\right)</m> is <m>\pm 1</m>; hence
+            <m>\frac{1}{2} \left[s - \left(\frac{-1}{s}\right)\right]</m> is even, say
+            <m>= 2 \sigma</m>. Then all the substitutions <m>V_2</m> of period two of
+            <m>G_{M(s)}</m> belong to the conjugate cyclic <m>G_{2 \sigma}</m>. It remains to
+            study the <em>four-groups</em> <m>G_4</m>, each a dihedron <m>G_{2 \cdot 2}</m>
+            containing three cyclic <m>G_2</m>. Now <m>G_{M(s)}</m> contains
+            <m>\frac{1}{2} s \left[s + \left(\frac{-1}{s}\right)\right]</m> conjugate cyclic
+            <m>G_2</m>. Each <m>G_2</m> lies in
+            <m>\frac{1}{4} \left[s - \left(\frac{-1}{s}\right)\right]</m> four-groups
+            <m>G_4</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 246); its first word "Hence," is upright -->
+        <theorem xml:id="ch17-thm-246-four-groups">
+            <statement>
+                <p>
+                    Hence, if <m>p \gt 2</m>, <m>G_{M(s)}</m> contains in
+                    <!-- page 268 (PDF 284) -->
+                    all <m>M(s)/12</m> four-groups.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Also the <m>\sigma</m> four-groups contained in a dihedron
+            <m>G_{4 \sigma}</m> form (under the latter) one system or two systems of
+            conjugate subgroups according as <m>\sigma</m> is odd or even, viz., according as
+            <m>s \equiv p^n</m> has the form <m>8h \pm 3</m> or <m>8h \pm 1</m>. Since the
+            <m>G_{4 \sigma}</m> are all conjugate within <m>G_{M(s)}</m>, it follows, for
+            <m>\sigma</m> odd, that all the four-groups of <m>G_{M(s)}</m> are conjugate;
+            while, for <m>\sigma</m> even, they form <em>at most</em> two systems of conjugate
+            subgroups under <m>G_{M(s)}</m>. For <m>\sigma</m> even, each <m>G_4</m> is one of
+            <m>\sigma/2</m> conjugate subgroups of a certain <m>G_{4 \sigma}</m> and is
+            therefore self-conjugate under a subgroup of order 8 of <m>G_{4 \sigma}</m>.
+            Suppose that, for <m>\sigma</m> even, the subgroups <m>G_4</m> of
+            <m>G_{M(s)}</m> form a single system of conjugate subgroups. Then each
+            <m>G_4</m> would be one of <m>M(s)/12</m> conjugate subgroups and consequently
+            commutative with exactly the 12 operators of a subgroup <m>G_{12}</m>. By an
+            earlier remark, the <m>G_4</m> is commutative with a subgroup <m>G_8</m>. Since 8
+            is not a divisor of 12, our hypothesis is untenable. Hence, for <m>\sigma</m>
+            even, the <m>G_4</m> form exactly two systems of conjugate subgroups of
+            <m>G_{M(s)}</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 246) -->
+        <theorem xml:id="ch17-thm-246-four-group-systems">
+            <statement>
+                <p>
+                    For<!-- Original: footnote 1) --><fn xml:id="ch17-fn-four-groups-p2">For <m>p = 2</m>, the four-groups are determined in <xref ref="ch17-art-249" text="custom">§ 249</xref>. There are <m>\frac{1}{6} (2^n - 1)(2^n - 2)</m> sets.</fn>
+                    <m>p \gt 2</m>, the <m>M(s)/12</m> four-groups <m>G_4</m> contained in
+                    <m>G_{M(s)}</m> form one system or two systems of conjugate subgroups
+                    according as <m>s \equiv p^n</m> has the form <m>8h \pm 3</m> or
+                    <m>8h \pm 1</m>. In the former case, a <m>G_4</m> is self-conjugate under a
+                    <m>G_{12}</m>; in the latter case, under a <m>G_{24}</m>. In the
+                    <m>G_{2 M(s)}</m> the <m>G_4</m> form a single system of conjugate
+                    subgroups and each is self-conjugate under a <m>G_{24}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Each <m>G_{12}</m> is not a commutative group by
+            <xref ref="ch17-art-244" text="custom">§ 244</xref> and so is of the tetrahedral
+            type (<xref ref="ch17-art-247" text="custom">§ 247</xref>). Likewise, each
+            <m>G_{24}</m> contains a tetrahedral subgroup <m>G_{12}</m>. The latter is of
+            index 2 and consequently self-conjugate under <m>G_{24}</m>. Since
+            <m>G_{12}</m> contains a set of 4 conjugate <m>G_3</m>, the <m>G_{24}</m> will
+            contain a complete system of 4 conjugate <m>G_3</m>. Each is self-conjugate under
+            a <m>G_6</m>, which is a dihedron since it is not commutative
+            (<xref ref="ch17-art-244" text="custom">§ 244</xref>). Finally, no operator of
+            period 2 is self-conjugate under <m>G_{24}</m>; for it is self-conjugate only
+            under a dihedron <m>G_{s \mp 1}</m> which contains no tetrahedral subgroup and
+            hence none of the present <m>G_{24}</m>. Then by
+            <xref ref="ch17-art-248" text="custom">§ 248</xref> each <m>G_{24}</m> is an
+            octahedral group.
+        </p>
+    </section>
+
+    <!-- Original: § 247 -->
+    <section xml:id="ch17-art-247">
+        <title/>
+        <!-- Original: unnumbered statement in italics opening the article (§ 247) -->
+        <theorem xml:id="ch17-thm-247">
+            <statement>
+                <p>
+                    A non-commutative group of order 12 having a self-conjugate four-group is
+                    of the tetrahedral type.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let the operators of the four-group be <m>I, V_2, V'_2, V''_2</m>, so that they
+            are commutative and the product of any two <m>V</m>'s gives the third <m>V</m>.
+            The <m>G_{12}</m> contains at least one operator <m>V_3</m> of period 3. The
+            products
+            <md>
+                <mrow>V_3^i, \quad V_2 V_3^i, \quad V'_2 V_3^i, \quad V''_2 V_3^i \qquad (i = 0, 1, 2)</mrow>
+            </md>
+            are all distinct and so give all the operators of <m>G_{12}</m>. The
+            <m>G_{12}</m> would be a commutative group if <m>V_3</m> were commutative with
+            <m>V_2, V'_2, V''_2</m>.
+            <!-- page 269 (PDF 285) -->
+            Since therefore <m>V_3</m> does not transform each <m>V</m> into itself and
+            since it does not permute two of them, its period being <m>\neq 2</m>, it must
+            permute them in a cycle. Fixing the notation, we thus have
+            <!-- No comma is printed between the second and third relations of the first line -->
+            <md>
+                <mrow>V_3^{-1} V_2 V_3 = V'_2, \quad V_3^{-1} V'_2 V_3 = V''_2 \quad V_3^{-1} V''_2 V_3 = V_2,</mrow>
+                <mrow>(V_3 V_2)^3 \equiv V_3 V_2 V_3^{-1} \cdot V_3^{-1} V_2 V_3 \cdot V_2 = V''_2 V'_2 V_2 = I.</mrow>
+            </md>
+            Hence <m>V_3</m>, <m>V_2</m> generate <m>G_{12}</m> and satisfy the generational
+            relations
+            <!-- As printed: a period ends the display, though the sentence runs on in lower case -->
+            <md>
+                <mrow>V_3^3 = I, \quad V_2^2 = I, \quad (V_3 V_2)^3 = I.</mrow>
+            </md>
+            of the tetrahedral group, an abstract group of order 12 holoedrically isomorphic
+            with the alternating group on 4 letters (§ 265<!-- XREF: ch18, § 265 -->).
+        </p>
+    </section>
+
+    <!-- Original: § 248 -->
+    <section xml:id="ch17-art-248">
+        <title/>
+        <!-- Original: unnumbered statement in italics opening the article (§ 248) -->
+        <theorem xml:id="ch17-thm-248">
+            <statement>
+                <p>
+                    A group of order 24 having no self-conjugate operator of period 2 and
+                    having a set of 4 conjugate <m>G_3</m> each self-conjugate in a dihedron
+                    <m>G_6</m> is of the octahedral type.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The 4 conjugate <m>G_3</m> are transformed into each other by the operators of
+            <m>G_{24}</m>. Hence <m>G_{24}</m> is isomorphic with a substitution-group on 4
+            letters. The isomorphism will be holoedric and consequently the latter the
+            symmetric group <m>G_{24}^{(4)}</m>, if the identity be the only operator of
+            <m>G_{24}</m> which transforms each <m>G_3</m> into itself, i.<nbsp/>e., if the
+            four <m>G_6</m> have only the identity in common. But if a substitution of period
+            3 were common to the dihedron <m>G_6</m>, it would be common to the <m>G_3</m>,
+            and these would be identical contrary to hypothesis. If the <m>G_6</m> contain in
+            common two substitutions of period 2, they would contain in common the product of
+            the two which is a substitution not the identity of the cyclic bases <m>G_3</m>
+            (<xref ref="ch17-art-245" text="custom">§ 245</xref>). Finally, if the conjugate
+            <m>G_6</m> contain in common a single substitution of period 2, it would be
+            self-conjugate under <m>G_{24}</m> contrary to hypothesis. Now the
+            <m>G_{24}^{(4)}</m> is of the octahedral type<!-- No period is printed here -->
+        </p>
+    </section>
+
+    <!-- Original: § 249 -->
+    <section xml:id="ch17-art-249">
+        <!-- The article opens with an italic run-in heading, set here as its title -->
+        <title>Subgroups of the <m>s + 1</m> commutative <m>G_s^{(\kappa)}</m></title>
+        <p>
+            Since these groups are all conjugate under <m>G_{M(s)}</m>, it suffices to
+            determine the subgroups of <m>G_s^{(\infty)}</m> formed of the commutative
+            substitutions <m>S_\mu</m> of period <m>p</m>. If a subgroup contain
+            <m>S_{\mu_1}, S_{\mu_2}, \dots, S_{\mu_t}</m>, it will contain <m>S_\mu</m>, where
+            <m>\mu = c_1 \mu_1 + c_2 \mu_2 + \cdots + c_t \mu_t</m>, the <m>c_i</m> running
+            independently through the series <m>0, 1, \dots, p - 1</m>. Hence to every
+            subgroup <m>G_{p^m}</m> of order
+            <!-- The sign is printed as two bars over "<" -->
+            <m>p^m \leqq p^n</m>, there corresponds an additive-group in the
+            <m>GF[p^n]</m> of rank <m>m</m> with respect to the <m>GF[p]</m> and inversely.
+            Hence, by § 69<!-- XREF: ch4, § 69 -->, the number of distinct subgroups
+            <m>G_{p^m}</m> of <m>G_{p^n}</m> is
+            <md>
+                <mrow>\frac{(p^n - 1)(p^n - p)(p^n - p^2) \dots (p^n - p^{m-1})}{(p^m - 1)(p^m - p)(p^m - p^2) \dots (p^m - p^{m-1})}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let <m>G_{p^m}</m> be one such group composed of the substitutions
+            <m>S_\lambda</m>, where <m>\lambda</m> ranges over an additive-group
+            <m>[\lambda_1, \dots, \lambda_m]</m> of rank <m>m</m> with
+            <!-- page 270 (PDF 286) -->
+            respect to the <m>GF[p]</m>. By
+            <xref ref="ch17-art-241" text="custom">§ 241</xref>, <m>G_{p^m}</m> is
+            transformed into itself only by substitutions of the form
+            <m>V = \left(\frac{\alpha,\ \beta}{0,\ \alpha^{-1}}\right)</m>. Since <m>V</m>
+            transforms <m>S_\lambda</m> into <m>S_{\alpha^2 \lambda}</m>, a further condition
+            is that <m>\alpha^2 \lambda</m> and <m>\lambda</m> should run simultaneously
+            through the series of marks of the <m>[\lambda_1, \dots, \lambda_m]</m>. Suppose
+            that there are in the <m>GF[p^n]</m> exactly <m>e</m> marks
+            <m>\varepsilon_1, \dots, \varepsilon_e</m> such that
+            <m>[\lambda_1, \dots, \lambda_m] = [\varepsilon_i^2 \lambda_1, \dots, \varepsilon_i^2 \lambda_m]</m>.
+            Then, according as <m>p \gt 2</m>; <m>p = 2</m>, the
+            <m>\frac{s e}{2;\, 1}</m> substitutions
+            <md>
+                <mrow>V = \left(\frac{\varepsilon_i,\ \ \varepsilon_i \beta}{0,\ \ \varepsilon_i^{-1}}\right) = \left(\frac{1,\ \beta}{0,\ 1}\right) \left(\frac{\varepsilon_i,\ \ 0}{0,\ \ \varepsilon_i^{-1}}\right),</mrow>
+            </md>
+            where <m>\beta</m> ranges over the <m>GF[s]</m>, constitute the largest subgroup
+            <m>H</m> of <m>G_{M(s)}</m> under which <m>G_{p^m}</m> is self-conjugate. But
+            the multipliers <m>\kappa</m> of the additive-group
+            <m>[\lambda_1, \dots, \lambda_m]</m> are (§ 70<!-- XREF: ch4, § 70 -->) the marks
+            <m>\kappa \neq 0</m> of the multiplier <m>GF[p^k]</m>, <m>k</m> being a divisor
+            of <m>m</m> and <m>n</m>. It remains to distinguish which of them are squares of
+            marks <m>\varepsilon_i</m> of the <m>GF[p^n]</m>. For the respective cases
+            <md>
+                <mrow>p \gt 2 \text{ with } n/k \text{ even}, \quad p \gt 2 \text{ with } n/k \text{ odd}; \quad p = 2,</mrow>
+            </md>
+            there are (§ 62<!-- XREF: ch4, § 62 -->) exactly
+            <m>e = (2, 1; 1)(p^k - 1)</m> marks <m>\varepsilon_i</m>, so that <m>H</m> is of
+            order <m>\frac{s e}{2;\, 1} \equiv \frac{s (p^k - 1)}{1, 2;\, 1}</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 249) -->
+        <theorem xml:id="ch17-thm-249">
+            <statement>
+                <p>
+                    Hence <m>G_{p^m}</m> is one of a system of
+                    <md>
+                        <mrow>(p^{2 n} - 1) \div (2, 1; 1)(p^k - 1)</mrow>
+                    </md>
+                    conjugate subgroups of <m>G_{M(s)}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Here the value of <m>k</m> depends on the individual <m>G_{p^m}</m> chosen.
+            Given <m>k</m>, the number of the corresponding sets of <m>G_{p^m}</m> follows
+            from § 71<!-- XREF: ch4, § 71 -->.
+        </p>
+    </section>
+
+    <!-- Original: § 250 -->
+    <section xml:id="ch17-art-250">
+        <!-- The article opens with an italic run-in heading, set here as its title -->
+        <title>Non-commutative subgroups of the <m>s + 1</m> conjugate <m>G_{\frac{s (s-1)}{2;\, 1}}^{(\kappa)}</m></title>
+        <p>
+            It suffices to study the group <m>G</m> given by <m>\kappa = \infty</m>. It is
+            composed of the substitutions
+            <md>
+                <mrow>\left(\frac{\alpha,\ \beta}{0,\ \alpha^{-1}}\right) = \left(\frac{1,\ \mu}{0,\ 1}\right) \left(\frac{\alpha,\ \ 0}{0,\ \ \alpha^{-1}}\right), \qquad \beta \equiv \alpha \mu.</mrow>
+            </md>
+            For a given mark <m>\alpha \neq 0</m>, <m>\mu</m> and <m>\beta</m> run
+            simultaneously through the series of marks of the <m>GF[s]</m>. A rectangular
+            array of the substitutions of <m>G</m> may be formed by taking as the first row
+            the substitutions <m>S_\mu</m>, which form the self-conjugate subgroup
+            <m>G_s^{(\infty)}</m>, and as right-hand multipliers the substitutions
+            <m>P_\alpha \equiv \left(\frac{\alpha,\ \ 0}{0,\ \ \alpha^{-1}}\right)</m> of the
+            cyclic <m>G_{\frac{s-1}{2;\, 1}}^{(\infty, 0)}</m>.
+        </p>
+        <p>
+            In any subgroup <m>G'</m> of <m>G</m> the totality of substitutions of period
+            <m>p</m> give rise to a commutative group <m>G_{p^m}</m> of substitutions
+            <m>S_\lambda</m>, where <m>\lambda</m> ranges over an additive-group
+            <m>[\lambda_1, \dots, \lambda_m]</m>. Hence <m>G_{p^m}</m> is self-conjugate under
+            <m>G'</m>. A rectangular array of the substitutions of <m>G'</m>
+            <!-- page 271 (PDF 287) -->
+            with those of <m>G_{p^m}</m> in the first row has the property that the
+            substitutions in each row are all found in a corresponding row of the rectangular
+            array for <m>G</m>. In fact, two operators <m>A</m>, <m>B</m> of <m>G'</m> lie in
+            the same or in different rows of the array for <m>G'</m> according as
+            <m>A B^{-1}</m> is or is not in <m>G_{p^m}</m>. But <m>A B^{-1}</m> belongs to
+            <m>G'</m> and hence belongs to <m>G_{p^m}</m> if, and only if, it occurs among the
+            substitutions in the first row of the array for <m>G</m>. Hence each row for
+            <m>G'</m> lies wholly in a row for <m>G</m>. The quotient-group
+            <m>G'/G_{p^m}</m> is therefore a subgroup
+            <!-- The subscript is d with a minus sign as its own subscript (zoom v287d1), the d_- of the summary in § 260 (a divisor of (s-1)/(2;1)) -->
+            <m>G_{d_-}</m> of the quotient-group <m>G/G_s^{(\infty)}</m>, the latter being a
+            cyclic <m>G_{\frac{s-1}{2;\, 1}}</m>. Indeed, these quotient-groups may be
+            obtained concretely as groups of the permutations of the rows of <m>G</m> induced
+            by applying as right-hand multipliers the substitutions of <m>G</m> or
+            <m>G'</m>. But all the substitutions in the same row of <m>G</m> (and, à
+            fortiori, all in the same row of <m>G'</m>) give rise to the same permutation.
+            Hence <m>G_{d_-}</m> is an abstract cyclic group. Now <m>G</m> contains <m>s</m>
+            cyclic <m>G_{\frac{s-1}{2;\, 1}}^{(\infty, \tau)}</m>, where <m>\tau</m> runs
+            through the series of marks of the <m>GF[s]</m>, all conjugate under the
+            transformers <m>S_\mu</m>. Leaving different elements <m>\tau</m> fixed, they
+            have no substitution other than the identity in common. Counting also the
+            <m>s - 1</m> substitutions of period <m>p</m>, we have accounted for all the
+            substitutions of <m>G</m>. Besides the cyclic subgroups of
+            <m>G_s^{(\infty)}</m>, <m>G</m> therefore contains no cyclic subgroups other than
+            the <m>G_d^{(\infty, \tau)}</m>, for the various divisors <m>d</m> of
+            <m>\frac{s - 1}{2;\, 1}</m>. Among these cyclic groups occurs one whose
+            substitutions may be chosen as the right-hand multipliers in forming the above
+            array for <m>G'</m>. In fact, within the row of <m>G'</m> corresponding to the
+            generator of the quotient cyclic <m>G_d</m> there must exist a substitution
+            <m>A</m> such that <m>A^d</m>, and no lower power, belongs to the group
+            <m>G_{p^m}</m> whose substitutions form the first row. The right-hand multipliers
+            for the array may thus be chosen to be <m>I, A, A^2, \dots, A^{d-1}</m>. Hence
+            <m>G'</m> is given by the extension of the <m>G_{p^m}</m> by a certain
+            <m>G_d^{(\infty, \tau)}</m>, within which <m>G_{p^m}</m> is self-conjugate. But
+            the largest subgroup of <m>G_{M(s)}</m> within which <m>G_{p^m}</m> is
+            self-conjugate is (<xref ref="ch17-art-249" text="custom">§ 249</xref>) the group
+            <m>H</m> of order <m>s K</m>, <m>K \equiv \frac{p^k - 1}{1, 2;\, 1}</m>, given by
+            the extension of <m>G_s^{(\infty)}</m> by a cyclic <m>G_K^{(\infty, 0)}</m>. In
+            particular, <m>d</m> must be a divisor of <m>K</m>, so that <m>d</m> depends upon
+            the <m>G_{p^m}</m>. The cyclic <m>G_K^{(\infty, 0)}</m> contains a single cyclic
+            <m>G_d^{(\infty, 0)}</m>. Hence, by transforming <m>G'</m> by a suitably chosen
+            <m>S_\mu</m>, we obtain a group <m>G'_{p^m d}</m> (conjugate with <m>G'</m> under
+            <m>G</m>) given by the extension of <m>G_{p^m}</m> by the subgroup
+            <m>G_d^{(\infty, 0)}</m> of <m>G_K^{(\infty, 0)}</m>. The substitutions
+            <m>S_\lambda</m> of <m>G_{p^m}</m> transform that subgroup into <m>p^m</m>
+            conjugate cyclic <m>G_d^{(\infty, 0)}</m>, since <m>S_\lambda</m> replaces the
+            fixed elements <m>\infty</m>, <m>0</m> by elements <m>\infty</m>,
+            <m>\lambda</m>. These <m>p^m</m> groups together with <m>G_{p^m}</m> contain all
+            the substitutions of <m>G'_{p^m d}</m>, as shown by simple
+            <!-- page 272 (PDF 288) -->
+            enumeration. The largest subgroup of <m>G_{M(s)}</m> transforming
+            <m>G'_{p^m d}</m> into itself must therefore transform <m>G_{p^m}</m> into itself
+            (and thus be a subgroup of <m>H</m>) and transform the groups of the single set
+            of conjugate <m>G_d^{(\infty, \lambda)}</m> amongst themselves. Of substitutions
+            of period <m>p</m>, it must therefore contain only the <m>S_\lambda</m>. The
+            required group is thus a subgroup of the group <m>H'</m> of order <m>p^m K</m>
+            given by the extension of <m>G_{p^m}</m> by <m>G_K^{(\infty, 0)}</m>. Moreover,
+            it is <m>H'</m> itself since any substitution
+            <m>\left(\frac{\alpha,\ 0}{0,\ \alpha^{-1}}\right)</m> of
+            <m>G_K^{(\infty, 0)}</m>, <m>\alpha</m> such that
+            <m>\alpha^2 \lambda = \lambda'</m> is of the
+            <m>[\lambda_1, \dots, \lambda_m]</m>, replaces the elements <m>\infty</m>,
+            <m>\lambda</m> by elements <m>\infty</m>, <m>\lambda'</m> and consequently
+            transforms <m>G_d^{(\infty, \lambda)}</m> into <m>G_d^{(\infty, \lambda')}</m>.
+            Hence the group <m>G'_{p^m d}</m> is one of a system of
+            <md>
+                <mrow>\frac{(p^n + 1)(p^n - 1) p^{n-m}}{(2, 1; 1)(p^k - 1)}</mrow>
+            </md>
+            conjugate groups. Finally, if the subgroup <m>G'</m> contains no substitution of
+            period <m>p</m>, it is a cyclic subgroup <m>G_d^{(\infty, \kappa)}</m> of one of
+            the cyclic <m>G_{\frac{s-1}{2;\, 1}}^{(\infty, \kappa)}</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 251 -->
+    <section xml:id="ch17-art-251">
+        <!-- The article opens with an italic run-in heading followed by a dash, set here as its title -->
+        <title>Subgroups of <m>G_{M(s)}</m> containing operators of period <m>p</m></title>
+        <p>
+            The substitutions of period <m>p</m> of a subgroup <m>G_\Omega</m> of the
+            <m>G_{M(s)}</m> distribute themselves over certain <m>s + 1</m> subgroups
+            <m>G_{p^{m_\mu}}^{(\mu)}</m> of the <m>s + 1</m> conjugate <m>G_s^{(\mu)}</m>
+            (<xref ref="ch17-art-241" text="custom">§ 241</xref>). By hypothesis at least one
+            of the orders <m>p^{m_\mu}</m> is <m>\gt 1</m>. By suitable transformation within
+            <m>G_{M(s)}</m>, we arrange it so that <m>p^m \gt 1</m>,
+            <m>m \equiv m_\infty \gt 0</m>. Under the <m>p^m</m> transformers
+            <m>S_\beta</m> of the <m>G_{p^m}^{(\infty)}</m>, the remaining
+            <m>G_{p^{m_\mu}}^{(\mu)}</m> with <m>m_\mu \gt 0</m> <m>(\mu \neq \infty)</m>, if
+            any, arrange themselves in sets each consisting of <m>p^m</m> conjugate groups.
+            Under the <m>G_\Omega</m> the <m>G_{p^m}^{(\infty)}</m> is then one of a set of
+            <m>1 + f p^m</m> conjugate groups, <m>f</m> being a positive integer or zero. The
+            <m>G_\Omega</m> contains no group <m>G_{p^{m_\mu}}^{(\mu)}</m>
+            <m>(m_\mu \gt 0)</m> other than the <m>1 + f p^m</m> groups of this set. For, any
+            such group would be one of a set of <m>n_\mu</m> conjugate groups, where
+            <m>n_\mu</m> would necessarily have at the same time the forms
+            <m>1 + f_\mu p^{m_\mu}</m> and <m>f'_\mu p^m</m>. Hence:
+        </p>
+        <!-- Original: unnumbered statement in italics, after "Hence:" (§ 251) -->
+        <theorem xml:id="ch17-thm-251">
+            <statement>
+                <p>
+                    Every <m>G_\Omega</m> which contains operators of period <m>p</m> contains
+                    these operators in <m>1 + f p^m</m> groups <m>G_{p^m}^{(\mu)}</m> conjugate
+                    under <m>G_\Omega</m>, where for each <m>G_\Omega</m>, <m>f</m> and
+                    <m>m</m> are properly determined integers <m>f \geqq 0</m>,
+                    <m>m \gt 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The groups <m>G_\Omega</m> with <m>f = 0</m> have been enumerated in
+            <xref ref="ch17-art-249" text="custom">§§ 249</xref><mdash/><xref ref="ch17-art-250" text="custom">250</xref>.
+            Consider the group <m>G_\Omega</m> with <m>f \geqq 1</m>, <m>m \gt 0</m>. It
+            contains <m>1 + f p^m</m> groups conjugate with a certain
+            <m>G_{p^m}^{(\infty)}</m> formed of the substitutions <m>S_\lambda</m>, where
+            <m>\lambda</m> ranges over the an additive-group
+            <m>[\lambda_1, \dots, \lambda_m]</m>. The <m>G_{p^m}^{(\infty)}</m> is
+            (<xref ref="ch17-art-250" text="custom">§ 250</xref>) self-conjugate within
+            <m>G_\Omega</m> under a certain largest subgroup
+            <m>G_{p^m d}^{(\infty)}</m>. Hence
+            <!-- Original: 250) -->
+            <md>
+                <mrow xml:id="ch17-eq-250" number="yes">\Omega = (1 + f p^m) p^m d.</mrow>
+            </md>
+            <!-- page 273 (PDF 289) -->
+            As in <xref ref="ch17-art-250" text="custom">§ 250</xref>, we
+            transform<!-- Original: footnote 1) --><fn xml:id="ch17-fn-transform-unnecessary">For <m>p^k = 3</m>, <m>n/k</m> odd, we have <m>d = 1</m>, so that this transformation is here unnecessary and is reserved for use in <xref ref="ch17-art-252" text="custom">§ 252</xref>.</fn>
+            by a suitable <m>S_\mu</m> and obtain a <m>G_{p^m d}^{(\infty)}</m> given by the
+            extension of the group <m>G_{p^m}</m> of the <m>S_\lambda</m> by the cyclic group
+            <m>G_d^{(\infty, 0)}</m> of the substitutions <m>P_\eta</m> contained within the
+            cyclic group <m>G_{e/(2;\, 1)}^{(\infty, 0)}</m> of substitutions
+            <m>P_{\varepsilon_i}</m>. The group <m>G_{p^m d}^{(\infty)}</m> is thus composed
+            of the
+            substitutions<!-- Original: footnote 2) --><fn xml:id="ch17-fn-non-fractional">The non-fractional substitutions (viz., with <m>\gamma = 0</m>) of <m>G_\Omega</m> are all of the form <m>V_{\eta, \lambda}</m>. Indeed, they form a group <m>G'</m> leaving the element <m>\infty</m> invariant. Its substitutions of period <m>p</m> form the subgroup <m>G_{p^m}^{(\infty)}</m> which must be self-conjugate under <m>G'</m>. Hence <m>G' \equiv G_{p^m d}^{(\infty)}</m>.</fn>
+            <md>
+                <mrow>V_{\eta, \lambda} \equiv \left(\frac{\eta,\ \ \eta \lambda}{0,\ \ \eta^{-1}}\right) \equiv \left(\frac{1,\ \lambda}{0,\ 1}\right) \left(\frac{\eta,\ \ 0}{0,\ \ \eta^{-1}}\right) = S_\lambda P_\eta.</mrow>
+            </md>
+            Since <m>-\eta</m> and <m>+\eta</m> lead to the same <m>P_\eta</m>, there are
+            <m>(2;\, 1)\, d</m> marks <m>\eta</m>, the distinct powers of a primitive root of
+            <m>\eta_0^d = -1</m>. Since each <m>\eta</m> is an <m>\varepsilon_i</m>, each
+            <m>\eta^2</m> is a multiplier of the additive-group
+            <m>[\lambda_1, \dots, \lambda_m]</m>.
+        </p>
+        <p>
+            To normalize <m>G_\Omega</m> we transform by <m>P_\sigma</m>:
+            <md>
+                <mrow>P_\sigma^{-1} \left(\frac{\alpha,\ \beta}{\gamma,\ \delta}\right) P_\sigma = \left(\frac{\alpha,\ \ \sigma^2 \beta}{\sigma^{-2} \gamma,\ \ \delta}\right), \quad P_\sigma^{-1} V_{\eta, \lambda} P_\sigma = V_{\eta, \sigma^2 \lambda}.</mrow>
+            </md>
+            Taking <m>\sigma = \sqrt{\lambda_0^{-1}}</m>, the transformer <m>P_\sigma</m> is a
+            substitution <m>z' = \lambda_0^{-1} z</m> of the <m>G_{(2;\, 1) M(s)}</m>;
+            <m>G_{M(s)}</m> is transformed into itself and <m>G_\Omega</m> into
+            <m>G'_\Omega</m>. The new additive-group <m>[\lambda'_1, \dots, \lambda'_m]</m>
+            contains the mark <m>\sigma^2 \lambda_0 \equiv 1</m> and hence all the marks
+            <m>\neq 0</m> of its multiplier <m>GF[p^k]</m>. We suppose this transformation to
+            have been made and the primes dropped from <m>G'</m>, <m>\lambda'_i</m>.
+        </p>
+        <p>
+            The <m>G_\Omega</m> of order <xref ref="ch17-eq-250" text="custom">250)</xref> is
+            obtained by extending the <m>G_{p^m d}^{(\infty)}</m>, formed of the
+            <m>V_{\eta, \lambda}</m>, by certain <m>f p^m</m> extenders <m>V_j</m>
+            <m>(j = 1, \dots, f p^m)</m>,
+            <md>
+                <mrow>V_j = \left(\frac{\alpha_j,\ \beta_j}{\gamma_j,\ \delta_j}\right), \quad V_{\eta, \lambda} V_j = \left(\frac{\alpha_j \eta,\ \ \alpha_j \eta \lambda + \beta_j \eta^{-1}}{\gamma_j \eta,\ \ \gamma_j \eta \lambda + \delta_j \eta^{-1}}\right) \qquad (\gamma_j \neq 0).</mrow>
+            </md>
+        </p>
+        <p>
+            It was shown above that <m>G_\Omega</m> contains <m>(1 + f p^m)(p^m - 1)</m>
+            substitutions of period <m>p</m>. Of these <m>p^m - 1</m> are the
+            <m>S_\lambda</m> lying in <m>G_{p^m}^{(\infty)}</m>. The remaining
+            <m>f p^m (p^m - 1)</m> are substitutions <m>V_{\eta, \lambda} V_j</m> satisfying
+            the necessary and sufficient conditions for period <m>p</m>
+            (<xref ref="ch17-art-240" text="custom">§ 240</xref>),
+            <!-- Original: 251) -->
+            <md>
+                <mrow xml:id="ch17-eq-251" number="yes">\alpha_j \eta + \delta_j \eta^{-1} + \gamma_j \eta \lambda = \pm 2.</mrow>
+            </md>
+        </p>
+        <p>
+            Given <m>V_j</m> <m>(\gamma_j \neq 0)</m> and <m>\eta</m> <m>(\eta \neq 0)</m>,
+            there are at most <m>(2;\, 1)</m> values <m>\lambda</m> satisfying
+            <xref ref="ch17-eq-251" text="custom">251)</xref>. For a given <m>V_j</m>
+            <m>(\gamma_j \neq 0)</m> there are consequently at most <m>(2;\, 1)\, d</m>
+            substitutions <m>V_{\eta, \lambda} \equiv V_{-\eta, \lambda}</m> such that
+            <m>V_{\eta, \lambda} V_j</m> is of period <m>p</m><!-- No period is printed after "period p" -->
+            Hence the various <m>V_j</m> lead to at most <m>f p^m (2;\, 1)\, d</m> such
+            substitutions.
+            <!-- page 274 (PDF 290) -->
+            Comparing this maximum with the actual number <m>f p^m (p^m - 1)</m>, we have
+            <!-- Here and below the signs printed as two bars over "<" are set as \leqq -->
+            <m>p^m - 1 \leqq (2;\, 1)\, d</m>. Since each of the corresponding
+            <m>(2;\, 1)\, d</m> marks <m>\eta</m> must be one of the <m>e</m> marks
+            <m>\varepsilon_i</m> of <xref ref="ch17-art-249" text="custom">§ 249</xref>, then
+            <m>(2;\, 1)\, d \leqq e</m>, where <m>e = (2, 1; 1)(p^k - 1)</m><!-- No period is printed after "(p^k - 1)" -->
+            Finally (§ 70<!-- XREF: ch4, § 70 -->), <m>k</m> is a divisor of <m>m</m>. Hence
+            <!-- Original: 252) -->
+            <md>
+                <mrow xml:id="ch17-eq-252" number="yes">p^m - 1 \leqq (2;\, 1)\, d \leqq (2, 1; 1)(p^k - 1) \leqq (2, 1; 1)(p^m - 1).</mrow>
+            </md>
+            Since the third number is always <m>\leqq 2 (p^k - 1) \lt 2 p^k - 1</m>, we have
+            <m>p^m \lt 2 p^k</m>, so that <m>m = k</m>, <m>m</m> being a divisor of
+            <m>k</m>. The additive-group <m>[\lambda_1, \dots, \lambda_m]</m> is therefore its
+            own multiplier <m>GF[p^k]</m> and every <m>\lambda</m> is zero or a multiplier
+            <m>\kappa</m>.
+        </p>
+        <p>
+            There are in all two cases:
+            <md>
+                <mrow xml:id="ch17-case-a">m = k, \quad p^k - 1 = (2;\, 1)\, d, \quad \Omega = (1 + f p^k) p^k (p^k - 1)/(2;\, 1) \tag*{[A]}</mrow>
+                <mrow xml:id="ch17-case-b">m = k, \quad p \gt 2, \ n/k \text{ even}, \ p^k - 1 = d, \quad \Omega = (1 + f p^k) p^k (p^k - 1), \tag*{[B]}</mrow>
+            </md>
+            where for <m>(2;\, 1)</m> we read 2 or 1 according as <m>p \gt 2</m> with
+            <m>n/k</m> odd or <m>p = 2</m>.
+        </p>
+        <p>
+            The following lemma finds repeated application below:
+        </p>
+        <!-- Original: unnumbered statement in italics, introduced as "the following lemma" (§ 251) -->
+        <lemma xml:id="ch17-lemma-251">
+            <statement>
+                <p>
+                    If <m>V_j</m> <m>(\gamma_j \neq 0)</m> be of period 2, the ratio
+                    <m>\alpha_j/\gamma_j</m> differs from the <m>\alpha_i/\gamma_i</m> of every
+                    other <m>V_i</m> and so is a characteristic invariant of the
+                    <m>V_{\eta, \lambda} V_j</m>.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            For <m>i \neq j</m>, <m>V_i V_j</m> is not of the form <m>V_{\eta, \lambda}</m>,
+            since otherwise
+            <md>
+                <mrow>V_i = V_{\eta, \lambda} V_j,</mrow>
+            </md>
+            contrary to the choice of the extenders <m>V_i</m>. Hence in <m>V_i V_j</m> the
+            term corresponding to <m>\gamma</m> is <m>\neq 0</m>, viz.,
+            <m>\alpha_i \gamma_j + \gamma_i \delta_j \neq 0</m>. Dividing by
+            <m>\gamma_i \gamma_j</m> and applying <m>\delta_j = -\alpha_j</m> (<m>V_j</m>
+            being of period 2) we find that
+            <md>
+                <mrow>\alpha_i/\gamma_i - \alpha_j/\gamma_j \neq 0.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 252 -->
+    <section xml:id="ch17-art-252">
+        <title/>
+        <!-- Original: unnumbered statement in italics opening the article (§ 252) -->
+        <theorem xml:id="ch17-thm-252">
+            <statement>
+                <p>
+                    For case <xref ref="ch17-case-a" text="custom">[A]</xref> with
+                    <m>p^k \gt 2</m>, the group <m>G_\Omega</m> is the group
+                    <m>G_{M(p^k)}</m> of all linear fractional substitutions of determinant
+                    unity in the <m>GF[p^k]</m>. For <m>p^k = 2</m>, <m>G_\Omega</m> is a
+                    dihedron <m>G_{2(1+2f)}</m>, which for <m>f = 1</m> is the
+                    <m>G_{M(2)}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For <m>p^k \gt 2</m>, it is shown that every <m>V_j</m> may be chosen so that
+            <m>\alpha_j, \beta_j, \gamma_j, \delta_j</m> all belong to the <m>GF[p^k]</m>.
+            Hence <m>G_\Omega</m> is a subgroup of <m>G_{M(p^k)}</m>. But, if
+            <m>f \gt 1</m>, <m>\Omega \gt M(p^k)</m>. Hence must <m>f = 1</m>,
+            <m>\Omega = M(p^k)</m>, so that <m>G_\Omega \equiv G_{M(p^k)}</m>.
+        </p>
+        <p>
+            For case <xref ref="ch17-case-a" text="custom">[A]</xref>, relations
+            <xref ref="ch17-eq-252" text="custom">252)</xref> become equalities, so that the
+            earlier argument shows that, for <m>V_j</m> and <m>\eta</m> given
+            <m>(\gamma_j \neq 0, \eta \neq 0)</m>, there exist <em>exactly</em>
+            <m>(2;\, 1)</m> marks <m>\lambda</m> of the <m>[\lambda_1, \dots, \lambda_m]</m>
+            which satisfy <xref ref="ch17-eq-251" text="custom">251)</xref>. The given
+            <m>\eta</m> may be any one of the multipliers <m>\kappa</m>, since the number
+            <m>(2;\, 1)\, d</m> of <m>\eta</m>'s equals the number <m>p^k - 1</m> of
+            <m>\kappa</m>'s.
+        </p>
+        <p>
+            The extender <m>V_j</m> may be replaced by any one of the products
+            <m>V_{\eta, \lambda} V_j</m> and in particular by one of period <m>p</m>, having
+            therefore <m>\alpha_j + \delta_j = \pm 2</m>. Changing if necessary the signs of
+            all four coefficients
+            <!-- page 275 (PDF 291) -->
+            of <m>V_j</m>, we may take <m>\alpha_j + \delta_j = 2</m>. With this normalized
+            <m>V_j</m>, the condition <xref ref="ch17-eq-251" text="custom">251)</xref>
+            becomes (upon setting <m>\eta = \kappa</m>)
+            <!-- Original: 253) -->
+            <md>
+                <mrow xml:id="ch17-eq-253" number="yes">\alpha_j (\kappa - \kappa^{-1}) + \gamma_j \kappa \lambda = \pm 2 - 2 \kappa^{-1}.</mrow>
+            </md>
+            For any given <m>j</m> and any given mark <m>\kappa \neq 0</m> of the
+            <m>GF[p^k]</m> and for each sign <m>\pm</m>, this equation must determine a mark
+            <m>\lambda \equiv \lambda_{j, \kappa, \pm}</m> of the <m>GF[p^k]</m>. If
+            <m>p \gt 2</m>, <xref ref="ch17-eq-253" text="custom">253)</xref> for
+            <m>\kappa = 1</m> gives
+            <md>
+                <mrow>\gamma_j \lambda_{j, 1, -} = -4 \neq 0,</mrow>
+            </md>
+            so that <m>\gamma_j</m> belongs to the <m>GF[p^k]</m>. For <m>p^k \gt 3</m>,
+            <m>\kappa</m> has a value different from <m>\pm 1</m> and from zero; for such a
+            <m>\kappa</m> <xref ref="ch17-eq-253" text="custom">253)</xref> requires that
+            <m>\alpha_j</m> belong to the <m>GF[p^k]</m>. Then
+            <m>\delta_j = 2 - \alpha_j</m> belongs to the field. The determinant being unity,
+            <m>\beta_j</m> also belongs to the field.
+        </p>
+        <p>
+            For <m>p^k = 3</m>, the non-vanishing marks <m>\gamma_j</m>, <m>\eta</m> may be
+            restricted to the value <m>+1</m>. Since <m>\alpha_j + \delta_j = 2</m> in
+            <m>V_j</m>, the <m>\alpha + \delta</m> of <m>V_{1,1} V_j \equiv V'_j</m> has the
+            value <m>\alpha_j + \delta_j + 1 = 0</m> in the field. Hence <m>V'_j</m> takes the
+            form
+            <md>
+                <mrow>\left(\frac{\alpha,\ \ -1 - \alpha^2}{1,\ \ -\alpha}\right) \equiv W_\alpha.</mrow>
+            </md>
+            The <m>W_\alpha</m> may be taken as extenders in place of the <m>V_j</m>. The
+            subgroup <m>G_{p^m d}</m> is here composed of three substitutions
+            <m>V_{1, \lambda}</m>, <m>\lambda = 0, \pm 1</m>. Hence every substitution of
+            <m>G_\Omega</m> has as its <m>\gamma</m> and <m>\alpha + \delta</m> marks of the
+            <m>GF[p^k]</m>. Transforming the group by <m>S_{-\alpha_0}</m>, where
+            <m>\alpha_0</m> is a particular <m>\alpha</m>, each
+            <m>V_{\eta, \lambda} \equiv S_\lambda</m> is transformed into itself and each
+            <m>W_\alpha</m> into <m>W_{\alpha - \alpha_0}</m>. Hence, in the transformed group
+            each <m>\gamma</m> and <m>\alpha + \delta</m> belong to the <m>GF[p^k]</m>. Among
+            the new extenders <m>W_a \equiv W_{\alpha - \alpha_0}</m> occurs <m>W_0</m>.
+            Hence <m>G_\Omega</m> contains
+            <md>
+                <mrow>W_0 \equiv \left(\frac{0,\ -1}{1,\ \ 0}\right), \quad W_a W_0 = \left(\frac{-1,\ \ a}{a,\ \ -1 - a^2}\right),</mrow>
+            </md>
+            so that the mark <m>a</m>, being in the position of a <m>\gamma</m>, belongs to the
+            <m>GF[p^k]</m>.
+        </p>
+        <p>
+            For <m>p = 2</m>, <m>k \gt 1</m>, there exist marks <m>\kappa</m> different from
+            0 and 1 <m>(+1 = -1)</m>; for such a <m>\kappa</m>,
+            <xref ref="ch17-eq-253" text="custom">253)</xref> shows that
+            <m>\alpha_j/\gamma_j</m> is a mark <m>\lambda_j</m> of the <m>GF[2^k]</m>. Since
+            <m>p = 2</m>, <m>\alpha_j + \delta_j = 2</m> gives <m>\alpha_j = \delta_j</m>, and
+            <!-- As printed: "λ^j" with a raised j (zoom v291lj), where λ_j is meant -->
+            <m>\delta_j/\gamma_j = \lambda^j</m>. There are <m>f p^k</m> substitutions
+            <m>V_j</m> and <m>f p^k \gt 2</m>. The product <m>V_i V_j</m> <m>(i \neq j)</m>
+            belongs to <m>G_\Omega</m> and is not of the form <m>V_{\kappa, \lambda}</m> since
+            <m>V_i \neq V_j V_{\kappa, \lambda}</m> and since <m>V_j</m> is of period 2. Hence
+            we may set <m>V_i V_j = V_{\kappa, \lambda} V_l</m>. Since <m>i \neq j</m>,
+            <m>\lambda_i + \lambda_j \neq 0</m> (end of
+            <xref ref="ch17-art-251" text="custom">§ 251</xref>). We find that
+            <md>
+                <mrow>\lambda_l = \frac{\alpha_i \alpha_j + \gamma_i \beta_j}{\alpha_i \gamma_j + \gamma_i \alpha_j} = \frac{\lambda_i \lambda_j}{\lambda_i + \lambda_j} + \frac{1}{\lambda_i + \lambda_j} \frac{\beta_j}{\gamma_j}.</mrow>
+            </md>
+            Hence every <m>\beta_j/\gamma_j</m> belongs to the <m>GF[p^k]</m>. Then
+            <m>\alpha_j \delta_j - \beta_j \gamma_j = 1</m> requires that <m>\gamma_j^2</m>
+            belong to that field and hence also <m>\gamma_j</m>, <m>p</m> being 2. Then
+            <m>\alpha_j</m>, <m>\beta_j</m>, <m>\delta_j</m> belong to the field since their
+            ratios to <m>\gamma_j</m> do.
+        </p>
+        <!-- page 276 (PDF 292) -->
+        <p>
+            For <m>p = 2</m>, <m>k = 1</m>, the group <m>G_\Omega</m> of order
+            <m>2 (1 + 2f)</m> is given by the extension of <m>G_2^{(\infty)}</m>, formed of the
+            substitutions <m>S_0 \equiv I</m> and <m>S_1</m>, by certain <m>2f</m> extenders
+            <m>V_j</m> <m>(j = 1, \dots, 2f)</m> each of period 2. By
+            <xref ref="ch17-art-251" text="custom">§ 251</xref>, all the substitutions of
+            period 2 in <m>G_\Omega</m> form one set of <m>1 + 2f</m> conjugate substitutions.
+            Setting <m>V_0 \equiv S_1</m>, the substitutions of period 2 in <m>G_\Omega</m>
+            are <m>V_j</m> <m>(j = 0, 1, \dots, 2f)</m> and the remaining substitutions
+            <m>V_0 V_j \equiv U_j</m> are of period <m>\neq 2</m>. Hence no <m>U</m> is
+            conjugate with a <m>V</m>. The product <m>V_{j'} U_j</m> cannot be a <m>U</m>; for
+            the substitution of <m>G_\Omega</m> which transforms <m>V_{j'}</m> into
+            <m>V_0</m> transforms the product into <m>V_0 U_i \equiv V_i</m>, but transforms
+            the <m>U</m> into some <m>U</m>. Hence <m>V_{j'} U_j</m> is of the form
+            <m>V_{j''}</m> so that <m>V_0 U_{j'} U_j = V_0 U_{j''}</m>. Hence every product
+            <m>U_{j'} U_j</m> is a <m>U_{j''}</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 252) -->
+        <theorem xml:id="ch17-thm-252-u-group">
+            <statement>
+                <p>
+                    The substitutions <m>U</m> form a group <m>G_{\frac{1}{2} \Omega}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Since <m>U_j = V_0 V_j</m>, we have, for every <m>j</m>,
+            <!-- Original: 254) -->
+            <md>
+                <mrow xml:id="ch17-eq-254" number="yes">V_0^{-1} U_j V_0 = U_j^{-1}.</mrow>
+            </md>
+            For <m>U_j</m> and <m>U_{j'}</m> arbitrary, there exists in the
+            <m>G_{\frac{1}{2} \Omega}</m> a <m>U_i</m> such that
+            <md>
+                <mrow>U_j U_{j'} = (U_{j'}^{-1} U_j^{-1})^{-1} = (U_i)^{-1} = V_0^{-1} U_i V_0 = V_0^{-1} (U_{j'}^{-1} U_j^{-1}) V_0 = U_{j'} U_j.</mrow>
+            </md>
+            The group <m>G_{1+2f}</m> of the <m>U</m>'s is therefore commutative and contains
+            substitutions of period <m>\gt 2</m>. By
+            <xref ref="ch17-art-244" text="custom">§ 244</xref>, it is a cyclic subgroup of
+            <m>G_{s \mp 1}</m>. In view of <xref ref="ch17-eq-254" text="custom">254)</xref>
+            the group <m>G_\Omega</m> is a dihedron <m>G_{2(1+2f)}</m> based on the cyclic
+            <m>G_{1+2f}</m> (<xref ref="ch17-art-245" text="custom">§ 245</xref>). These groups
+            <m>G_\Omega</m> have therefore been enumerated in
+            <xref ref="ch17-art-246" text="custom">§ 246</xref> and may be dropped from
+            further consideration.
+        </p>
+    </section>
+
+    <!-- Original: § 253 -->
+    <section xml:id="ch17-art-253">
+        <title/>
+        <p>
+            For case <xref ref="ch17-case-b" text="custom">[B]</xref>, <m>p \gt 2</m>,
+            <m>n/k</m> is even and <m>p^k - 1 = d</m>. The <m>2d</m> marks <m>\eta</m> are the
+            square roots of the <m>p^k - 1</m> marks <m>\kappa</m> and hence are the distinct
+            powers of <m>\eta_0 = \sqrt{\kappa_0}</m>, where <m>\kappa_0</m> is a primitive
+            root of the <m>GF[p^k]</m>. In particular, there is a mark
+            <m>\eta = \sqrt{-1}</m>.
+        </p>
+        <p>
+            Within <m>G_\Omega</m> there are exactly <m>1 + f p^k</m> groups conjugate with
+            the <m>G_{p^k (p^k - 1)}^{(\infty)}</m>. The latter contains <m>p^k</m> conjugate
+            cyclic <m>G_{p^k - 1}^{(\infty, \lambda)}</m> and hence in all <m>p^k</m>
+            substitutions <m>T</m> of period 2, each conjugate with
+            <md>
+                <mrow>T_0 = \left(\frac{\sqrt{-1},\ \ 0}{0,\ \ -\sqrt{-1}}\right).</mrow>
+            </md>
+            Under <m>G_\Omega</m> of order <m>\Omega = (1 + f p^k) p^k (p^k - 1)</m>, this
+            <m>T_0</m> is one of a system of <m>(1 + f p^k) p^k</m> or
+            <m>\frac{1}{2} (1 + f p^k) p^k</m> conjugate substitutions <m>T</m> according as
+            <m>T_0</m> is within <m>G_\Omega</m> self-conjugate under the cyclic
+            <m>G_{p^k - 1}^{(\infty, 0)}</m> or under a dihedron obtained by extending the
+            former by a substitution <m>T'_0</m> which interchanges the elements
+            <m>\infty</m>, <m>0</m> (<xref ref="ch17-art-242" text="custom">§§ 242</xref>,
+            <xref ref="ch17-art-246" text="custom">246</xref>). In the respective cases there
+            would be at least <m>f p^{2k}</m> or <m>\frac{1}{2} (f p^k - 1) p^k</m>
+            substitutions <m>V_{\eta, \lambda} V_j</m> <m>(j \gt 0)</m> of period 2,
+            necessarily satisfying the relation
+            <xref ref="ch17-eq-251" text="custom">251)</xref>,
+            <md>
+                <mrow>\alpha_j \eta + \delta_j \eta^{-1} + \gamma_j \eta \lambda = 0.</mrow>
+            </md>
+            <!-- page 277 (PDF 293) -->
+            For each of the <m>f p^k</m> extenders <m>V_j</m>
+            <m>(j \gt 0, \gamma_j \neq 0)</m>, each value of <m>\eta</m> gives a single value
+            of <m>\lambda</m>, which may or may not belong to the <m>GF[p^k]</m>. Hence there
+            are at most <m>f p^k (p^k - 1)</m> substitutions <m>V_{\eta, \lambda} V_j</m> of
+            period 2. The second alternative therefore holds, so that <m>G_\Omega</m> contains
+            a substitution of the form
+            <md>
+                <mrow>T'_0 = \left(\frac{0,\ \ -\tau^{-1}}{\tau,\ \ 0}\right).</mrow>
+            </md>
+            Also <m>\frac{1}{2} (1 + f p^k)</m> is an integer so that <m>f</m> is odd.
+        </p>
+        <p>
+            In case a <m>V_j</m> <m>(j \gt 0)</m> gives rise to one or more substitutions
+            <m>T = V_{\eta, \lambda} V_j</m>, we replace <m>V_j</m> by one such <m>T</m>, so
+            that the new <m>V_j</m> has <m>\alpha_j + \delta_j = 0</m>. Let <m>N</m> denote
+            the number of these <m>V_j</m> for which there exists a product
+            <m>V_{\eta, \lambda} V_j</m> distinct from <m>V_j</m> and of period 2. For such a
+            <m>V_j</m> the equation
+            <md>
+                <mrow>\alpha_j (\eta - \eta^{-1}) + \gamma_j \eta \lambda = 0 \qquad (\eta \neq 0)</mrow>
+            </md>
+            will be satisfied by a pair <m>\eta, \lambda \neq \pm 1, 0</m>, such that
+            <m>\eta^2</m> and <m>\lambda</m> belong to the <m>GF[p^k]</m>. Hence will
+            <!-- As printed: "α_j/η_j" (zoom v293eta), where α_j/γ_j is meant, as in the next sentence -->
+            <md>
+                <mrow>\alpha_j/\eta_j = \eta^2 \lambda/(1 - \eta^2)</mrow>
+            </md>
+            belong to that field. Inversely, if <m>\alpha_j/\gamma_j</m> belong to that field,
+            and <m>\eta^2</m> be an arbitrary mark <m>\neq 0</m> of that field, there exists
+            an unique solution <m>\lambda</m> in the field, so that there will be
+            <m>p^k - 1</m> substitutions <m>V_{\eta, \lambda} V_j</m> of period 2. By the
+            <xref ref="ch17-lemma-251" text="custom">lemma at the end of § 251</xref>, the
+            <m>N</m> substitutions <m>V_j</m> have distinct values for
+            <m>\alpha_j/\gamma_j</m>, here shown to belong to the <m>GF[p^k]</m>. Hence
+            <m>N \leqq p^k</m>. Let <m>M</m> denote the number of the <m>V_j</m> leading to a
+            single <m>V_{\eta, \lambda} V_j</m> of period 2. Then
+            <m>M \leqq f p^k - N</m>. The total number of the <m>V_{\eta, \lambda} V_j</m>
+            <m>(j \gt 0)</m> of period 2 is therefore
+            <md>
+                <mrow>N (p^k - 1) + M \leqq N (p^k - 1) + f p^k - N.</mrow>
+            </md>
+            The second member is greatest when <m>N</m> has its maximum value <m>p^k</m>. By
+            comparing the minimum and maximum numbers for the
+            <md>
+                <mrow>V_{\eta, \lambda} V_j \qquad (j \gt 0)</mrow>
+            </md>
+            of period 2 in <m>G_\Omega</m>, we have
+            <!-- Original: 255) -->
+            <md>
+                <mrow xml:id="ch17-eq-255" number="yes">\frac{1}{2} (f p^k - 1) p^k \leqq p^k (p^k - 1) + (f - 1) p^k.</mrow>
+            </md>
+            Hence must <m>f = 1</m> or 3, leading to the two cases:
+            <md>
+                <mrow>p \gt 2, \quad n/k \text{ even}, \quad \Omega = (p^k + 1) p^k (p^k - 1) \equiv 2 M(p^k) \tag*{$(f = 1)$}</mrow>
+                <mrow>p = 3, \quad k = 1, \quad n \text{ even}, \quad \Omega = 60. \tag*{$(f = 3)$}</mrow>
+            </md>
+        </p>
+        <p>
+            Consider first the case <m>f = 1</m>. <m>G_\Omega</m> contains the transformed of
+            <m>T'_0</m> by <m>S_\lambda</m>,
+            <md>
+                <mrow>T'_\lambda = \left(\frac{\lambda \tau,\ \ -\lambda^2 \tau - \tau^{-1}}{\tau,\ \ -\lambda \tau}\right).</mrow>
+            </md>
+            <!-- page 278 (PDF 294) -->
+            Letting <m>\lambda</m> run through the series of marks of the <m>GF[p^k]</m>, the
+            ratio <m>\alpha/\gamma \equiv \lambda \tau/\tau \equiv \lambda</m> takes
+            <!-- The exponent is printed n (zoom v294pn) -->
+            <m>p^n</m> distinct values. By the
+            <xref ref="ch17-lemma-251" text="custom">lemma at the end of § 251</xref>, the
+            <m>T'_\lambda</m> may be chosen as the <m>p^k \equiv f p^k</m> extenders
+            <m>V_j</m>. For each <m>V_j</m> the ratios <m>\alpha_j/\gamma_j</m>,
+            <m>\delta_j/\gamma_j</m> are marks <m>\lambda_j</m>, <m>\lambda''_j</m> of the
+            <m>GF[p^k]</m>. As in case <xref ref="ch17-case-a" text="custom">[A]</xref> for
+            <m>p = 2</m>, <m>k \gt 1</m>, the ratio <m>\beta_j/\gamma_j</m> is a mark
+            <m>\lambda'_j</m> of the field. The determinant being unity, <m>\gamma_j^2</m>
+            belongs to the field, so that <m>\gamma_j</m> is some <m>\eta_j</m>. Hence
+            <md>
+                <mrow>V_j = \left(\frac{\lambda_j \eta_j,\ \ \lambda'_j \eta_j}{\eta_j,\ \ \lambda''_j \eta_j}\right).</mrow>
+            </md>
+            According as <m>\eta_j</m> is an even or an odd power of
+            <m>\eta_0 \equiv \sqrt{\kappa_0}</m>, <m>V_j</m> or <m>V_{\eta_0, 0} V_j</m> has
+            its coefficients in the <m>GF[p^k]</m>. The one having this property is denoted
+            by <m>V'_j</m>. These <m>p^k</m> substitutions <m>V'_j</m> serve to extend the
+            group <m>G_{\frac{1}{2} p^k (p^k - 1)}^{(\infty)}</m> of the
+            <m>V_{\kappa, \lambda}</m> to the group <m>G_{M(p^k)}</m> of all linear
+            fractional substitutions of determinant unity in the <m>GF[p^k]</m>. It is
+            transformed into itself by
+            <md>
+                <mrow>P_{\eta_0} = \left(\frac{\eta_0,\ \ 0}{0,\ \ \eta_0^{-1}}\right) \equiv \left(\frac{\kappa_0,\ 0}{0,\ 1}\right)</mrow>
+            </md>
+            whose square <m>P_{\eta_0^2} \equiv P_{\kappa_0}</m> belongs to
+            <m>G_{M(p^k)}</m>. Hence <m>P_{\eta_0}</m> extends the latter to the group
+            <m>G_{2 M(p^k)}</m> of all linear fractional substitutions in the
+            <m>GF[p^k]</m>. The latter is a subgroup of <m>G_\Omega</m> and is of order
+            <m>\Omega</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 253) -->
+        <theorem xml:id="ch17-thm-253">
+            <statement>
+                <p>
+                    <m>G_\Omega</m> is therefore identical with the linear fractional group
+                    <m>G_{2 M(p^k)}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For the case <m>f = 3</m>, <m>p^k = 3</m>, the relation
+            <xref ref="ch17-eq-255" text="custom">255)</xref> becomes an equality, so that
+            there are exactly <m>12 + 3 = 15</m> substitutions <m>T</m> of period 2 in
+            <m>G_{60}</m>. At the beginning of the section, each <m>T</m> was shown to be
+            self-conjugate within <m>G_{60}</m> under exactly a dihedron <m>G_4</m>. The 15
+            substitutions <m>T</m> are therefore all conjugate under <m>G_{60}</m> and form 5
+            conjugate four-groups <m>G_4</m>. By
+            <xref ref="ch17-art-251" text="custom">§ 251</xref>, <m>G_{60}</m> contains one
+            set of <m>1 + f p^k = 10</m> conjugate <m>G_3</m>. Hence, if the <m>G_{60}</m>
+            exists, it is of the icosahedral type
+            (<xref ref="ch17-art-254" text="custom">§ 254</xref>). For <m>n</m> even,
+            <m>5 \equiv \frac{1}{2} (3^2 + 1)</m> divides <m>\frac{1}{2} (3^{2 n} - 1)</m>, so
+            that the existence of icosahedral subgroups of <m>G_{M(3^n)}</m> follows from
+            <xref ref="ch17-art-259" text="custom">§ 259</xref><!-- No period is printed here -->
+            The question of the conjugacy of the icosahedral subgroups is answered in that
+            section.
+        </p>
+    </section>
+
+    <!-- Original: § 254 -->
+    <section xml:id="ch17-art-254">
+        <title/>
+        <!-- Original: unnumbered statement in italics opening the article (§ 254) -->
+        <theorem xml:id="ch17-thm-254">
+            <statement>
+                <p>
+                    A group of order 60 is of the icosahedral type if it contains exactly ten
+                    conjugate <m>G_3</m> and exactly 15 operators of period 2 lying in 5
+                    conjugate four-groups.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Since there is a complete set of 5 conjugate <m>G_4</m> within the
+            <m>G_{60}</m>, each <m>G_4</m> is self-conjugate under exactly a subgroup
+            <m>G_{12}</m>. The latter is of the tetrahedral type by
+            <xref ref="ch17-art-247" text="custom">§ 247</xref>; for if commutative it would
+            contain a self-conjugate <m>G_3</m> which would be one of a set of at most
+            <!-- page 279 (PDF 295) -->
+            5 conjugate subgroups of <m>G_{60}</m>. Hence <m>G_{60}</m> contains a set of 5
+            conjugate tetrahedral <m>G_{12}</m>. No two of them are identical since each
+            contains a single four-group. They have only the identity in common. Indeed,
+            their common operators form a self-conjugate subgroup of <m>G_{60}</m> and hence
+            a self-conjugate subgroup of each <m>G_{12}</m>. Aside from the identity and
+            <m>G_{12}</m> itself (cases requiring no further discussion), the only
+            self-conjugate subgroup of a tetrahedral <m>G_{12}</m> is its four-group. But the
+            5 four-groups are all distinct. Hence the identity is the only operator of
+            <m>G_{60}</m> which transforms each <m>G_4</m> into itself. Applied as
+            transformers, the operators of <m>G_{60}</m> permute the 5 conjugate
+            <m>G_4</m>, so that <m>G_{60}</m> is holoedrically isomorphic with a
+            substitution-group on 5 letters. Being of order 60, the latter is necessarily the
+            alternating group on 5
+            letters.<!-- Original: footnote 1) --><fn xml:id="ch17-fn-odd-substitutions">If a <m>G_{60}^{(5)}</m> contained odd substitutions, it would have a subgroup <m>G_{30}^{(5)}</m> of even substitutions. The latter would be of index two under the alternating group <m>G_{60}^{(5)}</m> and hence self-conjugate under it, whereas it is simple.</fn>
+            Hence the <m>G_{60}</m> is of the icosahedral type
+            (§ 267<!-- XREF: ch18, § 267 -->).
+        </p>
+    </section>
+
+    <!-- Original: § 255 -->
+    <section xml:id="ch17-art-255">
+        <title/>
+        <p>
+            It remains to study the conjugacy of the linear fractional subgroups
+            <m>G_{M(p^k)}</m> and <m>G_{2 M(p^k)}</m> of <m>G_{M(s)}</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 255) -->
+        <theorem xml:id="ch17-thm-255-lf-subgroup">
+            <statement>
+                <p>
+                    Within <m>G_{M(s)}</m> the <m>G_{M(p^k)}</m> is self-conjugate exactly
+                    under <m>G_{2 M(p^k)}</m>, <m>G_{M(p^k)}</m>; <m>G_{M(p^k)}</m> according
+                    as <m>p \gt 2</m> with <m>n/k</m> even, <m>p \gt 2</m> with <m>n/k</m> odd;
+                    or <m>p = 2</m>, and hence is one of a system of
+                    <m>M(s)/(2, 1; 1) M(p^k)</m> conjugate groups.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In proof, we note that a substitution
+            <m>V = \left(\frac{\alpha,\ \beta}{\gamma,\ \delta}\right)</m> of
+            <m>G_{M(s)}</m> transforms (<xref ref="ch17-art-240" text="custom">§ 240</xref>)
+            the substitutions <m>\left(\frac{1,\ \sigma}{0,\ 1}\right)</m> and
+            <m>\left(\frac{1,\ 0}{\sigma,\ 1}\right)</m> into respectively
+            <!-- As printed: "-β^2 ρ" in the second matrix (zoom v295rho), where -β^2 σ is meant -->
+            <md>
+                <mrow>\left(\frac{1 - \alpha \gamma \sigma,\ \ \alpha^2 \sigma}{-\gamma^2 \sigma,\ \ 1 + \alpha \gamma \sigma}\right), \quad \left(\frac{1 + \beta \delta \sigma,\ \ -\beta^2 \rho}{\delta^2 \sigma,\ \ 1 - \beta \delta \sigma}\right).</mrow>
+            </md>
+            If <m>\sigma</m> belongs to the <m>GF[p^n]</m>, these substitutions belong to that
+            field if, and only if, <m>\alpha</m> and <m>\gamma</m> are each marks <m>\mu</m>
+            of the <m>GF[p^k]</m> or are each of the form <m>\mu \sqrt{\nu}</m>, where
+            <m>\nu</m> is a not-square in the <m>GF[p^k]</m>, and <m>\beta</m>,
+            <m>\delta</m> are each marks <m>\mu</m> or are each of the form
+            <m>\mu \sqrt{\nu}</m>. Since <m>\alpha \delta - \beta \gamma = 1</m>,
+            <m>\alpha, \beta, \gamma, \delta</m> are all of the form <m>\mu</m> or all of the
+            form <m>\mu \sqrt{\nu}</m>. Hence <m>V</m> is either a substitution <m>S</m> of
+            <m>G_{M(p^k)}</m> or else a product <m>S P_{\sqrt{\nu}}</m>. The latter
+            alternative does not occur if <m>p = 2</m>. Also, if <m>p \gt 2</m>,
+            <m>\sqrt{\nu}</m> belongs to the <m>GF[p^n]</m> if, and only, if <m>n/k</m> is
+            even. Hence <m>G_{M(p^k)}</m> is self-conjugate within <m>G_{M(s)}</m> in a
+            larger group, viz., <m>G_{2 M(p^k)}</m>, if and only if <m>p \gt 2</m> with
+            <m>n/k</m> even.
+        </p>
+        <!-- Original: unnumbered statement in italics opening the paragraph (§ 255) -->
+        <theorem xml:id="ch17-thm-255-double">
+            <statement>
+                <p>
+                    Within <m>G_{M(s)}</m> the <m>G_{2 M(p^k)}</m>, when existent, is
+                    self-conjugate only under itself.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For any substitution of the former which transforms the latter into itself must
+            transform its self-conjugate subgroup <m>G_{M(p^k)}</m>
+            <!-- page 280 (PDF 296) -->
+            into itself and hence belong to <m>G_{2 M(p^k)}</m>. The latter thus forms one of
+            a system of <m>M(s)/2 M(p^k)</m> conjugate subgroups.
+        </p>
+        <p>
+            It remains to determine the number of systems of conjugate subgroups of these two
+            types; indeed, in <xref ref="ch17-art-251" text="custom">§ 251</xref>, there
+            entered the transformer <m>P_{\sqrt{\lambda_0^{-1}}}</m> which belongs to
+            <m>G_{M(s)}</m> if and only if <m>\lambda_0</m> is a square in the
+            <m>GF[p^n]</m>. For <m>p = 2</m>, <m>\lambda_0</m> is necessarily a square; for
+            <m>p \gt 2</m>, <m>n/k</m> odd, <m>\lambda_0</m> may be chosen as a square, since
+            every additive-group <m>[\lambda_1, \dots, \lambda_k]</m> with the multiplier
+            <m>GF[p^k]</m> has half of its non-vanishing marks squares in the
+            <m>GF[p^n]</m>. In these two cases there is evidently but one system of conjugate
+            subgroups <m>G_{M(p^k)}</m> of <m>G_{M(s)}</m>. For <m>p \gt 2</m>, <m>n/k</m>
+            even, all the marks of <m>[\lambda_1, \dots, \lambda_k]</m> are squares or all are
+            not-squares in the <m>GF[p^n]</m>; indeed, they are all obtained from a single one
+            by multiplication by the <m>p^n</m> marks of the multiplier <m>GF[p^k]</m> and the
+            latter are all squares in the <m>GF[p^n]</m>. In this case there are consequently
+            two systems of conjugate subgroups <m>G_{M(p^k)}</m> and two systems of conjugate
+            <m>G_{2 M(p^k)}</m>, the systems of each type being interchanged upon
+            transformation by <m>P_{\sqrt{\nu}}</m>, belonging to <m>G_{2 M(s)}</m>, where
+            <m>\nu</m> is any not-square in the <m>GF[p^n]</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 255) -->
+        <theorem xml:id="ch17-thm-255-systems">
+            <statement>
+                <p>
+                    Hence there are <m>(2, 1; 1)</m> systems of conjugate <m>G_{M(p^k)}</m>
+                    and <m>(2, 0; 0)</m> systems of conjugate <m>G_{2 M(p^k)}</m> within
+                    <m>G_{M(s)}</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 256 -->
+    <section xml:id="ch17-art-256">
+        <!-- The article opens with an italic run-in heading, set here as its title -->
+        <title>Subgroups of <m>G_{M(s)}</m> containing no operators of period <m>p</m></title>
+        <p>
+            Every substitution of such a subgroup <m>G_\Omega</m> lies in and determines a
+            largest cyclic subgroup <m>G_d</m> of <m>G_\Omega</m>
+            (<xref ref="ch17-art-242" text="custom">§§ 242</xref><mdash/><xref ref="ch17-art-243" text="custom">243</xref>).
+            Two such groups <m>G_d</m> have only the identity in common. According as
+            <m>G_d</m> is self-conjugate within <m>G_\Omega</m> only under itself or under a
+            dihedron <m>G_{2d}</m> based on <m>G_d</m>, it is one of a system of
+            <m>\Omega/d</m> or <m>\Omega/2d</m> conjugate subgroups of <m>G_\Omega</m>. Let
+            <m>r</m> denote the number of such systems. The enumeration of the substitutions
+            of <m>G_\Omega</m> leads to the relations
+            <!-- Original: 256) and 257) -->
+            <md>
+                <mrow xml:id="ch17-eq-256" number="yes">\Omega = 1 + \sum_{i=1}^{r} (d_i - 1) \frac{\Omega}{f_i d_i} \qquad (f_i = 1 \text{ or } 2)</mrow>
+                <mrow xml:id="ch17-eq-257" number="yes">\Omega \geqq f_i d_i \qquad (i = 1, 2, \dots, r).</mrow>
+            </md>
+        </p>
+        <p>
+            If two non-conjugate cyclic <m>G_{d_i}</m>, <m>G_{d_j}</m> of <em>odd</em> order
+            are present in <m>G_\Omega</m>, there are at least <m>d_j</m> groups in the system
+            determined by <m>G_{d_i}</m>, viz., the transformed of the latter by the operators
+            of <m>G_{d_j}</m>, and vice versa, so that
+            <!-- Original: 258) -->
+            <md>
+                <mrow xml:id="ch17-eq-258" number="yes">\Omega \geqq d_i (d_j - 1) + d_j (d_i - 1) + 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Solving <xref ref="ch17-eq-256" text="custom">256)</xref> for <m>1/\Omega</m>, we
+            get
+            <!-- Original: 259) -->
+            <md>
+                <mrow xml:id="ch17-eq-259" number="yes">1 - \sum_{i=1}^{r} \frac{(d_i - 1)}{f_i d_i} = \frac{1}{\Omega}.</mrow>
+            </md>
+            <!-- page 281 (PDF 297) -->
+            Since <m>f_i = 1</m> or 2, the least value of <m>(d_i - 1)/f_i d_i</m> is
+            <m>1/4</m>. Since <xref ref="ch17-eq-259" text="custom">259)</xref> must be
+            positive, there can be at most three terms in the sum, whence
+            <m>r \leqq 3</m>.
+        </p>
+        <p>
+            For <m>r = 1</m>, the reciprocal of
+            <xref ref="ch17-eq-259" text="custom">259)</xref> is not an integer if
+            <m>f_1 = 2</m>. For <m>f_1 = 1</m>, <m>\Omega = d_1</m>, and the
+            <m>G_\Omega</m> is a cyclic group considered in
+            <xref ref="ch17-art-242" text="custom">§§ 242</xref><mdash/><xref ref="ch17-art-243" text="custom">243</xref>.
+        </p>
+        <p>
+            For <m>r = 2</m>, we have
+            <md>
+                <mrow>1 - \frac{1}{\Omega} = \frac{1}{f_1} \left(1 - \frac{1}{d_1}\right) + \frac{1}{f_2} \left(1 - \frac{1}{d_2}\right).</mrow>
+            </md>
+            If <m>f_1 = f_2 = 1</m>, the left member is <m>\lt 1</m> and the right member is
+            <m>\geqq 1</m>. If <m>f_1 = f_2 = 2</m>,
+            <md>
+                <mrow>\frac{2}{\Omega} = \frac{1}{d_1} + \frac{1}{d_2}, \quad \frac{2}{\Omega} \leqq \frac{1}{d_1} \qquad [\text{by } 257)].</mrow>
+            </md>
+            Hence these two cases are to be excluded. The case <m>f_1 = 2</m>,
+            <!-- As printed: "f_1 = 1" (zoom v297f), where f_2 = 1 is meant -->
+            <m>f_1 = 1</m> differs only in notation from the case <m>f_1 = 1</m>,
+            <m>f_2 = 2</m>. In the latter case,
+            <md>
+                <mrow>\frac{1}{\Omega} = \frac{1}{d_1} + \frac{1}{2 d_2} - \frac{1}{2} \leqq \frac{1}{d_1} - \frac{1}{4},</mrow>
+            </md>
+            so that <m>d_1 \lt 4</m>. For <m>d_1 = 2</m>, <m>\Omega = 2 d_2</m>, so that
+            <m>G_\Omega</m> is a dihedron <m>G_{2 d_2}</m> with <m>d_2</m> odd
+            (<xref ref="ch17-art-245" text="custom">§ 245</xref>) yielding a group considered
+            in <xref ref="ch17-art-246" text="custom">§ 246</xref>. For <m>d_1 = 3</m>,
+            <m>d_2</m> must be 2, whence <m>\Omega = 12</m>. The operator of period
+            <m>d_2 = 2</m> is self-conjugate within <m>G_{12}</m> under exactly a dihedron
+            <m>G_4</m>, so that <m>G_{12}</m> is not a commutative group. Since the operators
+            of period 2 fall into a single set of 3 conjugate operators, there is a single
+            subgroup <m>G_4</m>, so that it is self-conjugate under <m>G_{12}</m>. By
+            <xref ref="ch17-art-247" text="custom">§ 247</xref>, the <m>G_{12}</m> is a
+            tetrahedral group.
+        </p>
+        <p>
+            For <m>r = 3</m>, then <m>f_1 = f_2 = f_3 = 2</m>. For if <m>f_1 = 1</m>, for
+            example, <xref ref="ch17-eq-259" text="custom">259)</xref> becomes
+            <md>
+                <mrow>\frac{1}{d_1} - \frac{(d_2 - 1)}{f_2 d_2} - \frac{(d_3 - 1)}{f_3 d_3} \leqq \frac{1}{d_1} - \frac{1}{4} - \frac{1}{4} \leqq 0.</mrow>
+            </md>
+            Setting each <m>f_i = 2</m>, equation
+            <xref ref="ch17-eq-259" text="custom">259)</xref> may be written
+            <md>
+                <mrow>1 + \frac{2}{\Omega} = \frac{1}{d_1} + \frac{1}{d_2} + \frac{1}{d_3}.</mrow>
+            </md>
+            If every <m>d_i \geqq 3</m>, the right member would be <m>\leqq 1</m>. Setting
+            <m>d_3 = 2</m>,
+            <md>
+                <mrow>\frac{1}{2} + \frac{2}{\Omega} = \frac{1}{d_1} + \frac{1}{d_2}.</mrow>
+            </md>
+            If either <m>d_1</m> or <m>d_2</m> is 2, we may take <m>d_2 = 2</m>, whence
+            <m>\Omega = 2 d_1</m> and <m>G_\Omega</m> is a dihedron <m>G_{2 d_1}</m> with
+            <m>d_1</m> even (<xref ref="ch17-art-245" text="custom">§ 245</xref>) yielding a
+            group considered in <xref ref="ch17-art-246" text="custom">§ 246</xref>. In the
+            contrary case, <m>d_1 \gt 2</m>, <m>d_2 \gt 2</m>. Then both do not exceed 3,
+            since otherwise the right member would be at most
+            <m>\frac{1}{4} + \frac{1}{4} = \frac{1}{2}</m>. Taking <m>d_2 = 3</m>, we have
+            <md>
+                <mrow>\frac{1}{6} + \frac{2}{\Omega} = \frac{1}{d_1}.</mrow>
+            </md>
+            <!-- page 282 (PDF 298) -->
+            Hence <m>d_1 \lt 6</m>. For <m>d_1 = 3, 4, 5</m> we find
+            <m>\Omega = 12, 24, 60</m> respectively. But <m>d_1 = 3</m>, <m>d_2 = 3</m>,
+            <m>d_3 = 2</m>, <m>\Omega = 12</m> is excluded by
+            <xref ref="ch17-eq-258" text="custom">258)</xref>. For <m>d_1 = 4</m>,
+            <m>d_2 = 3</m>, <m>d_3 = 2</m>, the <m>G_{24}</m> is of the octahedral type
+            (<xref ref="ch17-art-248" text="custom">§ 248</xref>). For <m>d_1 = 5</m>,
+            <m>d_2 = 3</m>, <m>d_3 = 2</m>, the <m>G_{60}</m> is of the icosahedral type
+            (<xref ref="ch17-art-254" text="custom">§ 254</xref>).
+        </p>
+    </section>
+
+    <!-- Original: § 257 -->
+    <section xml:id="ch17-art-257">
+        <!-- The article opens with an italic run-in heading, set here as its title -->
+        <title>The tetrahedral and octahedral subgroups of the <m>G_{M(s)}</m></title>
+        <p>
+            A group of either type must contain a self-conjugate four-group. For
+            <m>p \gt 2</m>, the desired groups are therefore given by the
+            <xref ref="ch17-thm-246-four-group-systems" text="custom">theorem at the end of § 246</xref>.
+            For <m>p = 2</m>, they contain operators of period 2 and are therefore to be
+            sought among the subgroups determined in
+            <xref ref="ch17-art-250" text="custom">§§ 250</xref><mdash/><xref ref="ch17-art-253" text="custom">253</xref>.
+            But for <m>p = 2</m>, the dihedron <m>G_{2(1+2f)}</m> and the
+            <m>G_{M(p^k)}</m> are neither of the tetrahedral and neither of the octahedral
+            type. There remain for consideration only the subgroups of the
+            <m>G_{s(s-1)}^{(\kappa)}</m> of
+            <xref ref="ch17-art-250" text="custom">§ 250</xref>. There is no octahedral
+            subgroup of <m>G_{s(s-1)}^{(\infty)}</m> since the substitutions of period
+            <m>p = 2</m> in the latter are all commutative. In a tetrahedral group the three
+            substitutions of period 2 are all commutative. Hence if there be a tetrahedral
+            subgroup of <m>G_{s(s-1)}^{(\infty)}</m>, <m>p = 2</m>, then must
+            <m>2^m = 4</m>, <m>d = 3</m> and <m>n</m> even (since 3 must divide
+            <m>2^n - 1</m>). Inversely, if <m>m = 2</m>, <m>p = 2</m>, <m>n</m> even, there
+            exists a subgroup <m>G_{2^m d} \equiv G_{12}</m> of
+            <m>G_{s(s-1)}^{(\infty)}</m>. The <m>G_{12}</m> is not commutative, since it would
+            then contain only operators of period <m>p = 2</m>
+            (<xref ref="ch17-art-241" text="custom">§ 241</xref>), and therefore
+            <m>G_{12}</m> has the tetrahedral type
+            (<xref ref="ch17-art-247" text="custom">§ 247</xref>). We may state the complete
+            theorems:
+        </p>
+        <!-- Original: unnumbered theorem in italics, a paragraph of its own (§ 257) -->
+        <theorem xml:id="ch17-thm-257-8h1">
+            <statement>
+                <p>
+                    For <m>s \equiv p^n = 8h \pm 1</m>, the <m>G_{M(s)}</m> contains two
+                    systems each of <m>M(s)/24</m> conjugate octahedral groups <m>G_{24}</m>
+                    and two systems each of <m>M(s)/24</m> conjugate tetrahedral groups
+                    <m>G_{12}</m>. Every <m>G_{12}</m> is self-conjugate under a
+                    <m>G_{24}</m>. The two systems are conjugate under <m>G_{2 M(s)}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: unnumbered theorem in italics, a paragraph of its own (§ 257) -->
+        <theorem xml:id="ch17-thm-257-8h3">
+            <statement>
+                <p>
+                    For <m>s = 8h \pm 3</m> or <m>s = 2^n</m>, <m>n</m> even, the
+                    <m>G_{M(s)}</m> contains no octahedral <m>G_{24}</m> but contains one
+                    system of <m>M(s)/12</m> conjugate tetrahedral <m>G_{12}</m>. For
+                    <m>p \gt 2</m>, the <m>G_{2 M(s)}</m> contains one system of
+                    <m>M(s)/12</m> conjugate octahedral <m>G_{24}</m> each containing one
+                    <m>G_{12}</m>. For <m>s = 2^n</m>, <m>n</m> odd, <m>G_{M(s)}</m> contains no
+                    octahedral and no tetrahedral groups.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 258 -->
+    <section xml:id="ch17-art-258">
+        <!-- The article opens with an italic run-in heading, set here as its title -->
+        <title>Icosahedral subgroups of <m>G_{M(s)}</m> for <m>p = 5</m></title>
+        <p>
+            An icosahedral <m>G_{60}</m> is generated by two operators <m>V_5</m>,
+            <m>V_2</m> different from the identity and subject to the generational relations
+            (§ 267<!-- XREF: ch18, § 267 -->)
+            <md>
+                <mrow>V_5^5 = V_2^2 = I, \quad (V_5 V_2)^3 = I.</mrow>
+            </md>
+        </p>
+        <p>
+            <m>G_{M(5)}</m> contains <m>4 (5 + 1) = 24</m> substitutions of period 5 and each
+            is conjugate within <m>G_{M(5)}</m> with one of the substitutions
+            (<xref ref="ch17-art-241" text="custom">§ 241</xref>)
+            <md>
+                <mrow>V_5 = \left(\frac{1,\ \mu}{0,\ 1}\right) \qquad \mu \not\equiv 0 \pmod{5}.</mrow>
+            </md>
+            <!-- page 283 (PDF 299) -->
+            The only substitutions <m>V_2</m> of period 2 of <m>G_{M(5)}</m> which satisfy
+            the
+            condition<!-- Original: footnote 1) --><fn xml:id="ch17-fn-period-three">It is readily verified that a substitution <m>\left(\frac{\alpha,\ \beta}{\gamma,\ \delta}\right)</m> of determinant unity is of period 3 if, and only if, <m>\alpha + \delta = \pm 1</m>.</fn>
+            <m>(V_5 V_2)^3 = I</m> are seen to be the following five
+            <md>
+                <mrow>V_2 = \left(\frac{\alpha,\ \ -\mu (1 + \alpha^2)}{\mu^{-1},\ \ -\alpha}\right) \qquad (\alpha \equiv 0, 1, 2, 3, 4).</mrow>
+            </md>
+            Hence <m>G_{M(5)}</m> is an icosahedral
+            group<!-- Original: footnote 2) --><fn xml:id="ch17-fn-cf-280">Cf. § 280<!-- XREF: ch18, § 280 -->.</fn>
+            and contains <m>24 \cdot 5 = 120</m> pairs of generators <m>V_5</m>,
+            <m>V_2</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 258); its opening words "By § 255," are upright -->
+        <theorem xml:id="ch17-thm-258">
+            <statement>
+                <p>
+                    By <xref ref="ch17-art-255" text="custom">§ 255</xref>,
+                    <m>G_{M(5^n)}</m> contains <m>M(5^n)/60</m> icosahedral subgroups forming
+                    two systems or one system of conjugate groups according as <m>n</m> is
+                    even or odd.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 259 -->
+    <section xml:id="ch17-art-259">
+        <!-- The article opens with an italic run-in heading, set here as its title -->
+        <title>Icosahedral subgroups of <m>G_{M(s)}</m> for <m>p \neq 5</m></title>
+        <p>
+            The order <m>p^n (p^{2 n} - 1)/(2;\, 1)</m> of <m>G_{M(s)}</m> is divisible by
+            60 if, and only if, <m>p^{2 n} - 1</m> be divisible by 5 and hence either
+            <m>p^n + 1</m> or <m>p^n - 1</m> divisible by 5. In either case
+            <m>G_{M(s)}</m> contains cyclic subgroups <m>G_5</m> all of which are conjugate
+            (<xref ref="ch17-art-242" text="custom">§§ 242</xref>,
+            <xref ref="ch17-art-243" text="custom">243</xref>).
+        </p>
+        <p>
+            (i) Let <m>p^n - 1</m> be divisible by 5 and set
+            <m>\lambda \equiv (p^n - 1)/5</m>. Let <m>\rho</m> be a primitive root of the
+            <m>GF[p^n]</m>, so that <m>\rho^\lambda</m> is of period 5. Setting
+            <!-- Original: 260), the label on the second line only -->
+            <md>
+                <mrow>V_5 = \left(\frac{\rho^\lambda,\ \ 0}{0,\ \ \rho^{-\lambda}}\right), \quad V_2 = \left(\frac{\alpha,\ \ \beta}{\gamma,\ \ -\alpha}\right)</mrow>
+                <mrow xml:id="ch17-eq-260" number="yes">-\alpha^2 - \beta \gamma = 1,</mrow>
+            </md>
+            we seek the conditions under which the product
+            <md>
+                <mrow>V_5 V_2 = \left(\frac{\alpha \rho^\lambda,\ \ \beta \rho^\lambda}{\gamma \rho^{-\lambda},\ \ -\alpha \rho^{-\lambda}}\right)</mrow>
+            </md>
+            shall be of period 3. The necessary and sufficient condition is
+            <md>
+                <mrow>\alpha (\rho^\lambda - \rho^{-\lambda}) = \pm 1.</mrow>
+            </md>
+            The upper sign may be chosen, changing if necessary the signs of
+            <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> in <m>V_2</m>. Hence <m>\alpha</m> is
+            determined uniquely. Combining with
+            <xref ref="ch17-eq-260" text="custom">260)</xref>,
+            <md>
+                <mrow>\beta \gamma = -1 - (\rho^\lambda - \rho^{-\lambda})^{-2} \neq 0.</mrow>
+            </md>
+            Indeed, if the second member vanish,
+            <m>\rho^{4 \lambda} - \rho^{2 \lambda} + 1 = 0</m>, so that
+            <m>\rho^{6 \lambda} + 1 = 0</m> and therefore <m>\rho^{2 \lambda} = +1</m>,
+            whereas <m>\rho^\lambda</m> is of period 5. Hence to each of the
+            <m>p^n - 1</m> values <m>\neq 0</m> of <m>\beta</m> corresponds a single value of
+            <m>\gamma</m>. But <m>G_{M(s)}</m> contains
+            (<xref ref="ch17-art-242" text="custom">§ 242</xref>) exactly
+            <m>\frac{1}{2} p^n (p^n + 1)</m> distinct cyclic <m>G_5</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 259, case (i)) -->
+        <theorem xml:id="ch17-thm-259-case-i">
+            <statement>
+                <p>
+                    Hence there are <m>2 p^n (p^{2 n} - 1)</m> pairs of generators
+                    <m>V_5</m>, <m>V_2</m> of icosahedral subgroups.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 284 (PDF 300) -->
+        <p>
+            (ii) For <m>p^n + 1</m> divisible by 5, let <m>g = (p^n + 1)/5</m> and set
+            (<xref ref="ch17-art-243" text="custom">§ 243</xref>)
+            <md>
+                <mrow>V_5 = \left(\frac{J^g,\ 0}{0,\ \bar{J}^g}\right), \quad V_2 = \left(\frac{A,\ \ B}{-\bar{B},\ \ -A}\right),</mrow>
+                <mrow>J \bar{J} = 1, \quad -A^2 + B \bar{B} = 1, \quad \bar{A} = -A.</mrow>
+            </md>
+            The condition <m>(V_5 V_2)^3 = I</m> is satisfied if, and only if,
+            <md>
+                <mrow>A (J^g - \bar{J}^g) = 1.</mrow>
+            </md>
+            The <m>A</m> thus determined satisfies the condition <m>\bar{A} = -A</m>. Then
+            must
+            <md>
+                <mrow>B \bar{B} \equiv B^{p^n + 1} = 1 + A^2 = 1 + (J^g - \bar{J}^g)^{-2}.</mrow>
+            </md>
+            The last term is a mark <m>\mu \neq 0</m> of the <m>GF[p^n]</m>. Hence
+            <m>B^{p^n + 1} = \mu</m> has a solution <m>B_0</m> in the <m>GF[p^{2 n}]</m> and
+            consequently <m>p^n + 1</m> distinct solutions
+            <m>B_0, B_0 J, B_0 J^2, \dots, B_0 J^{p^n}</m>. But <m>G_{M(s)}</m> contains
+            exactly <m>\frac{1}{2} p^n (p^n - 1)</m> conjugate cyclic <m>G_5</m>
+            (<xref ref="ch17-art-243" text="custom">§ 243</xref>).
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 259, case (ii)) -->
+        <theorem xml:id="ch17-thm-259-case-ii">
+            <statement>
+                <p>
+                    Hence there are <m>2 p^n (p^{2 n} - 1)</m> pairs of generators
+                    <m>V_5</m>, <m>V_2</m> of icosahedral subgroups.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Since each icosahedral group contains
+            (<xref ref="ch17-art-258" text="custom">§ 258</xref>) exactly 120 pairs of
+            generators <m>V_5</m>, <m>V_2</m>, it follows that, for <m>p^{2 n} - 1</m>
+            divisible by 5, <m>G_{M(p^n)}</m> contains in all
+            <m>p^n (p^{2 n} - 1)/60</m> icosahedral subgroups.
+        </p>
+        <p>
+            For <m>p = 2</m>, <m>2^{2 n} - 1</m> is divisible by <m>5 \equiv 2^2 + 1</m> if
+            and only if <m>n</m> be even. If <m>n</m> be even, <m>G_{M(2^n)}</m> contains a
+            single system of <m>M(s)/60</m> subgroups <m>G_{M(2^2)}</m>
+            (<xref ref="ch17-art-255" text="custom">§ 255</xref>), the latter being
+            icosahedral by case (ii).
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 259) -->
+        <theorem xml:id="ch17-thm-259-p2">
+            <statement>
+                <p>
+                    Hence <m>G_{M(2^n)}</m> contains no icosahedral groups if <m>n</m> be odd,
+                    but, for <m>n</m> even, contains <m>2^n (2^{2 n} - 1)/60</m> icosahedral
+                    groups forming a single system of conjugate groups.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To determine, for <m>p \gt 2</m>, the distribution of the icosahedral subgroups
+            into sets of conjugates within <m>G_{M(s)}</m> and within <m>G_{2 M(s)}</m>,
+            consider first the case (i) and set <m>\varepsilon^2 = \rho</m>, so that only the
+            even powers of <m>\varepsilon</m> belong to the <m>GF[p^n]</m>. Then will
+            <md>
+                <mrow>z' = \varepsilon^e z/\varepsilon^{-e} \equiv \rho^e z</mrow>
+            </md>
+            transform <m>V_5</m> into itself, but transforms <m>V_2</m> into
+            <md>
+                <mrow>\left(\frac{\alpha,\ \ \beta \rho^e}{\gamma \rho^{-e},\ \ -\alpha}\right).</mrow>
+            </md>
+            Hence the groups <m>G_{60}</m> are all conjugate under <m>G_{2 M(s)}</m> and form
+            <em>at most</em> two systems of conjugate subgroups under <m>G_{M(s)}</m>. But if
+            there were a single system, their number would be at most <m>M(s)/60</m>, whereas
+            it is <m>M(s)/30</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 259) -->
+        <theorem xml:id="ch17-thm-259-two-systems">
+            <statement>
+                <p>
+                    Hence there are two systems each of <m>M(s)/60</m> conjugate icosahedral
+                    groups within <m>G_{M(s)}</m> and each is self-conjugate only under
+                    itself.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 285 (PDF 301) -->
+        <p>
+            For case<!-- Original: footnote 1) --><fn xml:id="ch17-fn-case-ii">This case may be made to depend on (i) since 5 divides <m>p^{2 n} - 1</m>. Hence each <m>G_{60}</m> is self-conjugate only under itself within the group <m>G_{M(s^2)}</m> and so within its subgroup <m>G_{2 M(s)}</m>. Hence each <m>G_{60}</m> is one of a system of <m>2 M(s)/60</m> conjugate groups within <m>G_{2 M(s)}</m>, so that the icosahedral subgroups all form a single system of conjugates within <m>G_{2 M(s)}</m>. They fall into two systems in <m>G_{M(s)}</m>.</fn>
+            (ii), let <m>E^2 = J</m>, so that
+            <m>E \bar{E} = J^{(p^n + 1)/2} = -1</m>. Then
+            <md>
+                <mrow>z' = E^e z/E^{-e}</mrow>
+            </md>
+            transforms <m>V_5</m> into itself and transforms <m>V_2</m> into
+            <md>
+                <mrow>\left(\frac{A,\ \ B J^e}{-\bar{B} J^{-e},\ \ -A}\right).</mrow>
+            </md>
+            Taking <m>e = 0, 1, \dots, p^n</m>, we reach the various <m>p^n + 1</m>
+            substitutions <m>V_2</m>. If <m>e</m> be even, the transformer belongs to the
+            hyperorthogonal group since <m>\bar{J} = J^{-1}</m>. For <m>e</m> odd, it may be
+            given the hyperorthogonal form with determinant a not-square. In fact, there exist
+            in the <m>GF[p^{2 n}]</m> solutions of <m>X^{p^n - 1} = -1</m>, so that
+            <m>\bar{X} = -X</m>. Then
+            <md>
+                <mrow>\left(\frac{E,\ \ 0}{0,\ \ E^{-1}}\right) = \left(\frac{E,\ \ 0}{0,\ \ -\bar{E}}\right) = \left(\frac{X E,\ \ 0}{0,\ \ -X \bar{E}}\right) = \left(\frac{X E,\ \ 0}{0,\ \ \bar{X} \bar{E}}\right)</mrow>
+            </md>
+            of determinant <m>X^2</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 259, case (ii)) -->
+        <theorem xml:id="ch17-thm-259-case-ii-conjugate">
+            <statement>
+                <p>
+                    Hence the groups <m>G_{60}</m> are all conjugate within
+                    <m>G_{2 M(s)}</m> but form two systems of conjugates within
+                    <m>G_{M(s)}</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 260 -->
+    <section xml:id="ch17-art-260">
+        <title/>
+        <p>
+            Summary of the subgroups of <m>G_{M(s)}</m>, <m>s \equiv p^n</m>:
+            <ul marker="">
+                <li>
+                    <m>s + 1</m> conjugate commutative groups of order <m>s</m>;
+                </li>
+                <li>
+                    <m>\frac{1}{2} s (s \pm 1)</m> conjugate cyclic groups of order
+                    <m>\frac{s \mp 1}{2;\, 1}</m>, <m>2;\, 1</m> according as <m>p \gt 2</m>;
+                    <m>p = 2</m>;
+                </li>
+                <li>
+                    <m>\frac{1}{2} s (s \pm 1)</m> conjugate cyclic <m>G_{d_\mp}</m> for every
+                    divisor <m>d_\mp</m> of <m>\frac{s \mp 1}{2;\, 1}</m>;
+                </li>
+                <li>
+                    <m>M(s)/2 d_\mp</m> conjugate dihedron <m>G_{2 d_\mp}</m>, for
+                    <m>d_\mp</m> odd;
+                </li>
+                <li>
+                    two systems each of <m>M(s)/4 d_\mp</m> conjugate dihedron
+                    <m>G_{2 d_\mp}</m>, for <m>d_\mp</m> even and <m>\gt 2</m>;
+                </li>
+                <li>
+                    for <m>p^n = 8h \pm 3</m>, one set of <m>M(s)/12</m> conjugate
+                    four-groups;
+                </li>
+                <li>
+                    for <m>p^n = 8h \pm 1</m>, two sets each of <m>M(s)/24</m> conjugate
+                    four-groups<!-- Original: footnote 2) --><fn xml:id="ch17-fn-four-groups-later">For <m>p = 2</m>, the four-groups occur among the groups of order <m>p^m = 2^2</m> given later.</fn>;
+                </li>
+                <li>
+                    <m>\frac{(p^n - 1)(p^n - p) \dots (p^n - p^{m-1})}{(p^m - 1)(p^m - p) \dots (p^m - p^{m-1})}</m>
+                    sets each of <m>\frac{p^{2 n} - 1}{(2, 1; 1)(p^k - 1)}</m> conjugate
+                    commutative groups of order <m>p^m</m>, where <m>(2, 1; 1)</m> is read 2, 1,
+                    or 1 according as <m>p \gt 2</m> with <m>n/k</m> an even integer,
+                    <m>p \gt 2</m> with <m>n/k</m> an odd integer, or <m>p = 2</m> with
+                    <m>n/k</m> an integer, and where <m>k</m> is a divisor of <m>m</m>
+                    depending on the particular <m>G_{p^m}</m>;
+                </li>
+                <!-- page 286 (PDF 302) -->
+                <li>
+                    certain sets of <m>\frac{(p^{2 n} - 1) p^{n-m}}{(2, 1; 1)(p^k - 1)}</m>
+                    conjugate <m>G_{p^m d_-}</m>, where <m>k</m> and <m>d_-</m> depend on
+                    <m>m</m>;
+                </li>
+                <li>
+                    <m>(2, 1; 1)</m> sets each of <m>M(s)/(2, 1; 1) M(p^k)</m> conjugate
+                    <m>G_{M(p^k)}</m>, <m>k</m> a divisor of <m>n</m>, each group being
+                    isomorphic with the group of linear fractional substitutions of
+                    determinant unity in the <m>GF[p^k]</m>;
+                </li>
+                <li>
+                    two systems each of <m>M(s)/2 M(p^k)</m> conjugate <m>G_{2 M(p^k)}</m>,
+                    <m>p \gt 2</m>, <m>n/k</m> an even integer, each group isomorphic with the
+                    linear fractional group in the <m>GF[p^k]</m>;
+                </li>
+                <li>
+                    for <m>s = 8h \pm 1</m>, two sets each of <m>M(s)/24</m> conjugate
+                    octahedral <m>G_{24}</m>;
+                </li>
+                <li>
+                    for <m>s = 8h \pm 1</m>, two sets each of <m>M(s)/24</m> conjugate
+                    tetrahedral <m>G_{12}</m>;
+                </li>
+                <li>
+                    for <m>s = 8h \pm 3</m> or <m>s = 2^n</m>, <m>n</m> even, <m>M(s)/12</m>
+                    conjugate tetrahedral <m>G_{12}</m>;
+                </li>
+                <li>
+                    for <m>s = 10 l \pm 1</m>, two sets each of <m>M(s)/60</m> conjugate
+                    icosahedral
+                    <m>G_{60}</m>.<!-- Original: footnote 1) --><fn xml:id="ch17-fn-icosahedral-types">For <m>p = 2</m> or <m>p = 5</m> the icosahedral subgroups are of the type <m>G_{M(2^2)}</m> or <m>G_{M(5)}</m> given earlier.</fn>
+                </li>
+            </ul>
+        </p>
+    </section>
+
+    <!-- Original: § 261 -->
+    <section xml:id="ch17-art-261">
+        <title/>
+        <!-- Original: Theorem (§ 261) -->
+        <theorem xml:id="ch17-thm-261">
+            <statement>
+                <p>
+                    If <m>p^n \gt 3</m>, the linear fractional group <m>G_{M(s)}</m> is simple.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Indeed, the only cases in which the number of groups in a set of conjugate
+            subgroups is unity are the following two:
+            <ul marker="">
+                <li>
+                    <m>p^n = 2</m>, <m>d_+ = 3</m>, <m>M(s)/2 d_+ = 1</m>, when the
+                    <m>G_6</m> has a self-conjugate <m>G_3</m>;
+                </li>
+                <li>
+                    <m>p^n = 3</m>, <m>M(s)/12 = 1</m>, when the <m>G_{12}</m> has a
+                    self-conjugate four-group.
+                </li>
+            </ul>
+        </p>
+    </section>
+
+    <!-- Original: § 262 -->
+    <section xml:id="ch17-art-262">
+        <title/>
+        <!-- Original: Theorem (§ 262), its footnote 2) on the word "Theorem" -->
+        <theorem xml:id="ch17-thm-262">
+            <statement>
+                <p>
+                    The<!-- Original: footnote 2) --><fn xml:id="ch17-fn-galois">For <m>n = 1</m>, this is the celebrated theorem stated without proof by Galois in the letter to his friend Auguste Chevalier written before the fatal duel. For references to the proofs by Betti, Gierster, etc., see Klein, <pubtitle>Math. Ann.</pubtitle>, vol. 14.</fn>
+                    group <m>G_{M(s)}</m> always has subgroups of index <m>s + 1</m>, but has
+                    subgroups of lower index only when
+                    <md>
+                        <mrow>s = 2, 3, 5, 7, 3^2, 11.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Every subgroup of <m>G_{M(s)}</m> is contained in one of the following:
+            <m>G_{\frac{s (s-1)}{2;\, 1}}</m>, dihedron <m>G_{s \mp 1}</m>
+            <m>(p \gt 2)</m>, <m>G_{M(p^k)}</m> (<m>n/k</m> an odd integer if
+            <m>p \gt 2</m>), <m>G_{2 M(p^k)}</m> (<m>p \gt 2</m>, <m>n/k</m> an even
+            integer), <m>G_{12}</m> <m>(s = 8h \pm 3)</m>, <m>G_{24}</m>
+            <m>(s = 8h \pm 1)</m>, <m>G_{60}</m> <m>(s = 10 l \pm 1)</m>. The first group is
+            always of order greater than the <m>G_{M(p^k)}</m> and <m>G_{2 M(p^k)}</m>;
+            indeed, since <m>k \leqq n/2</m>,
+            <md>
+                <mrow>p^k (p^{2k} - 1) \lt p^k (p^n - 1) \lt \frac{s (s - 1)}{2;\, 1}.</mrow>
+            </md>
+            Also <m>s (s - 1)/(2;\, 1) \gt s + 1 \gt s - 1</m> if <m>s \gt 3</m> and
+            <m>s (s - 1)/(2;\, 1) \gt 60</m> if <m>s \gt 11</m>. Hence
+            <m>G_{\frac{s (s-1)}{2;\, 1}}</m> of index <m>s + 1</m> has the maximum order if
+            <m>s \gt 11</m>. The same result holds for <m>s = 2^3</m> since the
+            <!-- The exponent of the inner 2 is worn on the page (zoom v302m); read 2, as G_{M(2^2)} is the G_60 -->
+            <m>G_{M(2^2)} \equiv G_{60}</m> is then not a subgroup; likewise for
+            <m>s = 2^2</m> since it is (<xref ref="ch17-art-257" text="custom">§ 257</xref>)
+            then
+            <!-- page 287 (PDF 303) -->
+            the tetrahedral <m>G_{12}</m>. For <m>s = 11, 3^2, 7, 5</m>, the subgroups of
+            maximum order are <m>G_{60}</m>, <m>G_{60}</m>, <m>G_{24}</m>, <m>G_{12}</m>
+            respectively, the index under <m>G_{M(s)}</m> being 11, 6, 7, 5 and hence
+            <m>\lt s + 1</m>. For <m>s = 2, 3</m> the <m>G_{M(s)}</m> is a dihedron
+            <m>G_6</m>, a tetrahedron <m>G_{12}</m>, respectively, and has a subgroup of
+            maximum order <m>G_3</m>, <m>G_4</m> respectively.
+        </p>
+    </section>
+
+    <!-- Original: § 263 -->
+    <section xml:id="ch17-art-263">
+        <title/>
+        <p>
+            A simple group can be represented as a transitive substitution-group on
+            <m>N</m> letters if, and only if, it contains a complete system of <m>N</m>
+            conjugate
+            subgroups.<!-- Original: footnote 1) --><fn xml:id="ch17-fn-dyck">For a proof of this theorem due to Dyck see Burnside, <pubtitle>The Theory of Groups</pubtitle>, § 123.</fn>
+            For <m>s \gt 3</m>, <m>G_{M(s)}</m> is simple
+            (<xref ref="ch17-art-261" text="custom">§ 261</xref>). Hence <m>G_{M(s)}</m> can
+            be represented as a transitive group on <m>\lt s + 1</m> letters only when
+            <m>s = 5, 7, 3^2, 11</m>. For <m>s = 2, 3</m> it can be represented as a
+            transitive group on 3, 4 letters respectively, but on no fewer, being of order
+            <m>G_6</m>, <m>G_{12}</m>. If a simple group be represented as an intransitive
+            substitution-group on <m>D</m> letters, <m>D</m> must equal the sum of the degrees
+            of two or more transitive representations; for <m>G_{M(s)}</m> we have always
+            <m>D \gt s + 1</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 263) -->
+        <theorem xml:id="ch17-thm-263">
+            <statement>
+                <p>
+                    Hence the linear fractional group <m>G_{M(s)}</m> may be represented as a
+                    substitution-group on <m>s + 1</m> letters but on no fewer number except
+                    when <m>s = 5, 7, 9, 11</m>, for which the minimum number of letters is 5,
+                    7, 6, 11 respectively.
+                </p>
+            </statement>
+        </theorem>
+    </section>
 </chapter>
