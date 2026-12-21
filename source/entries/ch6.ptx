@@ -1,8 +1,954 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: I. General linear homogeneous group -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 75 (PDF 91) -->
+    <!-- The heading prints "CHAPTER I." and "GENERAL LINEAR HOMOGENEOUS GROUP.1)"; its footnote hangs on the first words of § 97, since a title can hold no footnote -->
+    <!-- A reader's handwritten "1 letter" in the margin beside the first display of § 97 is not transcribed -->
     <title>General linear homogeneous group</title>
-    <p>
-        Not yet transcribed (printed pages 75-88).
-    </p>
+
+    <!-- Original: § 97, run-in "First definition. —" -->
+    <section xml:id="ch6-art-97">
+        <title>First definition</title>
+        <p>
+            <!-- Original: footnote 1), on the chapter heading --><fn xml:id="ch6-fn-title">Jordan, <pubtitle>Traité des substitutions</pubtitle>, Nos. 119, 169; author's dissertation, Part II. Cf. § 95<!-- XREF: ch5, § 95 --> above.</fn>Consider
+            the <m>p^{nm}</m> letters, or symbols,
+            <md>
+                <mrow>l_{\xi_1, \xi_2, \dots, \xi_m}</mrow>
+            </md>
+            characterized by <m>m</m> indices, each running through the series of marks
+            of the <m>GF[p^n]</m>. The general linear homogeneous substitution <m>A</m> on
+            the <m>m</m> indices <m>\xi_i</m> with coefficients in the <m>GF[p^n]</m> replaces
+            the letter <m>l_{\xi_1, \xi_2, \dots, \xi_m}</m> by
+            <m>l_{\xi'_1, \xi'_2, \dots, \xi'_m}</m> where
+            <md>
+                <mrow>A\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \quad (i = 1, \dots, m)</mrow>
+            </md>
+            the coefficients <m>\alpha_{ij}</m> being marks of the field. But <m>A</m> will
+            indeed permute the <m>p^{nm}</m> letters if, and only if, <em>the determinant of
+            <m>A</m> is not zero</em>,
+            <md>
+                <mrow>|A| \equiv |\alpha_{ij}| \neq 0.</mrow>
+            </md>
+            In fact, there must be one and only one system of <m>m</m> indices which
+            <m>A</m> replaces by a given system <m>\xi'_i</m> and hence an unique set of
+            values <m>\xi_j</m> satisfying the equations
+            <md>
+                <mrow>\sum_{j=1}^{m} \alpha_{ij} \xi_j = \xi'_i \quad (i = 1, 2, \dots, m).</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- The page prints "GF[p^u]" here (zoom p91pu), where GF[p^n] is meant; kept as printed -->
+            Let <m>B</m> denote a second substitution with coefficients in the
+            <m>GF[p^u]</m>,
+            <md>
+                <mrow>B\colon \qquad \xi''_k = \sum_{i=1}^{m} \beta_{ki} \xi'_i \quad (k = 1, 2, \dots, m)</mrow>
+            </md>
+            where
+            <md>
+                <mrow>|B| \equiv |\beta_{ki}| \neq 0.</mrow>
+            </md>
+            <!-- page 76 (PDF 92) -->
+            The result of applying first the substitution <m>A</m>, which replaces
+            <m>l_{\xi_1, \dots, \xi_m}</m> by <m>l_{\xi'_1, \dots, \xi'_m}</m> where
+            <!-- Original: 64) -->
+            <md>
+                <mrow xml:id="ch6-eq-64" number="yes">\xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \quad (i = 1, \dots, m),</mrow>
+            </md>
+            and afterwards the substitution <m>B</m>, which replaces the general letter
+            <m>l_{\xi'_1, \dots, \xi'_m}</m> by <m>l_{\xi''_1, \dots, \xi''_m}</m> where
+            <!-- Original: 65) -->
+            <md>
+                <mrow xml:id="ch6-eq-65" number="yes">\xi''_k = \sum_{i=1}^{m} \beta_{ki} \xi'_i \quad (k = 1, 2, \dots, m),</mrow>
+            </md>
+            is identical with the result of applying a single linear substitution,
+            called their compound or <em>product <m>AB</m></em>, which replaces
+            <m>l_{\xi_1, \dots, \xi_m}</m> by <m>l_{\xi''_1, \dots, \xi''_m}</m>, where, by
+            eliminating the <m>\xi'_i</m> between <xref ref="ch6-eq-64" text="custom">64)</xref>
+            and <xref ref="ch6-eq-65" text="custom">65)</xref>, we have
+            <md>
+                <mrow>\xi''_k = \sum_{j=1}^{m} \left( \sum_{i=1}^{m} \beta_{ki} \alpha_{ij} \right) \xi_j \quad (k = 1, \dots, m).</mrow>
+            </md>
+            Setting
+            <md>
+                <mrow>\gamma_{kj} \equiv \sum_{i=1}^{m} \beta_{ki} \alpha_{ij} \quad (k, j = 1, \dots, m),</mrow>
+            </md>
+            we may write the product of <m>A</m> and <m>B</m> in the form
+            <!-- The page prints a single prime, xi'_k, on the left here (zoom p92ab), where the display above has xi''_k; kept as printed -->
+            <md>
+                <mrow>AB\colon \qquad \xi'_k = \sum_{j=1}^{m} \gamma_{kj} \xi_j \quad (k = 1, \dots, m).</mrow>
+            </md>
+        </p>
+        <p>
+            By the theorem for the multiplication of determinants
+            <md>
+                <mrow>|AB| \equiv |\gamma_{kj}| = |\beta_{ki}| \cdot |\alpha_{ij}| \equiv |B| \cdot |A| \neq 0.</mrow>
+            </md>
+            Moreover, the coefficients <m>\gamma_{kj}</m> belong to the <m>GF[p^n]</m>. Hence
+            the compound <m>AB</m> is indeed a substitution and has its coefficients in the
+            same field as those of <m>A</m> and <m>B</m>. If therefore we let the
+            coefficients of <m>A</m> run through all the sets of values in the
+            <m>GF[p^n]</m> for which the determinant <m>|\alpha_{ij}| \neq 0</m>, we obtain a
+            set of substitutions forming a group called the <em>general linear homogeneous
+            group on <m>m</m> indices with coefficients in the <m>GF[p^n]</m></em> and
+            denoted by the symbol <m>GLH(m, p^n)</m>.
+        </p>
+        <!-- Original: unnumbered Remark (§ 97), run-in "Remark. —" -->
+        <remark xml:id="ch6-rem-97">
+            <p>
+                If the substitution <m>A</m> be identical with the substitution
+                <md>
+                    <mrow>\xi'_i = \sum_{j=1}^{m} \bar{\alpha}_{ij} \xi_j \quad (i = 1, \dots, m)</mrow>
+                </md>
+                then must <m>\bar{\alpha}_{ij} = \alpha_{ij}</m> <m>(i, j = 1, \dots, m)</m>.
+                This follows by taking in turn for <m>j = 1, 2, \dots, m</m> the particular
+                set of values
+                <md>
+                    <mrow>\xi_j = 1, \quad \xi_k = 0 \quad (k = 1, 2, \dots, m;\ k \neq j).</mrow>
+                </md>
+            </p>
+        </remark>
+    </section>
+
+    <!-- page 77 (PDF 93) -->
+    <!-- Original: § 98, run-in "Second definition of GLH(m, p^n). —" -->
+    <section xml:id="ch6-art-98">
+        <title>Second definition of <m>GLH(m, p^n)</m></title>
+        <p>
+            The essential thing in the substitution <m>A</m> is the matrix of its
+            coefficients <m>(\alpha_{ij})</m>. Taking the indices
+            <m>\xi_1, \dots, \xi_m</m> to be variable marks of the <m>GF[p^n]</m>, we
+            obtained an immediate interpretation of <m>A</m> as a permutation of certain
+            <m>p^{nm}</m> letters, so that the linear group was recognized as a
+            permutation-group. We may, however, let the indices <m>\xi_1, \dots, \xi_m</m>
+            be arbitrary variables and consider the linear transformations
+            <md>
+                <mrow>A\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \quad (i = 1, \dots, m), \quad |\alpha_{ij}| \neq 0,</mrow>
+            </md>
+            where each coefficient belongs to the <m>GF[p^n]</m>. As in
+            <xref ref="ch6-art-97" text="custom">§ 97</xref>, the compound of two such
+            transformations will be a linear transformation of determinant not zero and
+            with all its coefficients in the <m>GF[p^n]</m>. Since
+            <m>|\alpha_{ij}| \neq 0</m>, the inverse of <m>A</m> exists and has similar
+            properties. Hence the totality of transformations <m>A</m> form a group,
+            evidently the <m>GLH(m, p^n)</m>.
+        </p>
+        <p>
+            Employing this second definition, we may represent the transformation group as
+            a group of permutations on <m>p^{nm}</m> letters. Consider, indeed, the
+            <m>p^{nm}</m> linear functions
+            <m>\lambda_1 \xi_1 + \lambda_2 \xi_2 + \cdots + \lambda_m \xi_m</m> where each
+            <m>\lambda</m> runs through the marks of the <m>GF[p^n]</m>. These functions
+            are merely permuted by the linear transformations <m>A</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 99 -->
+    <section xml:id="ch6-art-99">
+        <title/>
+        <!-- Original: Theorem (§ 99), run-in "Theorem. —" -->
+        <theorem xml:id="ch6-thm-99">
+            <statement>
+                <p>
+                    The order <m>GLH[m, p^n]</m> of the group <m>GLH(m, p^n)</m> is
+                    <md>
+                        <mrow>(p^{nm} - 1)(p^{nm} - p^n)(p^{nm} - p^{2n}) \dots (p^{nm} - p^{n(m-1)}).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The number of distinct linear functions
+            <md>
+                <mrow>f_1 \equiv \sum_{j=1}^{m} \alpha_{1j} \xi_j</mrow>
+            </md>
+            by which the substitutions of the group can replace the index <m>\xi_1</m> is
+            <m>p^{nm} - 1</m>, since the marks <m>\alpha_{1j}</m> may be chosen arbitrarily
+            in the <m>GF[p^n]</m> provided not all are zero. Let <m>T</m> be one of the
+            substitutions which replace <m>\xi_1</m> by a definite linear function
+            <m>f_1</m>. If then
+            <md>
+                <mrow>R_1 \equiv I \text{ (identity)}, \quad R_2, \quad R_3, \dots, R_N</mrow>
+            </md>
+            denote all the substitutions of the group which leave <m>\xi_1</m> fixed, the
+            <m>N</m> products,
+            <md>
+                <mrow>T, \quad TR_2, \quad TR_3, \dots, TR_N</mrow>
+            </md>
+            will replace <m>\xi_1</m> by <m>f_1</m>. No other substitution of the group has
+            this property; for, if <m>U</m> replace <m>\xi_1</m> by <m>f_1</m>,
+            <m>T^{-1}U</m> will leave <m>\xi_1</m> fixed and hence be a certain
+            <m>R_i</m>, so that <m>U = TR_i</m>. To each of the <m>p^{nm} - 1</m> distinct
+            functions <m>f_1</m> there corresponds a set of <m>N</m> substitutions. Hence
+            <md>
+                <mrow>GLH[m, p^n] = N(p^{nm} - 1).</mrow>
+            </md>
+            <!-- page 78 (PDF 94) -->
+            The substitutions <m>R_i</m> are of the form
+            <md>
+                <mrow>\xi'_1 = \xi_1, \quad \xi'_k = \sum_{j=1}^{m} \alpha_{kj} \xi_j \quad (k = 2, \dots, m)</mrow>
+            </md>
+            where the <m>m - 1</m> coefficients <m>\alpha_{k1}</m> are arbitrary and the
+            coefficients <m>\alpha_{kj}</m> <m>(k, j = 2, \dots, m)</m> are such that their
+            determinant <m>\neq 0</m> in the field. The latter set of coefficients can be
+            chosen in <m>GLH[m - 1, p^n]</m> ways. Hence
+            <md>
+                <mrow>N \amp = p^{n(m-1)} GLH[m - 1, p^n],</mrow>
+                <mrow>GLH[m, p^n] \amp = p^{n(m-1)} (p^{nm} - 1) GLH[m - 1, p^n].</mrow>
+            </md>
+            This recursion formula gives, since <m>GLH[1, p^n] = p^n - 1</m>, the result
+            <md>
+                <mrow>GLH[m, p^n] \amp = p^{n(m-1)} (p^{nm} - 1) p^{n(m-2)} (p^{n(m-1)} - 1) \dots p^n (p^{2n} - 1)(p^n - 1)</mrow>
+                <mrow>\amp = (p^{nm} - 1)(p^{nm} - p^n) \dots (p^{nm} - p^{n(m-1)}).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 100 -->
+    <section xml:id="ch6-art-100">
+        <title/>
+        <!-- Original: Theorem (§ 100), run-in "Theorem. —" -->
+        <theorem xml:id="ch6-thm-100">
+            <statement>
+                <p>
+                    Every linear homogeneous substitution <m>A</m> on <m>m</m> indices with
+                    coefficients in the <m>GF[p^n]</m> can be expressed as a product
+                    <m>BD_m</m>, where <m>B</m> is derived from the totality of
+                    substitutions of the form
+                    <!-- The errata (p. 312) reads B_{r,s,λ} for B_{r,s λ} in line 15 of p. 78; this copy shows a faint comma after s (zoom p94-Brs2), so the subscript is written with both commas -->
+                    <md>
+                        <mrow>B_{r, s, \lambda}\colon \quad \xi'_r = \xi_r + \lambda \xi_s, \quad \xi'_i = \xi_i \quad (i = 1, \dots, m;\ i \neq r;\ r \neq s)</mrow>
+                    </md>
+                    <m>\lambda</m> being an arbitrary mark of the <m>GF[p^n]</m>, and where
+                    <m>D_m</m> denotes the substitution altering only the index <m>\xi_m</m>
+                    which it multiplies by the determinant of <m>A</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let the given substitution <m>A</m> be the following:
+            <md>
+                <mrow>A\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \quad (i = 1, \dots, m).</mrow>
+            </md>
+            The product <m>AB_{1,2,\lambda}</m> has the form
+            <md>
+                <mrow>\xi'_1 = \sum_{j=1}^{m} (\alpha_{1j} + \lambda \alpha_{2j}) \xi_j, \quad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \quad (i = 2, \dots, m),</mrow>
+            </md>
+            the matrix of its coefficients being
+            <md>
+                <mrow>\begin{pmatrix} \alpha_{11} + \lambda \alpha_{21} \amp \alpha_{12} + \lambda \alpha_{22} \amp \dots \amp \alpha_{1m} + \lambda \alpha_{2m} \\ \alpha_{21} \amp \alpha_{22} \amp \dots \amp \alpha_{2m} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \alpha_{m1} \amp \alpha_{m2} \amp \dots \amp \alpha_{mm} \end{pmatrix}.</mrow>
+            </md>
+            Similarly, the matrix for the product <m>B_{1,2,\lambda} A</m> is
+            <md>
+                <mrow>\begin{pmatrix} \alpha_{11} \amp \alpha_{12} + \lambda \alpha_{11} \amp \alpha_{13} \amp \dots \amp \alpha_{1m} \\ \alpha_{21} \amp \alpha_{22} + \lambda \alpha_{21} \amp \alpha_{23} \amp \dots \amp \alpha_{2m} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \alpha_{m1} \amp \alpha_{m2} + \lambda \alpha_{m1} \amp \alpha_{m3} \amp \dots \amp \alpha_{mm} \end{pmatrix}.</mrow>
+            </md>
+            <!-- page 79 (PDF 95) -->
+            To multiply <m>A</m> on the right by <m>B_{r,s,\lambda}</m>, we therefore
+            multiply the <m>s^{\text{th}}</m> row of the matrix <m>(\alpha_{ij})</m> by
+            <m>\lambda</m> and add to the <m>r^{\text{th}}</m> row; to multiply <m>A</m> on
+            the left by the same substitution, we multiply the <m>r^{\text{th}}</m> column by
+            <m>\lambda</m> and add to the <m>s^{\text{th}}</m> column of the matrix
+            <m>(\alpha_{ij})</m>. We make use of these operations, which are recognized to
+            be identical with the elementary operations permissible in reducing a
+            determinant, to simplify the form of the matrix <m>A</m>. It is shown below
+            that, if <m>m \gt 1</m>, we can set <m>\alpha_{11} = 1</m>. Then by multiplying
+            <m>A</m> on the right and left by suitable generators <m>B_{i,j,\lambda}</m>, we
+            can reach a new matrix <m>A'</m> having the elements of the first row and first
+            column all zero, except <m>\alpha_{11}</m> which <m>= 1</m>. After
+            <m>m - 1</m> such steps, we would reach a matrix <m>A^{(m-1)}</m> having every
+            element zero except those in the main diagonal and the latter all unity except
+            that lying in the last row. The resulting substitution would be <m>D_m</m>.
+            From the identity thus established, <m>B_1 A B_2 \equiv D_m</m>, where
+            <m>B_1</m> and <m>B_2</m> are products derived from the
+            <m>B_{i,j,\lambda}</m>, we find
+            <md>
+                <mrow>A = B_1^{-1} D_m B_2^{-1} = B_1^{-1} B_3 D_m = BD_m.</mrow>
+            </md>
+            It remains to be shown that, if <m>m \gt 1</m>, a matrix can be obtained from
+            <m>A</m> having <m>\alpha_{11} = 1</m>. From the given generators we derive the
+            substitution
+            <!-- Original: 66) -->
+            <!-- The page prints the middle factor as B_{j,i -λ^{-1}}, with no comma between i and -λ^{-1} (zoom p95-66); kept as printed -->
+            <md>
+                <mrow xml:id="ch6-eq-66" number="yes">B_{i,j,\lambda} B_{j,i\,-\lambda^{-1}} B_{i,j,\lambda}\colon \quad \xi'_i = \lambda \xi_j, \quad \xi'_j = -\lambda^{-1} \xi_i,</mrow>
+            </md>
+            affecting only the indices <m>\xi_i</m> and <m>\xi_j</m>. In particular, for
+            <m>\lambda = 1</m>, <m>i = 1</m>, we get
+            <md>
+                <mrow>J\colon \qquad \xi'_1 = \xi_j, \quad \xi'_j = -\xi_1.</mrow>
+            </md>
+            <!-- "deterime" is printed so (zoom p95-K); kept -->
+            We deterime a substitution <m>K</m> derived from the <m>B_{i,j,\lambda}</m> such
+            that the product <m>A' \equiv KA</m> will have the coefficient
+            <m>\alpha'_{21} \neq 0</m>. If <m>\alpha_{21} \neq 0</m>, we take
+            <m>K = I</m>, the identity; if <m>\alpha_{21} = 0</m>, but
+            <m>\alpha_{2j} \neq 0</m>, we take <m>K = J</m>. The product
+            <md>
+                <mrow>A'' \equiv A' B_{1,2,\lambda}</mrow>
+            </md>
+            has the coefficient <m>\alpha''_{11} \equiv \alpha'_{11} + \lambda \alpha'_{21}</m>,
+            which can be made equal to unity by choice of <m>\lambda</m> in the
+            <m>GF[p^n]</m>.
+        </p>
+        <!-- Original: Corollary I (§ 100), run-in "Corollary I." with no dash -->
+        <corollary xml:id="ch6-cor-100-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    The only linear homogeneous substitutions commutative with every
+                    <m>B_{r,s,\lambda}</m> <m>(r, s = 1, \dots, m,\ r \neq s)</m>, where
+                    <m>\lambda</m> is a fixed mark <m>\neq 0</m> of the <m>GF[p^n]</m>, are
+                    those of the form
+                    <md>
+                        <mrow>\xi'_i = \varrho \xi_i \quad (i = 1, \dots, m).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            It follows by inspection of the above two matrices for <m>AB_{1,2,\lambda}</m>
+            and <m>B_{1,2,\lambda} A</m> that they are identical only when
+            <md>
+                <mrow>\alpha_{11} = \alpha_{22}, \quad \alpha_{i1} = 0 \quad (i = 2, 3, \dots, m), \quad \alpha_{2j} = 0 \quad (j = 3, \dots, m).</mrow>
+            </md>
+            <!-- The sign before m is printed as "=" set above "<" (zoom p95-rel); written \leqq, as ch4 does -->
+            Since the indices 1, 2 can be replaced by any pair <m>r</m>, <m>s</m> of
+            distinct integers <m>\leqq m</m>, it follows that every element of the matrix
+            <m>(\alpha_{ij})</m> must be zero except those in the main diagonal, which must
+            all be equal.
+        </p>
+        <!-- page 80 (PDF 96) -->
+        <!-- Original: Corollary II (§ 100), run-in "Corollary II." with no dash -->
+        <corollary xml:id="ch6-cor-100-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    The group of binary linear homogeneous substitutions of determinant unity
+                    is generated by the substitutions <m>B_{1,2,\lambda}</m> and
+                    <md>
+                        <mrow>T\colon \qquad \xi'_1 = -\xi_2, \quad \xi'_2 = \xi_1.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Indeed, <m>T</m> transforms <m>B_{1,2,-\lambda}</m> into <m>B_{2,1,\lambda}</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 101, run-in italic "Transformation of indices. —" -->
+    <section xml:id="ch6-art-101">
+        <title>Transformation of indices</title>
+        <p>
+            We can introduce in place of <m>\xi_1, \xi_2, \dots, \xi_m</m> the <m>m</m> new
+            indices
+            <!-- Original: 67) -->
+            <md>
+                <mrow xml:id="ch6-eq-67" number="yes">\eta_i \equiv \sum_{k=1}^{m} \beta_{ik} \xi_k \quad (i = 1, 2, \dots, m)</mrow>
+            </md>
+            provided the determinant <m>|\beta_{ik}| \neq 0</m>. In fact, the substitution
+            <md>
+                <mrow>A\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \quad (i = 1, 2, \dots, m)</mrow>
+            </md>
+            will replace <m>\eta_i</m> by
+            <m>\displaystyle\sum_{j, k}^{1 \dots m} \beta_{ik} \alpha_{kj} \xi_j</m>, which, by
+            solving <xref ref="ch6-eq-67" text="custom">67)</xref>, can be put into the form
+            <m>\displaystyle\sum_{j=1}^{m} \gamma_{ij} \eta_j</m>. The substitution <m>A</m>
+            becomes
+            <md>
+                <mrow>B^{-1}AB\colon \qquad \eta'_i = \sum_{j=1}^{m} \gamma_{ij} \eta_j \quad (i = 1, 2, \dots, m)</mrow>
+            </md>
+            where <m>B</m> denotes the substitution
+            <xref ref="ch6-eq-67" text="custom">67)</xref> replacing the <m>\xi_i</m> by the
+            <m>\eta_i</m>. In fact
+            <md>
+                <mrow>B^{-1}AB = \begin{pmatrix} \eta_i \\ \xi_i \end{pmatrix} \begin{pmatrix} \xi_i \\ \xi'_i \end{pmatrix} \begin{pmatrix} \xi'_i \\ \eta'_i \end{pmatrix} \equiv \begin{pmatrix} \eta_i \\ \eta'_i \end{pmatrix}.</mrow>
+            </md>
+            The determinant of the transformed substitution equals that of <m>A</m>,
+            <md>
+                <mrow>|B^{-1}AB| = |B^{-1}| \cdot |A| \cdot |B| = |A|.</mrow>
+            </md>
+            This result is, however, a special case <m>(\varrho = 0)</m> of the next theorem.
+        </p>
+    </section>
+
+    <!-- Original: § 102 -->
+    <section xml:id="ch6-art-102">
+        <title/>
+        <!-- Original: Theorem (§ 102), run-in "Theorem. —" -->
+        <theorem xml:id="ch6-thm-102">
+            <statement>
+                <p>
+                    The characteristic determinant (with parameter <m>\varrho</m>) of a
+                    linear homogeneous substitution <m>A</m>,
+                    <md>
+                        <mrow>\Delta(\varrho) \equiv \begin{vmatrix} \alpha_{11} - \varrho \amp \alpha_{12} \amp \alpha_{13} \amp \dots \amp \alpha_{1m} \\ \alpha_{21} \amp \alpha_{22} - \varrho \amp \alpha_{23} \amp \dots \amp \alpha_{2m} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \alpha_{m1} \amp \alpha_{m2} \amp \alpha_{m3} \amp \dots \amp \alpha_{mm} - \varrho \end{vmatrix}</mrow>
+                    </md>
+                    is unchanged under every linear transformation of indices.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            It is only necessary to prove the theorem for the following types of
+            transformations of indices, since by <xref ref="ch6-art-100" text="custom">§ 100</xref>
+            every linear transformation can be derived from them:
+            <md>
+                <mrow>D_1\colon \amp \qquad \eta_1 = D \xi_1, \quad \eta_2 = \xi_2, \dots, \eta_m = \xi_m;</mrow>
+                <mrow>B_{1,2,\lambda}\colon \amp \qquad \eta_1 = \xi_1 + \lambda \xi_2, \quad \eta_2 = \xi_2, \dots, \eta_m = \xi_m.</mrow>
+            </md>
+            <!-- page 81 (PDF 97) -->
+            Under the transformation of indices <m>D_1</m>, <m>A</m> takes the form
+            <md>
+                <mrow>\eta'_1 \amp = D \sum_{j=1}^{m} \alpha_{1j} \xi_j = \alpha_{11} \eta_1 + D \sum_{j=2}^{m} \alpha_{1j} \eta_j,</mrow>
+                <mrow>\eta'_i \amp = \sum_{j=1}^{m} \alpha_{ij} \xi_j = \frac{1}{D} \alpha_{i1} \eta_1 + \sum_{j=2}^{m} \alpha_{ij} \eta_j \quad (i = 2, 3, \dots, m).</mrow>
+            </md>
+            The characteristic determinant of the transformed substitution is
+            <md>
+                <mrow>\begin{vmatrix} \alpha_{11} - \varrho \amp D\alpha_{12} \amp \dots \amp D\alpha_{1m} \\ \alpha_{21}/D \amp \alpha_{22} - \varrho \amp \dots \amp \alpha_{2m} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \alpha_{m1}/D \amp \alpha_{m2} \amp \dots \amp \alpha_{mm} - \varrho \end{vmatrix} = \begin{vmatrix} \alpha_{11} - \varrho \amp \alpha_{12} \amp \dots \amp \alpha_{1m} \\ \alpha_{21} \amp \alpha_{22} - \varrho \amp \dots \amp \alpha_{2m} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \alpha_{m1} \amp \alpha_{m2} \amp \dots \amp \alpha_{mm} - \varrho \end{vmatrix} \equiv \Delta(\varrho).</mrow>
+            </md>
+        </p>
+        <p>
+            Under the transformation of indices <m>B_{1,2,\lambda}</m>, <m>A</m> becomes
+            <md>
+                <mrow>\eta'_1 \amp = \sum_{j=1}^{m} (\alpha_{1j} + \lambda \alpha_{2j}) \xi_j = (\alpha_{11} + \lambda \alpha_{21}) \eta_1 + (\alpha_{12} + \lambda \alpha_{22} - \lambda \alpha_{11} - \lambda^2 \alpha_{21}) \eta_2</mrow>
+                <mrow>\amp \qquad + \sum_{j=3}^{m} (\alpha_{1j} + \lambda \alpha_{2j}) \eta_j,</mrow>
+                <mrow>\eta'_i \amp = \sum_{j=1}^{m} \alpha_{ij} \xi_j = \alpha_{i1} \eta_1 + (\alpha_{i2} - \lambda \alpha_{i1}) \eta_2 + \sum_{j=3}^{m} \alpha_{ij} \eta_j \quad (i = 2, \dots, m).</mrow>
+            </md>
+            The characteristic determinant of this substitution is
+            <md>
+                <mrow>\begin{vmatrix} \alpha_{11} + \lambda \alpha_{21} - \varrho \amp \alpha_{12} + \lambda \alpha_{22} - \lambda \alpha_{11} - \lambda^2 \alpha_{21} \amp \alpha_{13} + \lambda \alpha_{23} \amp \dots \amp \alpha_{1m} + \lambda \alpha_{2m} \\ \alpha_{21} \amp \alpha_{22} - \lambda \alpha_{21} - \varrho \amp \alpha_{23} \amp \dots \amp \alpha_{2m} \\ \alpha_{31} \amp \alpha_{32} - \lambda \alpha_{31} \amp \alpha_{33} - \varrho \amp \dots \amp \alpha_{3m} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \alpha_{m1} \amp \alpha_{m2} - \lambda \alpha_{m1} \amp \alpha_{m3} \amp \dots \amp \alpha_{mm} - \varrho \end{vmatrix}.</mrow>
+            </md>
+            Multiplying the second row by <m>\lambda</m> and subtracting from the first
+            row, and afterwards adding the first column multiplied by <m>\lambda</m> to the
+            second column, we reach the original determinant <m>\Delta(\varrho)</m>.
+        </p>
+        <!-- Original: Corollary (§ 102), run-in "Corollary. —" -->
+        <corollary xml:id="ch6-cor-102">
+            <statement>
+                <p>
+                    The transformed of <m>A</m> by any linear substitution <m>B</m> has the
+                    same characteristic determinant as <m>A</m>.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Indeed, by <xref ref="ch6-art-101" text="custom">§ 101</xref>, <m>A</m> is
+            converted into <m>B^{-1}AB</m> by the transformation of indices indicated by the
+            substitution <m>B</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 103 -->
+    <section xml:id="ch6-art-103">
+        <title/>
+        <!-- The page prints this italic heading on a line of its own above "103."; it covers §§ 103-107, so it is set as the first paragraph of § 103 (as ch4 does). A reader's pencil stroke before it is not transcribed -->
+        <p>
+            <em>Factors of composition</em><!-- Original: footnote 1) --><fn xml:id="ch6-fn-composition">For the case <m>n = 1</m>, Jordan, <pubtitle>Traité</pubtitle>, pp. 106<mdash/>110; for general <m>n</m>, author's dissertation, <pubtitle>Annals of Mathematics</pubtitle>, vol. 11 (1897), pp. 168<mdash/>175; also Burnside, <pubtitle>The theory of groups</pubtitle>, pp. 340<mdash/>341.</fn> <em>of <m>GLH(m, p^n)</m></em>,
+            <xref ref="ch6-art-103" text="custom">§§ 103</xref><mdash/><xref ref="ch6-art-107" text="custom">107</xref>.
+        </p>
+        <p>
+            Let <m>\varrho</m> be a primitive root of the <m>GF[p^n]</m>. If two linear
+            substitutions have as determinants <m>\varrho^{rl}</m> and <m>\varrho^{sl}</m>,
+            their compound has
+            <!-- page 82 (PDF 98) -->
+            the determinant <m>\varrho^{(r+s)l}</m>. Hence the totality of substitutions in
+            the group <m>G \equiv GLH(m, p^n)</m> having as determinants powers of
+            <m>\varrho^l</m> forms a subgroup <m>G_l</m>. Suppose that
+            <md>
+                <mrow>p^n - 1 = p_1 p_2 \dots p_k,</mrow>
+            </md>
+            where <m>p_1, p_2, \dots, p_k</m> are all primes. Denote by
+            <m>G_{p_1}, G_{p_1 p_2}, \dots, G_{p^n - 1} \equiv \Gamma</m> the subgroups of
+            <m>G</m> formed of those of its substitutions whose determinants are
+            respectively powers of
+            <m>\varrho^{p_1}, \varrho^{p_1 p_2}, \dots, \varrho^{p^n - 1} \equiv 1</m>. By
+            <xref ref="ch4-art-63" text="custom">§ 63</xref>, the orders of these groups are
+            respectively
+            <md>
+                <mrow>\Omega/p_1, \quad \Omega/p_1 p_2, \dots, \Omega/p^n - 1 \quad (\text{where } \Omega \equiv GLH[m, p^n]).</mrow>
+            </md>
+            In fact, by <xref ref="ch6-art-100" text="custom">§ 100</xref>, <m>G</m> contains
+            substitutions of every determinant <m>\neq 0</m> in the <m>GF[p^n]</m> and
+            contains the same number of one determinant as of another.
+        </p>
+        <p>
+            If <m>S</m> and <m>T</m> be linear substitutions, <m>S</m> and <m>T^{-1}ST</m>
+            have the same determinant (<xref ref="ch6-art-101" text="custom">§ 101</xref>).
+            Hence the groups <m>G_{p_1}, G_{p_1 p_2}, \dots, \Gamma</m> are
+            <em>self-conjugate</em> under <m>G</m>, i. e., each is transformed into itself
+            by any substitution of <m>G</m>. Since <m>p_1, \dots, p_k</m> are primes, there
+            is no group lying between <m>G</m> and <m>G_{p_1}</m>, no one between
+            <m>G_{p_1}</m> and <m>G_{p_1 p_2}</m>, etc. Hence we may descend from <m>G</m>
+            to <m>\Gamma</m> by the composition-series
+            <md>
+                <mrow>G, \quad G_{p_1}, \quad G_{p_1 p_2}, \dots, G_{p^n - 1} \equiv \Gamma.</mrow>
+            </md>
+        </p>
+        <p>
+            The group <m>\Gamma</m> of all substitutions of determinant unity is called the
+            <em>special linear homogeneous group <m>SLH(m, p^n)</m></em>. It has a
+            self-conjugate subgroup <m>H</m> formed of those of its substitutions which are
+            of the form
+            <md>
+                <mrow>M_\mu\colon \qquad \xi'_i = \mu \xi_i \quad [\mu^m = 1] \qquad (i = 1, 2, \dots, m).</mrow>
+            </md>
+            The mark <m>\mu</m> must also satisfy the equation
+            <md>
+                <mrow>\mu^{p^n - 1} = 1.</mrow>
+            </md>
+            Hence, if <m>d</m> be the greatest common divisor of <m>m</m> and
+            <m>p^n - 1</m>, we find (by the method of proof used in
+            § 79<!-- XREF: ch5, § 79 -->) that
+            <!-- Original: 68) -->
+            <md>
+                <mrow xml:id="ch6-eq-68" number="yes">\mu^d = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Inversely, each of the <m>d</m> distinct solutions in the <m>GF[p^n]</m> of
+            <xref ref="ch6-eq-68" text="custom">68)</xref>
+            [see § 16<!-- XREF: ch1, § 16 -->], leads to a substitution <m>M_\mu</m>
+            belonging to the group <m>H</m>. The order of <m>H</m> is therefore <m>d</m>.
+        </p>
+        <p>
+            If <m>\delta</m> be a mark of the <m>GF[p^n]</m> which belongs to the exponent
+            <m>d</m> (§ 17, Corollary<!-- XREF: ch1, § 17, Corollary -->), then <m>\mu</m>
+            is a power of <m>\delta</m>. Suppose that
+            <md>
+                <mrow>d = q_1 q_2 \dots q_l \quad (\text{each } q_i \text{ a prime}).</mrow>
+            </md>
+            Denote by <m>H_{q_1}, H_{q_1 q_2}, \dots, H_d \equiv I</m> the groups formed of
+            those substitutions of <m>H</m> which multiply every index by a like power of
+            <m>\delta^{q_1}</m>, by
+            <!-- page 83 (PDF 99) -->
+            a like power of <m>\delta^{q_1 q_2}</m>, <m>\dots</m>, by a like power of
+            <m>\delta^d \equiv 1</m>, respectively. Since we have, for any mark
+            <m>\nu</m>,
+            <md>
+                <mrow>M_\nu^{-1} M_\mu M_\nu \equiv M_\mu,</mrow>
+            </md>
+            a composition-series of <m>H</m> is given by
+            <!-- The last term is printed H_{q_1 q_2} ... q_l, with "... q_l" set nearly at the level of the line (zoom p99-Hq); written as one subscript -->
+            <md>
+                <mrow>H, \quad H_{q_1}, \quad H_{q_1 q_2}, \dots, \quad H_{q_1 q_2 \dots q_l} \equiv I.</mrow>
+            </md>
+            In view of the theorem proven in
+            <xref ref="ch6-art-104" text="custom">§§ 104</xref><mdash/><xref ref="ch6-art-107" text="custom">107</xref>,
+            we may state the complete
+        </p>
+        <!-- Original: unnumbered Theorem (§ 103), run-in "Theorem. —" -->
+        <theorem xml:id="ch6-thm-103">
+            <statement>
+                <p>
+                    The factors of composition of <m>GLH(m, p^n)</m> are
+                    <md>
+                        <mrow>p_1, \quad p_2, \dots, p_k, \quad \Omega/d(p^n - 1), \quad q_1, \quad q_2, \dots, q_l,</mrow>
+                    </md>
+                    except in the two cases <m>(m, p^n) = (2, 2)</m> and <m>(2, 3)</m>, when
+                    the factors of composition are 2, 3 and 2, 3, 2, 2, 2 respectively.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 104 -->
+    <section xml:id="ch6-art-104">
+        <title/>
+        <!-- Original: Theorem (§ 104), run-in "Theorem. —" -->
+        <theorem xml:id="ch6-thm-104">
+            <statement>
+                <p>
+                    Excluding the above two cases, the group <m>H</m> is a maximal
+                    self-conjugate subgroup of <m>\Gamma</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Suppose that <m>\Gamma</m> contains a self-conjugate subgroup <m>J</m> which
+            contains all the substitutions of <m>H</m> and still further substitutions. We
+            will prove that, aside from the two exceptional cases mentioned, <m>J</m>
+            coincides with <m>\Gamma</m>.
+        </p>
+        <p>
+            By hypothesis, <m>J</m> contains a substitution
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \quad (i = 1, \dots, m)</mrow>
+            </md>
+            which is not in <m>H</m> and therefore does not multiply all the indices by the
+            same factor. Hence, by <xref ref="ch6-cor-100-1" text="custom">Corollary I</xref>
+            of <xref ref="ch6-art-100" text="custom">§ 100</xref>, <m>S</m> is not
+            commutative with every <m>B_{r,s,\lambda}</m>
+            <m>(r, s = 1, 2, \dots, m;\ r \neq s)</m>. Changing the notation if necessary,
+            we may suppose that <m>S</m> is not commutative with <m>B_{1,2,\lambda}</m>, a
+            substitution of determinant unity and therefore in the group <m>\Gamma</m>. It
+            therefore transforms the substitution <m>S</m> of the self-conjugate subgroup
+            <m>J</m> into a substitution belonging to <m>J</m>. Hence <m>J</m> contains the
+            product
+            <md>
+                <mrow>T \equiv S^{-1} \cdot B_{1,2,\lambda}^{-1} S B_{1,2,\lambda},</mrow>
+            </md>
+            which does not reduce to the identity <m>I</m>. In calculating this product, let
+            <m>\Phi</m> be the linear function by which <m>S^{-1}</m> replaces
+            <m>\xi_2</m>. Then <m>T</m> is seen to have the form, in which the values of the
+            <m>\beta_{1j}</m> need not be determined:
+            <md>
+                <mrow>T\colon \quad \xi'_1 = \sum_{j=1}^{m} \beta_{1j} \xi_j; \quad \xi'_i = \xi_i - \lambda \alpha_{i1} \Phi \quad (i = 2, 3, \dots, m).</mrow>
+            </md>
+        </p>
+        <p>
+            Suppose first that the <m>\alpha_{i1}</m> are not all zero, say
+            <m>\alpha_{21} \neq 0</m>. For <m>m \gt 2</m>, we introduce new indices
+            <m>\eta_i</m> defined by the substitution <m>V</m> of determinant unity,
+            <md>
+                <mrow>\eta_1 \equiv \xi_1, \quad \eta_2 \equiv \xi_2, \quad \eta_i \equiv \xi_i - \frac{\alpha_{i1}}{\alpha_{21}} \xi_2 \quad (i = 3, 4, \dots, m).</mrow>
+            </md>
+            <!-- page 84 (PDF 100) -->
+            The resulting substitution <m>V^{-1}TV</m> belongs to <m>J</m> and leaves
+            <m>\eta_i (i \gt 2)</m> unaltered:
+            <md>
+                <mrow>\eta'_i = (\xi_i - \lambda \alpha_{i1} \Phi) - \frac{\alpha_{i1}}{\alpha_{21}} (\xi_2 - \lambda \alpha_{21} \Phi) = \xi_i - \frac{\alpha_{i1}}{\alpha_{21}} \xi_2 \equiv \eta_i.</mrow>
+            </md>
+            If, however, every <m>\alpha_{i1} = 0</m>, <m>T</m> itself leaves fixed
+            <m>m - 1</m> indices. In either case, <m>J</m> contains a substitution
+            <m>\neq I</m> of the form<!-- Original: footnote 1) --><fn xml:id="ch6-fn-incomplete">From this point, the proofs by Burnside and Jordan (l. c.) are incomplete. The specific errors were made in the <pubtitle>Traité</pubtitle>, p. 108, 1<degree/> and in <pubtitle>The theory of groups</pubtitle>, p. 316, <q>This process may now be repeated</q>, etc.</fn>
+            <md>
+                <mrow>R\colon \quad \eta'_1 = \sum_{j=1}^{m} \gamma_{1j} \eta_j, \quad \eta'_2 = \sum_{j=1}^{m} \gamma_{2j} \eta_j, \quad \eta'_i = \eta_i \quad (i = 3, \dots, m).</mrow>
+            </md>
+        </p>
+        <p>
+            Then <m>J</m> contains the two substitutions leaving
+            <m>\eta_3, \dots, \eta_m</m> fixed:
+            <md>
+                <mrow>T_2 \equiv R^{-1} B_{1,3,\mu}^{-1} R B_{1,3,\mu}\colon \amp \left\{ \begin{aligned} \eta'_1 \amp = \eta_1 - \mu (\gamma_{11} - 1) \eta_3, \\ \eta'_2 \amp = \eta_2 - \mu \gamma_{21} \eta_3. \end{aligned} \right.</mrow>
+                <mrow>T_3 \equiv R^{-1} B_{2,3,\mu}^{-1} R B_{2,3,\mu}\colon \amp \left\{ \begin{aligned} \eta'_1 \amp = \eta_1 - \mu \gamma_{12} \eta_3, \\ \eta'_2 \amp = \eta_2 - \mu (\gamma_{22} - 1) \eta_3. \end{aligned} \right.</mrow>
+            </md>
+            These substitutions are both of the form
+            <md>
+                <mrow>U\colon \quad \eta'_1 = \eta_1 + \sigma_1 \eta_3, \quad \eta'_2 = \eta_2 + \sigma_2 \eta_3, \quad \eta'_i = \eta_i \quad (i = 3, \dots, m).</mrow>
+            </md>
+            If <m>T_2</m> and <m>T_3</m> reduce to the identity, <m>R</m> itself becomes
+            <md>
+                <mrow>R_1\colon \quad \eta'_1 = \eta_1 + \gamma_{13} \eta_3 + \cdots + \gamma_{1m} \eta_m, \quad \amp \eta'_2 = \eta_2 + \gamma_{23} \eta_3 + \cdots + \gamma_{2m} \eta_m,</mrow>
+                <mrow>\amp \eta'_i = \eta_i \quad (i \gt 2).</mrow>
+            </md>
+            If <m>\gamma_{1j} = \gamma_{2j} = 0</m> <m>(j = 4, \dots, m)</m>, this
+            substitution <m>\neq I</m> is of the form <m>U</m>. In the contrary case, we
+            may suppose that <m>\gamma_{14}</m> and <m>\gamma_{24}</m> are not both zero.
+            Then
+            <md>
+                <mrow>R_1^{-1} B_{4,3,\mu}^{-1} R_1 B_{4,3,\mu}\colon \left\{ \begin{aligned} \amp \eta'_1 = \eta_1 - \mu \gamma_{14} \eta_3, \\ \amp \eta'_2 = \eta_2 - \mu \gamma_{24} \eta_3, \quad \eta'_i = \eta_i \quad (i \gt 2) \end{aligned} \right.</mrow>
+            </md>
+            is a substitution <m>\neq I</m> of the form <m>U</m> and belonging to
+            <m>J</m>. Hence, in every case <m>J</m> contains a substitution <m>U</m> not the
+            identity. For definiteness, let <m>\sigma_1 \neq 0</m> and introduce the new
+            indices
+            <md>
+                <mrow>\xi_1 \equiv \eta_1, \quad \xi_2 \equiv \eta_2 - \frac{\sigma_2}{\sigma_1} \eta_1, \quad \xi_i = \eta_i \quad (i \gt 2).</mrow>
+            </md>
+            <!-- "B_{1,3,λσ}" below is printed so, without a subscript on σ (zoom p100-ls); kept -->
+            Then <m>U</m> becomes <m>B_{1,3,\sigma_1}</m>. Transforming the latter by the
+            substitution
+            <md>
+                <mrow>\xi'_1 = \lambda \xi_1, \quad \xi'_2 = \lambda^{-1} \xi_2, \quad \xi'_i = \xi_i \quad (i = 3, \dots, m),</mrow>
+            </md>
+            where <m>\lambda</m> is an arbitrary mark <m>\neq 0</m> of the
+            <m>GF[p^n]</m>, we reach in <m>J</m> the substitution
+            <m>B_{1,3,\lambda\sigma}</m>, and therefore every <m>B_{1,3,\lambda}</m>. The
+            latter is transformed into <m>B_{k,3,\lambda} (k \neq 1, 3)</m> by the following
+            substitution of <m>\Gamma</m>:
+            <md>
+                <mrow>\xi'_1 = -\xi_k, \quad \xi'_k = \xi_1, \quad \xi'_i = \xi_i \quad (i = 2, \dots, k - 1, k + 1, \dots, m).</mrow>
+            </md>
+            <!-- page 85 (PDF 101) -->
+            <!-- "B_{k.j,λ}": the page prints a full point between k and j (zoom p101-kj); kept -->
+            Finally, for <m>j \neq k</m>, <m>B_{k,3,\lambda}</m> is transformed into
+            <m>B_{k.j,\lambda}</m> by the substitution
+            <md>
+                <mrow>\xi'_3 = -\xi_j, \quad \xi'_j = \xi_3, \quad \xi'_i = \xi_i \quad (i = 1, \dots, m;\ i \neq 3,\ i \neq j).</mrow>
+            </md>
+            It follows from <xref ref="ch6-art-100" text="custom">§ 100</xref> that, if
+            <m>m \gt 2</m>, <m>J</m> is identical with <m>\Gamma</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 105 -->
+    <section xml:id="ch6-art-105">
+        <title/>
+        <p>
+            For <m>m = 2</m>, we are given that <m>J</m> contains a substitution
+            <md>
+                <mrow>S\colon \quad \xi'_1 = \alpha \xi_1 + \beta \xi_2, \quad \xi'_2 = \alpha' \xi_1 + \beta' \xi_2 \quad (\alpha \beta' - \alpha' \beta = 1),</mrow>
+            </md>
+            which is neither the identity <m>I</m> nor
+            <md>
+                <mrow>E\colon \qquad \xi'_1 = -\xi_1, \quad \xi'_2 = -\xi_2.</mrow>
+            </md>
+            We proceed to prove that, for <m>p^n \gt 3</m>, <m>J</m> contains a substitution
+            of the form <m>B_{2,1,\lambda}</m> in which <m>\lambda \neq 0</m>.
+        </p>
+        <p>
+            a) Suppose first that <m>\beta = 0</m>, so that <m>J</m> contains
+            <md>
+                <mrow>S_1\colon \qquad \xi'_1 = \alpha \xi_1, \quad \xi'_2 = \alpha' \xi_1 + \alpha^{-1} \xi_2,</mrow>
+            </md>
+            where <m>\alpha' \neq 0</m> if <m>\alpha = \alpha^{-1}</m>, since
+            <m>S_1 \neq I</m> or <m>E</m>.
+        </p>
+        <p>
+            <m>\mathrm{a}_1</m>) If <m>\alpha = \alpha^{-1}</m>, whence <m>\alpha = \pm 1</m>,
+            the group <m>J</m> contains both <m>S_1</m> and <m>S_1 E</m>, one of which has
+            the form
+            <md>
+                <mrow>\xi'_1 = \xi_1, \quad \xi'_2 = \xi_2 + \lambda \xi_1 \quad (\lambda \equiv \pm \alpha' \neq 0).</mrow>
+            </md>
+        </p>
+        <p>
+            <m>\mathrm{a}_2</m>) If <m>\alpha \neq \alpha^{-1}</m>, <m>J</m> contains the
+            substitution <m>\neq I</m>,
+            <md>
+                <mrow>S_1 B_{2,1,1}^{-1} S_1^{-1} B_{2,1,1}\colon \quad \xi'_1 = \xi_1, \quad \xi'_2 = \xi_2 + (1 - \alpha^2) \xi_1.</mrow>
+            </md>
+        </p>
+        <p>
+            b) Suppose next that <m>\beta \neq 0</m>. The following substitution
+            <md>
+                <mrow>\Sigma\colon \quad \xi'_1 = \varkappa \alpha \xi_1 + \varkappa \beta \xi_2, \quad \xi'_2 = -\frac{1 + \varkappa^2 \alpha^2}{\varkappa \beta} \xi_1 - \varkappa \alpha \xi_2</mrow>
+            </md>
+            has determinant unity and therefore belongs to <m>\Gamma</m>. Hence <m>J</m>
+            contains <m>S_2 \equiv \Sigma^{-1} S \Sigma S</m>; viz.,
+            <md>
+                <mrow>\xi'_1 = -\varkappa^{-2} \xi_1, \quad \xi'_2 = \frac{-(1 + \varkappa^2)(\beta' + \alpha \varkappa^2)}{\beta \varkappa^2} \xi_1 - \varkappa^2 \xi_2.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>p^n = 4</m> or if <m>p^n \gt 5</m>, <m>\varkappa</m> can be chosen in the
+            <m>GF[p^n]</m> so that
+            <md>
+                <mrow>\varkappa^4 \neq 1, \quad \varkappa^{-2} \neq \varkappa^2.</mrow>
+            </md>
+            Proceeding with <m>S_2</m> as in case <m>\mathrm{a}_2</m>), we obtain in
+            <m>J</m> a substitution <m>B_{2,1,\lambda}</m>, where <m>\lambda \neq 0</m>.
+        </p>
+        <p>
+            If <m>p^n = 5</m>, we take <m>\varkappa = 1</m>, when <m>S_2 E</m> becomes
+            <md>
+                <mrow>\xi'_1 = \xi_1, \quad \xi'_2 = \frac{2(\beta' + \alpha)}{\beta} \xi_1 + \xi_2.</mrow>
+            </md>
+            Our result follows unless <m>\beta' + \alpha \equiv 0 \pmod{5}</m>. But
+            <m>J</m> contains the product
+            <m>S B_{2,1,1}^{-1} S^{-1} B_{2,1,1}</m>, viz.,
+            <md>
+                <mrow>\xi'_1 = (1 + \alpha \beta) \xi_1 + \beta^2 \xi_2, \quad \xi'_2 = (1 + \alpha \beta - \alpha^2) \xi_1 + (1 - \alpha \beta + \beta^2) \xi_2,</mrow>
+            </md>
+            for which the sum corresponding to the above <m>\beta' + \alpha</m> is
+            <md>
+                <mrow>(1 + \alpha \beta) + (1 - \alpha \beta + \beta^2) \equiv \beta^2 + 2 \not\equiv 0 \pmod{5}.</mrow>
+            </md>
+        </p>
+        <!-- page 86 (PDF 102) -->
+        <p>
+            We have now proved that, if <m>p^n \gt 3</m>, <m>J</m> contains a substitution
+            <m>B_{2,1,\lambda} (\lambda \neq 0)</m>. It is transformed into
+            <m>B_{2,1,\lambda\varrho^2}</m> by the substitution
+            <md>
+                <mrow>\xi'_1 = \varrho^{-1} \xi_1, \quad \xi'_2 = \varrho \xi_2.</mrow>
+            </md>
+            Also
+            <md>
+                <mrow>B_{2,1,\lambda\varrho^2} B_{2,1,\lambda\sigma^2} = B_{2,1,\lambda(\varrho^2 + \sigma^2)}.</mrow>
+            </md>
+            By <xref ref="ch4-art-64" text="custom">§ 64</xref>, there exist solutions in the
+            <m>GF[p^n]</m> of <m>\varrho^2 + \sigma^2 = \varkappa/\lambda</m> for
+            <m>\varkappa</m> arbitrary in the field. Hence <m>J</m> contains
+            <m>B_{2,1,\varkappa}</m>. Transforming the latter by
+            <m>(\xi'_1 = \xi_2,\ \xi'_2 = -\xi_1)</m> we get <m>B_{1,2,-\varkappa}</m>. It
+            follows from <xref ref="ch6-art-100" text="custom">§ 100</xref> that
+            <m>J \equiv \Gamma</m>. By <xref ref="ch6-art-99" text="custom">§§ 99</xref> and
+            <xref ref="ch6-art-103" text="custom">103</xref>, the order of the group
+            <m>\Gamma</m> of binary linear homogeneous substitutions of determinant unity is
+            <m>p^n(p^{2n} - 1)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 106 -->
+    <section xml:id="ch6-art-106">
+        <title/>
+        <p>
+            For <m>p^n = 2</m>, <m>m = 2</m>, the group <m>\Gamma</m> is of order 6 and is
+            identical with <m>GLH(2, 2)</m>. It contains a subgroup of order 3 generated by
+            the substitution
+            <md>
+                <mrow>\xi'_1 = \xi_2, \quad \xi'_2 = \xi_1 + \xi_2.</mrow>
+            </md>
+            The index of this subgroup being 2, it is self-conjugate. The factors of
+            composition are therefore 2 and 3.
+        </p>
+    </section>
+
+    <!-- Original: § 107 -->
+    <section xml:id="ch6-art-107">
+        <title/>
+        <p>
+            For <m>p^n = 3</m>, <m>m = 2</m>, the group <m>G \equiv GLH(m, p^n)</m> is of
+            order <m>48 \equiv (3^2 - 1)(3^2 - 3)</m> and contains the following
+            substitutions
+            <md>
+                <mrow>A\colon \amp \qquad \xi'_1 = -\xi_1, \amp \xi'_2 \amp = \xi_1 + \xi_2;</mrow>
+                <mrow>B\colon \amp \qquad \xi'_1 = \xi_2, \amp \xi'_2 \amp = -\xi_1 + \xi_2;</mrow>
+                <mrow>C\colon \amp \qquad \xi'_1 = -\xi_2, \amp \xi'_2 \amp = \xi_1;</mrow>
+                <mrow>D\colon \amp \qquad \xi'_1 = \xi_1 + \xi_2, \amp \xi'_2 \amp = \xi_1 - \xi_2;</mrow>
+                <mrow>E\colon \amp \qquad \xi'_1 = -\xi_1, \amp \xi'_2 \amp = -\xi_2,</mrow>
+            </md>
+            of which <m>A</m> has determinant <m>-1</m> and the others determinant
+            <m>+1</m> modulo 3. In virtue of the relations
+            <md>
+                <mrow>\amp E^2 = 1;</mrow>
+                <mrow>\amp D^2 = E, \quad DE = ED;</mrow>
+                <mrow>\amp C^2 = E, \quad CE = EC, \quad CD = EDC;</mrow>
+                <mrow>\amp B^3 = E, \quad BE = EB, \quad BD = CDB, \quad BC = DB;</mrow>
+                <mrow>\amp A^2 = 1, \quad AE = EA, \quad AD = CA, \quad AC = DA, \quad AB = ECB^2A;</mrow>
+            </md>
+            it results that the groups generated as follows:
+            <md>
+                <mrow>\{E\}; \quad \{E, D\}; \quad \{E, D, C\}; \quad \{E, D, C, B\}, \quad \{E, D, C, B, A\}</mrow>
+            </md>
+            have the orders 2, 4, 8, 24, 48 respectively and that each group is
+            self-conjugate under the following group. The last group is identical with
+            <m>G</m>, whose factors of composition are therefore 2, 3, 2, 2, 2.
+        </p>
+    </section>
+
+    <!-- page 87 (PDF 103) -->
+    <!-- Original: § 108 -->
+    <section xml:id="ch6-art-108">
+        <title/>
+        <p>
+            From the linear homogeneous substitution <m>A</m> of
+            <xref ref="ch6-art-98" text="custom">§ 98</xref> on the arbitrary variables
+            <m>\xi_1, \xi_2, \dots, \xi_m</m>, we obtain the linear fractional substitution
+            <!-- The page prints "(i = 1, ..., m - .1)", with a stray point before the 1 (zoom p103-A); written without it -->
+            <md>
+                <mrow>A'\colon \quad x'_i = \frac{\alpha_{i1} x_1 + \alpha_{i2} x_2 + \cdots + \alpha_{i\,m-1} x_{m-1} + \alpha_{im}}{\alpha_{m1} x_1 + \alpha_{m2} x_2 + \cdots + \alpha_{m\,m-1} x_{m-1} + \alpha_{mm}} \quad (i = 1, \dots, m - 1)</mrow>
+            </md>
+            upon setting <m>x_i \equiv \xi_i/\xi_m</m> for <m>i = 1, \dots, m - 1</m>. It
+            being only a question of the ratios of the coefficients <m>\alpha_{ij}</m> in
+            <m>A'</m>, its determinant <m>|\alpha_{ij}|</m> is determined only up to a factor
+            <m>\mu^m</m>, <m>\mu</m> being a mark <m>\neq 0</m>. Also, <m>A'</m> is the
+            identity if, and only if, <m>A</m> be one of the <m>p^n - 1</m> substitutions
+            <md>
+                <mrow>M_\mu\colon \qquad \xi'_i = \mu \xi_i \quad (i = 1, \dots, m).</mrow>
+            </md>
+            The products <m>M_\mu A</m> and no other linear homogeneous substitutions
+            correspond to the same linear fractional substitution <m>A'</m>. Hence the group
+            <m>G \equiv GLH(m, p^n)</m> has <m>(p^n - 1, 1)</m> isomorphism with the group
+            <m>L</m> of the substitutions <m>A'</m>. If <m>\Omega</m> denote the order of
+            <m>G</m>, the order of <m>L</m> is <m>\Omega \div (p^n - 1)</m>. To the subgroup
+            <m>\Gamma</m> formed of the substitutions of <m>G</m> having determinant unity
+            there corresponds a subgroup <m>\Lambda</m> of <m>L</m> composed of those of its
+            substitutions whose determinant is an <m>m^{\text{th}}</m> power in the field. If
+            <m>d</m> be the greatest common divisor of <m>m</m> and <m>p^n - 1</m>, there are
+            exactly <m>d</m> substitutions of the form <m>M_\mu</m> in <m>\Gamma</m> and they
+            form the group <m>H</m> (<xref ref="ch6-art-103" text="custom">§ 103</xref>).
+            Hence <m>\Gamma</m> has <m>(d, 1)</m> isomorphism with <m>\Lambda</m>. The order
+            of <m>\Lambda</m> is therefore <m>\Omega \div d(p^n - 1)</m>. Aside from the
+            cases <m>(m, p^n) = (2, 2)</m> and <m>(2, 3)</m>, <m>H</m> was shown to be the
+            maximal self-conjugate subgroup of <m>\Gamma</m>; hence <m>\Lambda</m> has no
+            self-conjugate subgroup other than itself and the identity and is therefore
+            <em>simple</em>.
+        </p>
+        <!-- Original: unnumbered italic statement with no heading (§ 108), set as a theorem -->
+        <theorem xml:id="ch6-thm-108-lf">
+            <statement>
+                <p>
+                    The group <m>LF(m, p^n)</m> of all linear fractional substitutions in the
+                    <m>GF[p^n]</m> on <m>m - 1</m> variables and having determinant unity or
+                    some <m>m^{\text{th}}</m> power in the field has the order
+                    <md>
+                        <mrow>\frac{1}{d} (p^{nm} - 1) p^{n(m-1)} (p^{n(m-1)} - 1) p^{n(m-2)} \dots (p^{2n} - 1) p^n</mrow>
+                    </md>
+                    <m>d</m> being the greatest common divisor of <m>m</m> and
+                    <m>p^n - 1</m>. It is a simple group except in the two cases
+                    <m>(m, p^n) = (2, 2)</m> and <m>(2, 3)</m>. The group of all linear
+                    fractional substitutions of determinants not zero has <m>d</m> times the
+                    order of <m>LF(m, p^n)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- "rôle" is printed with a wide gap after the ô ("rô le"); written as one word -->
+            The notation <m>LF(m, p^n)</m> emphasizes the point that the essential quality
+            of the linear fractional substitution lies in the matrix <m>(\alpha_{ij})</m> of
+            degree <m>m</m> and not in the <m>m - 1</m> variables
+            <m>x_1, \dots, x_{m-1}</m> which play the rôle of indeterminates. For
+            <m>m = 2</m>, we use the suggestive notation
+            <md>
+                <mrow>\left( \frac{\alpha, \beta}{\gamma, \delta} \right)\colon \quad x' = \frac{\alpha x + \beta}{\gamma x + \delta} \quad (\Delta \equiv \alpha \delta - \beta \gamma \neq 0).</mrow>
+            </md>
+            In virtue of the identity of the two substitutions
+            <md>
+                <mrow>\left( \frac{\alpha, \beta}{\gamma, \delta} \right), \quad \left( \frac{\alpha \mu, \ \beta \mu}{\gamma \mu, \ \delta \mu} \right) \quad (\mu \text{ any mark} \neq 0)</mrow>
+            </md>
+            of determinants <m>\Delta</m> and <m>\mu^2 \Delta</m>, we may choose <m>\mu</m>
+            so that the substitution takes its normal form, viz., of determinant unity if
+            <m>p = 2</m>, but of
+            <!-- page 88 (PDF 104) -->
+            determinant unity or a particular not-square <m>\nu</m> if <m>p \gt 2</m>. In
+            fact, if <m>\Delta</m> is a square, <m>\mu^2 \Delta</m> may be made equal to
+            unity by choice of <m>\mu</m> in the field; while for <m>\Delta</m> a
+            not-square, <m>\mu^2 \Delta</m> may be made equal to <m>\nu</m>.
+        </p>
+        <!-- Original: unnumbered italic statement with no heading (§ 108), set as a theorem -->
+        <theorem xml:id="ch6-thm-108-lf2">
+            <statement>
+                <p>
+                    If <m>p^n \gt 3</m>, the group <m>LF(2, p^n)</m> of all linear fractional
+                    substitutions in the <m>GF[p^n]</m> of determinant unity (when in their
+                    normal forms) is a simple<!-- Original: footnote 1) --><fn xml:id="ch6-fn-simple">Cf. Moore, <pubtitle>Congress Mathematical Papers</pubtitle>, pp. 208<mdash/>242, <pubtitle>Bull. Amer. Math. Soc.</pubtitle>, Dec. 1893; Burnside, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 25, pp. 113<mdash/>139 (Feb., 1894); also see <xref ref="ch17-art-261" text="custom">§ 261</xref> below.</fn>
+                    group of order
+                    <md>
+                        <mrow>M(p^n) \equiv \frac{p^n(p^{2n} - 1)}{2;\ 1} \quad (2;\ 1 \text{ according as } p \gt 2;\ p = 2).</mrow>
+                    </md>
+                    There are <m>p^n(p^{2n} - 1)</m> linear fractional substitutions of
+                    determinant <m>\neq 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            From the formula of composition of binary linear homogeneous substitutions
+            (<xref ref="ch6-art-97" text="custom">§ 97</xref>), we derive the product
+            <m>SS_1</m> of linear fractional substitutions
+            <m>S \equiv \left( \frac{\alpha, \beta}{\gamma, \delta} \right)</m>,
+            <m>S_1 \equiv \left( \frac{\alpha_1, \beta_1}{\gamma_1, \delta_1} \right)</m>:
+            <md>
+                <mrow>z' = \frac{\alpha z + \beta}{\gamma z + \delta}, \quad z'' = \frac{\alpha_1 z' + \beta_1}{\gamma_1 z' + \delta_1}, \quad z'' = \frac{(\alpha_1 \alpha + \beta_1 \gamma) z + (\alpha_1 \beta + \beta_1 \delta)}{(\gamma_1 \alpha + \delta_1 \gamma) z + (\gamma_1 \beta + \delta_1 \delta)}.</mrow>
+            </md>
+            Hence if <m>S</m> operate first and <m>S_1</m> afterwards, the product
+            <m>SS_1</m> is<!-- Original: footnote 2) --><fn xml:id="ch6-fn-product">For the same product of matrices, the notation <m>S_1 S</m> is sometimes used, <m>S</m> operating first.</fn>
+            <md>
+                <mrow>\left( \frac{\alpha, \beta}{\gamma, \delta} \right) \left( \frac{\alpha_1, \beta_1}{\gamma_1, \delta_1} \right) = \left( \frac{\alpha_1 \alpha + \beta_1 \gamma, \ \alpha_1 \beta + \beta_1 \delta}{\gamma_1 \alpha + \delta_1 \gamma, \ \gamma_1 \beta + \delta_1 \delta} \right).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 109 -->
+    <section xml:id="ch6-art-109">
+        <title/>
+        <p>
+            The quotient-group <m>\Gamma/H</m> may be readily represented as a
+            permutation-group on <m>q \equiv (p^{nm} - 1) \div (p^n - 1)</m>
+            letters<!-- Original: footnote 3) --><fn xml:id="ch6-fn-method">Compare the method of <xref ref="ch16-art-228" text="custom">§§ 228</xref>, <xref ref="ch16-art-224" text="custom">224</xref>; also, for <m>m = 2</m>, that of <xref ref="ch17-art-239" text="custom">§ 239</xref>.</fn>.
+            Of the <m>p^{nm} - 1</m> letters <m>l_{\xi_1, \xi_2, \dots, \xi_m}</m> in which
+            <m>\xi_1, \xi_2, \dots, \xi_m</m> denote marks of the <m>GF[p^n]</m> not all
+            zero, we combine into a single system the <m>p^n - 1</m> letters
+            <m>l_{\mu\xi_1, \mu\xi_2, \dots, \mu\xi_m}</m> in which <m>\mu</m> runs through
+            the series of marks <m>\neq 0</m> while <m>\xi_1, \xi_2, \dots, \xi_m</m> denotes
+            a set of fixed marks not all zero. Any linear homogeneous substitution on
+            <m>\xi_1, \dots, \xi_m</m> with coefficients in the field replaces the letters of
+            any one system by letters all of some one system and therefore permutes the
+            <m>q</m> systems amongst themselves. In particular, the substitutions
+            <m>M_\mu</m> do not displace any system. Hence the group <m>\Gamma</m> of
+            substitutions of determinant unity corresponds to a permutation-group on the
+            <m>q</m> systems, which represents concretely the quotient-group
+            <m>\Gamma/H</m>.
+        </p>
+    </section>
 </chapter>
