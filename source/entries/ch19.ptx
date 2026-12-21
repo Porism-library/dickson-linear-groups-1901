@@ -1,8 +1,263 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XIV. Group of the equation for the 27 straight lines on a general surface of the third order -->
 <chapter xml:id="ch19" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 303 (PDF 319): the chapter begins below the end of § 282 (ch18) -->
+    <!-- The heading prints "GROUP OF THE EQUATION FOR THE 27 STRAIGHT LINES ON A GENERAL SURFACE OF THE THIRD ORDER.2)"; its footnote hangs on the first words of § 283, since a title can hold no footnote -->
     <title>Group of the equation for the 27 straight lines on a general surface of the third order</title>
-    <p>
-        Not yet transcribed (printed pages 303-307).
-    </p>
+    <!-- The running heads print "CHAPTER XIV. GROUP OF THE EQUATION FOR THE 27 STR. LINES etc." (p. 306) and "GROUP OF THE EQUATION FOR THE 27 STRAIGHT LINES etc." (p. 305) -->
+
+    <!-- Original: § 283 -->
+    <section xml:id="ch19-art-283">
+        <title/>
+        <p>
+            A general<!-- Original: footnote 2) on the chapter heading --><fn xml:id="ch19-fn-heading">Compare Jordan, <pubtitle>Traité</pubtitle>, pp. 316<mdash/>329, 365<mdash/>369; Dickson, <pubtitle>Comptes Rendus</pubtitle>, vol. 128, pp. 873<mdash/>875.<!-- The dash in "873 - 875" is printed as two short strokes, apparently a worn dash --></fn>
+            cubic surface contains 27 straight lines such that<!-- Original: footnote 3) --><fn xml:id="ch19-fn-steiner">Steiner, <pubtitle>Crelle</pubtitle>, vol. 53.</fn>
+        </p>
+        <p xml:id="ch19-property-1">
+            1<degree/>. Any one of the lines <m>A</m> meets ten others which intersect two by two,
+            forming with <m>A</m> five triangles. The total number of such triangles on the
+            cubic surface is <m>5 \cdot 27/3 \equiv 45</m>.
+        </p>
+        <!-- page 304 (PDF 320) -->
+        <p xml:id="ch19-property-2">
+            2<degree/>. Any two triangles <m>ABC</m> and <m>A'B'C'</m> having no side in common
+            determine uniquely a third triangle <m>A''B''C''</m> such that the corresponding
+            sides of the three triangles intersect and form three new triangles
+            <m>AA'A''</m>, <m>BB'B''</m>, <m>CC'C''</m>. The former set of three triangles is
+            said to constitute a <em>trieder</em>, which will be designated
+            <m>[ABC, A'B'C', A''B''C'']</m>.
+        </p>
+        <p>
+            These two properties completely define the configuration of the 45 triangles
+            formed by the 27 lines on the cubic surface.
+        </p>
+        <p>
+            Denoting the lines by <m>R_t</m>, <m>R_{sit}</m> (<m>s = 1, 2</m>;
+            <m>i = 1, 2, 3, 4</m>; <m>t = 0, 1, 2</m>), it will be shown that the 45
+            triangles are given by the notation<!-- Original: footnote 1) --><fn xml:id="ch19-fn-notation">The connection with the 27 sets of orthogonal substitutions exhibited in § 272<!-- XREF: ch18, § 272 --> will be shown in the sequel.</fn>
+            <md>
+                <mrow>\amp R_0 R_1 R_2, \quad R_{s10} R_{s11} R_{s12} \amp\amp [s = 1, 2]</mrow>
+                <mrow>\amp R_t R_{1it} R_{2it} \amp\amp [t = 0, 1, 2;\ i = 1, 2, 3, 4]</mrow>
+                <mrow>\amp R_{s2t} R_{s3\,t\pm1} R_{s4\,t\mp1} \amp\amp [s = 1, 2;\ t \equiv 0, 1, 2 \pmod{3}]</mrow>
+                <mrow>\amp R_{s1t} R_{sj\,t-1} R_{2sj\,t+1} \amp\amp [s = 1, 2;\ j = 2, 3, 4;\ t \equiv 0, 1, 2]</mrow>
+            </md>
+            where the subscript <m>2s</m> is to be replaced by <m>1</m> when <m>s = 2</m>.
+        </p>
+        <p>
+            Each element <m>R</m> lies in exactly five of these sets. Thus <m>R_t</m> lies in
+            the sets <m>R_0 R_1 R_2</m>, <m>R_t R_{1it} R_{2it}</m> (<m>i = 1, 2, 3, 4</m>);
+            <m>R_{s1t}</m> lies in the 5 sets
+            <md>
+                <mrow>R_{s10} R_{s11} R_{s12}, \quad R_t R_{11t} R_{21t}, \quad R_{s1t} R_{sj\,t-1} R_{2sj\,t+1} \quad (j = 2, 3, 4);</mrow>
+            </md>
+            finally, <m>R_{sjt}</m> lies in the following 5 sets, in the last two of which
+            <m>\tau</m> is to be suitably chosen modulo 3:
+            <md>
+                <mrow>\amp R_t R_{1jt} R_{2jt}, \quad R_{s1\,t+1} R_{sjt} R_{2sj\,t+2}, \quad R_{2s1\,t-1} R_{2sj\,t-2} R_{sjt},</mrow>
+                <mrow>\amp R_{s2\tau} R_{s3\,\tau\pm1} R_{s4\,\tau\mp1}.</mrow>
+            </md>
+            Hence each element can be associated with exactly ten other elements to
+            determine a set. Property 1<degree/> thus holds for the 45 sets.
+        </p>
+        <p>
+            The set <m>R_0 R_1 R_2</m> lies in exactly the following sixteen trieders:
+            <md>
+                <mrow>\amp [R_0 R_1 R_2, \quad R_{110} R_{111} R_{112}, \quad R_{210} R_{211} R_{212}],</mrow>
+                <mrow>\amp [R_t R_{t\pm1} R_{t\mp1}, \quad R_{12t} R_{13\,t\pm1} R_{14\,t\mp1}, \quad R_{22t} R_{23\,t\pm1} R_{24\,t\mp1}],</mrow>
+                <mrow>\amp [R_t R_{t-1} R_{t+1}, \quad R_{11t} R_{1j\,t-1} R_{2j\,t+1}, \quad R_{21t} R_{2j\,t-1} R_{1j\,t+1}],</mrow>
+            </md>
+            where <m>j = 2, 3</m> or <m>4</m>, <m>t \equiv 0, 1</m> or <m>2 \pmod{3}</m>.
+            Property 2<degree/> therefore holds for the set <m>R_0 R_1 R_2</m> in conjunction with
+            any set no one of whose elements is <m>R_0</m>, <m>R_1</m> or <m>R_2</m>. It is
+            next shown that the property holds for an arbitrary pair of sets <m>ABC</m>,
+            <m>A'B'C'</m> which have no element in common. By the next section the 45 sets
+            are merely permuted by the substitutions <m>[W]</m>, <m>[E_1]</m>,
+            <m>[E_2]</m>, <m>[E_3]</m> given in § 274<!-- XREF: ch18, § 274 -->. The latter
+            generate a substitution-group <m>[O]</m> holoedrically isomorphic
+            <!-- page 305 (PDF 321) -->
+            with the abstract simple group <m>O</m> of § 273<!-- XREF: ch18, § 273 -->. From
+            its origin <m>[O]</m> is transitive and hence contains a substitution <m>S</m>
+            which replaces <m>R_0</m> by an arbitrary element <m>A</m>. We proceed to prove
+            that <m>[O]</m> contains a substitution <m>S_1</m> which leaves <m>R_0</m> fixed
+            and replaces <m>R_1</m> by an arbitrary one of the ten elements <m>R_1</m>,
+            <m>R_2</m>, <m>R_{1i0}</m>, <m>R_{2i0}</m> (<m>i = 1, 2, 3, 4</m>) which lie in
+            sets with <m>R_0</m>. The substitutions <m>[E_3]</m>, <m>[E_3][E_2]</m>,
+            <m>[E_3][E_2][E_1]</m>, <m>[E_3][E_2][E_1]^2</m> replace <m>R_1</m> by
+            <m>R_{140}</m>, <m>R_{130}</m>, <m>R_{120}</m>, <m>R_{110}</m> respectively,
+            without altering <m>R_0</m>. The transformed of <m>[E_1]</m> by <m>[W]</m> gives
+            the substitution
+            <md>
+                <mrow>(R_{s11} R_{s31} R_{s21}) (R_{s22} R_{s32} R_{2s42}) (R_{s20} R_{2s10} R_{s30})</mrow>
+            </md>
+            which replaces <m>R_{120}</m> by <m>R_{210}</m>, <m>R_{110}</m> by
+            <m>R_{230}</m>. Then <m>[E_1]</m> and <m>[E_2]</m> replace <m>R_{230}</m> by
+            <m>R_{220}</m> and <m>R_{240}</m> respectively. Finally, <m>[E_3]</m> replaces
+            <m>R_{240}</m> by <m>R_2</m>. It follows that <m>[O]</m> contains a substitution
+            <m>S_1 S</m> which replaces the set <m>R_0 R_1 R_2</m> by a set <m>ABC</m> in
+            which <m>A</m> is any one of the 27 elements and <m>B</m> any of the 10 elements
+            which lie in sets with <m>A</m>. Hence <m>[O]</m> contains a substitution
+            <m>\Sigma</m> replacing the set <m>R_0 R_1 R_2</m> by an arbitrary one of the 45
+            sets. Then <m>\Sigma^{-1}</m> replaces the given pair <m>ABC</m>, <m>A'B'C'</m>
+            by a pair <m>R_0 R_1 R_2</m>, <m>A_1 B_1 C_1</m> having no elements in common.
+            The latter sets determine a trieder by the earlier proof. Applying to it the
+            substitution <m>\Sigma</m>, which was derived from <m>[W]</m> and <m>[E_i]</m>
+            and therefore replaces sets by sets, we obtain a trieder containing <m>ABC</m>,
+            <m>A'B'C'</m> and determined by them. Hence the above distribution of the 27
+            elements <m>R</m> into 45 sets is a suitable notation for the configuration of
+            the 45 triangles formed by the 27 lines on a general cubic surface.
+        </p>
+    </section>
+
+    <!-- Original: § 284 -->
+    <section xml:id="ch19-art-284">
+        <title/>
+        <p>
+            The next step is to verify that the substitutions <m>[W]</m>, <m>[E_1]</m>,
+            <m>[E_2]</m> and <m>[E_3]</m> of § 274<!-- XREF: ch18, § 274 --> permute amongst
+            themselves the 45 triangles. <m>[W]</m> gives rise to the following
+            <em>even</em> substitution:
+            <md>
+                <mrow>\amp (R_0 R_{1i0} R_{2i0}, \quad R_1 R_{1i1} R_{2i1}, \quad R_2 R_{1i2} R_{2i2})</mrow>
+                <mrow>\amp (R_{s20} R_{s31} R_{s42}, \quad R_{s21} R_{s32} R_{s40}, \quad R_{s22} R_{s30} R_{s41})</mrow>
+                <mrow>\amp (R_{s20} R_{s32} R_{s41}, \quad R_{s21} R_{s30} R_{s42}, \quad R_{s22} R_{s31} R_{s40})</mrow>
+                <mrow>\amp (R_{s10} R_{sj2} R_{2sj1}, \quad R_{s11} R_{sj0} R_{2sj2}, \quad R_{s12} R_{sj1} R_{2sj0})</mrow>
+            </md>
+            where <m>i = 1, 2, 3, 4</m>; <m>j = 2, 3, 4</m>; <m>s = 1, 2</m>.
+        </p>
+        <p>
+            <m>[E_2]</m> gives rise to the even substitution on the 45 triangles:
+            <md>
+                <mrow>\amp (R_0 R_{110} R_{210},\ R_0 R_{120} R_{220}) (R_{s10} R_{s11} R_{s12},\ R_{s20} R_{s11} R_{2s22})</mrow>
+                <mrow>\amp (R_0 R_{130} R_{230},\ R_0 R_{140} R_{240}) (R_{s10} R_{s22} R_{2s21},\ R_{s20} R_{2s12} R_{2s21})</mrow>
+                <mrow>\amp (R_2 R_{112} R_{212},\ R_2 R_{122} R_{222}) (R_{s20} R_{s31} R_{s42},\ R_{s10} R_{2s31} R_{s32})</mrow>
+                <mrow>\amp (R_2 R_{132} R_{232},\ R_2 R_{142} R_{242}) (R_{s20} R_{s32} R_{s41},\ R_{s10} R_{s42} R_{2s41})</mrow>
+                <mrow>\amp (R_{s11} R_{s30} R_{2s32},\ R_{s11} R_{s40} R_{2s42}) (R_{s21} R_{s32} R_{s40},\ R_{s21} R_{s42} R_{s30})</mrow>
+                <mrow>\amp (R_{s22} R_{s30} R_{s41},\ R_{2s12} R_{s40} R_{2s41}) (R_{s22} R_{s31} R_{s40},\ R_{2s12} R_{2s31} R_{s30}).</mrow>
+            </md>
+        </p>
+        <p>
+            Similarly <m>[E_1]</m> and <m>[E_3]</m> give rise to even permutations of the 45
+            triangles.
+        </p>
+    </section>
+
+    <!-- page 306 (PDF 322) -->
+    <!-- Original: § 285 -->
+    <section xml:id="ch19-art-285">
+        <title/>
+        <!-- Original: Theorem (§ 285), "Theorem. — " with the statement in italics -->
+        <theorem xml:id="ch19-thm-285">
+            <statement>
+                <p>
+                    The group <m>G</m> of the equation for the 27 lines on a general cubic
+                    surface is of order 51840 and has a subgroup of index 2 holoedrically
+                    isomorphic with the abstract group <m>O</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The group <m>G</m> is formed of the substitutions on the 27 elements <m>R</m>
+            which permute the 45 triangles. These substitutions can replace <m>R_0</m> by at
+            most 27 elements. Those leaving <m>R_0</m> fixed can replace <m>R_1</m> by no
+            element other than the ten lying with <m>R_0</m> in some triangle; namely,
+            <m>R_1</m>, <m>R_2</m>, <m>R_{1i0}</m>, <m>R_{2i0}</m>
+            (<m>i = 1, 2, 3, 4</m>). The substitutions leaving <m>R_0</m> and <m>R_1</m>
+            fixed and consequently the triangle <m>R_0 R_1 R_2</m> cannot alter <m>R_2</m>
+            and must replace <m>R_{130}</m> by one of the 8 elements
+            <md>
+                <mrow>R_{si0} \qquad (s = 1, 2;\ i = 1, 2, 3, 4)</mrow>
+            </md>
+            which enter the four remaining triangles containing <m>R_0</m>. The
+            substitutions leaving <m>R_0</m>, <m>R_1</m>, <m>R_{130}</m> fixed cannot alter
+            <m>R_2</m> or <m>R_{230}</m>, and must permute amongst themselves the triangles
+            which contain <m>R_1</m> and likewise the triangles which contain
+            <m>R_{130}</m>. Hence they must permute the pairs <m>R_{111}, R_{211}</m>;
+            <m>R_{121}, R_{221}</m>;
+            <!-- As printed: "R_{131}, R_{232}"; the triangle R_1 R_{131} R_{231} of the notation, and the elements "common to the two sets" named next, call for R_{231} -->
+            <m>R_{131}, R_{232}</m>; <m>R_{141}, R_{241}</m>; and likewise permute the
+            pairs <m>R_{111}, R_{232}</m>; <m>R_{212}, R_{231}</m>;
+            <m>R_{122}, R_{141}</m>; <m>R_{121}, R_{142}</m>. Hence the elements
+            <m>R_{111}</m>, <m>R_{121}</m>, <m>R_{231}</m>, <m>R_{141}</m> common to the two
+            sets must be permuted amongst themselves, which can be done in at most 24 ways.
+            Finally, a substitution of <m>G</m> which leaves fixed <m>R_0</m>, <m>R_1</m>,
+            <m>R_2</m>, <m>R_{130}</m>, <m>R_{230}</m>, <m>R_{111}</m>, <m>R_{121}</m>,
+            <m>R_{231}</m> and <m>R_{141}</m> must not alter <m>R_{211}</m>,
+            <m>R_{221}</m>, <m>R_{131}</m>, <m>R_{241}</m>, <m>R_{232}</m>,
+            <m>R_{212}</m>, <m>R_{122}</m> and <m>R_{142}</m> and therefore must leave fixed
+            the third element in each of the triangles <m>R_{211} R_{212} R_{210}</m>,
+            <m>R_{241} R_{232} R_{220}</m>, <m>R_{221} R_{122} R_{110}</m>,
+            <m>R_{210} R_{121} R_{222}</m>, <m>R_{230} R_{131} R_{112}</m>,
+            <m>R_{230} R_{221} R_{242}</m>, <m>R_{131} R_{142} R_{120}</m>,
+            <m>R_{s22} R_{s31} R_{s40}</m>, and <m>R_{121} R_{140} R_{132}</m>. Such a
+            substitution therefore leaves fixed every element and is therefore the
+            identity. The order of <m>G</m> is therefore at most
+            <m>27 \cdot 10 \cdot 8 \cdot 24 = 51840</m>.
+        </p>
+        <p>
+            But <m>G</m> contains the subgroup <m>[O]</m> of order 25920 whose substitutions
+            permute the 45 triangles <em>evenly</em>. Also <m>G</m> contains
+            <md>
+                <mrow>T \equiv \Pi (R_{s2t} R_{s4t}) \qquad (s = 1, 2;\ t = 0, 1, 2)</mrow>
+            </md>
+            which gives rise to the following odd substitution on the triangles:
+            <md>
+                <mrow>\amp (R_t R_{12t} R_{22t},\ R_t R_{14t} R_{24t})</mrow>
+                <mrow>\amp (R_{12t} R_{11\,t+1} R_{22\,t-1},\ R_{14t} R_{11\,t+1} R_{24\,t-1})</mrow>
+                <mrow>\amp (R_{22t} R_{21\,t+1} R_{12\,t-1},\ R_{24t} R_{21\,t+1} R_{14\,t-1})</mrow>
+                <mrow>\amp (R_{s2t} R_{s3\,t+1} R_{s4\,t-1},\ R_{s2\,t-1} R_{s4t} R_{s3\,t+1})</mrow>
+            </md>
+            containing <m>3 + 3 + 3 + 6 = 15</m> transpositions. The order of <m>G</m> is
+            therefore at least <m>2 \cdot 25920</m>. The order is consequently 51840.
+        </p>
+    </section>
+
+    <!-- Original: § 286 -->
+    <section xml:id="ch19-art-286">
+        <title/>
+        <p>
+            Certain subgroups of the abstract group <m>O</m> of order 25920 appear at once
+            by considering the various isomorphic linear groups.
+            <!-- page 307 (PDF 323) -->
+            By §§ 118 and 133<!-- XREF: ch7, § 118; ch9, § 133 -->, the simple group
+            <m>HA(4, 2^2)</m>, which is isomorphic with <m>O</m> by
+            § 275<!-- XREF: ch18, § 275 -->, has a complete set of 36 conjugate subgroups
+            <m>A(4, 2)</m> holoedrically isomorphic with the symmetric group on 6 letters.
+            By § 136<!-- XREF: ch9, § 136 -->, <m>HA(4, 2^2)</m> has a complete set of 216
+            conjugate subgroups <m>LF(2, 2^2)</m>, holoedrically isomorphic with the
+            alternating group on 5 letters. By §§ 270<mdash/>274<!-- XREF: ch18, §§ 270-274 -->,
+            <m>O</m> has a subgroup <m>G_{960}</m> of index 27. The quotient-group
+            <m>A(4, 3)</m> of the special Abelian group <m>SA(4, 3)</m> is
+            (§ 189<!-- XREF: ch12, § 189 -->) holoedrically isomorphic with
+            <m>FO(5, 3)</m> and therefore with the abstract group <m>O</m>. By
+            § 114<!-- XREF: ch7, § 114 -->, <m>SA(4, 3)</m> contains
+            <m>3^3 (3^2 - 1) 3</m> substitutions which leave <m>\xi_1</m> fixed, so that
+            <m>A(4, 3)</m> contains a subgroup of index
+            <m>25920 \div 8 \cdot 3^4 \equiv 40</m>. By § 121<!-- XREF: ch7, § 121 -->,
+            <m>SA(4, 3)</m> contains exactly <m>(3^2 + 1) 3^2</m> substitutions conjugate
+            with <m>T_{1,-1}</m>. But the latter is conjugate with <m>T_{2,-1}</m>, the two
+            being identical in the quotient-group <m>A(4, 3)</m>. Hence <m>A(4, 3)</m> has a
+            subgroup of index 45.
+        </p>
+        <!-- Original: unnumbered statement in italics, run into the paragraph (§ 286) -->
+        <theorem xml:id="ch19-thm-286-indices">
+            <statement>
+                <p>
+                    Hence the simple group <m>O</m> has subgroups of indices 27, 36, 40, 45,
+                    216.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By a lengthy analysis<!-- Original: footnote 1) --><fn xml:id="ch19-fn-analysis">Jordan, <pubtitle>Traité</pubtitle>, pp. 319<mdash/>329.</fn>,
+            it has been shown that <m>O</m> contains no subgroup of index <m>\lt 27</m>. The
+            problem of the determination of the 27 straight lines on a general cubic surface
+            has therefore resolvent equations of degrees 27, 36, 40, 45 but none of degree
+            <m>\lt 27</m>.
+        </p>
+        <p>
+            Since <m>O</m> is isomorphic with <m>A(4, 3)</m>, our problem is identical with
+            the problem of the trisection of the periods of hyperelliptic functions with four
+            periods.<!-- Original: footnote 2) --><fn xml:id="ch19-fn-trisection">Jordan, pp. 354<mdash/>369.</fn>
+        </p>
+    </section>
 </chapter>
