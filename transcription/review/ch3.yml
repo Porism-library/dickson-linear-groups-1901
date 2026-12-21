@@ -1,0 +1,9 @@
+entry: ch3
+decisions:
+  - pdf_page: 56
+    where: "§ 56, last display, the outer exponent before \"≠ 1\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed: the third digit has a diagonal and an upright but no crossbar, so it is a broken 4. 2^3·3·31 = 744 = 6·124, so 124 is right. The reading stays 124; added a comment saying what the page shows, as on PDF 57."
+summary: "There was one finding: a broken digit in an exponent on PDF 56. It is a damaged 4, so the reading 124 is kept and a comment now says what the page shows. Nothing is left open."
