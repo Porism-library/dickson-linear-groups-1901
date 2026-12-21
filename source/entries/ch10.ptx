@@ -1,8 +1,1310 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: V. The hyperorthogonal and related linear groups -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 126 (PDF 142): the chapter begins below the end of § 138 (Chapter IV) -->
+    <!-- The heading prints "THE HYPERORTHOGONAL AND RELATED LINEAR GROUPS.1)"; its footnote hangs on the first words of § 139, since a title can hold no footnote -->
     <title>The hyperorthogonal and related linear groups</title>
-    <p>
-        Not yet transcribed (printed pages 126-144).
-    </p>
+
+    <!-- Original: § 139 -->
+    <section xml:id="ch10-art-139">
+        <title/>
+        <p>
+            We first investigate<!-- Original: footnote 1) on the chapter heading --><fn xml:id="ch10-fn-heading">Dickson, <pubtitle>Mathematische Annalen</pubtitle>, vol. 52, pp. 561<mdash/>581.</fn>
+            the linear homogeneous group in the <m>GF[p^n]</m> defined by an absolute
+            invariant of the general type
+            <md>
+                <mrow>\Phi_r \equiv \lambda_1 \xi_1^r + \lambda_2 \xi_2^r + \cdots + \lambda_m \xi_m^r,</mrow>
+            </md>
+            where each <m>\lambda</m> is a mark <m>\neq 0</m> of the <m>GF[p^n]</m>.
+        </p>
+        <p>
+            If <m>r = p^{\varrho} r_1</m>, we have in the <m>GF[p^n]</m> the identity
+            <md>
+                <mrow>\Phi_r \equiv \sum_{i=1}^{m} \lambda_i \xi_i^r = \left( \sum_{i=1}^{m} \lambda'_i \xi_i^{r_1} \right)^{p^{\varrho}} \qquad \left[\lambda'_i \equiv \lambda_i^{p^{-\varrho}}\right].</mrow>
+            </md>
+            Hence a substitution which leaves <m>\Phi_r</m> absolutely invariant will at
+            most multiply the function
+            <md>
+                <mrow>\Phi'_{r_1} \equiv \sum_{i=1}^{m} \lambda'_i \xi_i^{r_1}</mrow>
+            </md>
+            by a mark <m>\eta</m> which satisfies the equations
+            <!-- page 127 (PDF 143) -->
+            <md>
+                <mrow>\eta^{p^{\varrho}} = 1, \quad \eta^{p^n - 1} = 1,</mrow>
+            </md>
+            from which <m>\eta = 1</m>. We may therefore limit our discussion to the case
+            in which <m>r</m> is prime to <m>p</m>.
+        </p>
+        <p>
+            In order that the linear substitution on <m>m \gt 1</m> indices
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij}\, \xi_j \qquad (i = 1, \dots, m)</mrow>
+            </md>
+            shall leave <m>\Phi_r</m> formally invariant, the following conditions upon
+            its coefficients must be satisfied<!-- Original: footnote 1) --><fn xml:id="ch10-fn-formal">If, as in § 97<!-- XREF: ch6, § 97 -->, the indices are to belong to the <m>GF[p^n]</m> so that the invariance of <m>\Phi_r</m> is numerical and not formal, we must take <m>r \lt p^n</m> in order that our results shall still hold true. Cf. <xref ref="ch10-art-152" text="custom">§ 152</xref>.</fn>:
+            <!-- Original: 115) -->
+            <md>
+                <mrow xml:id="ch10-eq-115" number="yes">\sum_{i=1}^{m} \lambda_i \alpha_{ij}^r = \lambda_j \qquad (j = 1, \dots, m)</mrow>
+            </md>
+            <!-- Original: 116) -->
+            <md>
+                <mrow xml:id="ch10-eq-116" number="yes">\frac{r!}{r_1!\, r_2! \dots r_s!} \sum_{i=1}^{m} \lambda_i \alpha_{ij_1}^{r_1} \alpha_{ij_2}^{r_2} \dots \alpha_{ij_s}^{r_s} = 0,</mrow>
+            </md>
+            holding for every partition of <m>r</m> into <m>s</m> integral parts
+            <!-- The page sets "=" under ">" in "m ≧ s"; written \geqq (as ch2) -->
+            <md>
+                <mrow>r \equiv r_1 + r_2 + \cdots + r_s, \qquad m \geqq s \gt 1,</mrow>
+            </md>
+            while for each partition <m>j_1</m>, <m>j_2 \dots, j_s</m> may take every
+            combination of <m>s</m> distinct integers chosen from <m>1, 2, \dots, m</m>.
+        </p>
+        <p>
+            If <m>r</m> be not divisible by <m>p</m>, the inverse of <m>S</m> is
+            <md>
+                <mrow>S^{-1}\colon \qquad \xi'_k = \frac{1}{\lambda_k} \sum_{i=1}^{m} \lambda_i\, \alpha_{ik}^{r-1}\, \xi_i \qquad (k = 1, \dots, m).</mrow>
+            </md>
+            Indeed, the product <m>SS^{-1}</m> replaces <m>\xi_k</m> by
+            <md>
+                <mrow>\frac{1}{\lambda_k} \sum_{j=1}^{m} \left( \sum_{i=1}^{m} \lambda_i\, \alpha_{ik}^{r-1}\, \alpha_{ij} \right) \xi_j \equiv \xi_k,</mrow>
+            </md>
+            upon applying <xref ref="ch10-eq-115" text="custom">115)</xref> and
+            <xref ref="ch10-eq-116" text="custom">116)</xref> for <m>r_1 = r - 1</m>,
+            <m>r_2 = 1</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 140 -->
+    <section xml:id="ch10-art-140">
+        <title/>
+        <!-- Original: Theorem (§ 140) -->
+        <theorem xml:id="ch10-thm-140">
+            <statement>
+                <p>
+                    If <m>r \gt 2</m>, if <m>r</m> be not a multiple of <m>p</m>, and if
+                    <m>r - 1</m> be not a power of <m>p</m>, the only linear homogeneous
+                    substitutions in the <m>GF[p^n]</m> which leave <m>\Phi_r</m>
+                    invariant are those which merely permute the terms
+                    <m>\lambda_1 \xi_1^r, \dots, \lambda_m \xi_m^r</m> amongst themselves.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Consider for <m>r \gt 2</m> the following equations of the set
+            <xref ref="ch10-eq-116" text="custom">116)</xref>, in which <m>j_1</m> and
+            <m>j_2</m> denote two arbitrarily fixed distinct integers
+            <!-- The page sets "=" above "<"; written \leqq (as ch2) -->
+            <m>\leqq m</m>:
+            <!-- page 128 (PDF 144) -->
+            <md>
+                <mrow>r \amp \sum_{i=1}^{m} (\lambda_i \alpha_{ij_1}^{r-2} \alpha_{ij_2}) \alpha_{ij_1} = 0,</mrow>
+                <mrow>\tfrac{1}{2} r(r-1) \amp \sum_{i=1}^{m} (\lambda_i \alpha_{ij_1}^{r-2} \alpha_{ij_2}) \alpha_{ij_2} = 0,</mrow>
+                <mrow>r(r-1) \amp \sum_{i=1}^{m} (\lambda_i \alpha_{ij_1}^{r-2} \alpha_{ij_2}) \alpha_{ij_3} = 0 \quad (j_3 = 1, \dots, m;\ j_3 \neq j_1, j_2).</mrow>
+            </md>
+            If neither <m>r</m> nor <m>r - 1</m> is divisible by <m>p</m>, we may drop the
+            numerical factors from these <m>m</m> equations.<!-- Original: footnote 1) --><fn xml:id="ch10-fn-two-equations">If <m>m = 2</m>, only the first two equations occur. The same conclusion follows in this case that was derived for <m>m \gt 2</m>.</fn>
+            But
+            <md>
+                <mrow>| \alpha_{ij} | \neq 0 \qquad (i, j = 1, \dots, m)</mrow>
+            </md>
+            being the determinant of <m>S</m>. Hence we have
+            <md>
+                <mrow>\lambda_i \alpha_{ij_1}^{r-2} \alpha_{ij_2} = 0 \qquad (i, j_1, j_2 = 1, \dots, m;\ j_1 \neq j_2).</mrow>
+            </md>
+            Hence only one element of each row of the matrix for <m>S</m> is not zero. The
+            determinant of <m>S</m> being not zero, the non-vanishing coefficients lie in
+            different columns as well as in different rows. Hence <m>S</m> merely permutes
+            the terms of the sum <m>\Phi_r</m>.
+        </p>
+        <p>
+            Suppose next that <m>r - 1</m> is divisible by <m>p</m> and set
+            <!-- The page sets "=" under ">" in "s ≧ 1"; written \geqq -->
+            <md>
+                <mrow>r - 1 = gp^s \qquad (s \geqq 1),</mrow>
+            </md>
+            where <m>g</m> is not divisible by <m>p</m>. We now consider the case
+            <m>g \gt 1</m>. We make use of the following equations of the set
+            <xref ref="ch10-eq-116" text="custom">116)</xref>:
+            <md>
+                <mrow>\frac{(gp^s + 1)!}{[(g-1)p^s + 1]!\, p^s!} \sum_{i=1}^{m} \left(\lambda_i \alpha_{ij_1}^{(g-1)p^s} \alpha_{ij_2}^{p^s}\right) \alpha_{ij_1} = 0,</mrow>
+                <mrow>\frac{(gp^s + 1)!}{[(g-1)p^s]!\, (p^s + 1)!} \sum_{i=1}^{m} \left(\lambda_i \alpha_{ij_1}^{(g-1)p^s} \alpha_{ij_2}^{p^s}\right) \alpha_{ij_2} = 0,</mrow>
+                <mrow>\frac{(gp^s + 1)!}{[(g-1)p^s]!\, p^s!\, 1!} \sum_{i=1}^{m} \left(\lambda_i \alpha_{ij_1}^{(g-1)p^s} \alpha_{ij_2}^{p^s}\right) \alpha_{ij_3} = 0 \quad (j_3 = 1, \dots, m;\ j_3 \neq j_1, j_2)</mrow>
+            </md>
+            of which the first two alone occur when <m>m = 2</m>. We may verify that the
+            numerical factors are not divisible by <m>p</m>.<!-- Original: footnote 2) --><fn xml:id="ch10-fn-dissertation">This result follows by inspection from a general theorem on the residue of a multinomial coefficient taken modulo <m>p</m> given in the author's Dissertation, <pubtitle>Annals of Mathematics</pubtitle>, 1897, § 14, p. 75.</fn>
+            Then, since <m>| \alpha_{ij} | \neq 0</m>
+            <md>
+                <mrow>\lambda_i \alpha_{ij_1}^{(g-1)p^s} \alpha_{ij_2}^{p^s} = 0 \qquad (i, j_1, j_2 = 1, \dots, m;\ j_1 \neq j_2).</mrow>
+            </md>
+            It follows as before that <m>S</m> at most permutes the terms of
+            <m>\Phi_r</m>.
+        </p>
+    </section>
+
+    <!-- page 129 (PDF 145) -->
+    <!-- Original: § 141 -->
+    <section xml:id="ch10-art-141">
+        <title/>
+        <p>
+            If <m>r</m> is not divisible by <m>p</m> and if <m>r \neq p^s + 1</m>, the
+            structure of the largest linear homogeneous group leaving <m>\Phi_r</m>
+            <m>(r \gt 2)</m> invariant is now evident. Indeed, the group has as a
+            self-conjugate subgroup the commutative group of the substitutions
+            <md>
+                <mrow>\xi'_i = \alpha_{ii} \xi_i \qquad (i = 1, \dots, m) \qquad [\alpha_{ii}^r = 1],</mrow>
+            </md>
+            the quotient-group being the symmetric group on the <m>m</m> letters
+            <m>\xi_i</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 142 -->
+    <section xml:id="ch10-art-142">
+        <title/>
+        <!-- Original: Theorem (§ 142) -->
+        <theorem xml:id="ch10-thm-142">
+            <statement>
+                <p>
+                    The structure of the linear group in the <m>GF[p^n]</m> which is
+                    defined by the absolute invariant <m>\Phi_r</m>,
+                    <m>r \equiv p^s + 1 \gt 2</m>, results immediately from the structures
+                    of the groups in the <m>GF[p^{2s}]</m> defined by absolute invariants
+                    of the type
+                    <md>
+                        <mrow>\Phi \equiv \xi_1^{p^s+1} + \xi_2^{p^s+1} + \cdots + \xi_m^{p^s+1}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For the case <m>r = p^s + 1</m>, the conditions that <m>S</m> shall leave
+            <m>\Phi_r</m> invariant may be derived as special cases of
+            <xref ref="ch10-eq-115" text="custom">115)</xref> and
+            <xref ref="ch10-eq-116" text="custom">116)</xref>, but are given by inspection
+            from the identity,
+            <!-- As printed: the second inner sum (over alpha_ij^{p^s} xi_j^{p^s}) has the lower limit "i = 1" -->
+            <md>
+                <mrow>\sum_{i=1}^{m} \lambda_i \left( \sum_{j=1}^{m} \alpha_{ij} \xi_j \right)^{p^s+1} \equiv \sum_{i=1}^{m} \lambda_i \left( \sum_{i=1}^{m} \alpha_{ij}^{p^s} \xi_j^{p^s} \right) \left( \sum_{k=1}^{m} \alpha_{ik} \xi_k \right) = \sum_{i=1}^{m} \lambda_i \xi_i^{p^s+1}.</mrow>
+            </md>
+            By either method, the conditions in question are seen to be:
+            <!-- Original: 117) -->
+            <md>
+                <mrow xml:id="ch10-eq-117" number="yes">\sum_{i=1}^{m} \lambda_i \alpha_{ij}^{p^s+1} = \lambda_j \qquad (j = 1, \dots, m),</mrow>
+            </md>
+            <!-- Original: 118) -->
+            <md>
+                <mrow xml:id="ch10-eq-118" number="yes">\sum_{i=1}^{m} \lambda_i \alpha_{ij}^{p^s} \alpha_{ik} = 0 \qquad (j, k = 1, \dots, m;\ j \neq k).</mrow>
+            </md>
+        </p>
+        <p>
+            By <xref ref="ch10-art-139" text="custom">§ 139</xref>, the inverse of
+            <m>S</m> has the form
+            <md>
+                <mrow>S^{-1}\colon \qquad \xi'_i = \sum_{j=1}^{m} \frac{\lambda_j}{\lambda_i} \alpha_{ji}^{p^s} \xi_j \qquad (i = 1, \dots, m).</mrow>
+            </md>
+            By the same rule, the inverse of the latter substitution is
+            <md>
+                <mrow>\xi'_i = \sum_{j=1}^{m} \frac{\lambda_j}{\lambda_i} \left( \frac{\lambda_i}{\lambda_j} \alpha_{ij}^{p^s} \right)^{p^s} \xi_j \qquad (i = 1, \dots, m).</mrow>
+            </md>
+            Hence this substitution must be identical with <m>S</m>. Hence
+            <!-- Original: 119) -->
+            <md>
+                <mrow xml:id="ch10-eq-119" number="yes">\left( \frac{\lambda_i}{\lambda_j} \right)^{p^s - 1} \alpha_{ij}^{p^{2s}} = \alpha_{ij} \qquad (i, j = 1, \dots, m).</mrow>
+            </md>
+        </p>
+        <p>
+            The determinant of <m>S^{-1}</m> is
+            <md>
+                <mrow>\left| \frac{\lambda_j}{\lambda_i} \alpha_{ji}^{p^s} \right| \equiv \left| \alpha_{ji}^{p^s} \right| = \left| \alpha_{ji} \right|^{p^s} \qquad (i, j = 1, \dots, m).</mrow>
+            </md>
+            <!-- page 130 (PDF 146) -->
+            Hence, since the product <m>SS^{-1} = 1</m> has the determinant unity, we have
+            <!-- Original: 120) -->
+            <md>
+                <mrow xml:id="ch10-eq-120" number="yes">| \alpha_{ij} |^{p^s+1} = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            From the form of the reciprocal <m>S^{-1}</m>, it follows that
+            <!-- Original: 121) -->
+            <md>
+                <mrow xml:id="ch10-eq-121" number="yes">\frac{\lambda_j}{\lambda_i} \alpha_{ji}^{p^s} = \frac{\mathsf{A}_{ji}}{D} \qquad (i, j = 1, \dots, m)</mrow>
+            </md>
+            where <m>\mathsf{A}_{ji}</m> denotes the adjoint of <m>\alpha_{ji}</m> in the
+            determinant
+            <md>
+                <mrow>D \equiv | \alpha_{ij} | \qquad (i, j = 1, \dots, m).</mrow>
+            </md>
+            The value of <m>n</m>, defining the <m>GF[p^n]</m> to which the coefficients
+            of our substitution <m>S</m> and the quantities <m>\lambda_i</m> were assumed
+            to belong, has played no part in the above formulae. We proceed to prove that
+            our problem can be reduced to a series of similar ones in which
+            <m>n = 2s</m>. Consider the <m>GF[p^{2ns}]</m>, which includes the
+            <m>GF[p^n]</m> and the <m>GF[p^{2s}]</m>. Raising
+            <xref ref="ch10-eq-119" text="custom">119)</xref> to the power
+            <m>\frac{p^{2ns} - 1}{p^{2s} - 1}</m>, we have
+            <md>
+                <mrow>\left( \frac{\lambda_i}{\lambda_j} \right)^{\frac{p^{2ns} - 1}{p^s + 1}} = 1,</mrow>
+            </md>
+            if <m>\alpha_{ij} \neq 0</m>. Hence <m>\frac{\lambda_i}{\lambda_j}</m> would be
+            the power <m>p^s + 1</m> of some quantity <m>\mu</m> in the
+            <m>GF[p^{2ns}]</m>. The substitution <m>T_j</m>
+            <md>
+                <mrow>\xi'_k = \xi_k \quad (k = 1, \dots, m;\ k \neq j), \qquad \xi'_j = \mu \xi_j</mrow>
+            </md>
+            transforms <m>\varphi_r</m> into
+            <md>
+                <mrow>\sum_{k \neq j}^{k = 1 \dots m} \lambda_k \xi_k^{p^s+1} + \lambda_j (\mu \xi_j)^{p^s+1} \equiv \sum_{k=1}^{m} \lambda'_k \xi_k^{p^s+1}</mrow>
+            </md>
+            in which the coefficients <m>\lambda'_i</m> and <m>\lambda'_j</m> are equal.
+            Evidently <m>T_j</m> transforms <m>S</m> into a substitution with coefficients
+            in the <m>GF[p^{2ns}]</m>.
+        </p>
+        <p>
+            Suppose that the coefficients <m>\alpha_{12}, \alpha_{13}, \dots, \alpha_{1m_1}</m>
+            do not vanish, while <m>\alpha_{1j} = 0</m> for <m>j \gt m_1</m>, in all of the
+            substitutions leaving <m>\varphi_r</m> invariant. Then the group is isomorphic
+            with a group of substitutions in the <m>GF[p^{2ns}]</m> leaving invariant
+            <md>
+                <mrow>\varphi'_r = \sum_{k=1}^{m} \lambda'_k \xi_k^{p^s+1} \qquad (\lambda'_1 = \lambda'_2 = \cdots = \lambda'_{m_1}).</mrow>
+            </md>
+            In the latter substitutions the coefficients <m>\alpha_{1j}</m>
+            <m>(j \gt m_1)</m> are all zero. If, among the coefficients <m>\alpha_{2j}</m>
+            <m>(j \gt m_1)</m>, any one as <m>\alpha_{2j_1} \neq 0</m>, we transform the
+            invariant <m>\varphi'_r</m> by <m>T_{j_1}</m>, giving the function
+            <md>
+                <mrow>\sum_{k=1}^{m} \lambda''_k \xi_k^{p^s+1} \qquad (\lambda''_1 = \lambda''_2 = \cdots = \lambda''_{m_1} = \lambda''_{j_1}).</mrow>
+            </md>
+            <!-- page 131 (PDF 147) -->
+            But this function is invariant under the transposition
+            <m>(\xi_1 \xi_{j_1})</m> and hence <m>\varphi_r</m> must have been invariant
+            under a substitution in which <m>\alpha_{1j_1} \neq 0</m>. It follows that
+            <md>
+                <mrow>\alpha_{ij} = 0 \quad (i = 1, \dots, m_1;\ j = m_1 + 1, \dots, m)</mrow>
+            </md>
+            in every substitution leaving <m>\varphi_r</m> invariant. Considering the form
+            of the reciprocal, we have
+            <md>
+                <mrow>\alpha_{ji} = 0 \quad (i = 1, \dots, m_1;\ j = m_1 + 1, \dots, m).</mrow>
+            </md>
+            Hence every substitution leaving <m>\varphi_r</m> invariant is the product of
+            two commutative substitutions, the one affecting the indices
+            <m>\xi_1, \dots, \xi_{m_1}</m> only and leaving invariant
+            <md>
+                <mrow>\xi_1^{p^s+1} + \cdots + \xi_{m_1}^{p^s+1}</mrow>
+            </md>
+            and the other affecting only <m>\xi_{m_1+1}, \dots, \xi_m</m> and leaving
+            invariant
+            <md>
+                <mrow>\sum_{i=m_1+1}^{m} \lambda'_i \xi_i^{p^s+1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Proceeding with the latter substitutions in the same manner, it follows that
+            the structure of the group in the <m>GF[p^n]</m> leaving <m>\Phi_r</m>
+            invariant results immediately from the structures of various linear groups in
+            the <m>GF[p^{2ns}]</m> defined by invariants of the type <m>\Phi</m>. But the
+            relations <xref ref="ch10-eq-119" text="custom">119)</xref> for substitutions
+            of the latter groups become
+            <md>
+                <mrow>\alpha_{ij}^{p^{2s}} = \alpha_{ij} \qquad (i, j = 1, \dots, m).</mrow>
+            </md>
+            Hence there is no limitation imposed in assuming that the field to which the
+            substitutions belong is the <m>GF[p^{2s}]</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 143 -->
+    <section xml:id="ch10-art-143">
+        <title/>
+        <p>
+            We designate by <m>G_{m,p,s}</m> the group of all linear homogeneous
+            <m>m</m>-ary substitutions in the <m>GF[p^{2s}]</m> which leave <m>\Phi</m>
+            invariant. For <m>p \gt 2</m>, those of its substitutions whose coefficients
+            belong to the <m>GF[p^s]</m> constitute the first orthogonal
+            group<!-- Original: footnote 1) --><fn xml:id="ch10-fn-orthogonal">See <xref ref="ch12" text="custom">Chapter VII</xref>, § 171<!-- XREF: ch12, § 171 -->. For <m>p = 2</m>, see Ex. 4 of § 210<!-- XREF: ch13, § 210, Ex. 4 -->.</fn>
+            in the <m>GF[p^s]</m> on <m>m</m> indices. Indeed, relations
+            <xref ref="ch10-eq-117" text="custom">117)</xref> and
+            <xref ref="ch10-eq-118" text="custom">118)</xref>, for <m>\lambda_i = 1</m>,
+            then become
+            <md>
+                <mrow>\sum_{i=1}^{m} \alpha_{ij}^2 = 1, \quad \sum_{i=1}^{m} \alpha_{ij} \alpha_{ik} = 0 \quad (j, k = 1, \dots, m;\ j \neq k).</mrow>
+            </md>
+            The group <m>G_{m,p,s}</m>, having the orthogonal group as a subgroup, will be
+            called the <em>hyperorthogonal group</em> in the <m>GF[p^{2s}]</m> on
+            <m>m</m> indices. We proceed to determine its structure, treating first the
+            case <m>m = 2</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 144 -->
+    <section xml:id="ch10-art-144">
+        <title/>
+        <!-- Original: Theorem (§ 144) -->
+        <theorem xml:id="ch10-thm-144">
+            <statement>
+                <p>
+                    If <m>p^s \gt 3</m>, the group of the substitutions of
+                    <m>G_{2,p,s}</m> of determinant unity has a maximal invariant
+                    subgroup of order 1 or 2 according as <m>p = 2</m> or
+                    <m>p \gt 2</m>; the quotient-group is <m>LF(2, p^s)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 132 (PDF 148) -->
+        <p>
+            For <m>m = 2</m>, we have by <xref ref="ch10-eq-117" text="custom">117)</xref>
+            and <xref ref="ch10-eq-121" text="custom">121)</xref>, when
+            <m>\lambda_1 = \lambda_2 = 1</m>,
+            <md>
+                <mrow>\alpha_{22} = D \alpha_{11}^{p^s}, \quad \alpha_{21} = -D \alpha_{12}^{p^s}, \quad \alpha_{11}^{p^s+1} + \alpha_{12}^{p^s+1} = 1.</mrow>
+            </md>
+            Inversely, every substitution satisfying these relations is seen to leave
+            <m>\xi_1^{p^s+1} + \xi_2^{p^s+1}</m> absolutely invariant. Every such
+            substitution is the product of a substitution
+            <!-- Original: 122) -->
+            <md>
+                <mrow xml:id="ch10-eq-122" number="yes">\left\{ \begin{aligned} \xi'_1 \amp= \alpha_{11} \xi_1 + \alpha_{12} \xi_2 \\ \xi'_2 \amp= -\alpha_{12}^{p^s} \xi_1 + \alpha_{11}^{p^s} \xi_2 \end{aligned} \right. \qquad \left(\alpha_{11}^{p^s+1} + \alpha_{12}^{p^s+1} = 1\right)</mrow>
+            </md>
+            by one of the <m>p^s + 1</m> distinct substitutions
+            <md>
+                <mrow>\xi'_1 = \xi_1, \quad \xi'_2 = D \xi_2 \qquad (D^{p^s+1} = 1).</mrow>
+            </md>
+            The number of distinct substitutions
+            <xref ref="ch10-eq-122" text="custom">122)</xref> is
+            <m>(p^{2s} - 1)p^s</m>. Indeed, for the <m>p^s + 1</m> values of
+            <m>\alpha_{12}</m> for which <m>\alpha_{12}^{p^s+1} = 1</m>, we must have
+            <m>\alpha_{11} = 0</m>; while for each of the remaining
+            <m>(p^{2s} - p^s - 1)</m> values of <m>\alpha_{12}</m> in the
+            <m>GF[p^{2s}]</m>, there exist <m>p^s + 1</m> solutions in the field of
+            <md>
+                <mrow>\alpha_{11}^{p^s+1} = 1 - \alpha_{12}^{p^s+1};</mrow>
+            </md>
+            for, the second member belongs to the <m>GF[p^s]</m> and is therefore the
+            <m>p^s + 1</m> power of some mark in the <m>GF[p^{2s}]</m>. But
+            <md>
+                <mrow>(p^s + 1) + (p^s + 1)(p^{2s} - p^s - 1) = (p^s + 1)(p^s - 1)p^s.</mrow>
+            </md>
+        </p>
+        <p>
+            The group of the substitutions <xref ref="ch10-eq-122" text="custom">122)</xref>
+            has an invariant subgroup of order 1 or 2, according as <m>p = 2</m> or
+            <m>p \gt 2</m>, generated by the substitution
+            <md>
+                <mrow>C_1 C_2\colon \qquad \xi'_1 = -\xi_1, \quad \xi'_2 = -\xi_2.</mrow>
+            </md>
+            The quotient group (obtained concretely by taking the substitutions
+            <xref ref="ch10-eq-122" text="custom">122)</xref> fractionally) is, by
+            §§ 137<mdash/>138<!-- XREF: ch9, §§ 137-138 -->, simply isomorphic with the
+            group of linear fractional substitutions of determinant unity in the
+            <m>GF[p^s]</m>. By § 109<!-- XREF: ch6, § 109 -->, it is a simple group when
+            <m>p^s \gt 3</m>.
+        </p>
+        <!-- Original: Corollary (§ 144) -->
+        <corollary xml:id="ch10-cor-144">
+            <statement>
+                <p>
+                    Every binary hyperorthogonal substitution in the <m>GF[p^{2s}]</m>
+                    taken fractionally may be given the form
+                    <!-- As printed: each column has its own fraction bar. Errata (p. 312, PDF 328): "132, line 28 and line 33, read" one long bar "for" two short bars. -->
+                    <md>
+                        <mrow>\left( \frac{A,}{-B^{p^s},} \quad \frac{B}{A^{p^s}} \right)</mrow>
+                    </md>
+                    of determinant a mark of the <m>GF[p^s]</m>, where <m>A, B</m> belong
+                    to the <m>GF[p^{2s}]</m>.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Indeed, since <m>D^{p^s+1} = 1</m>, we may set <m>D = R^{p^s - 1}</m>,
+            <m>R</m> belonging to the <m>GF[p^{2s}]</m>. The fractional binary
+            hyperabelian substitution becomes
+            <!-- As printed: each column has its own fraction bar (errata, p. 312: one long bar). The sign between the two arrays is faint on the scan; read "=". -->
+            <md>
+                <mrow>\left( \frac{\alpha_{11},}{-D \alpha_{12}^{p^s},} \quad \frac{\alpha_{12}}{D \alpha_{11}^{p^s}} \right) = \left( \frac{R \alpha_{11},}{-R^{p^s} \alpha_{12}^{p^s},} \quad \frac{R \alpha_{12}}{R^{p^s} \alpha_{11}^{p^s}} \right).</mrow>
+            </md>
+            <!-- page 133 (PDF 149) -->
+            The group may be transformed into the group of all linear fractional
+            substitutions in the <m>GF[p^s]</m> (see § 138<!-- XREF: ch9, § 138 -->,
+            § 137<!-- XREF: ch9, § 137 -->, corollary II).
+        </p>
+    </section>
+
+    <!-- Original: § 145 -->
+    <section xml:id="ch10-art-145">
+        <title/>
+        <p>
+            For <m>m</m> general, let <m>S</m> be an arbitrary substitution of
+            <m>G_{m,p,s}</m>,
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, m).</mrow>
+            </md>
+            By <xref ref="ch10-art-139" text="custom">§ 139</xref>, its inverse is obtained
+            by replacing <m>\alpha_{ij}</m> by <m>\alpha_{ji}^{p^s}</m>. Hence the relations
+            <xref ref="ch10-eq-117" text="custom">117)</xref> and
+            <xref ref="ch10-eq-118" text="custom">118)</xref>, for <m>\lambda_i = 1</m>,
+            when written for the inverse <m>S^{-1}</m>, give the equivalent set of
+            conditions for the invariance of <m>\sum_{i=1}^{m} \xi_i^{p^s+1}</m>:
+            <!-- Original: 123) -->
+            <md>
+                <mrow xml:id="ch10-eq-123" number="yes">\sum_{i=1}^{m} \alpha_{ji}^{p^s+1} = 1 \qquad (j = 1, \dots, m),</mrow>
+            </md>
+            <!-- Original: 124) -->
+            <md>
+                <mrow xml:id="ch10-eq-124" number="yes">\sum_{i=1}^{m} \alpha_{ji} \alpha_{ki}^{p^s} = 0 \qquad (j, k = 1, \dots, m;\ j \neq k).</mrow>
+            </md>
+        </p>
+        <p>
+            By <xref ref="ch10-art-146" text="custom">§ 146</xref>, the number of distinct
+            linear functions
+            <md>
+                <mrow>f_1 \equiv \sum_{j=1}^{m} \alpha_{1j} \xi_j</mrow>
+            </md>
+            by which the substitutions of <m>G_{m,p,s}</m> can replace <m>\xi_1</m> is the
+            number <m>\mathsf{P}_{m,p,s}</m> of distinct sets of solutions in the
+            <m>GF[p^{2s}]</m> of the equation
+            <!-- Original: 125) -->
+            <md>
+                <mrow xml:id="ch10-eq-125" number="yes">\sum_{j=1}^{m} \alpha_{1j}^{p^s+1} = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Let <m>T</m> be a substitution of the group which replaces <m>\xi_1</m> by a
+            definite function <m>f_1</m>. Then, if <m>\Sigma, \Sigma', \dots</m> denote all
+            of the <m>Q_{m,p,s}</m> substitutions of the group which leave <m>\xi_1</m>
+            fixed, the products <m>T\Sigma, T\Sigma', \dots</m> and no other substitutions
+            of the group will replace <m>\xi_1</m> by <m>f_1</m>. Hence the order
+            <m>\Omega_{m,p,s}</m> of the group <m>G_{m,p,s}</m> is
+            <md>
+                <mrow>\Omega_{m,p,s} \equiv Q_{m,p,s} \mathsf{P}_{m,p,s}.</mrow>
+            </md>
+            But the substitutions <m>\Sigma, \Sigma', \dots,</m> have
+            <md>
+                <mrow>\alpha_{11} = 1, \quad \alpha_{1i} = 0 \qquad (i = 2, \dots, m).</mrow>
+            </md>
+            Hence by <xref ref="ch10-eq-124" text="custom">124)</xref>, for <m>j = 1</m>,
+            we have
+            <md>
+                <mrow>\alpha_{k1}^{p^s} = 0 \qquad (k = 2, \dots, m)</mrow>
+            </md>
+            Hence <m>\Sigma, \Sigma', \dots</m> are substitutions of the group
+            <m>G_{m-1,p,s}</m> on the indices <m>\xi_2, \dots, \xi_m</m>, so that
+            <m>Q_{m,p,s} \equiv \Omega_{m-1,p,s}</m>. Hence, since
+            <!-- page 134 (PDF 150) -->
+            <md>
+                <mrow>\Omega_{1,p,s} = p^s + 1 = \mathsf{P}_{1,p,s}</mrow>
+            </md>
+            is the number of substitutions affecting one index only, we have
+            <md>
+                <mrow>\Omega_{m,p,s} = \mathsf{P}_{m,p,s} \mathsf{P}_{m-1,p,s} \dots \mathsf{P}_{1,p,s}.</mrow>
+            </md>
+        </p>
+        <p>
+            To evaluate <m>\mathsf{P}_{n,p,s}</m>, the number of sets of solutions of
+            <md>
+                <mrow>\sum_{i=1}^{n} \eta_i^{p^s+1} = 1,</mrow>
+            </md>
+            we note that, for the <m>\mathsf{P}_{n-1,p,s}</m> sets of values of
+            <m>\eta_2, \dots, \eta_n</m> which make
+            <m>\sum_{i=2}^{n} \eta_i^{p^s+1} = 1</m>, the corresponding value of
+            <m>\eta_1</m> is zero; while, for each of the
+            <m>p^{2s(n-1)} - \mathsf{P}_{n-1,p,s}</m> sets of values in the
+            <m>GF[p^{2s}]</m> for which that sum <m>\neq 1</m>, there exist
+            <m>p^s + 1</m> values in the <m>GF[p^{2s}]</m> for <m>\eta_1</m>. Indeed,
+            <md>
+                <mrow>1 - \sum_{i=2}^{n} \eta_i^{p^s+1}</mrow>
+            </md>
+            belongs to the <m>GF[p^s]</m> and is therefore the power <m>p^s + 1</m> of a
+            mark in the <m>GF[p^{2s}]</m>. Hence we have
+            <md>
+                <mrow>\mathsf{P}_{n,p,s} = \mathsf{P}_{n-1,p,s} + (p^s + 1)(p^{2s(n-1)} - \mathsf{P}_{n-1,p,s}).</mrow>
+            </md>
+            Since <m>\mathsf{P}_{1,p,s} = p^s + 1</m>, we find by mathematical induction
+            that
+            <md>
+                <mrow>\mathsf{P}_{n,p,s} = p^{s(2n-1)} - (-1)^n p^{s(n-1)}.</mrow>
+            </md>
+        </p>
+        <p>
+            For another proof of this result, we consider only the case <m>p \gt 2</m>.
+            Then if <m>\nu</m> be a not-square in the <m>GF[p^s]</m>, the
+            <m>GF[p^{2s}]</m> may be defined by means of the irreducible equation
+            <md>
+                <mrow>I^2 = \nu \qquad (I^{p^s} = -I).</mrow>
+            </md>
+            Setting
+            <md>
+                <mrow>\eta_i \equiv \alpha_i + \beta_i I \qquad (i = 1, \dots, n)</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\eta_i^{p^s} \equiv \alpha_i - \beta_i I.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\sum_{i=1}^{n} \eta_i^{p^s+1} \equiv \sum_{i=1}^{n} (\alpha_i^2 - \nu \beta_i^2) = 1.</mrow>
+            </md>
+            By § 65<!-- XREF: ch4, § 65 -->, this quadratic equation has
+            <m>p^{s(2n-1)} - (-1)^n p^{s(n-1)}</m> sets of solutions
+            <m>\alpha_1, \dots, \alpha_n, \beta_1, \dots, \beta_n</m> in the
+            <m>GF[p^s]</m>. Hence <m>\Omega_{m,p,s}</m> equals
+            <md>
+                <mrow>[p^{sm} - (-1)^m] p^{s(m-1)} [p^{s(m-1)} - (-1)^{m-1}] p^{s(m-2)} \dots [p^{2s} - 1] p^s [p^s + 1].</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 146 -->
+    <section xml:id="ch10-art-146">
+        <title/>
+        <!-- Original: Theorem (§ 146) -->
+        <theorem xml:id="ch10-thm-146">
+            <statement>
+                <p>
+                    If <m>\alpha_{11}, \alpha_{12}, \dots, \alpha_{1m}</m> be any system of
+                    solutions in the <m>GF[p^{2s}]</m> of the equation
+                    <xref ref="ch10-eq-125" text="custom">125)</xref>, there exists a
+                    substitution <m>S</m> in the group <m>G_{m,p,s}</m> which replaces
+                    <m>\xi_1</m> by
+                    <!-- page 135 (PDF 151) -->
+                    <md>
+                        <mrow>f_1 \equiv \sum_{j=1}^{m} \alpha_{1j} \xi_j</mrow>
+                    </md>
+                    and which is generated by the following substitutions [in which only
+                    the indices altered are written]:
+                    <md>
+                        <mrow>T_{i,\tau}\colon \qquad \xi'_i = \tau \xi_i \qquad (\tau^{p^s+1} = 1),</mrow>
+                    </md>
+                    <md>
+                        <mrow>O_{i,j}^{\alpha,\beta}\colon \qquad \left\{ \begin{aligned} \xi'_i \amp= \alpha \xi_i + \beta \xi_j \\ \xi'_j \amp= -\beta^{p^s} \xi_i + \alpha^{p^s} \xi_j \end{aligned} \right. \qquad (\alpha^{p^s+1} + \beta^{p^s+1} = 1),</mrow>
+                    </md>
+                    an additional generator being necessary if <m>p^s = 2</m>,
+                    <m>m \geqq 3</m>, viz.,
+                    <md>
+                        <mrow>W\colon \qquad \left\{ \begin{aligned} \xi'_1 \amp= \xi_1 + \xi_2 + \xi_3 \\ \xi'_2 \amp= \xi_1 + I \xi_2 + I^2 \xi_3 \\ \xi'_3 \amp= \xi_1 + I^2 \xi_2 + I \xi_3 \end{aligned} \right. \qquad [I^2 \equiv I + 1 \pmod{2}].</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            If <m>m = 1</m>, we may take <m>S = T_{1,\alpha_{11}}</m>. If <m>m = 2</m>, we
+            take
+            <md>
+                <mrow>S = O_{1,2}^{\alpha_{11},\alpha_{12}}.</mrow>
+            </md>
+            If <m>m \gt 2</m>, we prove the proposition by induction. Suppose first that
+            the <m>\alpha_{1i}^{p^s+1}</m> <m>(i = 1, \dots, m)</m> are not all unity, for
+            example,
+            <md>
+                <mrow>1 - \alpha_{12}^{p^s+1} \neq 0.</mrow>
+            </md>
+            The left member belongs to the <m>GF[p^s]</m>. Hence we may write
+            <!-- Original: 126) -->
+            <md>
+                <mrow xml:id="ch10-eq-126" number="yes">\alpha_{12}^{p^s+1} + \mu^{p^s+1} = 1,</mrow>
+            </md>
+            <m>\mu</m> being a mark <m>\neq 0</m> in the <m>GF[p^{2s}]</m>. The group
+            therefore contains a substitution of the form
+            <m>O_{1,2}^{\mu,\alpha_{12}}</m>. By
+            <xref ref="ch10-eq-125" text="custom">125)</xref> and
+            <xref ref="ch10-eq-126" text="custom">126)</xref>, we have
+            <md>
+                <mrow>\left( \frac{\alpha_{11}}{\mu} \right)^{p^s+1} + \left( \frac{\alpha_{13}}{\mu} \right)^{p^s+1} + \cdots + \left( \frac{\alpha_{1m}}{\mu} \right)^{p^s+1} = 1.</mrow>
+            </md>
+            Assuming our theorem to be true for <m>m - 1</m> indices, the group contains a
+            substitution <m>S'</m> replacing <m>\xi_1</m> by
+            <md>
+                <mrow>\frac{\alpha_{11}}{\mu} \xi_1 + \frac{\alpha_{13}}{\mu} \xi_3 + \cdots + \frac{\alpha_{1m}}{\mu} \xi_m.</mrow>
+            </md>
+            Hence the product <m>S \equiv S' O_{1,2}^{\mu,\alpha_{12}}</m> will replace
+            <m>\xi_1</m> by <m>f_1</m>.
+        </p>
+        <p>
+            Suppose on the contrary that
+            <md>
+                <mrow>\alpha_{1i}^{p^s+1} = 1 \qquad (i = 1, 2, \dots, m).</mrow>
+            </md>
+            If the group contains a substitution <m>S_1</m> replacing <m>\xi_1</m> by
+            <m>\xi_1 + \xi_2 + \cdots + \xi_m</m>, the product
+            <!-- As printed: second factor T_{2, alpha_22} (not alpha_12) -->
+            <md>
+                <mrow>S \equiv T_{1,\alpha_{11}} T_{2,\alpha_{22}} \dots T_{m,\alpha_{1m}} S_1</mrow>
+            </md>
+            will replace <m>\xi_1</m> by <m>f_1</m>. But the group will contain a
+            substitution of the form <m>S_1</m> if it contains
+            <m>S_2 \equiv O_{1,2}^{\alpha,\beta} S_1</m>, which replaces <m>\xi_1</m> by
+            <md>
+                <mrow>(\alpha - \beta^{p^s}) \xi_1 + (\beta + \alpha^{p^s}) \xi_2 + \xi_3 + \cdots + \xi_m.</mrow>
+            </md>
+            <!-- page 136 (PDF 152) -->
+            If <m>p \neq 2</m>, we can take <m>\alpha = \beta^{p^s}</m>, since the
+            condition
+            <md>
+                <mrow>\alpha^{p^s+1} + \beta^{p^s+1} \equiv 2 \beta^{p^s+1} = 1</mrow>
+            </md>
+            can be satisfied by a mark <m>\beta</m> in the <m>GF[p^{2s}]</m>. In this case,
+            <!-- As printed: "replaces ξ_2" -->
+            <m>S_2 O_{2,1}^{0,1}</m> replaces <m>\xi_2</m> by the function
+            <md>
+                <mrow>2 \beta \xi_2 + \xi_3 + \cdots + \xi_m,</mrow>
+            </md>
+            and therefore belongs to the group by our assumption on <m>m - 1</m> indices.
+            If <m>p = 2</m>, <m>s \gt 1</m>, we can choose <m>\alpha</m> and <m>\beta</m>
+            among the sets of solutions in the <m>GF[p^{2s}]</m> of
+            <!-- Original: 127) -->
+            <md>
+                <mrow xml:id="ch10-eq-127" number="yes">\alpha^{p^s+1} + \beta^{p^s+1} = 1</mrow>
+            </md>
+            in such a manner that
+            <md>
+                <mrow>(\alpha - \beta^{p^s})^{p^s+1} \equiv \alpha^{p^s+1} + \beta^{p^s+1} - \alpha \beta - \alpha^{p^s} \beta^{p^s} \neq 1.</mrow>
+            </md>
+            Indeed, the condition is (since <m>p = 2</m>),
+            <md>
+                <mrow>\alpha^{p^s} \beta^{p^s} \neq \alpha \beta.</mrow>
+            </md>
+            Since <m>p^s \gt 2</m>, we may take for <m>\alpha</m> a mark neither zero nor
+            unity in the <m>GF[p^s]</m> and then determine a solution <m>\beta</m> of
+            <xref ref="ch10-eq-127" text="custom">127)</xref> such that
+            <m>\beta \neq \beta^{p^s}</m>. Then will
+            <m>\alpha^{p^s} \beta^{p^s} \neq \alpha \beta</m>. To prove that such a choice
+            for <m>\beta</m> is possible, we note first that
+            <md>
+                <mrow>\alpha^{p^s} = \alpha, \quad \alpha^2 \neq \alpha; \quad \text{hence } \alpha^{p^s+1} \neq 1, \quad \beta \neq 0.</mrow>
+            </md>
+            Further, if <m>\alpha', \beta'</m> be one set of solutions of
+            <xref ref="ch10-eq-127" text="custom">127)</xref>, then is also
+            <m>\alpha', \tau \beta'</m>, where <m>\tau</m> is any root of
+            <md>
+                <mrow>\tau^{p^s+1} = 1.</mrow>
+            </md>
+            Not every root <m>\tau</m> belongs to the <m>GF[p^s]</m>, and therefore not
+            every solution <m>\beta</m> corresponding to a given <m>\alpha</m> belongs to
+            the <m>GF[p^s]</m>. Hence, if <m>p = 2</m>, <m>p^s \gt 2</m>, we may suppose
+            that in the substitution <m>S_2</m> the coefficient <m>\alpha_{11}</m> is such
+            that <m>\alpha_{11}^{p^s+1} \neq 1</m>, when the proposition follows as above.
+        </p>
+        <p>
+            For <m>p^s = 2</m>, an additional generator <m>W</m>, for example, is necessary
+            since the only substitutions of the form <m>O_{1,2}^{\alpha,\beta}</m> are the
+            products
+            <md>
+                <mrow>T_{1,\varrho} T_{2,\varrho^{-1}} \text{ and } (\xi_1 \xi_2) T_{1,\varrho} T_{2,\varrho^{-1}} \qquad (\varrho^3 = 1).</mrow>
+            </md>
+            Indeed, there exists in the <m>GF[2^2]</m> only six sets of solutions of
+            <md>
+                <mrow>\alpha^3 + \beta^3 = 1,</mrow>
+            </md>
+            viz., <m>\alpha = \varrho</m>, <m>\beta = 0</m> and <m>\alpha = 0</m>,
+            <m>\beta = \varrho</m>, where <m>\varrho^3 = 1</m>. Hence the substitutions
+            <m>T_{i,\tau}</m> and <m>O_{i,j}^{\alpha,\beta}</m> can not combine to give a
+            substitution replacing <m>\xi_1</m> by <m>\xi_1 + \xi_2 + \xi_3</m>, for
+            example. It follows readily that the additional generator <m>W</m> is
+            sufficient, together with the substitutions <m>T</m> and <m>O</m>, to generate
+            the group <m>G_{m,2,1}</m>.
+        </p>
+    </section>
+
+    <!-- page 137 (PDF 153) -->
+    <!-- Original: § 147 -->
+    <section xml:id="ch10-art-147">
+        <title/>
+        <!-- Original: Lemma (§ 147) -->
+        <lemma xml:id="ch10-lem-147">
+            <statement>
+                <p>
+                    If a substitution <m>S</m> of the group <m>G_{m,p,s}</m> be commutative
+                    with <m>O_{r,t}^{\alpha,\beta}</m>, for certain values of
+                    <m>\alpha</m>, then the following coefficients of <m>S</m> must be
+                    zero, <m>\alpha_{rj}, \alpha_{tj}, \alpha_{jr}, \alpha_{jt}</m>
+                    <m>(j = 1, \dots, m;\ j \neq r, t)</m>.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Among the conditions for the identity
+            <m>S O_{r,t}^{\alpha,\beta} = O_{r,t}^{\alpha,\beta} S</m> occur
+            <md>
+                <mrow>\left\{ \begin{array}{l} (\alpha - 1) \alpha_{rj} + \beta \alpha_{tj} = 0, \\ -\beta^{p^s} \alpha_{rj} + (\alpha^{p^s} - 1) \alpha_{tj} = 0, \end{array} \right. \qquad \left\{ \begin{array}{l} (\alpha - 1) \alpha_{jr} - \beta^{p^s} \alpha_{jt} = 0, \\ \beta \alpha_{jr} + (\alpha^{p^s} - 1) \alpha_{jt} = 0 \end{array} \right.</mrow>
+                <mrow>(j = 1, \dots, m;\ j \neq r, t).</mrow>
+            </md>
+            Hence the theorem follows if the determinant
+            <md>
+                <mrow>(\alpha - 1)(\alpha^{p^s} - 1) + \beta^{p^s+1} \equiv 2 - \alpha - \alpha^{p^s} \neq 0.</mrow>
+            </md>
+            The equation <m>2 - \alpha - \alpha^{p^s} = 0</m> has <m>p^s</m> solutions in
+            the <m>GF[p^{2s}]</m>; indeed,
+            <md>
+                <mrow>\alpha^{p^{2s}} = (2 - \alpha)^{p^s} = 2 - \alpha^{p^s} = \alpha.</mrow>
+            </md>
+            But for <m>\alpha</m> arbitrary there exists a mark <m>\beta</m> in the
+            <m>GF[p^{2s}]</m> such that
+            <md>
+                <mrow>\alpha^{p^s+1} + \beta^{p^s+1} = 1.</mrow>
+            </md>
+            Hence there are sets of solutions <m>\alpha</m>, <m>\beta</m> for which the
+            above determinant does not vanish, as well as sets for which it vanishes.
+        </p>
+        <!-- Original: Note. (§ 147) -->
+        <note xml:id="ch10-note-147">
+            <p>
+                Another statement of our result is that <m>S</m> breaks up into the
+                product of a substitution affecting only <m>\xi_r</m> and <m>\xi_t</m> by
+                a substitution affecting only <m>\xi_j</m>
+                <m>(j = 1, \dots, m;\ j \neq r, t)</m>.
+            </p>
+        </note>
+    </section>
+
+    <!-- Original: § 148 -->
+    <section xml:id="ch10-art-148">
+        <title/>
+        <p>
+            We proceed to determine the structure of the group <m>G_{m,p,s}</m> of order
+            <m>\Omega_{m,p,s}</m>. For <m>m = 1</m>, the group is a commutative (cyclic)
+            group of order <m>p^s + 1</m>. For <m>m = 2</m>, its structure was determined
+            in <xref ref="ch10-art-144" text="custom">§ 144</xref>.
+        </p>
+        <p>
+            The substitutions of <m>G_{m,p,s}</m> of determinant <m>D = 1</m> form an
+            invariant subgroup <m>\mathsf{H}_{m,p,s}</m> of order
+            <m>\Omega_{m,p,s}/(p^s + 1)</m>. Indeed, we have shown that <m>D</m> must be a
+            root of
+            <!-- Original: 120) (the label of formula 120) is printed again here) -->
+            <md>
+                <mrow>D^{p^s+1} = 1. \tag*{120)}</mrow>
+            </md>
+            Inversely, substitutions do exist in the group <m>G_{m,p,s}</m> having as
+            determinants every root of <xref ref="ch10-eq-120" text="custom">120)</xref>;
+            for example, <m>T_{1,\tau}</m> and its powers, where <m>\tau</m> is a primitive
+            root of <xref ref="ch10-eq-120" text="custom">120)</xref>. Hence the factors of
+            composition of <m>G_{m,p,s}</m> are those of <m>\mathsf{H}_{m,p,s}</m> together
+            with the prime factors of <m>p^s + 1</m>.
+        </p>
+        <p>
+            <!-- The page sets "=" above ">" in "m ≧ 3"; written \geqq -->
+            Supposing <m>m \geqq 3</m>, let <m>I</m> be an invariant subgroup of
+            <m>\mathsf{H}_{m,p,s}</m> containing a substitution
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, m)</mrow>
+            </md>
+            not of the form
+            <md>
+                <mrow>T\colon \qquad \xi'_i = \tau \xi_i \quad (i = 1, \dots, m) \qquad [\tau^{p^s+1} = 1,\ \tau^m = 1].</mrow>
+            </md>
+            <!-- page 138 (PDF 154) -->
+            With the single exception <m>m = 3</m>, <m>p^s = 2</m>, when
+            <m>\mathsf{H}_{3,2,1}</m> is of order 72, we shall prove that <m>I</m>
+            coincides with <m>H</m>. Therefore the substitutions <m>T</m> form a cyclic
+            group of order <m>d</m>, the greatest common divisor of <m>m</m> and
+            <m>p^s + 1</m>, which is the maximal invariant subgroup of
+            <m>\mathsf{H}_{m,p,s}</m>. Hence the quotient-group gives a simple group of
+            order <m>\frac{\Omega_{m,p,s}}{d(p^s + 1)}</m>. We shall designate it by the
+            symbol <m>HO(m, p^{2s})</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 149 -->
+    <section xml:id="ch10-art-149">
+        <title/>
+        <!-- Original: Theorem (§ 149) -->
+        <theorem xml:id="ch10-thm-149">
+            <statement>
+                <p>
+                    There exists in the group <m>I</m> a substitution replacing
+                    <m>\xi_1</m> by <m>\kappa \xi_1 + \sigma \xi_2</m> and not reducing to
+                    the identity.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Suppose that <m>\alpha_{13} \neq 0</m>, for example. Transforming <m>S</m> by
+            <m>O_{2,3}^{\lambda,\mu}</m>, we obtain a substitution <m>S'</m> replacing
+            <m>\xi_1</m> by
+            <md>
+                <mrow>\alpha_{11} \xi_1 + (\alpha_{12} \lambda^{p^s} + \alpha_{13} \mu^{p^s}) \xi_2 + (-\mu \alpha_{12} + \lambda \alpha_{13}) \xi_3 + \sum_{j=4}^{m} \alpha_{1j} \xi_j.</mrow>
+            </md>
+            To make the coefficient of <m>\xi_3</m> zero, we have the conditions
+            <md>
+                <mrow>\lambda = \frac{\alpha_{12}}{\alpha_{13}} \mu, \quad \lambda^{p^s+1} + \mu^{p^s+1} = 1.</mrow>
+            </md>
+            The condition for <m>\mu</m> is therefore
+            <md>
+                <mrow>\mu^{p^s+1} (\alpha_{12}^{p^s+1} + \alpha_{13}^{p^s+1}) = \alpha_{13}^{p^s+1}.</mrow>
+            </md>
+            <!-- As printed: "α_1^{p^s+1}" (subscript 1, not 12) -->
+            Unless <m>\alpha_1^{p^s+1} + \alpha_{13}^{p^s+1} = 0</m>, there exists a
+            solution <m>\mu</m> in the <m>GF[p^{2s}]</m> of this relation; indeed, the
+            value of <m>\mu^{p^s+1}</m> belongs to the <m>GF[p^s]</m> and is therefore the
+            <m>(p^s + 1)^{\text{st}}</m> power of a quantity <m>\mu</m> in the
+            <m>GF[p^{2s}]</m>.
+        </p>
+        <p>
+            It follows that we can assume that the only coefficients <m>\alpha_{1j}</m>
+            <m>(j \gt 1)</m> which do not vanish are <m>\alpha_{12}, \dots, \alpha_{1m_1}</m>
+            and that, if <m>m_1 \gt 2</m>, they have the property that
+            <!-- Original: 128) -->
+            <md>
+                <mrow xml:id="ch10-eq-128" number="yes">\alpha_{1j}^{p^s+1} + \alpha_{1k}^{p^s+1} = 0 \quad (j, k = 2, \dots, m_1;\ j \neq k).</mrow>
+            </md>
+            If <m>m_1 = 2</m>, the theorem is proven. If <m>m_1 \gt 3</m>, the terms in
+            <xref ref="ch10-eq-128" text="custom">128)</xref> must all be equal and
+            therefore zero unless <m>p = 2</m>. Supposing first that <m>p \neq 2</m>, our
+            theorem is proven unless <m>m_1 = 3</m>, when we have
+            <!-- Original: 129) -->
+            <md>
+                <mrow xml:id="ch10-eq-129" number="yes">\alpha_{11}^{p^s+1} = 1, \quad \alpha_{12}^{p^s+1} + \alpha_{13}^{p^s+1} = 0, \quad \alpha_{1j} = 0 \quad (j = 4, \dots, m).</mrow>
+            </md>
+            In the latter case we may assume that not both
+            <md>
+                <mrow>\alpha_{11}^{p^s+1} + \alpha_{1i}^{p^s+1} = 0 \qquad (i = 2, 3);</mrow>
+            </md>
+            for, if so, <m>\alpha_{12}^{p^s+1} = \alpha_{13}^{p^s+1}</m> and hence each is
+            zero by <xref ref="ch10-eq-129" text="custom">129)</xref>, since
+            <m>p \neq 2</m>. For definiteness, let
+            <md>
+                <mrow>\alpha_{11}^{p^s+1} + \alpha_{12}^{p^s+1} \neq 0.</mrow>
+            </md>
+            If the left member be unity, then <m>\alpha_{12} = 0</m> by
+            <xref ref="ch10-eq-129" text="custom">129)</xref> and the theorem is proven.
+            Suppose therefore that the left member is neither zero nor unity and consider
+            the substitution
+            <!-- page 139 (PDF 155) -->
+            <md>
+                <mrow>\bar{S} \equiv S^{-1} C_1 C_2 S C_1 C_2 \equiv S_{\alpha} C_1 C_2,</mrow>
+            </md>
+            where <m>S_{\alpha} \equiv S^{-1} C_1 C_2 S</m> is seen to be the substitution
+            <md>
+                <mrow>\xi'_i = \xi_i - 2 \alpha_{i1} \sum_{j=1}^{m} \alpha_{j1}^{p^s} \xi_j - 2 \alpha_{i2} \sum_{j=1}^{m} \alpha_{j2}^{p^s} \xi_j \qquad (i = 1, \dots, m).</mrow>
+            </md>
+            The coefficient <m>\bar{\alpha}_{11}</m> in <m>\bar{S}</m> is therefore
+            <md>
+                <mrow>\bar{\alpha}_{11} \equiv -(1 - 2 \alpha_{11}^{p^s+1} - 2 \alpha_{12}^{p^s+1}).</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\bar{\alpha}_{11}^{p^s+1} \equiv \bar{\alpha}_{11}^{p^s} \bar{\alpha}_{11} = (1 - 2 \alpha_{11}^{p^s+1} - 2 \alpha_{12}^{p^s+1})^2,</mrow>
+            </md>
+            which <m>\neq 1</m> since <m>\alpha_{11}^{p^s+1} + \alpha_{12}^{p^s+1}</m> is
+            neither zero nor 1. Applying the above process to <m>\bar{S}</m> in which
+            <!-- The page prints the exponent with s on the line ("ps+1"); errata (p. 312, PDF 328): "139, line 8, read ᾱ_{11}^{p^s+1} ≠ 1". Written p^s+1. -->
+            <m>\bar{\alpha}_{11}^{p^s+1} \neq 1</m>, we reach a substitution in the group
+            <m>I</m> in which all but one of the <m>\alpha_{1j}</m>
+            <m>(j = 2, \dots, m)</m> are zero.
+        </p>
+        <p>
+            Suppose next that <m>p = 2</m>. We have by
+            <xref ref="ch10-eq-128" text="custom">128)</xref>
+            <md>
+                <mrow>\alpha_{12}^{p^s+1} = \alpha_{13}^{p^s+1} = \cdots = \alpha_{1m_1}^{p^s+1} \neq 0, \quad \alpha_{1j} = 0 \quad (j = m_1 + 1, \dots, m).</mrow>
+            </md>
+            The ratios of <m>\alpha_{12}, \alpha_{13}, \dots, \alpha_{1m_1}</m> therefore
+            satisfy the equation
+            <!-- Original: 130) -->
+            <md>
+                <mrow xml:id="ch10-eq-130" number="yes">\tau^{p^s+1} = 1.</mrow>
+            </md>
+            Hence by transforming <m>S</m> by suitable products of the form
+            <md>
+                <mrow>T_{1,\tau_i^{-1}} T_{i,\tau_i} \qquad (i = 3, \dots, m),</mrow>
+            </md>
+            where the <m>\tau_i</m> are roots of
+            <xref ref="ch10-eq-130" text="custom">130)</xref>, we reach a substitution
+            <m>S'</m> belonging to <m>I</m> in which
+            <m>\alpha_{12} = \alpha_{13} = \cdots = \alpha_{1m_1}</m>. Transforming
+            <m>S'</m> by the reciprocal of <m>O_{2,3}^{\lambda,\mu}</m>, we obtain in
+            <m>I</m> a substitution <m>S''</m> which replaces <m>\xi_1</m> by
+            <md>
+                <mrow>\alpha_{11} \xi_1 + \alpha_{12} \{ (\lambda - \mu^{p^s}) \xi_2 + (\mu + \lambda^{p^s}) \xi_3 + \xi_4 + \cdots + \xi_{m_1} \}.</mrow>
+            </md>
+            If <m>p^s \neq 2</m>, we can choose <m>\lambda</m> and <m>\mu</m> [see
+            <xref ref="ch10-art-146" text="custom">§ 146</xref>] such that
+            <md>
+                <mrow>\lambda^{p^s+1} + \mu^{p^s+1} = 1, \quad (\lambda - \mu^{p^s})^{p^s+1} \neq 1.</mrow>
+            </md>
+            Hence in <m>S''</m> the sum of the <m>(p^s + 1)^{\text{st}}</m> powers of the
+            coefficients <m>\alpha''_{12}</m> and <m>\alpha''_{14}</m> is not zero in the
+            <m>GF[2^{2s}]</m>. As above we can therefore make <m>\alpha''_{14} = 0</m>. If
+            <m>p^s = 2</m>, we reach at once the same result by transforming <m>S'</m> by
+            <m>(\xi_1 \xi_4) W (\xi_1 \xi_4)</m>, <m>W</m> being defined at the beginning
+            of <xref ref="ch10-art-146" text="custom">§ 146</xref>.
+        </p>
+        <p>
+            Repeating the process, we reach finally a substitution in <m>I</m>, not the
+            identity, in which either
+            <md>
+                <mrow>\alpha_{1j} = 0 \qquad (j = 3, \dots, m)</mrow>
+            </md>
+            or else
+            <md>
+                <mrow>\alpha_{12}^{p^s+1} = \alpha_{13}^{p^s+1} \neq 0, \quad \alpha_{1j} = 0 \qquad (j = 4, \dots, m).</mrow>
+            </md>
+            <!-- page 140 (PDF 156) -->
+            In the latter case, the substitution <m>S</m> thus obtained has (since
+            <m>p = 2</m>)
+            <md>
+                <mrow>\alpha_{11}^{p^s+1} = 1.</mrow>
+            </md>
+            Transforming it by <m>T \equiv T_{1,\tau} T_{2,\tau^{-1}}</m>, we obtain in
+            <m>I</m> the substitution
+            <!-- The second sign is faint on the scan; read "≡" -->
+            <md>
+                <mrow>S' \equiv S^{-1} \cdot T^{-1} S T \equiv S_1 T,</mrow>
+            </md>
+            where <m>S_1</m> denotes the substitution
+            <md>
+                <mrow>\xi'_i = \xi_i + \alpha_{i1} (\tau^{-1} - 1) \sum_{j=1}^{m} \alpha_{j1}^{p^s} \xi_j + \alpha_{i2} (\tau - 1) \sum_{j=1}^{m} \alpha_{j2}^{p^s} \xi_j.</mrow>
+            </md>
+            Hence for <m>S' \equiv S_1 T</m> the coefficient of <m>\xi_1</m> in
+            <m>\xi'_1</m> is
+            <md>
+                <mrow>\bar{\alpha}_{11} \equiv \tau + (1 - \tau) \alpha_{11}^{p^s+1} + \tau(\tau - 1) \alpha_{12}^{p^s+1} = 1 + \tau(\tau - 1) \alpha_{12}^{p^s+1}.</mrow>
+            </md>
+            Setting for brevity <m>\alpha_{12}^{p^s+1} \equiv \alpha</m>, a mark
+            <m>\neq 0</m> in the <m>GF[p^s]</m>, we find, since <m>\tau^{p^s+1} = 1</m>,
+            that
+            <md>
+                <mrow>\bar{\alpha}_{11}^{p^s+1} = 1 + \alpha (\tau - 1)(\tau^{p^s} - 1)(\alpha - \tau^{p^s} - \tau - 1).</mrow>
+            </md>
+            Since the theorem follows as above if
+            <m>\bar{\alpha}_{11}^{p^s+1} \neq 1</m>, we seek to prove that a value
+            <m>\tau</m> can be found for which
+            <md>
+                <mrow>\tau^{p^s+1} = 1, \quad \tau \neq 1, \quad \tau^{p^s} - \tau - 1 \neq \alpha.</mrow>
+            </md>
+            But a root of <m>\tau^{p^s+1} = 1</m> will satisfy
+            <md>
+                <mrow>\tau^{p^s} - \tau - 1 = \alpha</mrow>
+            </md>
+            only when
+            <!-- Original: 131) -->
+            <md>
+                <mrow xml:id="ch10-eq-131" number="yes">1 - \tau^2 - \tau = \alpha \tau.</mrow>
+            </md>
+            The desired value of <m>\tau</m> certainly exists if <m>p^s + 1 \gt 3</m>. But
+            if <m>p^s = 2</m>, we have <m>\alpha = 1</m>, whence the equation
+            <xref ref="ch10-eq-131" text="custom">131)</xref> has the single root
+            <m>\tau = 1</m> in the <m>GF[2^2]</m>. The theorem has therefore been proven
+            for all cases.
+        </p>
+    </section>
+
+    <!-- Original: § 150 -->
+    <section xml:id="ch10-art-150">
+        <title/>
+        <!-- Original: Theorem (§ 150) -->
+        <theorem xml:id="ch10-thm-150">
+            <statement>
+                <p>
+                    Excluding the case <m>m = 3</m>, <m>p^s = 2</m>, the group <m>I</m>
+                    contains a substitution leaving one index fixed and not reducing to
+                    the identity.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            By <xref ref="ch10-art-149" text="custom">§ 149</xref>, <m>I</m> contains a
+            substitution <m>S \neq 1</m> which replaces <m>\xi_1</m> by a function of the
+            form <m>\kappa \xi_1 + \sigma \xi_2</m>. Hence
+            <md>
+                <mrow>S = O_{1,2}^{\kappa,\sigma} S_1,</mrow>
+            </md>
+            where <m>S_1</m> is a substitution of <m>\mathsf{H}_{m,p,s}</m> of the form
+            <md>
+                <mrow>\xi'_1 = \xi_1, \quad \xi'_i = \sum_{j=2}^{m} \alpha'_{ij} \xi_j \qquad (i = 2, \dots, m).</mrow>
+            </md>
+            <!-- page 141 (PDF 157) -->
+            Consider the substitution belonging to <m>\mathsf{H}</m>,
+            <md>
+                <mrow>T \equiv T_{1,\tau} T_{2,\tau} T_{i,\tau^{-2}} \qquad (\tau^{p^s+1} = 1),</mrow>
+            </md>
+            where <m>i \gt 2</m>. The group <m>I</m> will contain the product
+            <md>
+                <mrow>S' \equiv S^{-1} T^{-1} S T \equiv S_1^{-1} T^{-1} S_1 T,</mrow>
+            </md>
+            since <m>T</m> and <m>O_{1,2}^{\kappa,\sigma}</m> are commutative. Since
+            <m>S'</m> leaves <m>\xi_1</m> fixed, our theorem is proven unless <m>S'</m>
+            reduces to the identity. In the latter case, we find by comparing the values by
+            which <m>S_1 T</m> und <m>T S_1</m> replace <m>\xi_2</m> that
+            <!-- As printed: "und" for "and" -->
+            <md>
+                <mrow>\alpha'_{2j} = 0 \quad (j = 3, \dots, m;\ j \neq i), \quad \tau \alpha'_{2i} = \tau^{-2} \alpha'_{2i}.</mrow>
+            </md>
+            If <m>m \gt 3</m>, <m>i</m> has at least two values and therefore
+            <md>
+                <mrow>\alpha'_{2j} = 0 \qquad (j = 3, \dots, m).</mrow>
+            </md>
+            If <m>m = 3</m>, the same result holds if <m>p^s \gt 2</m>. For then a value of
+            <m>\tau</m> exists satisfying <m>\tau^{p^s+1} = 1</m> but not
+            <m>\tau^3 = 1</m>. Hence must <m>\alpha'_{2i} = 0</m>. Excluding the case
+            <m>m = 3</m>, <m>p^s = 2</m>, it follows that <m>S_1</m> (which was seen to
+            leave <m>\xi_1</m> fixed) alters <m>\xi_2</m> at most by a constant factor
+            <m>\lambda</m>. Hence
+            <md>
+                <mrow>S = O_{1,2}^{\kappa,\sigma} T_{2,\lambda} \Sigma,</mrow>
+            </md>
+            where <m>\Sigma</m> leaves <m>\xi_1</m> and <m>\xi_2</m> fixed. Hence
+            <m>I</m> contains
+            <md>
+                <mrow>S' \equiv S^{-1} (T_{1\tau} T_{2\tau^{-1}})^{-1} S (T_{1\tau} T_{2\tau^{-1}}) \qquad [\tau^{p^s+1} = 1]</mrow>
+            </md>
+            which leaves <m>\xi_3, \dots, \xi_m</m> fixed. If <m>S' \neq 1</m>, the theorem
+            is proven. If <m>S' = 1</m>, we find by comparing the values by which
+            <m>S T_{1\tau} T_{2\tau^{-1}}</m> and <m>T_{1\tau} T_{2\tau^{-1}} S</m> replace
+            <m>\xi_1</m> that
+            <md>
+                <mrow>\tau \sigma = \tau^{-1} \sigma.</mrow>
+            </md>
+            Hence, taking for <m>\tau</m> a value for which <m>\tau^2 \neq 1</m>, we have
+            <m>\sigma = 0</m>. The only case left for consideration is therefore that in
+            which
+            <md>
+                <mrow>S = T_{1,\kappa} T_{2,\kappa^{-1}} T_{2,\lambda} \Sigma.</mrow>
+            </md>
+            If <m>S</m> be not commutative with every <m>O_{1,2}^{\alpha,\beta}</m>, we
+            obtain at once a substitution <m>\neq 1</m> in <m>I</m> which leaves
+            <m>\xi_3, \dots, \xi_m</m> fixed. In the contrary case,
+            <m>\lambda = \kappa^2</m>, and therefore
+            <md>
+                <mrow>S = T_{1,\kappa} T_{2,\kappa} \Sigma.</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>m = 3</m>, <m>\Sigma = T_{3,\kappa^{-2}}</m>, the determinant of
+            <m>S</m> being unity. Transforming <m>S</m> by <m>(\xi_1 \xi_3) C_1</m>, we
+            obtain the substitution
+            <md>
+                <mrow>S_2 = T_{3,\kappa} T_{2,\kappa} T_{1,\kappa^{-2}},</mrow>
+            </md>
+            belonging to <m>I</m>. Then <m>I</m> contains
+            <md>
+                <mrow>S S_2^{-1} \equiv T_{1,\kappa^3} T_{3,\kappa^{-3}}</mrow>
+            </md>
+            leaving <m>\xi_2</m> fixed and not reducing to the identity. For that requires
+            <m>\kappa^3 = 1</m>, when we should have
+            <md>
+                <mrow>S = T_{1,\kappa} T_{2,\kappa} T_{3,\kappa}</mrow>
+            </md>
+            contrary to the hypothesis made in
+            <xref ref="ch10-art-148" text="custom">§ 148</xref>.
+        </p>
+        <!-- page 142 (PDF 158) -->
+        <p>
+            <!-- The page sets "=" above ">" in "m ≧ 4"; written \geqq -->
+            Let <m>m \geqq 4</m>. If <m>\Sigma</m> be not commutative with every
+            <md>
+                <mrow>O \equiv O_{i,j}^{\alpha,\beta} \quad (i, j = 3, \dots, m;\ \alpha^{p^s+1} + \beta^{p^s+1} = 1)</mrow>
+            </md>
+            then <m>I</m> contains the substitutions leaving <m>\xi_1</m> and
+            <m>\xi_2</m> fixed,
+            <md>
+                <mrow>S^{-1} O^{-1} S O \equiv \Sigma^{-1} O^{-1} \Sigma O,</mrow>
+            </md>
+            not all of which reduce to the identity. In the contrary case, <m>\Sigma</m>
+            must, by <xref ref="ch10-art-147" text="custom">§ 147</xref>, have the form
+            <md>
+                <mrow>\xi'_i = \omega \xi_i \qquad (i = 3, \dots, m).</mrow>
+            </md>
+            Hence <m>I</m> contains the product
+            <md>
+                <mrow>S^{-1} C_1 (\xi_1 \xi_3) S (\xi_1 \xi_3) C_1\colon \left\{ \begin{array}{l} \xi'_1 = \omega \kappa^{-1} \xi_1, \quad \xi'_3 = \omega^{-1} \kappa \xi_3, \\ \xi'_2 = \xi_2, \quad \xi'_i = \xi_i \qquad (i = 4, \dots, m), \end{array} \right.</mrow>
+            </md>
+            which does not reduce to the identity; for, if so, <m>\kappa = \omega</m> and
+            <m>S</m> would, contrary to the hypothesis made in
+            <xref ref="ch10-art-148" text="custom">§ 148</xref>, have the form
+            <md>
+                <mrow>\xi'_i = \omega \xi_i \qquad (i = 1, 2, \dots, m).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 151 -->
+    <section xml:id="ch10-art-151">
+        <title/>
+        <!-- Original: Theorem (§ 151); printed "Theorem." without the dash -->
+        <theorem xml:id="ch10-thm-151">
+            <statement>
+                <p>
+                    Except in the case <m>m = 3</m>, <m>p^s = 2</m>, the group <m>I</m>
+                    coincides with the group <m>\mathsf{H}_{m,p,s}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The proofs of the theorems of
+            <xref ref="ch10-art-149" text="custom">§§ 149</xref><mdash/><xref ref="ch10-art-150" text="custom">150</xref>
+            hold for any value of <m>m \geqq 3</m>. Hence by a repeated application of
+            these theorems, we finally reach in the group <m>I</m> a substitution
+            <m>S \neq 1</m> leaving <m>m - 2</m> indices fixed and therefore of the form
+            <m>O_{1,2}^{\kappa,\sigma}</m>, we may assume. If it reduce to
+            <m>C_1 C_2</m>, when <m>p \neq 2</m>, its transformed by
+            <m>O_{1,3}^{\alpha,\beta}</m> gives the substitution
+            <md>
+                <mrow>O_{1,3}^{\alpha^{p^s+1} - \beta^{p^s+1},\, -2\alpha\beta} C_1 C_2,</mrow>
+            </md>
+            so that <m>I</m> will contain an <m>O_{1,3}</m> neither the identity nor
+            <m>C_1 C_3</m>. Indeed, by <xref ref="ch10-art-144" text="custom">§ 144</xref>,
+            there exist solutions <m>\alpha \neq 0</m>, <m>\beta \neq 0</m> in the
+            <m>GF[p^{2s}]</m>, <m>p^s \gt 2</m>, of the equation
+            <m>\alpha^{p^s+1} + \beta^{p^s+1} = 1</m>. Hence <m>I</m> contains a
+            substitution <m>O_{1,2}^{\kappa,\sigma}</m> neither the identity nor
+            <m>C_1 C_2</m>. It follows then from
+            <xref ref="ch10-art-144" text="custom">§ 144</xref> that, for
+            <m>p^s \gt 3</m>, <m>I</m> contains every substitution
+            <m>O_{1,2}^{\alpha,\beta}</m>. Transforming by substitutions of the form
+            <m>(\xi_i \xi_j) C_i</m>, we obtain in <m>I</m> every
+            <m>O_{i,j}^{\alpha,\beta}</m>.
+        </p>
+        <p>
+            These substitutions suffice, except when <m>m \geqq 3</m>, <m>p^s = 2</m>, to
+            generate the group <m>\mathsf{H}_{m,p,s}</m>. Indeed, by applying the formula
+            <!-- Original: 132) -->
+            <md>
+                <mrow xml:id="ch10-eq-132" number="yes">(O_{i,j}^{\alpha,\beta})^{-1} T_{i,\tau} O_{i,j}^{\alpha,\beta} T_{i,\tau}^{-1} \equiv O_{i,j}^{\alpha',\beta'}</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\alpha' \equiv \alpha^{p^s+1} + \tau^{-1} \beta^{p^s+1}, \quad \beta' \equiv \alpha \beta (\tau^{-1} - 1); \quad \tau^{p^s+1} = 1,</mrow>
+            </md>
+            it follows from <xref ref="ch10-art-146" text="custom">§ 146</xref> that every
+            substitution of <m>G_{m,p,s}</m> has the form <m>h</m> or
+            <m>h T_{m,\kappa}</m> where <m>h</m> is generated from the
+            <m>O_{i,j}^{\alpha,\beta}</m> and has determinant unity. Hence the
+            substitutions of <m>\mathsf{H}_{m,p,s}</m> (of determinant unity) are of the
+            form <m>h</m>.
+        </p>
+        <!-- page 143 (PDF 159) -->
+        <p>
+            For the case <m>p^s = 3</m>, we first prove that <m>I</m> contains the
+            substitution <m>C_1 C_2</m>. We have shown that <m>I</m> contains an
+            <m>O_{1,2}^{\alpha,\beta}</m> not the identity and therefore
+            <m>O_{1,2}^{\alpha',\beta'}</m> given by
+            <xref ref="ch10-eq-132" text="custom">132)</xref>. If <m>\beta \neq 0</m>, we
+            can make <m>\alpha' = 0</m>; indeed, if <m>\alpha</m> be not itself zero, we
+            have in the <m>GF[3^2]</m>
+            <md>
+                <mrow>\alpha^4 = \beta^4 = -1</mrow>
+            </md>
+            and we need only take <m>\tau = -1</m>. But the square of
+            <m>O_{1,2}^{0,\beta'}</m> gives <m>C_1 C_2</m> since <m>\beta'^4 = 1</m> when
+            <m>\alpha' = 0</m>. If, however, <m>\beta = 0</m>, then <m>\alpha \neq 1</m>.
+            If <m>\alpha = -1</m>, we have at once
+            <m>O_{1,2}^{\alpha,0} = C_1 C_2</m>. If <m>\alpha \neq \pm 1</m>, then the
+            square of <m>O_{1,2}^{\alpha,0}</m> gives
+            <m>O_{1,2}^{\alpha^2,0} = C_1 C_2</m>.
+        </p>
+        <p>
+            Having <m>C_1 C_2</m>, <m>I</m> contains (as above) the substitution
+            <md>
+                <mrow>O_{1,3}^{\lambda,\mu}, \quad \lambda \equiv \alpha^{p^s+1} - \beta^{p^s+1}, \quad \mu \equiv -2 \alpha \beta \equiv \alpha \beta \pmod{3}.</mrow>
+            </md>
+            Taking for <m>\alpha</m> and <m>\beta</m> an arbitrary set of solutions of
+            <md>
+                <mrow>\alpha^4 = -1, \quad \beta^4 = -1, \quad \text{whence } \alpha^4 + \beta^4 = 1,</mrow>
+            </md>
+            we have <m>O_{1,3}^{0,\mu}</m> where <m>\mu = \alpha \beta</m> is an arbitrary
+            solution of <m>\mu^4 = 1</m>. Hence <m>I</m> contains
+            <md>
+                <mrow>O_{1,3}^{0,\mu} (O_{1,3}^{0,1})^{-1} \equiv T_{1,\mu^3} T_{3,\mu}.</mrow>
+            </md>
+            Transforming the latter by <m>O_{1,2}^{\alpha,\beta}</m>, we obtain by
+            <xref ref="ch10-eq-132" text="custom">132)</xref>,
+            <md>
+                <mrow>O_{1,2}^{\alpha',\beta'} T_{1,\mu^3} T_{3,\mu} \qquad \left( \begin{array}{l} \alpha' \equiv \alpha^4 + \mu \beta^4 \\ \beta' \equiv \alpha \beta (\mu - 1) \end{array} \right).</mrow>
+            </md>
+            Hence <m>I</m> contains every such <m>O_{1,2}^{\alpha',\beta'}</m>. For
+            <m>\alpha = 0</m>, <m>\beta^4 = 1</m>, we have <m>\alpha' = \mu</m>,
+            <m>\beta' = 0</m>; for <m>\alpha^4 = -1</m>, <m>\beta^4 = -1</m>, we have
+            <m>\alpha' = -1 - \mu</m>. We have therefore reached in the group <m>I</m>
+            every <m>O_{1,2}^{\kappa,\sigma}</m> in which <m>\kappa = \mu</m>, 0,
+            <m>\pm 1 + \mu</m>, where <m>\mu</m> is an arbitrary one of the four roots of
+            <m>\mu^4 = 1</m>. Defining the <m>GF[3^2]</m> by the irreducible quadratic
+            congruence,
+            <md>
+                <mrow>i^2 \equiv -1 \pmod{3},</mrow>
+            </md>
+            we have <m>\kappa = 0, \pm 1, \pm i, \pm 1 \pm i</m>. Hence <m>\kappa</m> takes
+            every value in the <m>GF[3^2]</m>. We thus reach all 24 substitutions
+            <m>O_{1,2}^{\kappa,\sigma}</m>. It follows that <m>I</m> coincides with
+            <m>\mathsf{H}_{m,3,1}</m>.
+        </p>
+        <p>
+            For the case <m>p^s = 2</m>, we have in <m>I</m> a substitution
+            <m>O_{1,2}^{\alpha,\beta} \neq 1</m>. By the result at the end of
+            <xref ref="ch10-art-146" text="custom">§ 146</xref>, it must be one of the six
+            substitutions
+            <md>
+                <mrow>T_{1,\varrho} T_{2,\varrho^{-1}}, \quad (\xi_1 \xi_2) T_{1,\varrho} T_{2,\varrho^{-1}} \qquad (\varrho^3 = 1).</mrow>
+            </md>
+            The transformed of the latter by <m>T_{1,\tau} T_{3,\tau^{-1}}</m> gives
+            <md>
+                <mrow>(\xi_1 \xi_2) T_{1,\varrho} T_{2,\varrho^{-1}} \cdot T_{1,\tau} T_{2,\tau^{-1}}.</mrow>
+            </md>
+            Hence, in every case, <m>I</m> contains a substitution of the form
+            <md>
+                <mrow>T_{1,\tau} T_{2,\tau^{-1}} \neq 1 \qquad (\tau^3 = 1).</mrow>
+            </md>
+            <!-- page 144 (PDF 160) -->
+            Its reciprocal gives <m>T_{1,\tau^{-1}} T_{2,\tau}</m>. If <m>m \gt 3</m>,
+            <m>I</m> contains
+            <md>
+                <mrow>W^{-1} T_{1,\tau} T_{4,\tau^{-1}} W \amp \equiv \begin{pmatrix} \tau \amp \tau + 1 \amp \tau + 1 \\ \tau + 1 \amp \tau \amp \tau + 1 \\ \tau + 1 \amp \tau + 1 \amp \tau \end{pmatrix} T_{4,\tau^{-1}}</mrow>
+                <mrow>\amp = T_{1,\tau} T_{2,\tau^{-1}} T_{3,\tau^{-1}} W T_{2,\tau} T_{3,\tau} T_{4,\tau^{-1}},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>W \equiv \begin{pmatrix} 1 \amp 1 \amp 1 \\ 1 \amp \tau \amp \tau^2 \\ 1 \amp \tau^2 \amp \tau \end{pmatrix} \qquad (\tau^2 = \tau + 1).</mrow>
+            </md>
+            Hence <m>I</m> contains
+            <md>
+                <mrow>T_{3,\tau^{-1}} W T_{2,\tau} \equiv T_{3,\tau^{-1}} T_{4,\tau} W T_{4,\tau^{-1}} T_{2,\tau}</mrow>
+            </md>
+            and therefore <m>W</m>. Hence <m>I</m> contains
+            <m>W^2 = (\xi_2 \xi_3)</m>. Hence <m>I</m> coincides with
+            <m>\mathsf{H}_{m,2,1}</m> if <m>m \gt 3</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 152 -->
+    <section xml:id="ch10-art-152">
+        <title/>
+        <!-- Original: Theorem (§ 152); printed "Theorem." without the dash -->
+        <theorem xml:id="ch10-thm-152">
+            <statement>
+                <p>
+                    The group <m>G_{m,p,s}</m> is isomorphic with a subgroup of the linear
+                    group<!-- Original: footnote 1) --><fn xml:id="ch10-fn-quadratic">Cf. <xref ref="ch12" text="custom">Chapters VII</xref> and <xref ref="ch13" text="custom">VIII</xref>. See also the note to <xref ref="ch10-fn-formal" text="custom">§ 139</xref>.</fn>
+                    on <m>2m</m> indices in the <m>GF[p^s]</m> defined by a quadratic
+                    invariant
+                    <md>
+                        <mrow>\Psi \equiv \sum_{i=1}^{m} (x_i^2 + y_i^2 + \Theta x_i y_i).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Indeed, we may define the <m>GF[p^{2s}]</m> by an equation of the form
+            <md>
+                <mrow>I^2 - \Theta I + 1 = 0,</mrow>
+            </md>
+            belonging to and irreducible in the <m>GF[p^s]</m>. Its roots <m>I</m> and
+            <m>I^{p^s} \equiv I^{-1}</m> belong to the <m>GF[p^{2s}]</m>. Set
+            <md>
+                <mrow>\xi_i \equiv x_i + I y_i, \quad \alpha_{ij} = a_{ij} + I c_{ij} \qquad (i, j = 1, \dots, m).</mrow>
+            </md>
+            Then
+            <!-- As printed: the second ξ has no subscript i -->
+            <md>
+                <mrow>\xi_i^{p^s} = x_i + I^{-1} y_i, \quad \xi^{p^s+1} = x_i^2 + y_i^2 + \Theta x_i y_i.</mrow>
+            </md>
+            The invariant <m>\sum_{i=1}^{m} \xi_i^{p^s+1}</m> becomes the quadratic form
+            <m>\psi</m>. The general substitution of <m>G_{m,p,s}</m>,
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, m)</mrow>
+            </md>
+            takes the following form
+            <md>
+                <mrow>\left\{ \begin{aligned} x'_i \amp= \sum_{j=1}^{m} (a_{ij} x_j - c_{ij} y_j) \\ y'_i \amp= \sum_{j=1}^{m} [c_{ij} x_j + (a_{ij} + \Theta c_{ij}) y_j] \end{aligned} \right. \qquad (i = 1, \dots, m).</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
