@@ -1,8 +1,1346 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: V. Analytic representation of substitutions on the marks of a Galois field -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 54 (PDF 70): the chapter begins below the end of Chapter IV (§ 75 belongs to ch4) -->
     <title>Analytic representation of substitutions on the marks of a Galois field</title>
-    <p>
-        Not yet transcribed (printed pages 54-71).
-    </p>
+
+    <!-- Original: § 76 -->
+    <section xml:id="ch5-art-76">
+        <title/>
+        <p>
+            Consider the problem to find every quantic <m>\Phi(\xi)</m> belonging to the
+            <m>GF[p^n]</m> such that the equation <m>\Phi(\xi) = \beta</m> has a root in the
+            field whatever mark of the field <m>\beta</m> may be. For example,
+            <md>
+                <mrow>\xi^3 \equiv \beta \pmod{5}</mrow>
+            </md>
+            is solvable for every integer <m>\beta</m>, since we have
+            <md>
+                <mrow>0^3 \equiv 0, \quad 1^3 \equiv 1, \quad 3^3 \equiv 2, \quad 2^3 \equiv 3, \quad 4^3 \equiv 4 \pmod{5}.</mrow>
+            </md>
+        </p>
+        <!-- page 55 (PDF 71) -->
+        <p>
+            If we denote the marks of the <m>GF[p^n]</m> as follows,
+            <!-- Original: 44) -->
+            <md>
+                <mrow xml:id="ch5-eq-44" number="yes">\mu_0, \quad \mu_1, \quad \mu_2, \dots, \mu_{p^n-1},</mrow>
+            </md>
+            the necessary and sufficient conditions that <m>\Phi(\xi) = \beta</m> be solvable in
+            the field for arbitrary <m>\beta</m> are that the marks
+            <!-- Original: 45) -->
+            <md>
+                <mrow xml:id="ch5-eq-45" number="yes">\Phi(\mu_0), \quad \Phi(\mu_1), \quad \Phi(\mu_2), \dots, \Phi(\mu_{p^n-1})</mrow>
+            </md>
+            be identical with the series <xref ref="ch5-eq-44" text="custom">44)</xref> apart
+            from their order. In fact, the <m>p^n</m> values which <m>\Phi(\xi)</m> takes must
+            all be distinct, since <m>\beta</m> is to have <m>p^n</m> distinct values. When the
+            conditions named are satisfied, the series <xref ref="ch5-eq-45" text="custom">45)</xref>
+            forms a permutation of the series <xref ref="ch5-eq-44" text="custom">44)</xref>, and
+            the quantic <m>\Phi(\xi)</m> is said <em>to represent the substitution</em>
+            <md>
+                <mrow>\begin{bmatrix} \xi \\ \Phi(\xi) \end{bmatrix} \equiv \begin{bmatrix} \mu_0, \amp \mu_1, \amp \dots, \amp \mu_{p^n-1} \\ \Phi(\mu_0), \amp \Phi(\mu_1), \amp \dots, \amp \Phi(\mu_{p^n-1}) \end{bmatrix}</mrow>
+            </md>
+            <em>on the marks of the</em> <m>GF[p^n]</m>. For example, <m>\xi^3</m> represents the
+            substitution
+            <md>
+                <mrow>\begin{bmatrix} \xi \\ \xi^3 \end{bmatrix} \equiv \begin{bmatrix} 0, \amp 1, \amp 2, \amp 3, \amp 4 \\ 0, \amp 1, \amp 3, \amp 2, \amp 4 \end{bmatrix},</mrow>
+            </md>
+            on the marks of the <m>GF[5]</m>, i. e., the field of integers taken modulo 5. A
+            quantic of degree <m>k</m> with coefficients belonging to the <m>GF[p^n]</m> will be
+            called a <em>substitution quantic</em> <m>SQ[k, p^n]</m> if it satisfy the above
+            conditions. Its degree <m>k</m> will be supposed <m>\lt p^n</m> in view of the
+            equation <m>\xi^{p^n} = \xi</m> satisfied by every mark of the field.
+        </p>
+    </section>
+
+    <!-- Original: § 77 -->
+    <section xml:id="ch5-art-77">
+        <title/>
+        <p>
+            An arbitrary substitution on the marks of the <m>GF[p^n]</m>,
+            <!-- The subscripts a_0, a_1, ... are read as italic Latin a (zoom p71sub) -->
+            <md>
+                <mrow>\begin{bmatrix} \mu_0, \amp \mu_1, \dots, \amp \mu_{p^n-1} \\ \mu_{a_0}, \amp \mu_{a_1}, \dots, \amp \mu_{a_{p^n-1}} \end{bmatrix}</mrow>
+            </md>
+            can be represented by the quantic <m>\Phi(\xi)</m> given by Lagrange's
+            interpolation formula,
+            <md>
+                <mrow>\Phi(\xi) \equiv \sum_{i=0}^{p^n-1} \frac{\mu_{a_i} F(\xi)}{(\xi - \mu_i) F'(\mu_i)},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>F(\xi) \equiv \prod_{i=0}^{p^n-1} (\xi - \mu_i),</mrow>
+            </md>
+            and <m>F'(\xi)</m> denotes the function derived from <m>F(\xi)</m> by formula
+            <xref ref="ch4-eq-41" text="custom">41)</xref>. Evidently <m>\Phi(\xi)</m> is an
+            integral function of <m>\xi</m> of degree <m>\lt p^n</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 78 -->
+    <section xml:id="ch5-art-78">
+        <title/>
+        <!-- Original: Theorem (§ 78), run-in "Theorem." -->
+        <theorem xml:id="ch5-thm-78">
+            <statement>
+                <p>
+                    Two distinct quantics <m>\Phi(\xi)</m> and <m>\Psi(\xi)</m> belonging to the
+                    <m>GF[p^n]</m> can not represent the same substitution on its marks.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For, if
+            <md>
+                <mrow>\Phi(\mu_i) = \Psi(\mu_i) \quad (i = 0, 1, \dots, p^n - 1),</mrow>
+            </md>
+            the equation <m>\Phi(\xi) - \Psi(\xi) = 0</m> would have in the field <m>p^n</m>
+            distinct roots <m>\mu_i</m>, whereas its degree is less than <m>p^n</m>. By
+            § 15<!-- XREF: ch1, § 15 (ch1-art-15) -->, it must be an identity in <m>\xi</m>.
+        </p>
+    </section>
+
+    <!-- page 56 (PDF 72) -->
+    <!-- Original: § 79 -->
+    <section xml:id="ch5-art-79">
+        <title/>
+        <!-- Original: Theorem (§ 79), run-in "Theorem." -->
+        <theorem xml:id="ch5-thm-79">
+            <statement>
+                <p>
+                    <m>\xi^m</m> is a <m>SQ[m, p^n]</m> if, and only if, <m>m</m> be prime to
+                    <m>p^n - 1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The theorem follows immediately from the corollary of
+            <xref ref="ch4-art-63" text="custom">§ 63</xref>. However, to illustrate a method
+            of proof used below, we will verify that, if <m>m</m> be relatively prime to
+            <m>p^n - 1</m>, <m>\xi^m</m> takes <m>p^n</m> distinct values in the
+            <m>GF[p^n]</m> when <m>\xi</m> does. It is sufficient to prove that from
+            <!-- Original: 46) -->
+            <md>
+                <mrow xml:id="ch5-eq-46" number="yes">\xi_1^m = \xi_2^m</mrow>
+            </md>
+            follows <m>\xi_1 = \xi_2</m>, provided <m>\xi_1</m> and <m>\xi_2</m> are marks of
+            the field. This being evident if either be the mark zero, we suppose
+            <m>\xi_1 \neq 0</m>, <m>\xi_2 \neq 0</m>, so that
+            <!-- Original: 47) -->
+            <md>
+                <mrow xml:id="ch5-eq-47" number="yes">\xi_1^{p^n-1} = \xi_2^{p^n-1} = 1.</mrow>
+            </md>
+            Raising the members of equations <xref ref="ch5-eq-46" text="custom">46)</xref> and
+            <xref ref="ch5-eq-47" text="custom">47)</xref> to the respective powers <m>t</m> and
+            <m>\tau</m>, chosen (§ 7, note<!-- XREF: ch1, § 7, its footnote (ch1-art-7) -->) so
+            that <m>tm + \tau(p^n - 1) = 1</m>, and forming the product of the resulting
+            equations, we find that <m>\xi_1 = \xi_2</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 80 -->
+    <section xml:id="ch5-art-80">
+        <title/>
+        <!-- Original: Theorem (§ 80), run-in "Theorem. —" -->
+        <theorem xml:id="ch5-thm-80">
+            <statement>
+                <p>
+                    For an arbitrary mark <m>\alpha</m> of the <m>GF[p^n]</m>,
+                    <md>
+                        <mrow>\Phi(\xi) \equiv 5\xi^5 + 5\alpha\xi^3 + \alpha^2\xi</mrow>
+                    </md>
+                    is a <m>SQ[5, p^n]</m>, if <m>p</m> is a prime of the form
+                    <m>5m \pm 2</m> and <m>n</m> is odd.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To prove that, in the <m>GF[p^n]</m>, <m>\xi_1 = \xi_2</m> is the only solution of
+            <md>
+                <mrow>\Phi(\xi_1) = \Phi(\xi_2)</mrow>
+            </md>
+            or
+            <md>
+                <mrow>(\xi_1 - \xi_2)\{5(\xi_1^4 + \xi_1^3\xi_2 + \xi_1^2\xi_2^2 + \xi_1\xi_2^3 + \xi_2^4) + 5\alpha(\xi_1^2 + \xi_1\xi_2 + \xi_2^2) + \alpha^2\} = 0,</mrow>
+            </md>
+            we set
+            <md>
+                <mrow>\xi_1 = \lambda + \mu, \quad \xi_2 = \lambda - \mu,</mrow>
+            </md>
+            here<!-- Original: footnote 1) --><fn xml:id="ch5-fn-p2">An analogous proof for <m>p = 2</m> is given in <pubtitle>Annals of Math.</pubtitle>, 1897, pp. 84<mdash/>85. For an arbitrary prime <m>p</m>, the theorem is a special case of that of <xref ref="ch5-art-82" text="custom">§ 82</xref>.</fn>
+            limiting our proof to the case <m>p \gt 2</m>. Then 16 times the quantity within
+            the braces becomes
+            <md>
+                <mrow>16\{5(5\lambda^4 + 3\alpha\lambda^2 + 10\lambda^2\mu^2 + \alpha\mu^2 + \mu^4) + \alpha^2\}</mrow>
+                <mrow>\equiv \{(20\lambda^2 + \alpha) + 5(4\mu^2 + \alpha)\}^2 - 5\{2(4\mu^2 + \alpha)\}^2.</mrow>
+            </md>
+            But<!-- Original: footnote 2) --><fn xml:id="ch5-fn-gauss">Gauss, <pubtitle>Disquisitiones Arithmeticae</pubtitle>, Art. 121.</fn>
+            <m>+5</m> is a quadratic residue of <em>no</em> odd number of the form
+            <m>5m + 2</m> or <m>5m - 2</m>. Hence (<xref ref="ch4-art-62" text="custom">§ 62</xref>)
+            <!-- As printed: "GF[5^n]" (zoom p72gf); the argument concerns the GF[p^n] -->
+            5 is a not-square in the <m>GF[5^n]</m>, <m>n</m> being odd and
+            <!-- The sign is + with a bar beneath, ± (zoom p72pm) -->
+            <m>p = 5m \pm 2</m>. Hence, if the above expression vanishes, we must have
+            <md>
+                <mrow>4\mu^2 + \alpha = 0, \quad 20\lambda^2 + \alpha = 0,</mrow>
+            </md>
+            whence, for <m>p \gt 2</m>, <m>\mu^2 = 5\lambda^2</m>, so that
+            <m>\lambda = \mu = 0</m>, <m>\xi_1 = \xi_2</m>.
+        </p>
+    </section>
+
+    <!-- page 57 (PDF 73) -->
+    <!-- Original: § 81 -->
+    <section xml:id="ch5-art-81">
+        <title/>
+        <!-- Original: Theorem (§ 81), run-in "Theorem. —" -->
+        <theorem xml:id="ch5-thm-81">
+            <statement>
+                <p>
+                    The quantic belonging to the <m>GF[p^{nm}]</m>,
+                    <md>
+                        <mrow>\Psi(X) \equiv \sum_{i=1}^{m} A_i X^{p^{n(m-i)}}</mrow>
+                    </md>
+                    will represent a substitution on its marks if, and only if, <m>X = 0</m> is
+                    the only solution in the field of <m>\Psi(X) = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Indeed, the necessary and sufficient condition is that
+            <md>
+                <mrow>\Psi(X_1 - X_2) \equiv \Psi(X_1) - \Psi(X_2) = 0</mrow>
+            </md>
+            shall require <m>X_1 = X_2</m>, or <m>X_1 - X_2 = 0</m>.
+        </p>
+        <!-- Original: Corollary (§ 81), run-in "Corollary."; its statement is set upright on the page -->
+        <corollary xml:id="ch5-cor-81">
+            <statement>
+                <p>
+                    <m>X^{p^{nr}} - AX^{p^{ns}}</m> represents a substitution on the marks of the
+                    <m>GF[p^{nm}]</m> if, and only if, either <m>A = 0</m> or else <m>A</m> is
+                    not the power <m>p^{nr} - p^{ns}</m> of a mark of the field.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 82 -->
+    <section xml:id="ch5-art-82">
+        <title/>
+        <!-- Original: Theorem (§ 82), run-in "Theorem. —" -->
+        <theorem xml:id="ch5-thm-82">
+            <statement>
+                <p>
+                    If <m>k</m> be an odd integer relatively prime to <m>p^{2n} - 1</m>, and if
+                    <m>\alpha</m> be an arbitrary mark of the <m>GF[p^n]</m>, the quantic
+                    <md>
+                        <mrow>\Phi_k(\xi, \alpha) \equiv \xi^k + k\alpha\xi^{k-2} + k \sum_{l=2}^{\frac{1}{2}(k-1)} \frac{(k-l-1)(k-l-2) \dots (k-2l+1)}{2 \cdot 3 \dots l} \alpha^l \xi^{k-2l}</mrow>
+                    </md>
+                    represents a substitution on the marks of the <m>GF[p^n]</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We are to prove that the equation
+            <!-- Original: 48) -->
+            <md>
+                <mrow xml:id="ch5-eq-48" number="yes">\Phi_k(\xi, \alpha) = \beta</mrow>
+            </md>
+            has a solution <m>\xi</m> in the <m>GF[p^n]</m>, <m>\beta</m> being an arbitrary
+            mark of the field. By Waring's formula, <m>\Phi_k(\xi, \alpha)</m> is the sum of the
+            <m>k^{\text{th}}</m> powers of the roots of the quadratic
+            <md>
+                <mrow>\eta^2 - \xi\eta - \alpha = 0.</mrow>
+            </md>
+            Hence, in virtue of the equation
+            <md>
+                <mrow>\xi = \eta - \alpha/\eta,</mrow>
+            </md>
+            we have the identity
+            <md>
+                <mrow>\Phi_k(\xi, \alpha) \equiv \eta^k - (\alpha/\eta)^k.</mrow>
+            </md>
+            The equation <xref ref="ch5-eq-48" text="custom">48)</xref> thus becomes
+            <md>
+                <mrow>\eta^{2k} - \beta\eta^k - \alpha^k = 0.</mrow>
+            </md>
+            Setting <m>Y \equiv \eta^k</m>, this becomes
+            <!-- Original: 49) -->
+            <md>
+                <mrow xml:id="ch5-eq-49" number="yes">Y^2 - \beta Y - \alpha^k = 0.</mrow>
+            </md>
+            According as <xref ref="ch5-eq-49" text="custom">49)</xref> is reducible or
+            irreducible in the <m>GF[p^n]</m>, it is solvable in the <m>GF[p^n]</m> or in the
+            <m>GF[p^{2n}]</m>, and therefore always solvable in the larger field. Call its roots
+            <m>Y_1</m> and <m>Y_2</m>. Since <m>k</m> is prime to <m>p^{2n} - 1</m>, we can
+            determine uniquely (<xref ref="ch5-art-79" text="custom">§ 79</xref> or
+            <xref ref="ch4-art-63" text="custom">§ 63</xref>) two marks <m>\eta_1</m> and
+            <m>\eta_2</m> belonging to the <m>GF[p^{2n}]</m> such that
+            <md>
+                <mrow>\eta_1^k = Y_1, \quad \eta_2^k = Y_2.</mrow>
+            </md>
+            <!-- page 58 (PDF 74) -->
+            Likewise, it follows from <m>Y_1 Y_2 = -\alpha^k</m> that
+            <md>
+                <mrow>\eta_1 \eta_2 = -\alpha.</mrow>
+            </md>
+        </p>
+        <p>
+            If <xref ref="ch5-eq-49" text="custom">49)</xref> be irreducible in the
+            <m>GF[p^n]</m>, we have (<xref ref="ch3-cor-31" text="custom">§ 31, corollary</xref>)
+            <md>
+                <mrow>Y_2^{p^n} = Y_1, \quad Y_1^{p^n} = Y_2,</mrow>
+            </md>
+            and therefore
+            <md>
+                <mrow>\eta_2^{p^n} = \eta_1, \quad \eta_1^{p^n} = \eta_2.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>(\eta_1 + \eta_2)^{p^n} = \eta_2 + \eta_1.</mrow>
+            </md>
+            It follows that <xref ref="ch5-eq-48" text="custom">48)</xref> has the solution in
+            the <m>GF[p^n]</m>
+            <md>
+                <mrow>\xi = \eta_1 - \alpha/\eta_1 = \eta_2 - \alpha/\eta_2 = \eta_1 + \eta_2.</mrow>
+            </md>
+        </p>
+        <p>
+            If <xref ref="ch5-eq-49" text="custom">49)</xref> be reducible, <m>Y_1</m> and
+            <m>Y_2</m> belong to the <m>GF[p^n]</m>. Since <m>k</m> is prime to
+            <m>p^n - 1</m>, it follows that <m>\eta_1</m> and <m>\eta_2</m> belong to the
+            <m>GF[p^n]</m>.
+        </p>
+        <!-- Original: Remark 1. — -->
+        <remark xml:id="ch5-rem-82-1">
+            <p>
+                We have shown in <xref ref="ch3-art-37" text="custom">§ 37</xref> that
+                <m>\Phi_{2^i-1}(\xi, 1)</m> completely decomposes in the <m>GF[p^n]</m> into
+                linear factors, if <m>p^n = 2^i t - 1</m>, <m>t</m> odd and <m>i \gt 1</m>.
+            </p>
+        </remark>
+        <!-- Original: Remark 2. — -->
+        <remark xml:id="ch5-rem-82-2">
+            <p>
+                If <m>k</m> be a prime number, <m>\Phi_k(\xi, \alpha)</m> is the only quantic of
+                degree <m>k</m> suitable to represent a substitution on the marks of
+                <em>every</em> <m>GF[p^n]</m> for which <m>p^{2n} - 1</m> is not divisible by
+                <m>k</m> (<pubtitle>Annals of Mathematics</pubtitle>, 1897, pp. 89<mdash/>91).
+            </p>
+        </remark>
+        <!-- Original: Remark 3. — -->
+        <remark xml:id="ch5-rem-82-3">
+            <p>
+                The equation <xref ref="ch5-eq-48" text="custom">48)</xref> is algebraically
+                solvable, having as roots
+                <md>
+                    <mrow>\varrho\varepsilon^m + \sigma\varepsilon^{k-m} \quad (m = 0, 1, \dots, k - 1)</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>\varrho, \sigma = \sqrt[k]{\beta/2 \pm \sqrt{\beta^2/4 + \alpha^k}},</mrow>
+                </md>
+                and <m>\varepsilon</m> denotes a primitive <m>k^{\text{th}}</m> root of unity.
+                This result is a direct generalization of Cardan's formula for the roots of the
+                reduced cubic and of Vallès' solution of the
+                quintic<!-- Original: footnote 1) --><fn xml:id="ch5-fn-valles"><pubtitle>Formes imaginaires en Algèbre</pubtitle>, 1869, vol. 1, pp. 90<mdash/>92.</fn>
+                <md>
+                    <mrow>\xi^5 + \alpha\xi^3 + \frac{\alpha^2}{5}\xi = \beta.</mrow>
+                </md>
+            </p>
+        </remark>
+    </section>
+
+    <!-- Original: § 83 -->
+    <section xml:id="ch5-art-83">
+        <title/>
+        <!-- Original: Theorem (§ 83), run-in "Theorem.2) —"; the footnote mark stands on the word "Theorem", and is hung on the start of the statement -->
+        <theorem xml:id="ch5-thm-83">
+            <statement>
+                <p>
+                    <!-- Original: footnote 2) --><fn xml:id="ch5-fn-r-eq-n">For the case <m>r = n</m>, this theorem is included in the theorem of <xref ref="ch5-art-85" text="custom">§ 85</xref>.</fn>If
+                    <m>d</m> be a divisor of <m>p^r - 1</m> and <m>\nu</m> be not a
+                    <m>d^{\text{th}}</m> power in the <m>GF[p^n]</m>, the quantic
+                    <md>
+                        <mrow>\Phi(\xi) \equiv \xi(\xi^d - \nu)^{(p^r-1)/d}</mrow>
+                    </md>
+                    is a <m>SQ[p^r, p^n]</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We are to prove that <m>\Phi(\xi) = \beta</m> has a solution <m>\xi</m> in the
+            <m>GF[p^n]</m> for <m>\beta</m> chosen arbitrarily in the field. This being evident
+            if <m>\beta = 0</m>, we will suppose that <m>\beta \neq 0</m>. Writing
+            <md>
+                <mrow>\eta \equiv \xi^d - \nu,</mrow>
+            </md>
+            <!-- page 59 (PDF 75) -->
+            we are to prove that
+            <!-- Original: 50) -->
+            <md>
+                <mrow xml:id="ch5-eq-50" number="yes">[\Phi(\xi)]^d = (\eta + \nu)\eta^{p^r-1} \equiv \eta^{p^r} + \nu\eta^{p^r-1} = \beta^d</mrow>
+            </md>
+            has a solution <m>\eta</m> in the <m>GF[p^n]</m>; for, if <m>\eta</m> be such a
+            solution (necessarily <m>\neq 0</m>), then
+            <md>
+                <mrow>\xi = (\eta + \nu)^{1/d} = \beta/\eta^{(p^r-1)/d}</mrow>
+            </md>
+            will belong to the <m>GF[p^n]</m> and will satisfy <m>\Phi(\xi) = \beta</m>.
+        </p>
+        <p>
+            Setting <m>\eta = 1/\omega</m> in <xref ref="ch5-eq-50" text="custom">50)</xref>
+            and multiplying by <m>\omega^{p^r}</m>, we find
+            <md>
+                <mrow>1 + \nu\omega = \beta^d\omega^{p^r}.</mrow>
+            </md>
+            This has a solution <m>\omega</m> in the <m>GF[p^n]</m> for <m>\beta</m> arbitrary in
+            the field. Indeed, by <xref ref="ch5-cor-81" text="custom">§ 81, corollary</xref>,
+            <md>
+                <mrow>\omega^{p^r} - \left(\frac{\nu}{\beta^d}\right)\omega</mrow>
+            </md>
+            represents a substitution on the marks of the <m>GF[p^n]</m>, since
+            <m>\nu/\beta^d</m> is not a <m>d^{\text{th}}</m> power and hence not a
+            <m>(p^r - 1)^{\text{st}}</m> power in the field.
+        </p>
+        <!-- Original: Note. — -->
+        <note xml:id="ch5-note-83">
+            <p>
+                For <m>p = 3, 5, 7</m> and partially for <m>p = 11</m>, the author has
+                shown<!-- Original: footnote 1) --><fn xml:id="ch5-fn-dissertation">Dissertation, <pubtitle>Annals of Mathematics</pubtitle>, 1897, pp. 101<mdash/>108.</fn>
+                that the only <m>SQ[p, p^n]</m> which exist are reducible to the form
+                <md>
+                    <mrow>\xi(\xi^d - \nu)^{(p-1)/d},</mrow>
+                </md>
+                where <m>d</m> is a divisor of <m>p - 1</m> and <m>\nu</m> is not a
+                <m>d^{\text{th}}</m> power in the <m>GF[p^n]</m>.
+            </p>
+        </note>
+    </section>
+
+    <!-- Original: § 84 -->
+    <section xml:id="ch5-art-84">
+        <title/>
+        <!-- Original: Theorem (§ 84), run-in "Theorem.2) —"; the footnote mark stands on the word "Theorem", and is hung on the start of the statement -->
+        <theorem xml:id="ch5-thm-84">
+            <statement>
+                <p>
+                    <!-- Original: footnote 2) --><fn xml:id="ch5-fn-hermite">For the case <m>n = 1</m>, this theorem is due to Hermite, <pubtitle>Comptes Rendus</pubtitle>, vol. 57 (1863), pp. 750<mdash/>757.</fn>The
+                    necessary and sufficient conditions that <m>\Phi(\xi)</m> shall represent a
+                    substitution on the marks of the <m>GF[p^n]</m> are:
+                </p>
+                <!-- The page sets "=" above "<" in both signs; written \leqq -->
+                <p>
+                    1<degree/>. Every <m>t^{\text{th}}</m> power of <m>\Phi(\xi)</m>, for
+                    <m>t \leqq p^n - 2</m> and prime to <m>p</m>, shall reduce to a degree
+                    <m>\leqq p^n - 2</m> on applying the equation <m>\xi^{p^n} = \xi</m>;
+                </p>
+                <p>
+                    2<degree/>. There shall be one and only one root in the <m>GF[p^n]</m> of
+                    <m>\Phi(\xi) = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            After the exponents of <m>\xi</m> are reduced below <m>p^n</m>, let
+            <md>
+                <mrow>[\Phi(\xi)]^t \equiv \sum_{i=0}^{p^n-1} \alpha_i^{(t)} \xi^i.</mrow>
+            </md>
+            Put for <m>\xi</m> the <m>p^n</m> marks <m>\mu_j</m> of the <m>GF[p^n]</m> and add
+            <!-- As printed: "indentities" -->
+            the resulting indentities. We find, on applying
+            <xref ref="ch4-art-75" text="custom">§ 75</xref>,
+            <md>
+                <mrow>\sum_{j=0}^{p^n-1} [\Phi(\mu_j)]^t = p^n \alpha_0^{(t)} + \alpha_1^{(t)} \sum_{j=0}^{p^n-1} \mu_j + \cdots + \alpha_{p^n-1}^{(t)} \sum_{j=0}^{p^n-1} \mu_j^{p^n-1} = -\alpha_{p^n-1}^{(t)}.</mrow>
+            </md>
+            If <m>\Phi(\xi)</m> represent a substitution, we must have
+            <md>
+                <mrow>\sum_{j=0}^{p^n-1} [\Phi(\mu_j)]^t = \sum_{j=0}^{p^n-1} \mu_j^t = 0 \quad (t \lt p^n - 1).</mrow>
+            </md>
+            <!-- page 60 (PDF 76) -->
+            Hence a necessary condition is that
+            <md>
+                <mrow>\alpha_{p^n-1}^{(t)} = 0 \quad (t = 1, 2, \dots, p^n - 2).</mrow>
+            </md>
+            The condition 2<degree/> is evidently a necessary condition.
+        </p>
+        <p>
+            Suppose, inversely, that 1<degree/> and 2<degree/> are satisfied. Consider the
+            equation satisfied by the marks <m>\Phi(\mu_j)</m>,
+            <md>
+                <mrow>\prod_{j=0}^{p^n-1} [\eta - \Phi(\mu_j)] \equiv \sum_{i=0}^{p^n} \gamma_i \eta^{p^n-i} = 0,</mrow>
+            </md>
+            the sum of the <m>m^{\text{th}}</m> powers of whose roots is denoted by
+            <m>\sigma_m</m>. Then
+            <md>
+                <mrow>\sigma_t \equiv \sum_{j=0}^{p^n-1} [\Phi(\mu_j)]^t = -\alpha_{p^n-1}^{(t)} = 0 \quad \left\{\begin{matrix} t = 1, 2, \dots, p^n - 2 \\ t \not\equiv 0 \pmod{p} \end{matrix}\right\}</mrow>
+                <mrow>\sigma_{p^n-1} \equiv \sum_{j=0}^{p^n-1} [\Phi(\mu_j)]^{p^n-1} = p^n - 1 \equiv -1,</mrow>
+            </md>
+            since all but one of the <m>\Phi(\mu_j)</m> are <m>\neq 0</m> by 2<degree/> and hence
+            have unity for their <m>(p^n - 1)^{\text{st}}</m> powers. Applying Newton's
+            identities <xref ref="ch4-eq-40" text="custom">40)</xref>, we readily find
+            <md>
+                <mrow>\gamma_i = 0 \quad [i = 1, 2, \dots, p^n - 2; \ i \not\equiv 0 \pmod{p}]</mrow>
+                <mrow>\sigma_p = \sigma_{2p} = \cdots = \sigma_{p^n-p} = \sigma_{p^n} = 0, \quad \gamma_{p^n-1} = -1.</mrow>
+            </md>
+            To determine <m>\gamma_p, \gamma_{2p}, \dots</m>, we apply the identities
+            <xref ref="ch4-eq-42" text="custom">42)</xref>, viz.,
+            <!-- The page sets "=" above ">"; written \geqq -->
+            <md>
+                <mrow>\sigma_k + \gamma_1\sigma_{k-1} + \gamma_2\sigma_{k-2} + \cdots + \gamma_{p^n}\sigma_{k-p^n} = 0 \quad (k \geqq p^n),</mrow>
+            </md>
+            which here reduce to the form
+            <!-- Original: 51) -->
+            <md>
+                <mrow xml:id="ch5-eq-51" number="yes">\sigma_k + \gamma_p\sigma_{k-p} + \gamma_{2p}\sigma_{k-2p} + \cdots + \gamma_{p^n-p}\sigma_{k-p^n+p} + \gamma_{p^n-1}\sigma_{k-p^n+1} = 0,</mrow>
+            </md>
+            since by 2<degree/>,
+            <md>
+                <mrow>\gamma_{p^n} \equiv -\prod_{j=0}^{p^n-1} \Phi(\mu_j) = 0.</mrow>
+            </md>
+            Furthermore, since any mark equals its <m>(p^n)^{\text{th}}</m> power, we have
+            <md>
+                <mrow>\sigma_{s+p^n-1} = \sigma_s \quad (s = 1, 2, \dots)</mrow>
+            </md>
+            Applying <xref ref="ch5-eq-51" text="custom">51)</xref> for
+            <m>k = p^n + p - 1</m>, we find
+            <md>
+                <mrow>\gamma_p\sigma_{p^n-1} = 0.</mrow>
+            </md>
+            More generally, for <m>k = p^n + lp - 1</m>, <m>l \leqq p^{n-1} - 1</m>, we get
+            <md>
+                <mrow>\gamma_{lp}\sigma_{p^n-1} = 0.</mrow>
+            </md>
+            Hence <m>\gamma_{lp} = 0</m>. We have therefore the result
+            <md>
+                <mrow>\prod_{j=0}^{p^n-1} [\eta - \Phi(\mu_j)] = \eta^{p^n} - \eta,</mrow>
+            </md>
+            so that the marks <m>\Phi(\mu_j)</m> form a permutation of the marks
+            <m>\mu_j</m> of the <m>GF[p^n]</m>.
+        </p>
+    </section>
+
+    <!-- page 61 (PDF 77) -->
+    <!-- Original: § 85 -->
+    <section xml:id="ch5-art-85">
+        <title/>
+        <!-- Original: Theorem (§ 85), run-in "Theorem.1) —"; the footnote mark stands on the word "Theorem", and is hung on the start of the statement -->
+        <theorem xml:id="ch5-thm-85">
+            <statement>
+                <p>
+                    <!-- Original: footnote 1) --><fn xml:id="ch5-fn-rogers">For <m>n = 1</m>, this theorem is due to Rogers, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 22 (1890), pp. 210<mdash/>218.</fn>If
+                    <m>r</m> be less than and prime to <m>p^n - 1</m> and <m>s</m> be a divisor
+                    of <m>p^n - 1</m>, and if <m>f(\xi^s)</m> be a rational integral function of
+                    <m>\xi^s</m> with coefficients belonging to the <m>GF[p^n]</m> such that
+                    <m>f(\xi^s) = 0</m> has no root in the field, then
+                    <md>
+                        <mrow>\xi^r[f(\xi^s)]^{(p^n-1)/s}</mrow>
+                    </md>
+                    represents a substitution on the <m>p^n</m> marks of the field.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The conditions of the theorem of <xref ref="ch5-art-84" text="custom">§ 84</xref>
+            for a substitution quantic are all satisfied by the given quantic. In fact, upon
+            raising it to any power <m>l</m>, not divisible by <m>s</m>, we obtain a set of
+            terms whose exponents are of the form <m>ms + lr</m> and therefore not divisible by
+            <m>s</m> and consequently not by <m>p^n - 1</m>. If, however, we take the power
+            <md>
+                <mrow>l = ts \lt p^n - 1,</mrow>
+            </md>
+            we get the result <m>\xi^{lr}</m>, since the power <m>p^n - 1</m> of
+            <m>f(\xi^s) \neq 0</m> is unity in the field. But <m>lr</m> is not divisible by
+            <m>p^n - 1</m>.
+        </p>
+        <p>
+            Condition 2<degree/> is satisfied by our quantic, since it vanishes in the field
+            only when <m>\xi = 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 86 -->
+    <section xml:id="ch5-art-86">
+        <title/>
+        <p>
+            As examples under the preceding theorem, we note first <m>\xi^r</m> if <m>r</m> be
+            prime to <m>p^n - 1</m> [Compare <xref ref="ch5-art-79" text="custom">§ 79</xref>].
+            Next, if <m>p \gt 2</m>,
+            <!-- Original: 52) -->
+            <md>
+                <mrow xml:id="ch5-eq-52" number="yes">\xi^r(\xi^{(p^n-1)/2} - \tau)^2 \equiv -2\tau\left\{\xi^{r+(p^n-1)/2} - \frac{1}{2}\left(\tau + \frac{1}{\tau}\right)\xi^r\right\}</mrow>
+            </md>
+            represents a substitution on the marks of the <m>GF[p^n]</m> if <m>\tau</m> be any
+            mark in the field except <m>+1</m>, <m>-1</m>, <m>0</m>. For the remaining
+            <m>p^n - 3</m> marks <m>\tau</m>, the quantics
+            <xref ref="ch5-eq-52" text="custom">52)</xref> coincide in pairs. We note the
+            following special substitution quantics
+            <xref ref="ch5-eq-52" text="custom">52)</xref>:
+            <md>
+                <mrow>n = 1, \quad p = 5\colon \amp \quad \xi^3, \ \xi,</mrow>
+                <mrow>n = 1, \quad p = 7\colon \amp \quad \xi^4 \pm 3\xi \text{ and } \xi^5 \pm 2\xi^2 \text{ (Hermite)},</mrow>
+                <mrow>n = 1, \quad p = 11\colon \amp \quad \xi^6 \pm 2\xi, \quad \xi^6 \pm 4\xi,</mrow>
+                <mrow>n = 2, \quad p = 3\colon \amp \quad \xi, \quad \xi^3, \quad \xi^5, \quad \xi^5 \pm 2^{1/2}\xi.</mrow>
+            </md>
+        </p>
+        <p>
+            For <m>n = 1</m>, <m>p = 7</m>, <m>\nu^3 = -1</m>, the theorem of
+            <xref ref="ch5-art-85" text="custom">§ 85</xref> gives the quantics
+            <md>
+                <mrow>\xi(\xi^2 - \nu)^3 \amp \equiv -3\nu(\xi^5 - \nu\xi^3 + 3\nu^2\xi),</mrow>
+                <mrow>\xi^5(\xi^2 - \nu)^3 \amp \equiv \phantom{-}2(\xi^5 + 2\nu\xi^3 + 3(2\nu)^2\xi),</mrow>
+            </md>
+            which together give the following <m>SQ[5, 7]</m> of
+            <xref ref="ch5-art-80" text="custom">§ 80</xref>:
+            <md>
+                <mrow>\xi^5 + \alpha\xi^3 + 3\alpha^2\xi \quad (\alpha = \text{arbitrary}).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 62 (PDF 78) -->
+    <!-- Original: § 87 -->
+    <section xml:id="ch5-art-87">
+        <title/>
+        <p>
+            If <m>\Phi(\xi) \equiv \alpha_0\xi^k + \alpha_1\xi^{k-1} + \cdots</m> be a
+            <m>SQ[k, p^n]</m>, then will also <m>\Phi_1(\xi)</m>, obtained by forming the
+            compound substitution,
+            <md>
+                <mrow>\begin{pmatrix} \xi \\ \alpha\xi + \beta \end{pmatrix} \begin{pmatrix} \xi \\ \Phi(\xi) \end{pmatrix} \begin{pmatrix} \xi \\ \gamma\xi + \delta \end{pmatrix} \equiv \begin{pmatrix} \xi \\ \Phi_1(\xi) \end{pmatrix},</mrow>
+                <mrow>\Phi_1(\xi) \equiv \gamma\Phi(\alpha\xi + \beta) + \delta = \gamma\alpha_0\xi^k + \gamma(k\beta\alpha_0 + \alpha_1)\xi^{k-1} + \cdots + (\gamma\Phi(\beta) + \delta),</mrow>
+            </md>
+            if <m>\alpha = 1</m>. We may dispose of <m>\gamma</m>, <m>\beta</m>, <m>\delta</m> to
+            simplify <m>\Phi_1(\xi)</m>. We take <m>\gamma = \alpha_0{}^{-1}</m>, and, in case
+            <m>k</m> is prime to <m>p</m>, we choose <m>\beta</m> so that
+            <md>
+                <mrow>k\beta\alpha_0 + \alpha_1 = 0.</mrow>
+            </md>
+            Finally, we take <m>\delta = -\gamma\Phi(\beta)</m>. The quantic
+            <m>\Phi_1(\xi)</m>, in which the coefficient of <m>\xi^k</m> is unity, the constant
+            term zero, and, when <m>k</m> is not a multiple of <m>p</m>, the coefficient of
+            <m>\xi^{k-1}</m> is zero, will be called the <em>reduced form</em> of
+            <m>\Phi(\xi)</m> for the <m>GF[p^n]</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 88 -->
+    <section xml:id="ch5-art-88">
+        <title/>
+        <p>
+            To illustrate the use of the theorem of
+            <xref ref="ch5-art-84" text="custom">§ 84</xref>, we apply it to determine all
+            reduced <m>SQ[3, p^n]</m>. For <m>p \neq 3</m>, the reduced cubic in the
+            <m>GF[p^n]</m> is <m>\xi^3 + \alpha\xi</m>. The sub-case <m>p^n = 3m + 1</m> must
+            be rejected, since the <m>m^{\text{th}}</m> power of <m>\xi^3 + \alpha\xi</m>
+            contains the power <m>\xi^{3m} \equiv \xi^{p^n-1}</m> with coefficient unity and
+            hence <m>\neq 0</m>. For the sub-case <m>p^n = 3m + 2</m>, the condition given by
+            the power <m>m + 1</m> is <m>(m + 1)\alpha = 0</m>. But if <m>m + 1</m> be divisible
+            by <m>p</m>, then would also <m>3m + 3 \equiv p^n + 1</m>. Hence must
+            <m>\alpha = 0</m>. The resulting form <m>\xi^3</m> is a
+            <m>SQ[3, p^n \equiv 3m + 2]</m> by <xref ref="ch5-art-79" text="custom">§ 79</xref>.
+        </p>
+        <p>
+            There remains the case <m>p^n = 3^n</m>, when the reduced cubic is
+            <md>
+                <mrow>\Phi(\xi) \equiv \xi^3 + \alpha_1\xi^2 + \alpha_2\xi.</mrow>
+            </md>
+            Raising it to the power
+            <m>3^{n-1} + 3^{n-2} + \cdots + 3 + 1 \equiv (3^n - 1)/2</m>, we find (mod 3),
+            <!-- UNREADABLE: PDF page 78, the display runs past the right edge of the scan after the last "ξ"; the closing parenthesis that the mathematics forces is supplied (zoom p78prodEdge) -->
+            <md>
+                <mrow>\left(\xi^{3^n} + \alpha_1^{3^{n-1}} \xi^{2 \cdot 3^{n-1}} + \alpha_2^{3^{n-1}} \xi^{3^{n-1}}\right) \left(\xi^{3^{n-1}} + \alpha_1^{3^{n-2}} \xi^{2 \cdot 3^{n-2}} + \alpha_2^{3^{n-2}} \xi^{3^{n-2}}\right) \dots (\xi^3 + \alpha_1\xi^2 + \alpha_2\xi)</mrow>
+            </md>
+            The highest exponent of <m>\xi</m> in this product is <m>\lt 2(3^n - 1)</m>. The
+            coefficient of
+            <md>
+                <mrow>\xi^{3^n-1} \equiv \xi^{2(3^{n-1} + 3^{n-2} + \cdots + 3 + 1)}</mrow>
+            </md>
+            is evidently <m>\alpha_1^{3^{n-1} + 3^{n-2} + \cdots + 1}</m>. Hence must
+            <m>\alpha_1 = 0</m>. Applying then the corollary of
+            <xref ref="ch5-cor-81" text="custom">§ 81</xref>, the resulting form
+            <m>\xi^3 + \alpha_2\xi</m> is a <m>SQ[3, 3^n]</m> if, and only if, either
+            <m>\alpha_2 = 0</m> or else <m>-\alpha_2</m> is a not-square in the
+            <m>GF[3^n]</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 89 -->
+    <section xml:id="ch5-art-89">
+        <title/>
+        <p>
+            To treat a more characteristic example, we seek the <m>SQ[5, p^n]</m>, when
+            <m>p^n</m> is of the form <m>5m + 3</m>. The reduced quintic is
+            <md>
+                <mrow>\xi^5 + \alpha\xi^3 + \beta\xi^2 + \gamma\xi.</mrow>
+            </md>
+            The power <m>m + 1</m> gives <m>(m + 1)\beta</m> as the coefficient of
+            <m>\xi^{5m+2} \equiv \xi^{p^n-1}</m>. If <m>m + 1 \equiv 0 \pmod{p}</m>, then
+            <m>5m + 5 \equiv p^n + 2 \equiv 0</m> and therefore <m>p = 2</m>.
+            <!-- page 63 (PDF 79) -->
+            Hence, for <m>p \neq 2</m>, we must have <m>\beta = 0</m>. The power <m>m + 2</m> of
+            <!-- Original: 53) -->
+            <md>
+                <mrow xml:id="ch5-eq-53" number="yes">\xi^5 + \alpha\xi^3 + \gamma\xi</mrow>
+            </md>
+            requires
+            <md>
+                <mrow>C_{m+2, 2}\gamma^2 + C_{m+2, 3} \cdot 3\alpha^2\gamma + C_{m+2, 4}\alpha^4 = 0.</mrow>
+            </md>
+            If <m>p</m> is neither 2 nor 7, <m>C_{m+2, 2} \not\equiv 0 \pmod{p}</m> and may be
+            divided out; for, if <m>m + 2</m> be divisible by <m>p</m>, then is also
+            <m>5(m + 2) = p^n + 7</m>. Multiplying the resulting equation by <m>5^2</m> and
+            replacing <m>5m</m> and <m>5(m - 1)</m> by <m>p^n - 3</m> and <m>p^n - 8</m>,
+            respectively, we have for <m>p \neq 2</m>, <m>p \neq 7</m>,
+            <md>
+                <mrow>25\gamma^2 - 15\alpha^2\gamma + 2\alpha^4 \equiv (5\gamma - \alpha^2)(5\gamma - 2\alpha^2) = 0.</mrow>
+            </md>
+            The power <m>m + 4</m> of <xref ref="ch5-eq-53" text="custom">53)</xref> requires,
+            if<!-- Original: footnote 1) --><fn xml:id="ch5-fn-13"><!-- The exponent prints "pn" without a raised n (zoom p79fn); read p^n -->If <m>p^n = 13</m>, the power <m>m + 4 \equiv 6</m> brings in terms <m>\xi^{24} \equiv \xi^{2(p^n-1)}</m>.</fn>
+            <m>p^n \gt 13</m>,
+            <md>
+                <mrow>C_{m+4, 5} 5\alpha\gamma^4 + C_{m+4, 6} 20\alpha^3\gamma^3 + C_{m+4, 7} 21\alpha^5\gamma^2 + C_{m+4, 8} 8\alpha^7\gamma + C_{m+4, 9}\alpha^9 = 0.</mrow>
+            </md>
+            If <m>p</m> is not 2, 3, 7 or 17, we may divide out the factor
+            <md>
+                <mrow>(m + 4)(m + 3)(m + 2)(m + 1)m.</mrow>
+            </md>
+            Multiplying afterwards by <m>5^4 \cdot 7!</m> and replacing <m>5(m - 1)</m> by
+            <m>-8 \pmod{p}</m>, etc., we find
+            <md>
+                <mrow>210\alpha(5\gamma)^4 - 8 \cdot 140\alpha^3(5\gamma)^3 + 8 \cdot 13 \cdot 21\alpha^5(5\gamma)^2 - 8 \cdot 13 \cdot 18\alpha^7(5\gamma) + 23 \cdot 26\alpha^9 = 0.</mrow>
+            </md>
+            This equation is an identity for <m>5\gamma = \alpha^2</m>, but reduces to
+            <m>-10\alpha^9</m> for <m>5\gamma = 2\alpha^2</m>. In the latter case,
+            <m>\alpha = \gamma = 0</m>, if <m>p \neq 2</m>. Hence, for
+            <m>p^n \neq 13, 2^n, 3^n, 7^n</m> or <m>17^n</m>, the only possible quintic which
+            represents a substitution on the marks of the <m>GF[p^n \equiv 5m + 3]</m> is
+            reducible to
+            <md>
+                <mrow>5\xi^5 + 5\alpha\xi^3 + \alpha^2\xi.</mrow>
+            </md>
+            We have shown in <xref ref="ch5-art-80" text="custom">§ 80</xref> that this quintic
+            is indeed a <m>SQ[5, p^n \equiv 5m + 3]</m>. The special cases above excluded
+            require separate treatment.
+        </p>
+    </section>
+
+    <!-- Original: § 90 -->
+    <section xml:id="ch5-art-90">
+        <title/>
+        <p>
+            The foregoing methods may be
+            employed<!-- Original: footnote 2) --><fn xml:id="ch5-fn-compare">Compare the author's Dissertation, l. c. pp. 77<mdash/>86 and 101<mdash/>102.</fn>
+            to show that the following table gives every reduced <m>SQ[k, p^n]</m> for
+            <m>k \lt 6</m>:
+        </p>
+        <!-- The table has no caption; the rows of leader dots between the columns are left out (typographic). It runs onto p. 64. -->
+        <tabular halign="center">
+            <col halign="left"/>
+            <col halign="left"/>
+            <row header="yes">
+                <cell><em>Reduced quantic</em></cell>
+                <cell><em>Suitable for</em> <m>p^n =</m></cell>
+            </row>
+            <row>
+                <cell><m>\xi</m></cell>
+                <cell>any <m>p^n</m></cell>
+            </row>
+            <row>
+                <cell><m>\xi^2</m></cell>
+                <cell><m>2^n</m></cell>
+            </row>
+            <row>
+                <cell><m>\xi^3</m></cell>
+                <cell><m>3^n</m>, <m>3m + 2</m></cell>
+            </row>
+            <row>
+                <cell><m>\xi^3 - \alpha\xi \quad (\alpha = \text{not-square})</m></cell>
+                <cell><m>3^n</m></cell>
+            </row>
+            <row>
+                <cell><m>\xi^4 \pm 3\xi</m></cell>
+                <cell>7</cell>
+            </row>
+            <row>
+                <cell><m>\xi^4 + \alpha_2\xi^2 + \alpha_3\xi</m> (if it vanishes only for <m>\xi = 0</m>)</cell>
+                <cell><m>2^n</m></cell>
+            </row>
+            <row>
+                <cell><m>\xi^5</m></cell>
+                <cell><m>5^n</m>, <m>5m \pm 2</m>, <m>5m + 4</m></cell>
+            </row>
+            <row>
+                <cell><m>\xi^5 - \alpha\xi \quad (\alpha \text{ not a fourth power})</m></cell>
+                <cell><m>5^n</m></cell>
+            </row>
+            <row>
+                <cell><m>\xi^5 \pm 2^{1/2}\xi</m></cell>
+                <cell><m>3^2</m></cell>
+            </row>
+            <row>
+                <cell><m>\xi^5 \pm 2\xi^2</m></cell>
+                <cell>7</cell>
+            </row>
+            <row>
+                <cell><m>\xi^5 + \alpha\xi^3 \pm \xi^2 + 3\alpha^2\xi \quad (\alpha = \text{not-square})</m></cell>
+                <cell>7</cell>
+            </row>
+            <!-- page 64 (PDF 80): the table continues under its column heads, printed again -->
+            <row header="yes">
+                <cell><em>Reduced quantic</em></cell>
+                <cell><em>Suitable for</em> <m>p^n =</m></cell>
+            </row>
+            <row>
+                <cell><m>\xi^5 + \alpha\xi^3 + \frac{\alpha^2}{5}\xi \quad (\alpha \text{ arbitrary})</m></cell>
+                <cell><m>5m \pm 2</m></cell>
+            </row>
+            <row>
+                <cell><m>\xi^5 + \alpha\xi^3 + 3\alpha^2\xi \quad (\alpha = \text{not-square})</m></cell>
+                <cell>13</cell>
+            </row>
+            <row>
+                <cell><m>\xi^5 - 2\alpha\xi^3 + \alpha^2\xi \quad (\alpha = \text{not-square})</m></cell>
+                <cell><m>5^n</m></cell>
+            </row>
+        </tabular>
+        <p>
+            That in fact these quantics do represent substitutions on the marks of the
+            corresponding <m>GF[p^n]</m> follows from
+            <xref ref="ch5-art-79" text="custom">§§ 79</xref>,
+            <xref ref="ch5-art-80" text="custom">80</xref>,
+            <xref ref="ch5-art-81" text="custom">81</xref>,
+            <xref ref="ch5-art-83" text="custom">83</xref> and
+            <xref ref="ch5-art-86" text="custom">86</xref>, with the exception possibly of the
+            eleventh and thirteenth forms. To
+            verify<!-- Original: footnote 1) --><fn xml:id="ch5-fn-verification">For a verification by means of the theorem of <xref ref="ch5-art-84" text="custom">§ 84</xref>, see the author's paper, <pubtitle>American Journal</pubtitle>, vol. 18, pp. 210<mdash/>218; in particular, §§ 7 and 9.</fn>
+            that the latter two are substitution-quantics, set
+            <md>
+                <mrow>\Phi(\xi) \equiv \xi^5 + \alpha\xi^3 + 3\alpha^2\xi, \quad \Psi(\xi) \equiv \Phi(\xi) \pm \xi^2.</mrow>
+            </md>
+            Then
+            <md>
+                <mrow>\mu^{-5}\Phi(\mu\xi) \equiv \xi^5 + (\mu^{-2}\alpha)\xi^3 + 3(\mu^{-2}\alpha)^2\xi.</mrow>
+            </md>
+            Since <m>\alpha</m> is a not-square, we can choose an integer <m>\mu</m> so that
+            <m>\mu^{-2}\alpha</m> shall be a particular not-square <m>\nu</m>. But
+            <md>
+                <mrow>\mu^{-5}\Psi(\mu\xi) = \xi^5 + (\mu^{-2}\alpha)\xi^3 + 3(\mu^{-2}\alpha)^2\xi \pm \mu^{-3}\xi^2.</mrow>
+            </md>
+            Since <m>\mu^3 \equiv \pm 1 \pmod{7}</m>, we can choose the sign of
+            <m>\mu = \pm(\alpha/\nu)^{1/2}</m> to make the coefficient of <m>\xi^2</m> unity. It
+            follows, therefore, from <xref ref="ch5-art-87" text="custom">§ 87</xref> that
+            <m>\Phi(\xi)</m> and <m>\Psi(\xi)</m> will be substitution-quantics modulo 13 and
+            7, respectively, for <m>\alpha</m> an arbitrary not-square, if they be such for
+            <m>\alpha</m> a particular not-square <m>\nu</m> and for the <m>+</m> sign in
+            <m>\Psi(\xi)</m>. We take <m>\nu = 5</m>, a non-residue of both 7 and 13. In the
+            notation of <xref ref="ch5-art-76" text="custom">§ 76</xref>, these reduced forms
+            represent the substitutions,
+            <md>
+                <mrow>\begin{pmatrix} \xi \\ \xi^5 + 5\xi^3 + \xi^2 + 5\xi \end{pmatrix} \equiv \begin{pmatrix} 0, \amp 1, \amp 2, \amp 3, \amp 4, \amp 5, \amp 6 \\ 0, \amp 5, \amp 2, \amp 3, \amp 1, \amp 6, \amp 4 \end{pmatrix},</mrow>
+                <mrow>\begin{pmatrix} \xi \\ \xi^5 + 5\xi^3 + 10\xi \end{pmatrix} \equiv \begin{pmatrix} 0, \amp 1, \amp 2, \amp 3, \amp 4, \amp 5, \amp 6, \amp -6, \amp -5, \amp -4, \amp -3, \amp -2, \amp -1 \\ 0, \amp 3, \amp 1, \amp 5, \amp 6, \amp 4, \amp -2, \amp 2, \amp -4, \amp -6, \amp -5, \amp -1, \amp -3 \end{pmatrix},</mrow>
+            </md>
+            modulo 7 and 13 respectively.
+        </p>
+    </section>
+
+    <!-- Original: § 91 -->
+    <section xml:id="ch5-art-91">
+        <title/>
+        <!-- The page prints this italic heading on a line of its own above "91."; it covers §§ 91-94, so it is set as the first paragraph of § 91 -->
+        <p>
+            <em>The Betti-Mathieu Group</em>,
+            <xref ref="ch5-art-91" text="custom">§§ 91</xref><mdash/><xref ref="ch5-art-94" text="custom">94</xref>.
+        </p>
+        <p>
+            It was shown in <xref ref="ch5-art-81" text="custom">§ 81</xref> that the quantic
+            belonging to the <m>GF[p^{nm}]</m>,
+            <md>
+                <mrow>\Psi_A(X) \equiv \sum_{i=1}^{m} A_i X^{p^{n(m-i)}},</mrow>
+            </md>
+            represents a substitution upon the <m>p^{nm}</m> marks of the field if, and only
+            if, <m>X = 0</m> is the only solution in the field of the equation
+            <md>
+                <mrow>\Psi_A(X) = 0.</mrow>
+            </md>
+            <!-- page 65 (PDF 81) -->
+            Suppose that this condition is satisfied by two functions <m>\Psi_A(X)</m> and
+            <m>\Psi_B(X)</m> and consider the effect of applying first the
+            substitution<!-- Original: footnote 1); the footnote sets the bracket on a line of its own, here inline since a footnote holds no display --><fn xml:id="ch5-fn-notation">The present notation is used in place of and as equivalent to <m>A\colon \quad \begin{bmatrix} X \\ \Psi_A(X) \end{bmatrix}</m>.</fn>
+            <md>
+                <mrow>A\colon \qquad X' = \Psi_A(X) \equiv \sum_{i=1}^{m} A_i X^{p^{n(m-i)}}</mrow>
+            </md>
+            and afterwards the substitution
+            <md>
+                <mrow>B\colon \qquad X'' = \Psi_B(X') \equiv \sum_{j=1}^{m} B_j X'^{p^{n(m-j)}}.</mrow>
+            </md>
+            The result is equivalent to that produced by the single substitution
+            <md>
+                <mrow>X'' = \Psi_B[\Psi_A(X)] \equiv \sum_{i, j}^{1, \dots, m} B_j A_i^{p^{n(m-j)}} X^{p^{n(2m-i-j)}}.</mrow>
+            </md>
+            After reduction by means of <m>X^{p^{nm}} = X</m>, this equation may be written
+            <md>
+                <mrow>C\colon \qquad X'' = \Psi_C(X) \equiv \sum_{i=1}^{m} C_i X^{p^{n(m-i)}},</mrow>
+            </md>
+            each <m>C_i</m> being a definite function of the <m>A_j</m>'s and <m>B_j</m>'s. By
+            hypothesis,
+            <md>
+                <mrow>\Psi_B[\Psi_A(X)] = 0</mrow>
+            </md>
+            requires <m>\Psi_A(X) = 0</m>, which in turn requires <m>X = 0</m>. Hence,
+            <m>X = 0</m> is the only solution in the field of <m>\Psi_C(X) = 0</m>. It follows
+            that the transformation <m>C</m> represents a substitution upon the marks of the
+            <m>GF[p^{nm}]</m>. <m>C</m> is called the compound, or product, of <m>A</m> and
+            <m>B</m>, and the above relation is expressed in the symbolic form,
+            <md>
+                <mrow>C = AB.</mrow>
+            </md>
+        </p>
+        <p>
+            Giving to the coefficients <m>A_i</m> every possible combination of values in the
+            <m>GF[p^{nm}]</m> such that
+            <md>
+                <mrow>X' = \sum_{i=1}^{m} A_i X^{p^{n(m-i)}}</mrow>
+            </md>
+            represents a substitution on its marks, we obtain a set of substitutions having the
+            property that the result of applying first any one of the set and afterwards any one
+            of the set is identical with the result of applying a single substitution of the
+            set, called the product of the two. Such a set of substitutions is said to form a
+            <em>group</em>. In the present case, the group will be called the <em>Betti-Mathieu
+            Group</em>.<!-- Original: footnote 2) --><fn xml:id="ch5-fn-betti">For <m>n = 1</m>, this group was studied by Betti, <pubtitle>Annali di Scienze Mat. e Fisiche</pubtitle>, vol. 3 (1852), pp. 49<mdash/>115, vol. 6 (1855), pp. 5<mdash/>34; for general <m>n</m>, by Mathieu, <pubtitle>Journal de Math.</pubtitle>, (2) vol. 5 (1860), pp. 9<mdash/>42, vol. 6, pp. 241<mdash/>323. The theorems of <xref ref="ch5-art-92" text="custom">§§ 92</xref><mdash/><xref ref="ch5-art-94" text="custom">94</xref> are due to the author, <pubtitle>Annals of Math.</pubtitle>, (1897), pp. 94<mdash/>96, 178<mdash/>183.</fn>
+        </p>
+    </section>
+
+    <!-- page 66 (PDF 82) -->
+    <!-- Original: § 92 -->
+    <section xml:id="ch5-art-92">
+        <title/>
+        <!-- Original: Theorem (§ 92), run-in "Theorem. —" -->
+        <theorem xml:id="ch5-thm-92">
+            <statement>
+                <p>
+                    The necessary and sufficient condition that the transformation
+                    <!-- Original: 54) -->
+                    <md>
+                        <mrow xml:id="ch5-eq-54" number="yes">X' = \sum_{i=1}^{m} A_i X^{p^{n(m-i)}} \quad (X, A_i \textit{ in the } GF[p^{nm}])</mrow>
+                    </md>
+                    shall represent a substitution on the marks of the <m>GF[p^{nm}]</m> is
+                    <md>
+                        <mrow>A \equiv \begin{vmatrix} A_1 \amp A_2 \amp \dots A_m \\ A_2^{p^n} \amp A_3^{p^n} \amp \dots A_1^{p^n} \\ \cdots \amp \cdots \amp \cdots \\ A_m^{p^{n(m-1)}} \amp A_1^{p^{n(m-1)}} \amp \dots A_{m-1}^{p^{n(m-1)}} \end{vmatrix} \neq 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We seek the condition under which <xref ref="ch5-eq-54" text="custom">54)</xref> is
+            solvable for <m>X</m>. Raising <xref ref="ch5-eq-54" text="custom">54)</xref> to the
+            powers <m>1, p^n, p^{2n}, \dots, p^{n(m-1)}</m> and reducing the powers of
+            <m>X</m> by
+            <md>
+                <mrow>X^{p^{nm}} = X,</mrow>
+            </md>
+            we obtain the following <m>m</m> equations (written with detached coefficients):
+            <!-- The page rules the head row off from the coefficients only over the columns of coefficients; \hline here runs the full width (typographic) -->
+            <md>
+                <mrow>\begin{array}{r|llll} \amp X^{p^{n(m-1)}} \ X^{p^{n(m-2)}} \amp \dots X^{p^n} \amp \amp X \\ \hline X' = \amp A_1 \quad A_2 \amp \dots A_{m-1} \amp \amp A_m \\ X'^{p^n} = \amp A_2^{p^n} \quad A_3^{p^n} \amp \dots A_m^{p^n} \amp \amp A_1^{p^n} \\ \cdots\cdots \amp \cdots\cdots \amp \cdots\cdots \amp \amp \cdots \\ X'^{p^{n(m-1)}} = \amp A_m^{p^{n(m-1)}} \ A_1^{p^{n(m-1)}} \amp \dots A_{m-2}^{p^{n(m-1)}} \amp \amp A_{m-1}^{p^{n(m-1)}}. \end{array}</mrow>
+            </md>
+            The solution of this system of equations in <m>X</m>, <m>X^{p^n}</m>, <m>\dots</m>
+            gives
+            <!-- Original: 55) -->
+            <md>
+                <mrow xml:id="ch5-eq-55" number="yes">AX = \begin{vmatrix} A_1 \amp A_2 \amp \dots A_{m-1} \amp X' \\ A_2^{p^n} \amp A_3^{p^n} \amp \dots A_m^{p^n} \amp X'^{p^n} \\ \cdots \amp \cdots \amp \cdots \amp \cdots \\ A_m^{p^{n(m-1)}} \amp A_1^{p^{n(m-1)}} \amp \dots A_{m-2}^{p^{n(m-1)}} \amp X'^{p^{n(m-1)}} \end{vmatrix},</mrow>
+            </md>
+            <!-- Original: 56) -->
+            <md>
+                <mrow xml:id="ch5-eq-56" number="yes">AX^{p^{n(m-i)}} = \begin{vmatrix} A_1 \amp \dots A_{i-1} \amp X' \amp A_{i+1} \amp \dots A_m \\ A_2^{p^n} \amp \dots A_i^{p^n} \amp X'^{p^n} \amp A_{i+2}^{p^n} \amp \dots A_1^{p^n} \\ \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \\ A_m^{p^{n(m-1)}} \amp \dots A_{i-2}^{p^{n(m-1)}} \amp X'^{p^{n(m-1)}} \amp A_i^{p^{n(m-1)}} \amp \dots A_{m-1}^{p^{n(m-1)}} \end{vmatrix}.</mrow>
+            </md>
+            The condition <m>A \neq 0</m> is necessary, since otherwise there would exist a
+            relation between the powers of <m>X'</m> with exponents <m>\lt p^{nm}</m>. To prove
+            that the condition <m>A \neq 0</m> is sufficient, we need only verify that the
+            <m>X</m> given by <xref ref="ch5-eq-55" text="custom">55)</xref> satisfies the
+            relations <xref ref="ch5-eq-56" text="custom">56)</xref> for
+            <m>i = 1, 2, \dots, m - 1</m>. Observing that <m>A^{p^n} = A</m> in the field, we
+            find the following relations upon raising
+            <xref ref="ch5-eq-55" text="custom">55)</xref> to the power <m>p^{n(m-i)}</m> and
+            moving the first <m>i</m> rows below the last <m>m - i</m> rows:
+            <!-- page 67 (PDF 83) -->
+            <md>
+                <mrow>AX^{p^{n(m-i)}} = (-1)^{i(m-i)} \begin{vmatrix} A_{i+1} \amp A_{i+2} \amp \dots A_{i-1} \amp X' \\ \cdots \amp \cdots \amp \cdots \amp \cdots \\ A_m^{p^{n(m-i-1)}} \amp A_1^{p^{n(m-i-1)}} \amp \dots A_{m-2}^{p^{n(m-i-1)}} \amp X'^{p^{n(m-i-1)}} \\ A_1^{p^{n(m-i)}} \amp A_2^{p^{n(m-i)}} \amp \dots A_{m-1}^{p^{n(m-i)}} \amp X'^{p^{n(m-i)}} \\ \cdots \amp \cdots \amp \cdots \amp \cdots \\ A_i^{p^{n(m-1)}} \amp A_{i+1}^{p^{n(m-1)}} \amp \dots A_{i-2}^{p^{n(m-1)}} \amp X'^{p^{n(m-1)}} \end{vmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            Moving the last <m>i</m> columns before the <m>m - i</m> preceding columns, which
+            brings in an additional factor <m>(-1)^{i(m-i)}</m>, we obtain the determinant of
+            formula <xref ref="ch5-eq-56" text="custom">56)</xref>.
+        </p>
+        <p>
+            It follows as a corollary that formula
+            <xref ref="ch5-eq-55" text="custom">55)</xref> gives the <em>reciprocal</em> of
+            <xref ref="ch5-eq-54" text="custom">54)</xref>.
+        </p>
+        <p>
+            A second proof may be given, based on the theorem of
+            <xref ref="ch4-art-72" text="custom">§ 72</xref>. The condition that
+            <xref ref="ch5-eq-54" text="custom">54)</xref> shall represent a substitution on the
+            marks of the <m>GF[p^{nm}]</m> is identical with the condition under which
+            <m>X_1', X_2', \dots, X_m'</m> shall be linearly independent with respect to the
+            <m>GF[p^n]</m> when it is given that <m>X_1, X_2, \dots, X_m</m> are similarly
+            independent. We seek the condition under which
+            <md>
+                <mrow>\left| X_j'^{p^{ni}} \right| \equiv \begin{vmatrix} X_1' \amp X_2' \amp \dots X_m' \\ X_1'^{p^n} \amp X_2'^{p^n} \amp \dots X_m'^{p^n} \\ \cdots \amp \cdots \amp \cdots \\ X_1'^{p^{n(m-1)}} \amp X_2'^{p^{n(m-1)}} \amp \dots X_m'^{p^{n(m-1)}} \end{vmatrix} \neq 0.</mrow>
+            </md>
+            Substituting the values of <m>X_j'</m>, <m>X_j'^{p^n}</m>, <m>\dots</m>,
+            <m>X_j'^{p^{n(m-1)}}</m> in terms of <m>X_j</m>, <m>X_j^{p^n}</m>, <m>\dots</m>,
+            <m>X_j^{p^{n(m-1)}}</m> and the <m>A_i</m>, as given by the above table, we find that
+            <md>
+                <mrow>\left| X_j'^{p^{ni}} \right| = \left| X_j^{p^{ni}} \right| \cdot A.</mrow>
+            </md>
+            The required condition is therefore that <m>A \neq 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 93 -->
+    <section xml:id="ch5-art-93">
+        <title/>
+        <p>
+            To illustrate a general
+            method<!-- Original: footnote 1) --><fn xml:id="ch5-fn-amjournal">See the author's paper in the <pubtitle>American Journal</pubtitle>, vol. 22, pp. 49<mdash/>54.</fn>
+            of obtaining sub-groups of the Betti-Mathieu Group, we take <m>m = 3</m> and
+            consider the totality of substitutions in the <m>GF[p^{3n}]</m> on a variable
+            <m>X</m> of that field,
+            <!-- Original: 57) -->
+            <md>
+                <mrow xml:id="ch5-eq-57" number="yes">X' = A_1 X^{p^{2n}} + A_2 X^{p^n} + A_3 X,</mrow>
+            </md>
+            which multiply by a factor <m>\varrho</m> the function
+            <md>
+                <mrow>Z \equiv (BX)^{p^{2n}} + (BX)^{p^n} + BX \quad (B \text{ in the } GF[p^{3n}]).</mrow>
+            </md>
+            <!-- page 68 (PDF 84) -->
+            The conditions for the identity <m>Z' \equiv \varrho Z</m> are readily seen to be
+            <!-- Original: 58), 59), 60) -->
+            <md>
+                <mrow xml:id="ch5-eq-58" number="yes">BA_3 + B^{p^n} A_1^{p^n} + B^{p^{2n}} A_2^{p^{2n}} = \varrho B,</mrow>
+                <mrow xml:id="ch5-eq-59" number="yes">BA_2 + B^{p^n} A_3^{p^n} + B^{p^{2n}} A_1^{p^{2n}} = \varrho B^{p^n},</mrow>
+                <mrow xml:id="ch5-eq-60" number="yes">BA_1 + B^{p^n} A_2^{p^n} + B^{p^{2n}} A_3^{p^{2n}} = \varrho B^{p^{2n}}.</mrow>
+            </md>
+            Since the left members of <xref ref="ch5-eq-59" text="custom">59)</xref> and
+            <xref ref="ch5-eq-60" text="custom">60)</xref> are the powers <m>p^n</m> and
+            <m>p^{2n}</m>, respectively, of the left member of
+            <xref ref="ch5-eq-58" text="custom">58)</xref>, we must have
+            <m>\varrho^{p^n} = \varrho</m>.
+        </p>
+        <!-- Original: an italic statement with no heading ("Hence the totality ..."); marked up as a theorem (standing rule) -->
+        <theorem xml:id="ch5-thm-93">
+            <statement>
+                <p>
+                    Hence the totality of substitutions
+                    <xref ref="ch5-eq-57" text="custom">57)</xref> for which the expression
+                    <md>
+                        <mrow>\varrho \equiv A_3 + B^{p^n-1} A_1^{p^n} + B^{p^{2n}-1} A_2^{p^{2n}}</mrow>
+                    </md>
+                    is a mark of the <m>GF[p^n]</m> form a group leaving <m>Z</m> relatively
+                    invariant.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 94 -->
+    <section xml:id="ch5-art-94">
+        <title/>
+        <p>
+            Consider next the substitutions <xref ref="ch5-eq-57" text="custom">57)</xref>
+            which multiply the function
+            <md>
+                <mrow>Y \equiv DX^{p^n+1} + D^{p^n} X^{p^{2n}+p^n} + D^{p^{2n}} X^{p^{2n}+1}</mrow>
+            </md>
+            by a parameter <m>\varrho</m>, where <m>D</m> is a mark <m>\neq 0</m> in the
+            <m>GF[p^{3n}]</m>.
+        </p>
+        <p>
+            To form the function <m>Y'</m> into which
+            <xref ref="ch5-eq-57" text="custom">57)</xref> transforms <m>Y</m>, we note that
+            <md>
+                <mrow>X'^{p^n+1} = A_3 A_1^{p^n} X^2 + A_2 A_3^{p^n} X^{2p^n} + A_1 A_2^{p^n} X^{2p^{2n}} + \left(A_3^{p^n+1} + A_2 A_1^{p^n}\right) X^{p^n+1}</mrow>
+                <mrow>\qquad + \left(A_1^{p^n+1} + A_3 A_2^{p^n}\right) X^{p^{2n}+1} + \left(A_2^{p^n+1} + A_1 A_3^{p^n}\right) X^{p^{2n}+p^n}.</mrow>
+            </md>
+            Denoting by <m>W</m> the product of the expression on the right by <m>D</m> and
+            forming the sum <m>Y' \equiv W + W^{p^n} + W^{p^{2n}}</m>, we find that the
+            conditions for the identity <m>Y' = \varrho Y</m> are the following six relations:
+            <md>
+                <mrow>\tau = 0, \quad \tau^{p^n} = 0, \quad \tau^{p^{2n}} = 0, \quad f = \varrho D, \quad f^{p^n} = \varrho D^{p^n}, \quad f^{p^{2n}} = \varrho D^{p^{2n}},</mrow>
+            </md>
+            where, for brevity,
+            <!-- Original: 61), 62) (62) on two lines, labelled on the first) -->
+            <md>
+                <mrow xml:id="ch5-eq-61" number="yes">\tau \equiv DA_3 A_1^{p^n} + D^{p^n} A_1^{p^n} A_2^{p^{2n}} + D^{p^{2n}} A_3 A_2^{p^{2n}}</mrow>
+                <mrow xml:id="ch5-eq-62" number="yes">f \equiv D\left(A_3^{p^n+1} + A_2 A_1^{p^n}\right) + D^{p^n}\left(A_1^{p^{2n}+p^n} + A_3^{p^n} A_2^{p^{2n}}\right)</mrow>
+                <mrow>\qquad + D^{p^{2n}}\left(A_2^{p^{2n}+1} + A_3 A_1^{p^{2n}}\right).</mrow>
+            </md>
+            In particular, it follows that <m>\varrho^{p^n} = \varrho</m>.
+        </p>
+        <!-- Original: an italic statement with no heading ("Hence those substitutions ..."); marked up as a theorem (standing rule) -->
+        <theorem xml:id="ch5-thm-94">
+            <statement>
+                <p>
+                    Hence those substitutions <xref ref="ch5-eq-57" text="custom">57)</xref>
+                    whose coefficients <m>A_1</m>, <m>A_2</m>, <m>A_3</m> make <m>\tau = 0</m> and
+                    give to the function <m>f/D</m> a value belonging to the <m>GF[p^n]</m> form
+                    a group with the relative invariant <m>Y</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The method may be readily extended to determine for general <m>m</m> the
+            substitutions <xref ref="ch5-eq-54" text="custom">54)</xref> which leave relatively
+            invariant the following function
+            <md>
+                <mrow>Y_s \equiv \sum_{j=0}^{m-1} D^{p^{nj}} X^{p^{nj} + p^{n(s+j)}} \quad (D \text{ in the } GF[p^{nm}]),</mrow>
+            </md>
+            where <m>s</m> may be any integer <m>\lt m</m>, except perhaps <m>m/2</m>.
+            <!-- page 69 (PDF 85) -->
+            It is found that the number of independent conditions upon the coefficients
+            <m>A_i</m>, in order that <xref ref="ch5-eq-54" text="custom">54)</xref> shall leave
+            <m>Y_s</m> relatively invariant, is at most <m>\frac{1}{2}(m + 1)</m> or
+            <m>\frac{1}{2}(m + 2)</m> according as <m>m</m> is odd or even. One of these
+            conditions merely requires that a certain function of <m>D</m> and the <m>A_i</m>
+            shall belong to the <m>GF[p^n]</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 95 -->
+    <section xml:id="ch5-art-95">
+        <title/>
+        <p>
+            We proceed to identify the Betti-Mathieu Group in the <m>GF[p^{nm}]</m> with
+            Jordan's linear homogeneous group on <m>m</m> indices with coefficients in the
+            <m>GF[p^n]</m>. Let <m>R</m> be a primitive root of the <m>GF[p^{nm}]</m>, so that
+            any mark of that field can be expressed in the form
+            <!-- The page shows a speck like a colon after the dots ("⋯:"), zoom p85colon; read as \cdots alone -->
+            <m>\gamma_0 + \gamma_1 R + \gamma_2 R^2 + \cdots + \gamma_{m-1} R^{m-1}</m>, where
+            each <m>\gamma_i</m> is a mark of the <m>GF[p^n]</m>. Consider the general
+            substitution <xref ref="ch5-eq-54" text="custom">54)</xref> of the Betti-Mathieu
+            Group. We may set
+            <md>
+                <mrow>X \equiv \sum_{i=0}^{m-1} \xi_i R^i, \quad X' \equiv \sum_{i=0}^{m-1} \xi_i' R^i, \quad A_k \equiv \sum_{i=0}^{m-1} a_i^{(k)} R^i,</mrow>
+            </md>
+            where each <m>\xi_i</m>, <m>\xi_i'</m> and <m>a_i^{(k)}</m> belong to the
+            <m>GF[p^n]</m>.
+        </p>
+        <p>
+            Substituting these values in the identity
+            <xref ref="ch5-eq-54" text="custom">54)</xref> and reducing the powers of <m>R</m>
+            to a degree <m>\leqq m - 1</m> by means of the equation of degree <m>m</m> satisfied
+            by the primitive root <m>R</m>, we may equate the coefficients of like powers of
+            <m>R</m> in the resulting identity. Since
+            <md>
+                <mrow>\xi_i^{p^n} = \xi_i, \quad \xi_i'^{p^n} = \xi_i',</mrow>
+            </md>
+            we evidently reach a set of <m>m</m> equations of the form
+            <!-- Original: 63). As printed: the summation index under the sign is "i = 0" (zoom p85idx) -->
+            <md>
+                <mrow xml:id="ch5-eq-63" number="yes">\xi_i' = \sum_{i=0}^{m-1} \alpha_{ij} \xi_j \quad (i = 0, 1, \dots, m - 1),</mrow>
+            </md>
+            in which the coefficients <m>\alpha_{ij}</m> belong to the <m>GF[p^n]</m>. By
+            hypothesis, equation <xref ref="ch5-eq-54" text="custom">54)</xref> is solvable for
+            <m>X</m> in terms of <m>X'</m>. Starting from this solved form, our process
+            evidently yields the <m>\xi_j</m> as functions of the <m>\xi_j'</m>, so that
+            equations <xref ref="ch5-eq-63" text="custom">63)</xref> are solvable in the field
+            <m>GF[p^n]</m>. Hence <m>|\alpha_{ij}| \neq 0</m>. According to the definition given
+            in § 97<!-- XREF: ch6, § 97 (ch6-art-97) -->, the transformation
+            <xref ref="ch5-eq-63" text="custom">63)</xref> belongs to Jordan's linear
+            homogeneous group.
+        </p>
+        <p>
+            Inversely, every linear substitution <xref ref="ch5-eq-63" text="custom">63)</xref>,
+            with coefficients in the <m>GF[p^n]</m> such that the determinant
+            <m>|\alpha_{ij}| \neq 0</m>, can be represented in the form
+            <xref ref="ch5-eq-54" text="custom">54)</xref>. We note first that
+            <xref ref="ch5-eq-63" text="custom">63)</xref> transforms
+            <m>X \equiv \sum_{i=0}^{m-1} \xi_i R^i</m> into
+            <md>
+                <mrow>X' \equiv \sum_{i=0}^{m-1} \left(\sum_{j=0}^{m-1} \alpha_{ij} \xi_j\right) R^i = \sum_{j=0}^{m-1} \xi_j \left(\sum_{i=0}^{m-1} \alpha_{ij} R^i\right) \equiv \sum_{j=0}^{m-1} \xi_j \tau_j,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\tau_j \equiv \sum_{i=0}^{m-1} \alpha_{ij} R^i.</mrow>
+            </md>
+            <!-- page 70 (PDF 86) -->
+            Furthermore, <m>\tau_0, \tau_1, \dots, \tau_{m-1}</m> are linearly independent with
+            respect to the <m>GF[p^n]</m>; for, if <m>\varkappa_0, \dots, \varkappa_{m-1}</m> be
+            marks of the latter field such that
+            <md>
+                <mrow>\varkappa_0 \tau_0 + \varkappa_1 \tau_1 + \cdots + \varkappa_{m-1} \tau_{m-1} = 0,</mrow>
+            </md>
+            then
+            <md>
+                <mrow>\sum_{j=0}^{m-1} \varkappa_j \alpha_{ij} = 0 \quad (i = 0, 1, \dots, m - 1),</mrow>
+            </md>
+            and therefore, since <m>|\alpha_{ij}| \neq 0</m>, each <m>\varkappa_j = 0</m>.
+            Hence, when each <m>\xi_i</m> runs independently through the series of <m>p^n</m>
+            marks of the <m>GF[p^n]</m>, the expressions <m>X</m> and <m>X'</m> both run through
+            the <m>p^{nm}</m> marks of the <m>GF[p^{nm}]</m>. Every substitution
+            <xref ref="ch5-eq-63" text="custom">63)</xref> therefore gives rise to a permutation
+            on the marks of that field.
+        </p>
+        <p>
+            But we can always find a set of marks <m>A_1, A_2, \dots, A_m</m> of the
+            <m>GF[p^{nm}]</m> such that <xref ref="ch5-eq-54" text="custom">54)</xref> will
+            transform the set of marks <m>1, R, R^2, \dots, R^{m-1}</m>, linearly independent
+            with respect to the <m>GF[p^n]</m>, into an arbitrary set of <m>m</m> marks of the
+            <m>GF[p^{nm}]</m>,
+            <md>
+                <mrow>B_i \equiv \sum_{j=0}^{m-1} \beta_{ij} R^j \quad (i = 0, \dots, m - 1),</mrow>
+            </md>
+            linearly independent with respect to the <m>GF[p^n]</m>. The conditions are
+            <md>
+                <mrow>\sum_{i=1}^{m} A_i (R^k)^{p^{n(m-i)}} = B_k \quad (k = 0, 1, \dots, m - 1),</mrow>
+            </md>
+            which can be solved for <m>A_1, A_2, \dots, A_m</m>, since the determinant in
+            <m>R</m> is not zero by <xref ref="ch4-art-72" text="custom">§ 72</xref>. The
+            resulting substitution <xref ref="ch5-eq-54" text="custom">54)</xref> will transform
+            the <m>p^{nm}</m> marks <m>\sum_{i=0}^{m-1} \lambda_i R^i</m> of the
+            <m>GF[p^{nm}]</m> into the marks <m>\sum_{i=0}^{m-1} \lambda_i B_i</m> all distinct;
+            indeed, we have the identity
+            <md>
+                <mrow>\sum_{i=1}^{m} A_i (\lambda_0 X_0 + \lambda_1 X_1 + \cdots + \lambda_t X_t)^{p^{n(m-i)}} \equiv \sum_{j=0}^{t} \left\{ \lambda_j \sum_{i=1}^{m} A_i X_j^{p^{n(m-i)}} \right\}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 96, "EXERCISES ON THE TEXT OF CHAPTER V." -->
+    <section xml:id="ch5-art-96">
+        <title>Exercises on the text of Chapter V</title>
+        <!-- Original: Ex. 1. -->
+        <exercise xml:id="ch5-ex-1">
+            <statement>
+                <p>
+                    Verify that <m>\xi^6 + \alpha\xi^5 - \alpha^4\xi^2</m> (<m>\alpha</m>
+                    arbitrary) represents a substitution on the marks of either the
+                    <m>GF[3^3]</m> or of the <m>GF[2^5]</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 2. (Hermite). -->
+        <exercise xml:id="ch5-ex-2">
+            <title>Hermite</title>
+            <statement>
+                <p>
+                    A group of order 168 is generated by the substitutions
+                    <md>
+                        <mrow>x' \equiv ax + b, \quad x' \equiv a\Theta(x + b) + c \pmod{7},</mrow>
+                    </md>
+                    where <m>\Theta(x) \equiv -x^5 - 2x^2</m> and <m>a</m> is a quadratic
+                    residue of 7.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 3. (Rogers.) -->
+        <exercise xml:id="ch5-ex-3">
+            <title>Rogers</title>
+            <statement>
+                <p>
+                    In applying Hermite's conditions
+                    (<xref ref="ch5-art-84" text="custom">§ 84</xref>) for a substitution
+                    quantic, it suffices, <em>when</em> <m>n = 1</m>, to test only the first
+                    <m>\frac{1}{2}(p - 1)</m> powers. This result of Rogers does not generalize
+                    <!-- page 71 (PDF 87) -->
+                    immediately to the case <m>n \gt 1</m>; for <m>SQ[6, 3^2]</m> it is
+                    necessary to consider, besides the <m>2^{\text{d}}</m> and
+                    <m>4^{\text{th}}</m> powers, also the power
+                    <m>5 \gt \frac{1}{2}(3^2 - 1)</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 3. (as printed: the number 3 is used a second time; the next exercise is "Ex. 4.") -->
+        <exercise xml:id="ch5-ex-3b">
+            <statement>
+                <p>
+                    By the theorem given by Weber, <pubtitle>Algebra</pubtitle>, II, p. 299, every
+                    substitution on <m>p^n</m> letters, each affected with <m>n</m> indices
+                    <m>z_1, z_2, \dots, z_n</m> taken modulo <m>p</m>, may be represented by the
+                    transformation (mod <m>p</m>),
+                    <md>
+                        <mrow>z_i' = \Phi_i(z_1, z_2, \dots, z_n) \quad (i = 1, 2, \dots, n)</mrow>
+                    </md>
+                    where each <m>\Phi_i</m> is a rational integral function with integral
+                    coefficients. Apply the method of
+                    <xref ref="ch5-art-84" text="custom">§ 84</xref> and show that, on raising each
+                    <m>\Phi_i</m> to the powers <m>1, 2, \dots, p - 2</m> and reducing by means of
+                    <!-- As printed: "2_i" (an upright 2 with subscript i) on the right, where z_i is meant (zoom p87zi) -->
+                    <m>z_i^p \equiv 2_i \pmod{p}</m>, the coefficient of
+                    <m>z_1^{p-1} z_2^{p-1} \dots z_n^{p-1}</m> in each power must be congruent to
+                    zero.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 4. -->
+        <exercise xml:id="ch5-ex-4">
+            <statement>
+                <p>
+                    The following substitution in the <m>GF[p^{2n}]</m>
+                    <!-- Original: a) -->
+                    <md>
+                        <mrow xml:id="ch5-eq-a">X' = A_1 X^{p^n} + A_2 X \quad (A_1 \neq 0, \quad A_1^{p^n+1} - A_2^{p^n+1} \neq 0) \tag{a}</mrow>
+                    </md>
+                    can be reduced to the form <m>Y' = RY</m> by introducing a new index
+                    <!-- Original: b) -->
+                    <md>
+                        <mrow xml:id="ch5-eq-b">Y \equiv B_1 X^{p^n} + B_2 X \quad (B_1^{p^n+1} - B_2^{p^n+1} \neq 0) \tag{b}</mrow>
+                    </md>
+                    if and only if there exists <em>no</em> root in the <m>GF[p^n]</m> of the
+                    equation
+                    <md>
+                        <mrow>\begin{vmatrix} A_2 - R \amp A_1 \\ A_1^{p^n} \amp A_2^{p^n} - R \end{vmatrix} \equiv 0.</mrow>
+                    </md>
+                    If <m>A_2 + A_2^{p^n} \neq 0</m>, it is not possible to reduce
+                    <xref ref="ch5-eq-a" text="custom">a)</xref> to the form
+                    <md>
+                        <mrow>Y' = KY^{p^n} \quad (K \text{ in the } GF[p^{2n}])</mrow>
+                    </md>
+                    by a transformation of indices of the form
+                    <xref ref="ch5-eq-b" text="custom">b)</xref>.
+                </p>
+                <p>
+                    [The first result is in marked contrast to that of
+                    <xref ref="ch15-art-214" text="custom">§ 214</xref> for <m>m = 2</m>].
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 5. -->
+        <exercise xml:id="ch5-ex-5">
+            <statement>
+                <p>
+                    By the method of <xref ref="ch5-art-95" text="custom">§ 95</xref>, show that
+                    the sub-groups of the Betti-Mathieu Group defined in
+                    <xref ref="ch5-art-93" text="custom">§§ 93</xref><mdash/><xref ref="ch5-art-94" text="custom">94</xref>
+                    by means of the invariants <m>Z</m> and <m>Y</m> are identical with certain
+                    linear homogeneous groups on <m>m</m> indices in the <m>GF[p^n]</m> defined by
+                    a linear and a quadratic invariant respectively.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Ex. 6. (Moore.) -->
+        <exercise xml:id="ch5-ex-6">
+            <title>Moore</title>
+            <statement>
+                <p>
+                    The multiplier-<m>GF[p^k]</m> of the additive-group
+                    <m>[\lambda_1, \dots, \lambda_m]</m> is the (largest) additive-group common
+                    to the additive-groups
+                    <md>
+                        <mrow>[\lambda_i^{-1}\lambda_1, \dots, \lambda_i^{-1}\lambda_m] \quad (i = 1, \dots, m)</mrow>
+                    </md>
+                    and is contained in the <m>p^m - 1</m> additive-groups
+                    <!-- As printed: "λ^{-1}λ" with no subscript on the second λ (zoom p87lam). Errata (p. 312, PDF 328): "71, line 5 of Ex. 6, read λ^{-1}λ_1 for λ^{-1}λ." -->
+                    <md>
+                        <mrow>[\lambda^{-1}\lambda, \dots, \lambda^{-1}\lambda_m] \quad (\lambda \neq 0 \text{ of } [\lambda_1, \dots, \lambda_m]).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+    </section>
 </chapter>
