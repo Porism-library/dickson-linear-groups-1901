@@ -1,0 +1,15 @@
+entry: ch7
+decisions:
+  - pdf_page: 111
+    where: "§ 116, 'Then J contains N^{-1}_{1 2,μ} S̄ N_{1,2,μ}'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "At 300 dpi (zoom n12d) the first factor's subscript has a space but no comma between 1 and 2, pushed up against the superscript. This is a typesetting accident, not a mathematical misprint: the same operator N_{1,2,μ} appears with commas right beside it. The transcription already keeps the sensible reading, with a comment saying what the page shows, so no change is needed."
+  - pdf_page: 111
+    where: "§ 116, product T, second factor R_{3,2,β31/α21}"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "At 300 dpi (zoom rsub2) the mark between 3 and 2 is a dot, most likely a comma whose tail did not print. Every other subscript in the display uses commas, and the reading does not change the mathematics. The transcription already writes the comma, with a comment recording the dot on the page, so no change is needed."
+summary: "The single reviewer's two findings, both about subscript separators on PDF 111, are rejected. The page shows a dot (probably a broken comma) and a missing comma under a superscript; neither changes the mathematics, and the transcription already records both in comments. No changes to ch7.ptx."
