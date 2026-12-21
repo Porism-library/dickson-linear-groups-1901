@@ -1,7 +1,107 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="book-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Index of subjects</title>
+    <!-- page 311 (PDF 327) -->
+    <!-- The original sets the index in two columns, the left read before the right. -->
+    <!-- The numbers are printed page numbers of the book; printed page P is PDF page P + 16. -->
+    <!-- XREF: the page numbers point into the chapters and are kept as printed text. -->
+    <!-- A rule at the start of a line (printed as a long dash) repeats the head word(s) of the line above; kept as printed. -->
     <p>
-        Not yet transcribed (printed pages 311-312).
+        (The numbers refer to pages; <m>g</m> or <m>G</m> denotes group.)
+    </p>
+    <p>
+        <ul marker="" cols="2">
+            <li>Abelian <m>g</m>, 89, 110, 115, 117, 151, 179, 200, 201, 299, 309.</li>
+            <li>abstract field, 9, 13.</li>
+            <li>abstract <m>g</m>, 287, 289, 292, 300.</li>
+            <li>additive-field, 5.</li>
+            <li>additive-<m>g</m>, 49, 269.</li>
+            <!-- The page shows a speck after the period of "269."; read as a single period. -->
+            <li>alternating <m>g</m>, 4 letters, 269.</li>
+            <li><mdash/><mdash/> 5 letters, 279, 290.</li>
+            <li><mdash/><mdash/> 8 letters, 259, 290.</li>
+            <li><mdash/><mdash/> <m>k</m> letters, 289.</li>
+            <li>basis-system, 49.</li>
+            <li>Betti-Mathieu <m>g</m>, 64, 67, 69.</li>
+            <li>canonical form, 221, 237, 244.</li>
+            <li>characteristic determinant, 80.</li>
+            <li><mdash/><mdash/> equation, 222.</li>
+            <li>class of quantic, 29.</li>
+            <li><mdash/><mdash/> residue, 3, 6, 7.</li>
+            <li>commutative <m>g</m>, 262, 265.</li>
+            <li><mdash/><mdash/> substitution, 193, 229.</li>
+            <li>compound of <m>g</m>, 145.</li>
+            <li>configuration 27 lines, 303.</li>
+            <li>congruent, 3.</li>
+            <li>conjugate, 52, 100, 236.</li>
+            <li>cubic surface, 303, 306.</li>
+            <li>cyclic base, 266.</li>
+            <li>dihedron <m>g</m>, 265.</li>
+            <li>doubly-transitive, 248, 261.</li>
+            <li>exercises, 19, 42, 70, 216.</li>
+            <li>existence of Galois <m>F</m>, 14, 19.</li>
+            <li>exponent of mark, 11.</li>
+            <li><mdash/><mdash/> of function, 19.</li>
+            <li>factors of composition, 81, 91, 94, 191, 192.</li>
+            <li>Fermat's theorem, 4, 11.</li>
+            <li>field, 5.</li>
+            <li>first hypoabelian, 201, 208.</li>
+            <li>first orthogonal, 131, 159, 191, 292, 299, 309.</li>
+            <li>four-group, 267.</li>
+            <li>Galois Field, 6, 14.</li>
+            <li>general linear homogeneous <m>g</m>, 69, 75, 77, 124, 146, 147, 236, 290.</li>
+            <li>group, 65; <m>G_{168}</m>, 303; <m>G_{20160}</m>, 259; <m>G_{25920}</m>, 293, 296; <m>G_{51840}</m>, 306; see alternating, icosahedral, dihedron, tetrahedral, octahedral, symmetric, linear, general, special, simple.</li>
+            <li>Hermite's theorem, 59.</li>
+            <li>homogeneous, see general, special.</li>
+            <li>hyperabelian <m>g</m>, 115, 183, 209, 298.</li>
+            <li>hyperelliptic, 307.</li>
+            <li>hyperorthogonal <m>g</m>, 131, 264.</li>
+            <li>hypoabelian, see first, second.</li>
+            <li>icosahedral, 278, 283, 302.</li>
+            <li>index of subgroup, 286, 307.</li>
+            <li>infinity (mark), 260.</li>
+            <li>invariant, quadratic, 144, 153, 156, 191, 194, 197, 206.</li>
+            <li><mdash/><mdash/> of degree 2, 126, 218.</li>
+            <li>irreducible, 10, 15, 44.</li>
+            <li>isomorphic, 99, 164, 174, 183, 194, 208, 209, 287, 298, 308.</li>
+            <li>linear independence, 10, 52.</li>
+            <li>linear fractional <m>g</m>, 87, 126, 132, 164, 174, 179, 193, 194, 208, 242, 259, 260, 286, 302, 303.</li>
+            <li>mark, 9.</li>
+            <li>modulus, 3, 6.</li>
+            <li>multiplier Galois <m>F</m>, 51, 270.</li>
+            <li>Newton's identities, 53.</li>
+            <li>non-isomorphic, 260, 309.</li>
+            <li>not-square, 44, 48.</li>
+            <li>octahedral <m>g</m>, 269, 282.</li>
+            <li>order of field, 5, 10.</li>
+            <li>orthogonal, see first, second.</li>
+            <li>period of mark, 11.</li>
+            <li>Pfaffian, 147, 172.</li>
+            <li>primitive root, 13, 36.</li>
+            <li><mdash/><mdash/> irreducible quantic, 21, 35, 44.</li>
+            <li>quadratic equation, 46.</li>
+            <!-- Here the page prints a short dash, not the long rule of the other repeated head words. -->
+            <li><mdash/>, see invariant.</li>
+            <li>rank, 49.</li>
+            <li>reduced quantic, 63.</li>
+            <!-- page 312 (PDF 328) -->
+            <li>representation of substitutions, 55.</li>
+            <li>residue, 3, 6.</li>
+            <li>self-conjugate, 82, 117, 279.</li>
+            <li>second hypoabelian, 201, 209.</li>
+            <li><mdash/><mdash/> orthogonal, 159, 191, 194.</li>
+            <li>simple <m>g</m>, 87, 97, 100, 120, 138, 152, 191, 212, 260, 286, 307, 309.</li>
+            <li>special linear homogeneous <m>g</m>, 82, 125, 147, 151, 153, 300.</li>
+            <li>squares, 44, 48.</li>
+            <li>substitution-quantic, 55, 63.</li>
+            <li>surface third order, 303.</li>
+            <li>symmetric <m>g</m>, 6 letters, 99.</li>
+            <li><mdash/><mdash/> <m>k</m> letters, 287.</li>
+            <li>tetrahedral <m>g</m>, 268, 282.</li>
+            <li>transformation of indices, 80.</li>
+            <li>transformed subst., 81, 288.</li>
+            <li>transitive, 248, 261.</li>
+            <li>trieder, 304.</li>
+        </ul>
     </p>
 </appendix>
