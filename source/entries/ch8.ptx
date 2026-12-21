@@ -1,8 +1,344 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. A generalization of the Abelian linear group -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 110 (PDF 126) -->
+    <!-- The heading prints "CHAPTER III." and "A GENERALIZATION OF THE ABELIAN LINEAR GROUP.1)"; its footnote hangs on the first words of § 124, since a title can hold no footnote -->
     <title>A generalization of the Abelian linear group</title>
-    <p>
-        Not yet transcribed (printed pages 110-115).
-    </p>
+
+    <!-- Original: § 124 -->
+    <section xml:id="ch8-art-124">
+        <title/>
+        <p>
+            <!-- Original: footnote 1), on the chapter heading --><fn xml:id="ch8-fn-title">Taken from the author's paper, <articletitle>A class of linear groups including the Abelian group</articletitle>, <pubtitle>Quarterly Journal</pubtitle>, July, 1899. The group is mentioned, but not investigated, by Jordan, <pubtitle>Traité</pubtitle>, p. 219, No. 301.</fn>Those
+            linear homogeneous substitutions in the <m>GF[p^n]</m> on <m>mq</m> indices,
+            <!-- Original: 87) -->
+            <md>
+                <mrow xml:id="ch8-eq-87" number="yes">S\colon \quad x'_{ij} = \sum_{k=1}^{m} (\alpha^{ij}_{k1} x_{k1} + \alpha^{ij}_{k2} x_{k2} + \cdots + \alpha^{ij}_{kq} x_{kq}),</mrow>
+                <mrow>\qquad\qquad (i = 1, \dots, m;\ j = 1, \dots, q)</mrow>
+            </md>
+            which, if operating simultaneously upon <m>q</m> independent sets of <m>mq</m>
+            variables, the <m>j^{\text{th}}</m> set of which is given the notation
+            <md>
+                <mrow>x^{(j)}_{i1}, \quad x^{(j)}_{i2}, \dots, x^{(j)}_{iq} \qquad (i = 1, 2, \dots, m),</mrow>
+            </md>
+            leave formally invariant the function
+            <md>
+                <mrow>\Phi \equiv \sum_{i=1}^{m} \begin{vmatrix} x^{(1)}_{i1} \amp x^{(1)}_{i2} \amp \dots \amp x^{(1)}_{iq} \\ x^{(2)}_{i1} \amp x^{(2)}_{i2} \amp \dots \amp x^{(2)}_{iq} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ x^{(q)}_{i1} \amp x^{(q)}_{i2} \amp \dots \amp x^{(q)}_{iq} \end{vmatrix},</mrow>
+            </md>
+            form a group <m>G(m, q, p^n)</m>, which for <m>q = 2</m> is the Abelian group
+            <m>SA(m, p^n)</m>.
+        </p>
+        <p>
+            The conditions upon <m>S</m> for the absolute invariance of <m>\Phi</m> are seen
+            to be those given by formulae <xref ref="ch8-eq-88" text="custom">88)</xref>
+            and <xref ref="ch8-eq-89" text="custom">89)</xref>, viz.,
+            <!-- Original: 88), 89) -->
+            <md>
+                <mrow xml:id="ch8-eq-88" number="yes">\sum_{i=1}^{m} \begin{vmatrix} \alpha^{i1}_{j1} \amp \alpha^{i1}_{j2} \amp \dots \amp \alpha^{i1}_{jq} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \alpha^{iq}_{j1} \amp \alpha^{iq}_{j2} \amp \dots \amp \alpha^{iq}_{jq} \end{vmatrix} = 1 \qquad (j = 1, \dots, m)</mrow>
+                <mrow xml:id="ch8-eq-89" number="yes">\sum_{i=1}^{m} \begin{vmatrix} \alpha^{i1}_{j_1 k_1} \amp \alpha^{i1}_{j_2 k_2} \amp \dots \amp \alpha^{i1}_{j_q k_q} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \alpha^{iq}_{j_1 k_1} \amp \alpha^{iq}_{j_2 k_2} \amp \dots \amp \alpha^{iq}_{j_q k_q} \end{vmatrix} = 0 \quad \left( \begin{array}{l} \text{each } k = 1, 2, \dots, q; \\ \text{each } j = 1, 2, \dots, m, \\ j_1, j_2, \dots, j_q \text{ not all equal} \end{array} \right).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 125 -->
+    <section xml:id="ch8-art-125">
+        <title/>
+        <!-- Original: unnumbered italic statement (§ 125), no heading -->
+        <theorem xml:id="ch8-thm-125">
+            <statement>
+                <p>
+                    The inverse of the general substitution
+                    <xref ref="ch8-eq-87" text="custom">87)</xref> of <m>G(m, q, p^n)</m> is
+                    <!-- Original: 90) -->
+                    <md>
+                        <mrow xml:id="ch8-eq-90" number="yes">S^{-1}\colon \quad x'_{rs} = \sum_{i=1}^{m} (A^{i1}_{rs} x_{i1} + A^{i2}_{rs} x_{i2} + \cdots + A^{iq}_{rs} x_{iq}),</mrow>
+                        <mrow>\qquad\qquad (r = 1, \dots, m;\ s = 1, \dots, q)</mrow>
+                    </md>
+                    <!-- page 111 (PDF 127) -->
+                    where <m>A^{ij}_{rs}</m> denotes the adjoint of <m>\alpha^{ij}_{rs}</m> in
+                    the determinant
+                    <md>
+                        <mrow>\begin{vmatrix} \alpha^{i1}_{r1} \amp \alpha^{i1}_{r2} \amp \dots \amp \alpha^{i1}_{rq} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \alpha^{iq}_{r1} \amp \alpha^{iq}_{r2} \amp \dots \amp \alpha^{iq}_{rq} \end{vmatrix}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In fact, the product <xref ref="ch8-eq-87" text="custom">87)</xref>
+            <xref ref="ch8-eq-90" text="custom">90)</xref> replaces <m>x_{rs}</m> by
+            <md>
+                <mrow>\sum_{\substack{i = 1, \dots, m \\ j = 1, \dots, q}} A^{ij}_{rs} \Bigl( \sum_{\substack{k = 1, \dots, m \\ l = 1, \dots, q}} \alpha^{ij}_{kl} x_{kl} \Bigr).</mrow>
+            </md>
+            Here the coefficient of <m>x_{kl}</m> is
+            <md>
+                <mrow>\sum_{\substack{i = 1, \dots, m \\ j = 1, \dots, q}} A^{ij}_{rs} \alpha^{ij}_{kl} \equiv \sum_{i=1}^{m} \begin{vmatrix} \alpha^{i1}_{r1} \amp \dots \amp \alpha^{i1}_{r\,s-1} \amp \alpha^{i1}_{kl} \amp \alpha^{i1}_{r\,s+1} \amp \dots \amp \alpha^{i1}_{rq} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \alpha^{iq}_{r1} \amp \dots \amp \alpha^{iq}_{r\,s-1} \amp \alpha^{iq}_{kl} \amp \alpha^{iq}_{r\,s+1} \amp \dots \amp \alpha^{iq}_{rq} \end{vmatrix}</mrow>
+            </md>
+            and therefore, by <xref ref="ch8-eq-88" text="custom">88)</xref> and
+            <xref ref="ch8-eq-89" text="custom">89)</xref>, equals unity if
+            <m>(k, l) = (r, s)</m>, but equals zero if <m>(k, l) \neq (r, s)</m>. Hence the
+            above product replaces <m>x_{rs}</m> by <m>x_{rs}</m>. The reciprocal of
+            <m>S</m> is therefore obtained by replacing <m>\alpha^{ij}_{kl}</m> by
+            <m>A^{kl}_{ij}</m> for <m>i, k = 1, \dots, m</m>; <m>l, j = 1, \dots, q</m>.
+        </p>
+        <p>
+            Writing relations <xref ref="ch8-eq-88" text="custom">88)</xref> for
+            <m>S^{-1}</m> given by <xref ref="ch8-eq-90" text="custom">90)</xref>, we find
+            <!-- Original: 91) -->
+            <md>
+                <mrow xml:id="ch8-eq-91" number="yes">\sum_{i=1}^{m} \begin{vmatrix} A^{j1}_{i1} \amp \dots \amp A^{jq}_{i1} \\ \cdot \amp \cdot \amp \cdot \\ A^{j1}_{iq} \amp \dots \amp A^{jq}_{iq} \end{vmatrix} \equiv \sum_{i=1}^{m} \begin{vmatrix} \alpha^{j1}_{i1} \amp \dots \amp \alpha^{j1}_{iq} \\ \cdot \amp \cdot \amp \cdot \\ \alpha^{jq}_{i1} \amp \dots \amp \alpha^{jq}_{iq} \end{vmatrix}^{q-1} = 1,</mrow>
+            </md>
+            holding for <m>j = 1, 2, \dots, m</m>.
+        </p>
+        <!-- Original: unnumbered Note (§ 125), run-in "Note. —" -->
+        <note xml:id="ch8-note-125">
+            <p>
+                For substitutions <xref ref="ch8-eq-87" text="custom">87)</xref> which
+                multiply <m>\Phi</m> by a constant <m>\varrho</m>, the reciprocal is evidently
+                obtained by replacing <m>\alpha^{ij}_{kl}</m> by
+                <m>\frac{1}{\varrho} A^{kl}_{ij}</m>.
+            </p>
+        </note>
+    </section>
+
+    <!-- Original: § 126 -->
+    <section xml:id="ch8-art-126">
+        <title/>
+        <p>
+            The structure of the group <m>G(m, q, p^n)</m> is essentially different in the
+            two cases <m>q = 2</m> and <m>q \gt 2</m>. The case <m>q = 2</m> has been
+            investigated at length in <xref ref="ch7" text="custom">Chapter II</xref>. In
+            the following investigation we assume that <m>q \gt 2</m>, a restriction
+            necessary for the treatment given.
+        </p>
+        <p>
+            Let <m>j_2, j_3, \dots, j_q</m> have fixed values not all equal chosen
+            arbitrarily from <m>1, 2, \dots, m</m>, and let <m>k_2, k_3, \dots, k_q</m> have
+            fixed values chosen from <m>1, 2, \dots, q</m>. Then for
+            <m>j_1 = 1, \dots, m</m>; <m>k_1 = 1, \dots, q</m>, we obtain <m>mq</m>
+            equations <xref ref="ch8-eq-89" text="custom">89)</xref>. In fact, since
+            <m>q \gt 2</m>, <m>j_1, j_2, \dots, j_q</m> are not all equal and hence do not
+            lead to conditions of the type <xref ref="ch8-eq-88" text="custom">88)</xref>.
+            Expanding the determinants of <xref ref="ch8-eq-89" text="custom">89)</xref>
+            according to the elements in the first columns, our <m>mq</m> equations may be
+            written
+            <!-- page 112 (PDF 128) -->
+            <md>
+                <mrow>\sum_{\substack{i = 1, \dots, m \\ l = 1, \dots, q}} \alpha^{il}_{j_1 k_1} B^{il}_{j_1 k_1} = 0 \qquad \left( \begin{array}{l} j_1 = 1, \dots, m \\ k_1 = 1, \dots, q \end{array} \right)</mrow>
+            </md>
+            where
+            <!-- Original: 92) -->
+            <md>
+                <mrow xml:id="ch8-eq-92" number="yes">B^{il}_{j_1 k_1} \equiv \begin{vmatrix} \alpha^{ib_2}_{j_2 k_2} \amp \dots \amp \alpha^{ib_2}_{j_q k_q} \\ \cdot \amp \cdot \amp \cdot \\ \alpha^{ib_q}_{j_2 k_2} \amp \dots \amp \alpha^{ib_q}_{j_q k_q} \end{vmatrix},</mrow>
+            </md>
+            in which <m>b_2, b_3, \dots, b_q</m> denote the integers
+            <m>1, \dots, l - 1, l + 1, \dots, q</m>. Since the determinant
+            <m>\left| \alpha^{il}_{j_1 k_1} \right| \neq 0</m>, being the determinant of
+            <m>S</m>, we have
+            <md>
+                <mrow>B^{il}_{j_1 k_1} = 0 \qquad \left( \begin{array}{l} i = 1, \dots, m \\ l = 1, \dots, q \end{array} \right).</mrow>
+            </md>
+            Hence the determinant <xref ref="ch8-eq-92" text="custom">92)</xref> vanishes
+            for <m>i = 1, \dots, m</m> and for <m>b_2, b_3, \dots, b_q</m> an arbitrary
+            combination of <m>q - 1</m> distinct integers
+            <!-- The page sets "=" above "<"; written \leqq (as ch10, ch11) -->
+            <m>\leqq q</m>.
+        </p>
+        <p>
+            If <m>q = 3</m>, we have reached the relations
+            <xref ref="ch8-eq-95" text="custom">95)</xref> below. If <m>q \gt 3</m>, we
+            denote by <m>C^{ib_s}_{j_2 k_2}</m> the adjoint of
+            <m>\alpha^{ib_s}_{j_2 k_2}</m> in the determinant
+            <xref ref="ch8-eq-92" text="custom">92)</xref> and consider the following
+            expansions:
+            <!-- Original: 93) -->
+            <md>
+                <mrow xml:id="ch8-eq-93" number="yes">\sum_{s=2}^{q} \alpha^{ib_s}_{j_2 k_2} C^{ib_s}_{j_2 k_2} = 0.</mrow>
+            </md>
+            Of these consider the <m>mq</m> equations in which <m>i, j_3, \dots, j_q</m>
+            have fixed values chosen arbitrarily from <m>1, 2, \dots, m</m>, but such that
+            <m>j_3, j_4, \dots, j_q</m> are not all equal, and <m>k_3, \dots, k_q</m> fixed
+            values chosen arbitrarily from <m>1, 2, \dots, q</m>, while lastly <m>j_2</m>
+            takes the values <m>1, 2, \dots, m</m> and <m>k_2</m> the values
+            <m>1, 2, \dots, q</m>. Since the matrix
+            <md>
+                <mrow>\left( \alpha^{ib_s}_{j_2 k_2} \right) \quad \left( \begin{array}{l} j_2 = 1, \dots, m;\ k_2 = 1, \dots, q \\ s = 2, \dots, q \end{array} \right)</mrow>
+            </md>
+            comprises <m>q - 1</m> rows of the matrix of <m>S</m>, not all of its
+            determinants of order <m>q - 1</m> are zero. Hence the <m>q - 1</m> determinants
+            <m>C</m>, which are the same in each of the <m>mq</m> equations
+            <xref ref="ch8-eq-93" text="custom">93)</xref>, must be zero, viz.,
+            <!-- Original: 94) -->
+            <md>
+                <mrow xml:id="ch8-eq-94" number="yes">C^{ib_s}_{j_2 k_2} \equiv \begin{vmatrix} \alpha^{ic_3}_{j_3 k_3} \amp \dots \amp \alpha^{ic_3}_{j_q k_q} \\ \cdot \amp \cdot \amp \cdot \\ \alpha^{ic_q}_{j_3 k_3} \amp \dots \amp \alpha^{ic_q}_{j_q k_q} \end{vmatrix} = 0,</mrow>
+            </md>
+            where <m>c_3, \dots, c_q</m> denote any <m>q - 2</m> distinct integers
+            <!-- The page sets "=" above "<"; written \leqq -->
+            <m>\leqq q</m>.
+        </p>
+        <p>
+            If <m>q = 4</m>, we have reached the relations
+            <xref ref="ch8-eq-95" text="custom">95)</xref> below. If <m>q \gt 4</m>, we
+            proceed as before. After <m>q - 2</m> such steps, we reach the set of relations
+            <!-- Original: 95) -->
+            <md>
+                <mrow xml:id="ch8-eq-95" number="yes">\begin{vmatrix} \alpha^{ir}_{jk} \amp \alpha^{ir}_{j'k'} \\ \alpha^{is}_{jk} \amp \alpha^{is}_{j'k'} \end{vmatrix} = 0 \quad \left( \begin{array}{l} i, j, j' = 1, \dots, m;\ j' \neq j \\ r, s, k, k' = 1, \dots, q \end{array} \right).</mrow>
+            </md>
+        </p>
+        <!-- page 113 (PDF 129) -->
+        <p>
+            In virtue of the relations <xref ref="ch8-eq-95" text="custom">95)</xref>, the
+            conditions <xref ref="ch8-eq-89" text="custom">89)</xref> all reduce to
+            identities. In fact, in each relation
+            <xref ref="ch8-eq-89" text="custom">89)</xref>, at least two of the
+            <m>j</m>'s are distinct, say
+            <!-- As printed: "j". Errata (p. 312, PDF 328): "113, line 3, read j_1 for j." -->
+            <m>j \neq j_2</m>, and therefore all minors formed from the first, and second
+            columns vanish in virtue of <xref ref="ch8-eq-95" text="custom">95)</xref>.
+        </p>
+        <!-- Original: unnumbered italic statement (§ 126), no heading -->
+        <theorem xml:id="ch8-thm-126">
+            <statement>
+                <p>
+                    A substitution <m>S</m> belongs to the group <m>G(m, q, p^n)</m>,
+                    <m>q \gt 2</m>, if and only if its coefficients satisfy the conditions
+                    <xref ref="ch8-eq-88" text="custom">88)</xref> and
+                    <xref ref="ch8-eq-95" text="custom">95)</xref>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 127 -->
+    <section xml:id="ch8-art-127">
+        <title/>
+        <!-- Original: Theorem (§ 127), run-in "Theorem. —" -->
+        <theorem xml:id="ch8-thm-127">
+            <statement>
+                <p>
+                    Every substitution <m>S</m> leaving <m>\Phi</m> invariant can be derived
+                    from the totality of linear substitutions of determinant unity on
+                    <m>q</m> indices
+                    <md>
+                        <mrow>x'_{1j} = \sum_{k=1}^{q} \beta^{1j}_{1k} x_{1k} \qquad (j = 1, \dots, q),</mrow>
+                    </md>
+                    together with the linear substitutions, each on <m>2q</m> indices,
+                    <md>
+                        <mrow>P_{ij} \equiv (x_{i1} \, x_{j1}) (x_{i2} \, x_{j2}) \dots (x_{iq} \, x_{jq}) \quad (i, j = 1, \dots, m).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We can evidently derive from these generators a substitution <m>T</m> which
+            belongs to <m>G(m, q, p^n)</m> and replaces an arbitrary index <m>x_{kl}</m> by
+            any particular index as <m>x_{11}</m>. We may therefore suppose that in the
+            product <m>S' \equiv TS</m>, <m>S</m> being defined by
+            <xref ref="ch8-eq-87" text="custom">87)</xref>, the coefficient
+            <m>\alpha^{11}_{11} \neq 0</m>. If then we set
+            <md>
+                <mrow>\alpha^{11}_{jk} = C_{jk} \alpha^{11}_{11} \quad (j = 2, \dots, m;\ k = 1, \dots, q)</mrow>
+            </md>
+            it follows from <xref ref="ch8-eq-95" text="custom">95)</xref>, for
+            <m>i = 1</m>, <m>r = 1</m>, <m>j' = 1</m>, <m>k' = 1</m>, <m>j \gt 1</m>, that
+            <!-- Original: 96) -->
+            <md>
+                <mrow xml:id="ch8-eq-96" number="yes">\alpha^{1s}_{jk} = C_{jk} \alpha^{1s}_{11} \quad (j = 2, \dots, m;\ k, s = 1, \dots, q).</mrow>
+            </md>
+            Substituting these values in the relation
+            <xref ref="ch8-eq-91" text="custom">91)</xref> for <m>j = 1</m>, we find
+            <md>
+                <mrow>\begin{vmatrix} \alpha^{11}_{11} \amp \dots \amp \alpha^{11}_{1q} \\ \cdot \amp \cdot \amp \cdot \\ \alpha^{1q}_{11} \amp \dots \amp \alpha^{1q}_{1q} \end{vmatrix}^{q-1} + \sum_{i=2}^{m} \begin{vmatrix} C_{i1} \alpha^{11}_{11} \amp \dots \amp C_{iq} \alpha^{11}_{11} \\ \cdot \amp \cdot \amp \cdot \\ C_{i1} \alpha^{1q}_{11} \amp \dots \amp C_{iq} \alpha^{1q}_{11} \end{vmatrix}^{q-1} = 1.</mrow>
+            </md>
+            It follows that
+            <md>
+                <mrow>D^{q-1} = 1, \quad D \equiv \begin{vmatrix} \alpha^{11}_{11} \amp \dots \amp \alpha^{11}_{1q} \\ \cdot \amp \cdot \amp \cdot \\ \alpha^{1q}_{11} \amp \dots \amp \alpha^{1q}_{1q} \end{vmatrix}.</mrow>
+            </md>
+            Hence the following substitution is of determinant <m>D \neq 0</m>.
+            <md>
+                <mrow>R\colon \quad \left\{ \begin{aligned} x'_{11} \amp = \alpha^{11}_{11} x_{11} + \cdots + \alpha^{11}_{1q} x_{1q}, \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ x'_{1q} \amp = \alpha^{1q}_{11} x_{11} + \cdots + \alpha^{1q}_{1q} x_{1q}. \end{aligned} \right.</mrow>
+            </md>
+        </p>
+        <!-- page 114 (PDF 130) -->
+        <p>
+            If we denote the determinants of <m>\Phi</m> by <m>D_i</m> so that
+            <m>\Phi \equiv \sum_{i=1}^{m} D_i</m>, we readily see that <m>R</m> multiplies
+            <m>D_1</m> by the factor <m>D</m> but leaves unaltered <m>D_i</m>
+            <m>(i = 2, \dots, m)</m>. Hence, if <m>W</m> denote the substitution
+            <md>
+                <mrow>W\colon \qquad x'_{i1} = D x_{i1} \qquad (i = 2, \dots, m),</mrow>
+            </md>
+            the product <m>WR</m> multiplies <m>\Phi</m> by the factor <m>D</m>. The
+            product <m>S_1 \equiv (WR)^{-1} S'</m> multiplies <m>\Phi</m> by <m>D^{-1}</m>
+            and therefore satisfies the relations
+            <xref ref="ch8-eq-89" text="custom">89)</xref> and consequently also relations
+            <xref ref="ch8-eq-95" text="custom">95)</xref>, derived from them. But
+            <m>S_1</m> affects the indices <m>x_{11}, x_{12}, \dots, x_{1q}</m> as follows:
+            <md>
+                <mrow>x'_{1j} = x_{1j} + \sum_{k=2}^{m} (\alpha^{1j}_{k1} x_{k1} + \cdots + \alpha^{1j}_{kq} x_{kq}),</mrow>
+            </md>
+            where <m>\alpha^{1j}_{k1}</m> denotes <m>D^{-1}</m> times the earlier
+            <m>\alpha^{1j}_{k1}</m>, for <m>k = 2, \dots, m</m>. For the substitution
+            <m>S_1</m> we have <m>\alpha^{1s}_{11} = 0</m> <m>(s = 2, \dots, q)</m>. Hence by
+            <xref ref="ch8-eq-96" text="custom">96)</xref>,
+            <md>
+                <mrow>\alpha^{1s}_{jk} = 0 \quad (j = 2, \dots, m;\ k = 1, \dots, q;\ s = 2, \dots, q).</mrow>
+            </md>
+            Also <m>\alpha^{11}_{1s} = 0</m> <m>(s = 2, \dots, q)</m>,
+            <m>\alpha^{1s}_{1s} = 1</m>. Hence, by the following cases of
+            <xref ref="ch8-eq-95" text="custom">95)</xref>,
+            <md>
+                <mrow>\begin{vmatrix} \alpha^{11}_{jk} \amp \alpha^{11}_{1s} \\ \alpha^{1s}_{jk} \amp \alpha^{1s}_{1s} \end{vmatrix} = 0, \quad \left( \begin{array}{l} j = 2, \dots, m;\ k = 1, \dots, q \\ s = 2, \dots, q \end{array} \right)</mrow>
+            </md>
+            we find <m>\alpha^{11}_{jk} = 0</m>. Hence every <m>\alpha^{1s}_{jk} = 0</m>, for
+            <m>j \gt 1</m>, so that <m>S_1</m> leaves fixed
+            <m>x_{11}, x_{12}, \dots, x_{1q}</m>.
+        </p>
+        <p>
+            Applying the <xref ref="ch8-note-125" text="custom">Note</xref> of
+            <xref ref="ch8-art-125" text="custom">§ 125</xref> to form the reciprocal of
+            <m>S_1</m>, we find that the matrix of <m>S_1^{-1}</m> has zeros throughout the
+            first <m>q</m> columns, except the diagonal terms <m>D</m> in the first
+            <m>q</m> rows. By the above argument, the remaining elements of the first
+            <m>q</m> rows must be zeros. Reciprocating this matrix by the same rule, we find
+            that <m>D = 1</m> and that <m>S_1</m> reduces to a substitution on the indices
+            <md>
+                <mrow>x_{j2}, \quad x_{j3}, \dots, x_{jq} \qquad (j = 2, \dots, m).</mrow>
+            </md>
+            <!-- The first T of "where T and R" is worn on the scan (zoom p130b) and looks like I; read T, the substitution named above -->
+            Since <m>W</m> is the identity, <m>S = T^{-1} S' = T^{-1} R S_1</m>, where
+            <m>T</m> and <m>R</m> are derived from the generators given in the theorem.
+            Proceeding with <m>S_1</m> as we did with <m>S</m>, we reach a substitution
+            <m>S_2</m> on the indices <m>x_{j3}, \dots, x_{jq}</m>. Finally, we reach the
+            identity.
+        </p>
+    </section>
+
+    <!-- Original: § 128 -->
+    <section xml:id="ch8-art-128">
+        <title/>
+        <p>
+            It follows from <xref ref="ch8-art-127" text="custom">§ 127</xref> that the
+            group <m>G(m, q, p^n)</m>, <m>q \gt 2</m>, has an invariant subgroup
+            <m>\Gamma</m> composed of the substitutions
+            <md>
+                <mrow>x'_{ij} = \sum_{k=1}^{q} \beta^{ij}_{ik} x_{ik} \quad (i = 1, \dots, m;\ j = 1, \dots, q)</mrow>
+            </md>
+            where, for <m>i = 1, 2, \dots, m</m>, the determinant
+            <md>
+                <mrow>\left| \beta^{ij}_{ik} \right| = 1 \qquad (j, k = 1, \dots, q).</mrow>
+            </md>
+            <!-- page 115 (PDF 131) -->
+            The quotient-group is generated by the substitutions <m>P_{ij}</m> and is thus
+            holoedrically isomorphic with the symmetric group on <m>m</m> letters. The group
+            <m>\Gamma</m> is the direct product of <m>m</m> groups each the special linear
+            homogeneous group in the <m>GF[p^n]</m> on <m>q</m> indices
+            (<xref ref="ch6-art-103" text="custom">§ 103</xref>). The substitutions of the
+            <m>i^{\text{th}}</m> group are given as follows
+            <md>
+                <mrow>x'_{ij} = \sum_{k=1}^{q} \beta^{ij}_{ik} x_{ik}, \quad x'_{sj} = x_{sj} \quad (s = 1, \dots, m;\ s \neq i;\ j = 1, \dots, q).</mrow>
+            </md>
+            The structure of the group <m>G(m, q, p^n)</m> is therefore completely
+            determined.
+        </p>
+    </section>
 </chapter>
