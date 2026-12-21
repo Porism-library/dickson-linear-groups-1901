@@ -1,0 +1,15 @@
+entry: ch8
+decisions:
+  - pdf_page: 127
+    where: "§ 126, first paragraph, \"investigated at length in Chapter II\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "ch7 is still a placeholder (\"Not yet transcribed\"); the live xref is replaced by the printed words \"Chapter II\" with an <!-- XREF: ch7 --> comment"
+  - pdf_page: 130
+    where: "§ 127, last paragraph, \"where T and R are derived from the generators\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "On the page the glyph has a narrower top bar than the T's in T^{-1}S' on the same line, so it looks like I. The errata (p. 312) do not list it. Either way the sense is the substitution T named above, since I is defined nowhere. The transcription already reads T, with a comment saying that the page looks like I. Following the faint-mark rule, it is kept as is."
+summary: "One reviewer file (claude) with two findings. The live xref to the placeholder Chapter II (ch7) became the printed words with an XREF comment. The worn T/I glyph on p. 114 keeps the sensible reading T, with its existing comment."

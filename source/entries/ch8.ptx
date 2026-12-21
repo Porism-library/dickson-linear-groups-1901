@@ -106,7 +106,7 @@
         <p>
             The structure of the group <m>G(m, q, p^n)</m> is essentially different in the
             two cases <m>q = 2</m> and <m>q \gt 2</m>. The case <m>q = 2</m> has been
-            investigated at length in <xref ref="ch7" text="custom">Chapter II</xref>. In
+            investigated at length in Chapter II<!-- XREF: ch7 (Chapter II, still a placeholder) -->. In
             the following investigation we assume that <m>q \gt 2</m>, a restriction
             necessary for the treatment given.
         </p>
