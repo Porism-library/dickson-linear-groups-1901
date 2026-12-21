@@ -1,0 +1,15 @@
+entry: ch5
+decisions:
+  - pdf_page: 74
+    where: "§ 82, after the η1 η2 = −α display: \"we have (§ 31, corollary)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Chapter III is transcribed and has ch3-cor-31; the placeholder XREF comment is now <xref ref=\"ch3-cor-31\" text=\"custom\">§ 31, corollary</xref>, with the printed wording unchanged."
+  - pdf_page: 74
+    where: "§ 82, Remark 1: \"We have shown in § 37 that\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Chapter III is transcribed and has ch3-art-37; the XREF comment is now <xref ref=\"ch3-art-37\" text=\"custom\">§ 37</xref>."
+summary: "Both findings were real: two references into Chapter III were left as XREF comments even though Chapter III is transcribed. They are now xrefs. The other XREF comments (into Chapters I and VI) stay, because those entries are still placeholders."
