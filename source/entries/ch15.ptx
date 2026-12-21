@@ -1,8 +1,1545 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: X. Canonical form and classification of linear substitutions -->
 <chapter xml:id="ch15" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 221 (PDF 237): the chapter begins below the end of § 213 (Chapter IX) -->
     <title>Canonical form and classification of linear substitutions</title>
-    <p>
-        Not yet transcribed (printed pages 221-241).
-    </p>
+
+    <!-- Original: § 214 -->
+    <section xml:id="ch15-art-214">
+        <title/>
+        <!-- The page prints this italic heading on a line of its own above "214."; it covers §§ 214-216, so it is set as the first paragraph of § 214 -->
+        <p>
+            <em>Canonical form of linear homogeneous substitutions</em><!-- Original: footnote 3) --><fn xml:id="ch15-fn-canonical">For <m>n = 1</m>, the results are due to Jordan, <pubtitle>Traité</pubtitle>, pp. 114<mdash/>126. The simple proof by induction of the fundamental theorem is due to the author, <pubtitle>American Journal</pubtitle>, vol. 22, pp. 121<mdash/>137.</fn>,
+            <xref ref="ch15-art-214" text="custom">§§ 214</xref><mdash/><xref ref="ch15-art-216" text="custom">216</xref>.
+        </p>
+        <p>
+            Consider a substitution with coefficients in the <m>GF[p^n]</m>,
+            <md>
+                <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, m).</mrow>
+            </md>
+            In order that <m>S</m> shall multiply by a constant <m>K</m> the linear function
+            <md>
+                <mrow>\eta \equiv \sum_{i=1}^{m} \lambda_i \xi_i,</mrow>
+            </md>
+            we must have
+            <md>
+                <mrow>\sum_{i,j}^{1, \dots, m} \lambda_i \alpha_{ij} \xi_j \equiv K \sum_{j=1}^{m} \lambda_j \xi_j</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\sum_{i=1}^{m} \lambda_i \alpha_{ij} = K \lambda_j \qquad (j = 1, \dots, m).</mrow>
+            </md>
+            <!-- page 222 (PDF 238) -->
+            Hence <m>K</m> must be a root of the <em>characteristic equation</em>
+            <md>
+                <mrow>\Delta(K) \equiv \begin{vmatrix} \alpha_{11} - K \amp \alpha_{12} \amp \dots\, \alpha_{1m} \\ \alpha_{21} \amp \alpha_{22} - K \amp \dots\, \alpha_{2m} \\ \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \\ \alpha_{m1} \amp \alpha_{m2} \amp \dots\, \alpha_{mm} - K \end{vmatrix} = 0.</mrow>
+            </md>
+            Corresponding to each root <m>K</m>, we may determine at least one set of
+            solutions <m>\lambda_i</m> of the above linear equations and hence one invariant
+            function <m>\eta</m>.
+        </p>
+        <p>
+            <!-- As printed: the parenthesis opened at "(not necessarily" closes after "multiplies by)" -->
+            If <m>\Delta(K) = 0</m> has <m>m</m> distinct roots <m>K_1, K_2, \dots, K_m</m>
+            (not necessarily in the initial <m>GF[p^n]</m>, we reach <m>m</m> linear functions
+            <m>\eta_1, \eta_2, \dots, \eta_m</m>, which <m>S</m> multiplies by)
+            <m>K_1, K_2, \dots, K_m</m> respectively. These functions are linearly
+            independent with respect to the variables <m>\xi_i</m>. For, if constants
+            <m>\mu_i</m> exist such that
+            <md>
+                <mrow>\mu_1 \eta_1 + \mu_2 \eta_2 + \cdots + \mu_m \eta_m \equiv 0,</mrow>
+            </md>
+            we have on applying the substitutions <m>S, S^2, \dots, S^{m-1}</m> the further
+            identities
+            <md>
+                <mrow>K_1 \mu_1 \eta_1 + K_2 \mu_2 \eta_2 + \cdots + K_m \mu_m \eta_m \equiv 0,</mrow>
+                <mrow>K_1^2 \mu_1 \eta_1 + K_2^2 \mu_2 \eta_2 + \cdots + K_m^2 \mu_m \eta_m \equiv 0,</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>K_1^{m-1} \mu_1 \eta_1 + K_2^{m-1} \mu_2 \eta_2 + \cdots + K_m^{m-1} \mu_m \eta_m \equiv 0.</mrow>
+            </md>
+            But the determinant
+            <md>
+                <mrow>\begin{vmatrix} 1 \amp 1 \amp \dots\, 1 \\ K_1 \amp K_2 \amp \dots\, K_m \\ \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \\ K_1^{m-1} \amp K_2^{m-1} \amp \dots\, K_m^{m-1} \end{vmatrix} \equiv \prod_{i \lt j}^{i, j = 1 \dots m} (K_i - K_j) \neq 0.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\mu_1 = \mu_2 = \cdots = \mu_m = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Introducing the linear functions <m>\eta_i</m> as new indices in place of the
+            <m>\xi_i</m>, the substitution <m>S</m> takes the canonical form
+            <md>
+                <mrow>S'\colon \qquad \eta'_i = K_i \eta_i \qquad (i = 1, \dots, m).</mrow>
+            </md>
+            If we take in place of <m>\eta_1</m> a suitable multiple of <m>\eta_1</m>, we
+            may suppose the reduction of <m>S</m> to <m>S'</m> to be accomplished by a
+            transformation of indices of determinant unity.
+        </p>
+        <p>
+            Suppose, however, that the roots of <m>\Delta(K) = 0</m> are not all distinct.
+            Let
+            <!-- page 223 (PDF 239) -->
+            <md>
+                <mrow>\Delta(K) \equiv [F_k(K)]^{\alpha} [F_l(K)]^{\beta} \dots \qquad (k \alpha + l \beta + \cdots \equiv m)</mrow>
+            </md>
+            where <m>F_k(K)</m>, <m>F_l(K), \dots</m> are the distinct factors of
+            <m>\Delta(K)</m> which belong to and are irreducible in the <m>GF[p^n]</m>.
+            Designate the roots of <m>F_k(K) = 0</m>, and of <m>F_l(L) = 0</m>, etc., by the
+            notations
+            <md>
+                <mrow>K_0, \quad K_1 \equiv K_0^{p^n}, \quad K_2 \equiv K_0^{p^{2n}}, \dots, K_{k-1} \equiv K_0^{p^{n(k-1)}};</mrow>
+                <mrow>L_0, \quad L_1 \equiv L_0^{p^n}, \quad L_2 \equiv L_0^{p^{2n}}, \dots, L_{l-1} \equiv L_0^{p^{n(l-1)}}; \dots</mrow>
+            </md>
+        </p>
+        <!-- Original: Theorem (§ 214) -->
+        <theorem xml:id="ch15-thm-214">
+            <statement>
+                <p>
+                    By a suitable transformation of indices, <m>S</m> can be reduced to a
+                    canonical form of the following type:
+                    <md>
+                        <mrow>\eta'_{i1} \amp = K_i \eta_{i1}, \amp \eta'_{ij} \amp = K_i (\eta_{ij} + \eta_{i\,j-1}) \amp \amp (j = 2, \dots, a_1)</mrow>
+                        <mrow>\eta'_{i\,a_1+1} \amp = K_i \eta_{i\,a_1+1}, \amp \eta'_{i\,a_1+j} \amp = K_i (\eta_{i\,a_1+j} + \eta_{i\,a_1+j-1}) \amp \amp (j = 2, \dots, a_2)</mrow>
+                        <mrow>\eta'_{i\,a_2+a_1+1} \amp = K_i \eta_{i\,a_2+a_1+1}, \amp \eta'_{i\,a_2+a_1+j} \amp = K_i (\eta_{i\,a_2+a_1+j} + \eta_{i\,a_2+a_1+j-1}) \amp \amp (j = 2, \dots, a_3)</mrow>
+                        <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
+                        <mrow>\amp \amp \amp (i = 0, 1, \dots, k - 1) \amp \amp</mrow>
+                        <mrow>\zeta'_{i1} \amp = L_i \zeta_{i1}, \amp \zeta'_{ij} \amp = L_i (\zeta_{ij} + \zeta_{i\,j-1}) \amp \amp (j = 2, \dots, b_1)</mrow>
+                        <mrow>\zeta'_{i\,b_1+1} \amp = L_i \zeta_{i\,b_1+1}, \amp \zeta'_{i\,b_1+j} \amp = L_i (\zeta_{i\,b_1+j} + \zeta_{i\,b_1+j-1}) \amp \amp (j = 2, \dots, b_2)</mrow>
+                        <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
+                        <mrow>\amp \amp \amp (i = 0, 1, \dots, l - 1) \amp \amp</mrow>
+                        <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
+                    </md>
+                    where <m>a_1 + a_2 + a_3 + \cdots = \alpha</m>,
+                    <m>b_1 + b_2 + \cdots = \beta, \dots</m>; and where the indices have the
+                    properties:
+                    <ol marker="1)">
+                        <li xml:id="ch15-property-1">
+                            The indices <m>\eta_{0s}</m> <m>(s = 1, \dots, \alpha)</m> are
+                            linear homogeneous functions of the initial indices <m>\xi_i</m>
+                            having as coefficients polynomials in <m>K_0</m> with coefficients
+                            in the <m>GF[p^n]</m>;
+                        </li>
+                        <li xml:id="ch15-property-2">
+                            The indices <m>\eta_{is}</m> are conjugate to the
+                            <m>\eta_{0s}</m>, being obtained by replacing <m>K_0</m> by
+                            <m>K_i</m> in the coefficients of <m>\eta_{0s}</m>;
+                        </li>
+                        <li xml:id="ch15-property-3">
+                            The indices <m>\zeta_{0s}</m> <m>(s = 1, \dots, \beta)</m> are
+                            linear homogeneous functions of the indices <m>\xi_i</m> whose
+                            coefficients are polynomials in <m>L_0</m> with coefficients in
+                            the <m>GF[p^n]</m>;
+                        </li>
+                        <li xml:id="ch15-property-4">
+                            The indices <m>\zeta_{is}</m> are obtained from the
+                            <m>\zeta_{0s}</m> by replacing <m>L_0</m> by <m>L_i</m>; etc.
+                        </li>
+                        <li xml:id="ch15-property-5">
+                            The <m>k \alpha</m> indices <m>\eta_{is}</m>
+                            <m>(i = 0, 1, \dots, k - 1;\ s = 1, \dots, \alpha)</m> may be
+                            replaced by <m>k \alpha</m> linear homogeneous functions
+                            <m>y_{is}</m> of the initial indices <m>\xi_i</m> with
+                            coefficients in the <m>GF[p^n]</m>, such that <m>S</m> replaces
+                            each <m>y_{is}</m> by a linear homogeneous function of the
+                            <m>y_{is}</m> with coefficients in the <m>GF[p^n]</m>;
+                        </li>
+                        <li xml:id="ch15-property-6">
+                            The <m>l \beta</m> indices <m>\zeta_{is}</m> may be replaced by an
+                            equal number of linear homogeneous functions <m>z_{is}</m> of the
+                            <m>\xi_i</m> with coefficients in the <m>GF[p^n]</m>, such that
+                            <m>S</m> replaces each by a linear homogeneous function of the
+                            <m>z_{is}</m> with coefficients in the field; etc.
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- page 224 (PDF 240) -->
+            For the case <m>\alpha = \beta = \cdots = 1</m>, we obtained above the canonical
+            form
+            <md>
+                <mrow>\eta'_{i1} \amp = K_i \eta_{i1} \amp \amp (i = 0, 1, \dots, k - 1)</mrow>
+                <mrow>\zeta'_{i1} \amp = L_i \zeta_{i1} \amp \amp (i = 0, 1, \dots, l - 1)</mrow>
+            </md>
+            where <m>\eta_{01} = f(\xi_1, \dots, \xi_m; K_0)</m> and
+            <m>\eta_{i1} = f(\xi_1, \dots, \xi_m; K_i)</m>, and, similarly,
+            <m>\zeta_{i1}</m> are conjugate with <m>\zeta_{01}</m>. The new indices
+            therefore have the properties
+            <xref ref="ch15-property-1" text="custom">1)</xref><mdash/><xref ref="ch15-property-4" text="custom">4)</xref>.
+        </p>
+        <p>
+            We will prove the general theorem by induction, supposing it true for every
+            substitution belonging to the <m>GF[p^n]</m> whose characteristic determinant
+            has no irreducible factors other than <m>F_k(K)</m>, <m>F_l(K), \dots</m>, and
+            has these to a degree at most <m>\alpha - 1</m>, <m>\beta, \dots</m>
+            respectively. We will prove that the theorem is true for any substitution
+            <m>S</m> for which these factors occur to the degree <m>\alpha</m>,
+            <m>\beta, \dots</m> respectively, where <m>\alpha \gt 1</m>.
+        </p>
+        <p>
+            <!-- As printed: "K_0, K_0, ..., K_{k-1}", the second K_0 where K_1 would be expected; confirmed on a zoom -->
+            Corresponding to the distinct roots <m>K_0, K_1, \dots, K_{k-1}</m> of
+            <m>F_k(K) = 0</m>, we obtain as above a set of linearly independent conjugate
+            functions <m>\lambda_0, \lambda_1, \dots, \lambda_{k-1}</m> which <m>S</m>
+            multiplies by <m>K_0, K_0, \dots, K_{k-1}</m> respectively. We may introduce
+            these in place of an equal number of the original indices, e. g.,
+            <m>\xi_{m-k+1}, \dots, \xi_m</m>. The substitution <m>S</m> then takes the form
+            <md>
+                <mrow>S' \quad \left\{ \begin{array}{ll} \lambda'_i = K_i \lambda_i \amp \qquad (i = 0, 1, \dots, k - 1) \\ \xi'_i = \sum\limits_{j=1}^{m} \beta_{ij} \xi_j + \sum\limits_{j=0}^{k-1} \gamma_{ij} \lambda_j \amp \qquad (i = 1, 2, \dots, m - k). \end{array} \right.</mrow>
+            </md>
+        </p>
+        <!-- Original: unnumbered claim set in italics, page 224 -->
+        <claim xml:id="ch15-claim-coefficients-field">
+            <statement>
+                <p>
+                    The coefficients <m>\beta_{ij}</m> belong to the <m>GF[p^n]</m>.
+                </p>
+            </statement>
+        </claim>
+        <p>
+            Indeed, we may set
+            <md>
+                <mrow>\lambda_i \equiv X_0 + K_i X_1 + K_i^2 X_2 + \cdots + K_i^{k-1} X_{k-1},</mrow>
+                <mrow>(i = 0, 1, \dots, k - 1)</mrow>
+            </md>
+            where the <m>X_i</m> are linear functions of the <m>\xi_i</m> with coefficients
+            in the <m>GF[p^n]</m>. Since the <m>\lambda_i</m> are linearly independent, the
+            <m>X_i</m> must be linearly independent functions of the <m>\xi_i</m>. Since
+            <md>
+                <mrow>| K_i^j | \equiv \prod_{r \lt s}^{0, \dots, k-1} (K_r - K_s) \neq 0,</mrow>
+            </md>
+            the <m>X_j</m> can be expressed as linear functions of the <m>\lambda_i</m>.
+            Taking the <m>X_j</m> as new indices in place of the <m>\lambda_i</m>,
+            <m>S'</m> takes the form <m>S''</m>, a substitution on the indices <m>X_j</m> and
+            <m>\xi_i</m> with coefficients in the <m>GF[p^n]</m>. But <m>S''</m> replaces
+            <m>\xi_i</m> by
+            <md>
+                <mrow>\sum_{j=1}^{m-k} \beta_{ij} \xi_j + \sum_{j=0}^{k-1} \delta_{ij} X_j</mrow>
+            </md>
+            for <m>i = 1, \dots, m - k</m>. Since these functions belong to the field for
+            arbitrary <m>\xi_j</m> and <m>X_j</m>, the coefficients <m>\beta_{ij}</m>,
+            <m>\delta_{ij}</m> must belong to the field.
+        </p>
+        <p>
+            <!-- page 225 (PDF 241) -->
+            Since the determinant of a linear substitution is not altered by a linear
+            transformation of indices (§ 101<!-- XREF: ch6, § 101 -->), the determinant of
+            <m>S'</m> equals the determinant of <m>S</m>:
+            <md>
+                <mrow>K_0 K_1 \dots K_{k-1} \cdot | \beta_{ij} | = D.</mrow>
+            </md>
+            We may, therefore, consider the following substitution in the <m>GF[p^n]</m>:
+            <md>
+                <mrow>S_1\colon \quad \xi'_i = \sum_{j=1}^{m-k} \beta_{ij} \xi_j \qquad (i = 1, \dots, m - k)</mrow>
+            </md>
+            of determinant <m>\neq 0</m>. Also, the characteristic determinant
+            <m>\Delta(K)</m> of <m>S</m> equals that of the transformed substitution
+            <m>S'</m>, viz.:
+            <md>
+                <mrow>\Delta(K) = \prod_{i=0}^{k-1} (K - K_i) \begin{vmatrix} \beta_{11} - K \amp \beta_{12} \amp \dots \\ \beta_{21} \amp \beta_{22} - K \amp \dots \\ \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \end{vmatrix}.</mrow>
+            </md>
+            Hence, the characteristic determinant of <m>S_1</m> is
+            <!-- As printed: "[F_k(K)^{α-1}" with no closing bracket -->
+            <md>
+                <mrow>\frac{\Delta(K)}{F_k(K)} \equiv [F_k(K)^{\alpha-1} [F_l(K)]^{\beta} \dots</mrow>
+            </md>
+            Hence, by hypothesis, <m>S_1</m> can be reduced to a canonical form of the above
+            type. Applying the same transformation of indices to <m>S'</m>, it takes the form
+            <m>\overline{S}</m>:
+            <!-- As printed: the first line "λ_i = K_i λ_i" has no prime on the left-hand λ_i -->
+            <!-- In the ζ'_{0j} line the last term prints "Σ α'_{ji} λ" followed by a damaged glyph; read as λ_i, as in the other lines -->
+            <md>
+                <mrow>\amp \amp \lambda_i \amp = K_i \lambda_i \amp \amp (i = 0, \dots, k - 1)</mrow>
+                <mrow>\eta'_{01} \amp = K_0 \eta_{01} + \sum_{i=0}^{k-1} \alpha_{1i} \lambda_i, \amp \eta'_{0j} \amp = K_0 (\eta_{0j} + \eta_{0\,j-1}) + \sum_{i=0}^{k-1} \alpha_{ji} \lambda_i \amp \amp (j = 2, \dots, a_1)</mrow>
+                <mrow>\eta'_{0\,a_1+1} \amp = K_0 \eta_{0\,a_1+1} + \Sigma \beta_{1i} \lambda_i, \amp \eta'_{0\,a_1+j} \amp = K_0 (\eta_{0\,a_1+j} + \eta_{0\,a_1+j-1}) + \Sigma \beta_{ji} \lambda_i \amp \amp (j = 2, \dots, a_2)</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\zeta'_{01} \amp = L_0 \zeta_{01} + \Sigma \alpha'_{1i} \lambda_i, \amp \zeta'_{0j} \amp = L_0 (\zeta_{0j} + \zeta_{0\,j-1}) + \Sigma \alpha'_{ji} \lambda_i \amp \amp (j = 2, \dots, b_1)</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+            the expression for <m>\eta'_{is}</m> being derived from that for
+            <m>\eta'_{0s}</m> by replacing <m>K_0</m> by <m>K_i</m>; the expression for
+            <m>\zeta'_{is}</m> from <m>\zeta'_{0s}</m> upon replacing <m>L_0</m> by
+            <m>L_i</m>, etc.
+        </p>
+        <p>
+            To simplify the form of <m>\overline{S}</m>, introduce as new indices
+            <md>
+                <mrow>Y_{0s} \amp \equiv \eta_{0s} + \sum_{i=0}^{k-1} A_{si} \lambda_i \amp \amp (s = 1, \dots, \alpha),</mrow>
+                <mrow>Z_{0s} \amp \equiv \zeta_{0s} + \sum_{i=0}^{k-1} B_{si} \lambda_i \amp \amp (s = 1, \dots, \beta), \dots,</mrow>
+            </md>
+            <!-- The page prints a mark after Y_{01} that sits like a period (a comma with its tail lost); read as a comma -->
+            and their conjugate functions <m>Y_{is}</m>, <m>Z_{is}, \dots</m> Then
+            <m>\overline{S}</m> replaces <m>Y_{01}</m>, <m>Y_{02}</m>, <m>Y_{03}</m> by
+            <!-- page 226 (PDF 242) -->
+            <md>
+                <mrow>K_0 Y_{01} + \alpha_{10} \lambda_0 + \sum_{i=1}^{k-1} [\alpha_{1i} + (K_i - K_0) A_{1i}] \lambda_i,</mrow>
+                <mrow>K_0 (Y_{02} + Y_{01}) + \sum_{i=0}^{k-1} [\alpha_{2i} - K_0 A_{1i} + (K_i - K_0) A_{2i}] \lambda_i,</mrow>
+                <mrow>K_0 (Y_{03} + Y_{02}) + \sum_{i=0}^{k-1} [\alpha_{3i} - K_0 A_{2i} + (K_i - K_0) A_{3i}] \lambda_i,</mrow>
+            </md>
+            respectively. By choice of the <m>A_{ji}</m>, we can make the terms in brackets
+            all zero; those of the first sum by choice of <m>A_{11}, \dots, A_{1\,k-1}</m>,
+            those of the second by choice of <m>A_{10}, A_{21}, \dots, A_{2\,k-1}</m>, those
+            of the third by choice of <m>A_{20}, A_{31}, \dots, A_{3\,k-1}</m>. A like result
+            holds for the remaining <m>Y_{0s}</m> <m>(s = 1, \dots, \alpha)</m>.
+        </p>
+        <p>
+            <m>\overline{S}</m> replaces <m>Z_{01}, Z_{02}, \dots</m> by respectively
+            <!-- As printed: the bracket opened before α'_{2i} closes with a parenthesis after B_{2i} -->
+            <md>
+                <mrow>L_0 Z_{01} + \sum_{i=0}^{k-1} [\alpha'_{1i} + (K_i - L_0) B_{1i}] \lambda_i,</mrow>
+                <mrow>L_0 (Z_{02} + Z_{01}) + \sum_{i=0}^{k-1} [\alpha'_{2i} - L_0 B_{1i} + (K_i - L_0) B_{2i}) \lambda_i, \dots</mrow>
+            </md>
+            Since <m>K_i - L_0 \neq 0</m>, the coefficients of <m>\lambda_i</m> may be made to
+            vanish by choice of the <m>B_{1i}</m>. Hence, <m>\overline{S}</m> takes the form
+            <m>S_2</m>:
+            <!-- As printed: capital Ψ(K_i) in the second line, where the text below has ψ(K_i) -->
+            <md>
+                <mrow>\amp \amp \lambda'_i \amp = K_i \lambda_i, \amp \amp</mrow>
+                <mrow>Y'_{i1} \amp = K_i Y_{i1} + \varphi(K_i) \cdot \lambda_i, \amp Y'_{ij} \amp = K_i (Y_{ij} + Y_{i\,j-1}) \amp \amp (j = 2, \dots, a_1)</mrow>
+                <mrow>Y'_{i\,a_1+1} \amp = K_i Y_{i\,a_1+1} + \Psi(K_i) \cdot \lambda_i, \amp Y'_{i\,a_1+j} \amp = K_i (Y_{i\,a_1+j} + Y_{i\,a_1+j-1}) \amp \amp</mrow>
+                <mrow>\amp \amp \amp \amp \amp (j = 2, \dots, a_2)</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\amp \amp \amp (i = 0, 1, \dots, k - 1) \amp \amp</mrow>
+                <mrow>Z'_{i1} \amp = L_i Z_{i1}, \amp Z'_{ij} \amp = L_i (Z_{ij} + Z_{i\,j-1}) \amp \amp (j = 2, \dots, b_1)</mrow>
+                <mrow>Z'_{i\,b_1+1} \amp = L_i Z_{i\,b_1+1}, \amp Z'_{i\,b_1+j} \amp = L_i (Z_{i\,b_1+j} + Z_{i\,b_1+j-1}) \amp \amp</mrow>
+                <mrow>\amp \amp \amp \amp \amp (j = 2, \dots, b_2)</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\amp \amp \amp (i = 0, 1, \dots, l - 1) \amp \amp</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+        </p>
+        <p>
+            If the constants <m>\varphi(K_i)</m>, <m>\psi(K_i)</m>,
+            <m>\chi(K_i), \dots</m> are all zero, no further reduction is necessary. If any
+            two are not zero, as <m>\varphi</m> and <m>\psi</m>, suppose for definiteness
+            <!-- The page sets "=" above "<" (two bars over the sign); written \leqq here and below -->
+            that <m>a_1 \leqq a_2</m>, and introduce in place of
+            <m>Y_{i1}, \dots, Y_{i a_1}</m> the new indices
+            <md>
+                <mrow>\overline{Y}_{ij} \equiv Y_{ij} - \frac{\varphi}{\psi} Y_{i\,a_1+j}. \qquad (j = 1, \dots, a_1).</mrow>
+            </md>
+            <!-- page 227 (PDF 243) -->
+            The substitution <m>S_2</m> replaces <m>\overline{Y}_{i1}</m>,
+            <m>\overline{Y}_{ij}</m> <m>(j = 2, \dots, a_1)</m> by respectively
+            <md>
+                <mrow>K_i \overline{Y}_{i1}, \quad K_i (\overline{Y}_{ij} + \overline{Y}_{i\,j-1}) \qquad (j = 2, \dots, a_1).</mrow>
+            </md>
+            Hence, the introduction of the <m>\overline{Y}_{ij}</m> has the effect of setting
+            <m>\varphi = 0</m> in <m>S_2</m>. Proceeding similarly, we can suppose that
+            <m>\varphi, \psi, \chi, \dots</m> are all zero but one, say <m>\psi \neq 0</m>.
+            In the latter case, we set
+            <md>
+                <mrow>\psi(K_i) \cdot \lambda_i \equiv K_i y_{i\,a_1}</mrow>
+            </md>
+            and find for <m>S_2</m> the canonical form
+            <md>
+                <mrow>Y'_{i1} \amp = K_i Y_{i1}, \amp Y'_{ij} \amp = K_i (Y_{ij} + Y_{i\,j-1}), \amp \amp (j = 2, \dots, a_1)</mrow>
+                <mrow>y'_{i\,a_1} \amp = K_i y_{i\,a_1}, \amp Y'_{i\,a_1+1} \amp = K_i (Y_{i\,a_1+1} + y_{i\,a_1}), \amp \amp</mrow>
+                <mrow>\amp \amp Y'_{i\,a_1+j} \amp = K_i (Y_{i\,a_1+j} + Y_{i\,a_1+j-1}), \amp \amp</mrow>
+                <mrow>\amp \amp \amp \amp \amp (j = 2, \dots, a_2)</mrow>
+                <mrow>Y'_{i\,a_1+a_2+1} \amp = K_i Y_{i\,a_1+a_2+1}, \amp Y'_{i\,a_1+a_2+j} \amp = K_i (Y_{i\,a_1+a_2+j} + Y_{i\,a_1+a_2+j-1}), \amp \amp</mrow>
+                <mrow>\amp \amp \amp \amp \amp (j = 2, \dots, a_3)</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>Z'_{i1} \amp = L_i Z_{i1}, \amp Z'_{ij} \amp = L_i (Z_{ij} + Z_{i\,j-1}), \amp \amp (j = 2, \dots, b_1)</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+        </p>
+        <p>
+            In every case we reach a canonical form of the type given in the theorem, for
+            which the indices <m>Y_{is}</m> have the properties
+            <xref ref="ch15-property-1" text="custom">1)</xref> and
+            <xref ref="ch15-property-2" text="custom">2)</xref>. But the indices
+            <m>Z_{ij}</m> are linear functions of the <m>\xi_i</m> with coefficients which
+            certainly involve <m>L_i</m> and apparently<!-- Original: footnote 1) --><fn xml:id="ch15-fn-jordan-proof">By the considerations in the text, we may dispense with the difficult proof, analogous to that of Jordan, <pubtitle>Traité</pubtitle>, pp. 121<mdash/>122, that the <m>Z_{ij}</m> do not involve <m>K_i</m>, but the single imaginary <m>L_i</m>.</fn>
+            also <m>K_i</m>. If the <m>K_i</m> be involved, we proceed as follows. From the
+            canonical form actually reached, <m>S = Y S_1</m>, where <m>Y</m> is the partial
+            substitution on the indices <m>Y_{ij}</m>, not altering the indices
+            <m>Z_{ij}</m>, etc., while <m>S_1</m> does not involve the indices
+            <m>Y_{ij}</m>, but affects the <m>Z_{ij}</m>, etc. Setting
+            <!-- As printed: the sum has no "+ ... +" before its last term (compare the like sums on page 229) -->
+            <md>
+                <mrow>Y_{is} \equiv y_s + y'_s K_i + y''_s K_i^2 + y_s^{(k-1)} K_i^{k-1},</mrow>
+                <mrow>(s = 1, \dots, \alpha;\ i = 0, \dots, k - 1)</mrow>
+            </md>
+            where the <m>y</m>'s are linear functions of the <m>\xi_i</m> with coefficients in
+            the <m>GF[p^n]</m>, we can evidently introduce the <m>y</m>'s as new indices in
+            place of the <m>Y_{is}</m>, so that <m>Y</m> takes the form of a substitution
+            belonging to the <m>GF[p^n]</m> and affecting only <m>k \alpha</m> indices.
+            Likewise, by introducing in place of the <m>Z_{ij}</m>, etc., an equal number of
+            linear functions <m>z_{ij}</m>, etc., belonging to the <m>GF[p^n]</m>, it is
+            possible to give to <m>S_1</m> the form of a substitution in the field and
+            affecting only <m>m - k \alpha</m> indices. Its characteristic determinant is
+            <m>[F_l(K)]^{\beta} \dots</m> Hence, by the hypothesis made for the induction,
+            <m>S_1</m> can be reduced by a linear transformation <m>T</m> to a canonical form
+            <!-- page 228 (PDF 244) -->
+            <!-- As printed: "ζ'_{ij} = L_i(ζ_{i1} + ζ_{i j-1})", with ζ_{i1} where ζ_{ij} would be expected; confirmed on a zoom -->
+            <md>
+                <mrow>\zeta'_{i1} = L_i \zeta_{i1}, \quad \zeta'_{ij} = L_i (\zeta_{i1} + \zeta_{i\,j-1}), \qquad (j = 2, \dots, b_1)</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+            where the <m>\zeta_{ij}</m> are linear functions of the <m>\xi_i</m> with
+            coefficients involving the imaginary <m>L_i</m> only. As the transformation
+            <m>T</m> does not alter the indices which <m>Y</m> affects, we obtain the desired
+            canonical form.
+        </p>
+    </section>
+
+    <!-- Original: § 215 -->
+    <section xml:id="ch15-art-215">
+        <title/>
+        <p>
+            Consider as an example the substitution in the <m>GF[p^n]</m>, <m>p^n</m> of the
+            form <m>4l - 1</m>,
+            <md>
+                <mrow>S\colon \quad \xi'_1 = - 2 \xi_2 - \xi_4, \quad \xi'_2 = \xi_1, \quad \xi'_3 = \xi_2, \quad \xi'_4 = \xi_3,</mrow>
+            </md>
+            having the characteristic determinant
+            <md>
+                <mrow>\Delta(K) \equiv (K^2 + 1)^2,</mrow>
+            </md>
+            where <m>K^2 + 1</m> is irreducible in the field. A root of <m>i^2 = -1</m>
+            belongs to the <m>GF[p^{2n}]</m> but not to the <m>GF[p^n]</m>. The functions
+            which <m>S</m> multiplies by <m>i</m> and <m>-i</m> are readily found to be
+            respectively
+            <md>
+                <mrow>\lambda_1 \equiv - i x_1 + x_2 - i x_3 + x_4, \quad \lambda_2 \equiv i x_1 + x_2 + i x_3 + x_4.</mrow>
+            </md>
+            Introducing <m>\lambda_1</m>, <m>\lambda_2</m> in place of the indices
+            <m>x_2</m>, <m>x_3</m>, <m>S</m> takes the form
+            <md>
+                <mrow>x'_1 = x_4 - \lambda_1 - \lambda_2, \quad x'_4 = - x_1 + i/2\, \lambda_1 - i/2\, \lambda_2, \quad \lambda'_1 = i \lambda_1, \quad \lambda'_2 = - i \lambda_2.</mrow>
+            </md>
+            The partial substitution of determinant unity,
+            <md>
+                <mrow>x'_1 = x_4, \quad x'_4 = - x_1</mrow>
+            </md>
+            multiplies <m>y_1 \equiv x_1 - i x_4</m> by <m>i</m> and multiplies
+            <m>y_2 \equiv x_1 + i x_4</m> by <m>-i</m>. Introducing <m>y_1</m> and
+            <m>y_2</m> as new indices in place of <m>x_1</m> and <m>x_4</m>, <m>S</m> takes
+            the form
+            <md>
+                <mrow>y'_1 = i y_1 - \frac{1}{2} \lambda_1 - \frac{3}{2} \lambda_2, \quad y'_2 = - i y_2 - \frac{1}{2} \lambda_2 - \frac{3}{2} \lambda_1,</mrow>
+                <mrow>\lambda'_1 = i \lambda_1, \quad \lambda'_2 = - i \lambda_2.</mrow>
+            </md>
+            Introducing as new indices,
+            <md>
+                <mrow>\overline{\lambda}_1 \equiv i/2\, \lambda_1, \quad \overline{\lambda}_2 \equiv - i/2\, \lambda_2, \quad \overline{y}_1 \equiv y_1 + \frac{3i}{4} \lambda_2, \quad \overline{y}_2 \equiv y_2 - \frac{3i}{4} \lambda_1,</mrow>
+            </md>
+            <m>S</m> takes the canonical form
+            <md>
+                <mrow>\overline{\lambda}'_1 = i \overline{\lambda}_1, \quad \overline{y}'_1 = i (\overline{y}_1 + \overline{\lambda}_1), \quad \overline{\lambda}'_2 = - i \overline{\lambda}_2, \quad \overline{y}'_2 = - i (\overline{y}_2 + \overline{\lambda}_2),</mrow>
+            </md>
+            where <m>\overline{\lambda}_1</m> and <m>\overline{\lambda}_2</m> are conjugate
+            linear functions of <m>\xi_1</m>, <m>\xi_2</m>, <m>\xi_3</m>, <m>\xi_4</m>, and
+            likewise for <m>\overline{y}_1</m>, <m>\overline{y}_2</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 216 -->
+    <section xml:id="ch15-art-216">
+        <title/>
+        <!-- Original: Theorem (§ 216) -->
+        <theorem xml:id="ch15-thm-216">
+            <statement>
+                <p>
+                    Two linear homogeneous substitutions <m>S</m> and <m>T</m> in the
+                    <m>GF[p^n]</m> on the indices <m>\xi_1, \xi_2, \dots, \xi_m</m> have the
+                    same canonical form <m>C</m> if, and only if, <m>T</m> is the transformed
+                    of <m>S</m> by a linear homogeneous substitution <m>W</m> in the
+                    <m>GF[p^n]</m> on the same indices.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            If <m>T = W^{-1} S W</m>, then <m>S</m> can be reduced to <m>T</m> by the
+            introduction of new indices defined by the transformation <m>W</m> and therefore
+            <m>S</m> and <m>T</m> have the same canonical form.
+        </p>
+        <p>
+            <!-- page 229 (PDF 245) -->
+            <!-- "Let T' denote": the top bar of the T is faint on the page, so that it looks like I'; read as T' -->
+            Suppose, inversely, that two substitutions <m>S</m> and <m>T</m> in the
+            <m>GF[p^n]</m> on the indices <m>\xi_i</m> can be reduced to the same canonical
+            form by the respective transformations <m>S'</m> and <m>T'</m>. Let <m>T'</m>
+            denote the transformation from the indices <m>\xi_1, \dots, \xi_m</m> to the
+            indices <m>\eta_{is}</m>, <m>\zeta_{is}, \dots</m>, where
+            <md>
+                <mrow>\eta_{is} \amp \equiv Y_s + Y'_s K_i + Y''_s K_i^2 + \cdots + Y_s^{(k-1)} K_i^{k-1}</mrow>
+                <mrow>\amp \qquad (s = 1, \dots, \alpha;\ i = 0, 1, \dots, k - 1)</mrow>
+                <mrow>\zeta_{is} \amp \equiv Z_s + Z'_s L_i + Z''_s L_i^2 + \cdots + Z_s^{(l-1)} L_i^{l-1}</mrow>
+                <mrow>\amp \qquad (s = 1, \dots, \beta;\ i = 0, 1, \dots, l - 1),</mrow>
+            </md>
+            <m>Y_s, Y'_s, \dots, Z_s, Z'_s, \dots</m> being linearly independent linear
+            functions of the <m>\xi_i</m> with coefficients in the <m>GF[p^n]</m>. Denote by
+            <m>\tau</m> the transformation of indices from <m>\eta_{is}, \zeta_{is}, \dots</m>
+            to <m>Y_s, Y'_s, \dots, Z_s, \dots</m> By hypothesis, <m>T'</m> transforms
+            <m>T</m> into the canonical form <m>C</m>. Let <m>\tau</m> transform <m>C</m> into
+            <m>C_{\tau}</m>. Then <m>T' \tau</m> is a substitution in the <m>GF[p^n]</m>
+            which transforms <m>T</m> into <m>C_{\tau}</m>, likewise in the <m>GF[p^n]</m>.
+            Similarly, let <m>S'</m> denote the transformation from the indices
+            <m>\xi_1, \dots, \xi_m</m> to the indices
+            <m>\overline{\eta}_{is}, \overline{\zeta}_{is}, \dots</m>, where
+            <md>
+                <mrow>\overline{\eta}_{is} \equiv \overline{Y}_s + \overline{Y}'_s K_i + \cdots, \quad \overline{\zeta}_{is} \equiv \overline{Z}_s + \overline{Z}'_s L_i + \cdots, \quad \cdots</mrow>
+            </md>
+            Denote by <m>\sigma</m> the transformation of indices from
+            <m>\overline{\eta}_{is}, \overline{\zeta}_{is}, \dots</m> to
+            <m>\overline{Y}_s, \dots, \overline{Z}_s, \dots</m> By hypothesis, <m>S'</m>
+            transforms <m>S</m> into the canonical form <m>\overline{C}</m>, which in the same
+            substitution on the indices <m>\overline{\eta}_{is}, \overline{\zeta}_{is}, \dots</m>
+            that <m>C</m> is on the indices <m>\eta_{is}, \zeta_{is}, \dots</m> Let
+            <m>\sigma</m> transform <m>\overline{C}</m> into <m>\overline{C}_{\sigma}</m>.
+            Then, if <m>R</m> be the substitution in the <m>GF[p^n]</m> which transforms
+            <m>Y_s, \dots, Z_s, \dots</m> into <m>\overline{Y}_s, \dots, \overline{Z}_s, \dots</m>
+            respectively, then
+            <md>
+                <mrow>\overline{C}_{\sigma} = R^{-1} C_{\tau} R.</mrow>
+            </md>
+            It follows that the product <m>T' \tau R (S' \sigma)^{-1}</m> is a substitution
+            on the indices <m>\xi_i</m> with coefficients in the <m>GF[p^n]</m> which
+            transforms <m>T</m> into <m>S</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 217 -->
+    <section xml:id="ch15-art-217">
+        <title/>
+        <!-- The page prints "§§ 217—220." centred, and below it this italic heading, above "217."; it covers §§ 217-220, so it is set as the first paragraph of § 217 -->
+        <p>
+            <xref ref="ch15-art-217" text="custom">§§ 217</xref><mdash/><xref ref="ch15-art-220" text="custom">220</xref>.
+            <em>Substitutions commutative with a given linear substitution</em><!-- Original: footnote 1) --><fn xml:id="ch15-fn-commutative">
+            <pubtitle>Amer. Journ.</pubtitle>, vol. 22, pp. 121<mdash/>137; <pubtitle>Proceed. Lond. Math. Soc.</pubtitle>, vol. 32, pp. 165<mdash/>170.</fn>.
+        </p>
+        <p>
+            Let the given linear homogeneous substitution <m>S</m> on <m>m</m> indices
+            <m>\xi_i</m> with coefficients in the <m>GF[p^n]</m> be brought to its canonical
+            form <m>S_1</m>. For definiteness, suppose there are three sets of new indices,
+            <md>
+                <mrow>\eta_{ij}\ (i = 0, 1, \dots, k - 1;\ j = 1, \dots, \alpha); \quad \amp \zeta_{ij}\ (i = 0, \dots, l - 1;\ j = 1, \dots, \beta);</mrow>
+                <mrow>\amp \psi_{ij}\ (i = 0, \dots, q - 1;\ j = 1, \dots, \gamma);</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\alpha \equiv a_1 + a_2 + \cdots + a_{r+1}, \quad \beta \equiv b_1 + b_2 + \cdots + b_{s+1}, \quad \gamma \equiv c_1 + c_2 + \cdots + c_{t+1}.</mrow>
+            </md>
+            <!-- page 230 (PDF 246) -->
+            In order to express more compactly the canonical form <m>S_1</m>, we let
+            <m>a</m>, <m>b</m>, <m>c</m> denote an arbitrary one of the respective sets of
+            integers
+            <!-- Original: labels a), b), c) -->
+            <md>
+                <mrow xml:id="ch15-set-a">1, \ a_1 + 1, \ a_1 + a_2 + 1, \dots, \ a_1 + a_2 + \cdots + a_r + 1; \tag{a}</mrow>
+                <mrow xml:id="ch15-set-b">1, \ b_1 + 1, \ b_1 + b_2 + 1, \dots, \ b_1 + b_2 + \cdots + b_s + 1; \tag{b}</mrow>
+                <mrow xml:id="ch15-set-c">1, \ c_1 + 1, \ c_1 + c_2 + 1, \dots, \ c_1 + c_2 + \cdots + c_t + 1. \tag{c}</mrow>
+            </md>
+            Also let <m>A</m> denote any integer <m>\leqq \alpha</m> not an <m>a</m>,
+            <m>B</m> any integer <m>\leqq \beta</m> not a <m>b</m>, <m>C</m> any integer
+            <m>\leqq \gamma</m> not a <m>c</m>. The canonical form <m>S_1</m> may now be
+            written as follows:
+            <!-- As printed: "ψ'_{iC} = Q_i ψ_{cC} + ...", with ψ_{cC} where ψ_{iC} would be expected; confirmed on a zoom -->
+            <md>
+                <mrow>\eta'_{ia} \amp = K_i \eta_{ia}, \amp \eta'_{iA} \amp = K_i \eta_{iA} + K_i \eta_{i\,A-1} \amp \amp (i = 0, 1, \dots, k - 1)</mrow>
+                <mrow>\zeta'_{ib} \amp = L_i \zeta_{ib}, \amp \zeta'_{iB} \amp = L_i \zeta_{iB} + L_i \zeta_{i\,B-1} \amp \amp (i = 0, 1, \dots, l - 1)</mrow>
+                <mrow>\psi'_{ic} \amp = Q_i \psi_{ic}, \amp \psi'_{iC} \amp = Q_i \psi_{cC} + Q_i \psi_{i\,C-1} \amp \amp (i = 0, 1, \dots, q - 1).</mrow>
+            </md>
+        </p>
+        <p>
+            An arbitrary linear homogeneous substitution <m>T_1</m> on these indices replaces
+            <m>\eta_{ij}</m> by a linear function
+            <!-- Original: 233) -->
+            <md>
+                <mrow xml:id="ch15-eq-233" number="yes">\Sigma D_{\varkappa u}^{ij} \eta_{\varkappa u} + \Sigma E_{\lambda v}^{ij} \zeta_{\lambda v} + \Sigma F_{\mu w}^{ij} \psi_{\mu w},</mrow>
+            </md>
+            where (as henceforth) the summation indices have the series of values
+            <md>
+                <mrow>\varkappa \amp = 0, 1, \dots, k - 1; \amp \lambda \amp = 0, 1, \dots, l - 1; \amp \mu \amp = 0, 1, \dots, q - 1;</mrow>
+                <mrow>u \amp = 1, \dots, \alpha; \amp v \amp = 1, \dots, \beta; \amp w \amp = 1, \dots, \gamma.</mrow>
+            </md>
+        </p>
+        <!-- Original: unnumbered claim set in italics, page 230 -->
+        <claim xml:id="ch15-claim-commutative-eta">
+            <statement>
+                <p>
+                    In order that <m>T_1</m> be commutative with <m>S_1</m> it is necessary
+                    that <xref ref="ch15-eq-233" text="custom">233)</xref> involve only the
+                    indices <m>\eta_{iu}</m> <m>(u = 1, \dots, \alpha)</m>.
+                </p>
+            </statement>
+        </claim>
+        <p>
+            Equating the functions by which <m>T_1 S_1</m> and <m>S_1 T_1</m> replace
+            <m>\eta_{ia}</m>, we get
+            <md>
+                <mrow>\amp K_i (\Sigma D_{\varkappa u}^{ia} \eta_{\varkappa u} + \Sigma E_{\lambda v}^{ia} \zeta_{\lambda v} + \Sigma F_{\mu w}^{ia} \psi_{\mu w})</mrow>
+                <mrow>\amp \equiv \Sigma D_{\varkappa u}^{ia} K_{\varkappa} \eta_{\varkappa u} + \Sigma E_{\lambda v}^{ia} L_{\lambda} \zeta_{\lambda v} + \Sigma F_{\mu w}^{ia} Q_{\mu} \psi_{\mu w}</mrow>
+                <mrow>\amp \quad + \sum_{\varkappa, A} D_{\varkappa A}^{ia} K_{\varkappa} \eta_{\varkappa\, A-1} + \sum_{\lambda, B} E_{\lambda B}^{ia} L_{\lambda} \zeta_{\lambda\, B-1} + \sum_{\mu, C} F_{\mu C}^{ia} Q_{\mu} \psi_{\mu\, C-1}.</mrow>
+            </md>
+            Equating the coefficients of the <m>\eta</m>'s and <m>\zeta</m>'s in this
+            identity, we get
+            <md>
+                <mrow>K_i D_{\varkappa u}^{ia} \amp = K_{\varkappa} D_{\varkappa u}^{ia} \amp \amp (u \neq A - 1)</mrow>
+                <mrow>K_i D_{\varkappa\, A-1}^{ia} \amp = K_{\varkappa} D_{\varkappa\, A-1}^{ia} + K_{\varkappa} D_{\varkappa A}^{ia} \amp \amp</mrow>
+                <mrow>K_i E_{\lambda v}^{ia} \amp = L_{\lambda} E_{\lambda v}^{ia} \amp \amp (v \neq B - 1)</mrow>
+                <mrow>K_i E_{\lambda\, B-1}^{ia} \amp = L_{\lambda} E_{\lambda\, B-1}^{ia} + L_{\lambda} E_{\lambda B}^{ia}. \amp \amp</mrow>
+            </md>
+        </p>
+        <p>
+            Since <m>K_i \neq L_{\lambda}</m>, the third equation gives
+            <m>E_{\lambda\, b-1}^{ia} = 0</m>, where <m>b</m> is any integer <m>\gt 1</m> of
+            the set <xref ref="ch15-set-b" text="custom">b)</xref>. If <m>b - 1</m> is a
+            <m>B</m>, the fourth equation gives <m>E_{\lambda\, b-2}^{ia} = 0</m>. In the
+            contrary case, <m>b - 2 \neq B - 1</m>, and the third equation gives
+            <m>E_{\lambda\, b-2}^{ia} = 0</m>. Similarly, according as <m>b - 2</m> is or is
+            not a <m>B</m>, the fourth or third equation gives
+            <m>E_{\lambda\, b-3}^{ia} = 0</m>. Proceeding in this manner, we find that every
+            <m>E_{\lambda v}^{ia} = 0</m>
+            <m>(\lambda = 0, \dots, l - 1;\ v = 1, \dots, \beta)</m>.
+        </p>
+        <p>
+            <!-- page 231 (PDF 247) -->
+            By a similar argument, the first and second equations give
+            <md>
+                <mrow>D_{\varkappa u}^{ia} = 0 \quad (\varkappa \neq i,\ u = 1, \dots, \alpha), \qquad D_{iA}^{ia} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Equating the coefficients of the <m>\psi</m>'s in the above identity, we find
+            analogously that every <m>F_{\mu w}^{ia} = 0</m>. Hence <m>T_1</m> replaces
+            <m>\eta_{ia}</m> by
+            <md>
+                <mrow>\sum_{a'} D_{ia'}^{ia} \eta_{ia'} \qquad (a' = 1, \ a_1 + 1, \ a_1 + a_2 + 1, \dots).</mrow>
+            </md>
+        </p>
+        <p>
+            Consider any <m>a</m> such that <m>a + 1</m> is an <m>A</m> and equate the
+            functions by which <m>T_1 S_1</m> and <m>S_1 T_1</m> replace
+            <m>\eta_{i\,a+1}</m>. Among the relations occur
+            <md>
+                <mrow>\left\{ \begin{array}{lr} K_i D_{\varkappa u}^{i\,a+1} = K_{\varkappa} D_{\varkappa u}^{i\,a+1} \amp \qquad (\varkappa \neq i,\ u \neq A - 1) \\ K_i D_{\varkappa\, A-1}^{i\,a+1} = K_{\varkappa} D_{\varkappa\, A-1}^{i\,a+1} + K_{\varkappa} D_{\varkappa A}^{i\,a+1} \amp \qquad (\varkappa \neq i) \end{array} \right.</mrow>
+                <mrow>\left\{ \begin{array}{lr} K_i E_{\lambda v}^{i\,a+1} = L_{\lambda} E_{\lambda v}^{i\,a+1} \amp \qquad (v \neq B - 1) \\ K_i E_{\lambda\, B-1}^{i\,a+1} = L_{\lambda} E_{\lambda\, B-1}^{i\,a+1} + L_{\lambda} E_{\lambda B}^{i\,a+1} \amp \end{array} \right.</mrow>
+                <mrow>\left\{ \begin{array}{lr} K_i F_{\mu w}^{i\,a+1} = Q_{\mu} F_{\mu w}^{i\,a+1} \amp \qquad (w \neq C - 1) \\ K_i F_{\mu\, C-1}^{i\,a+1} = Q_{\mu} F_{\mu\, C-1}^{i\,a+1} + Q_{\mu} F_{\mu C}^{i\,a+1}. \amp \end{array} \right.</mrow>
+            </md>
+            From these three pairs of equations we find (as above) respectively
+            <md>
+                <mrow>D_{\varkappa u}^{i\,a+1} = 0 \ (\varkappa \neq i), \quad E_{\lambda v}^{i\,a+1} = 0, \quad F_{\mu w}^{i\,a+1} = 0.</mrow>
+            </md>
+            Hence <m>T_1</m> replaces <m>\eta_{i\,a+1}</m> by a function of the
+            <m>\eta_{iu}</m> only.
+        </p>
+        <p>
+            Considering any <m>a</m> such that <m>a + 1</m> and <m>a + 2</m> are of the set
+            <m>A</m>, we find by the same method that <m>T_1</m> replaces
+            <m>\eta_{i\,a+2}</m> by a function of the <m>\eta_{iu}</m> only. We readily
+            verify that, if <m>T_1</m> replaces <m>\eta_{i\,a+d}</m> by a function of the
+            <m>\eta_{iu}</m> only, the same will hold for <m>\eta_{i\,a+d+1}</m>. Since the
+            series <m>a, a + 1, a + 2, a + 3, \dots</m> yields every integer, we have proven
+            that <m>T_1</m> must replace each <m>\eta_{ij}</m> by a function of the
+            <m>\eta_{iu}</m> only, if <m>T_1</m> shall be commutative with <m>S_1</m>.
+        </p>
+        <p>
+            Similarly, <m>T_1</m> must replace each <m>\zeta_{ij}</m> by a function of the
+            <m>\zeta_{iv}</m> only and each <m>\psi_{ij}</m> by a function of the
+            <m>\psi_{iw}</m> only.
+        </p>
+        <p>
+            When we return from the indices <m>\eta_{ij}</m>, <m>\zeta_{ij}</m>,
+            <m>\psi_{ij}</m> to the initial indices <m>\xi_1, \dots, \xi_m</m>, <m>S_1</m>
+            becomes, by hypothesis, a substitution <m>S</m> having its coefficients in the
+            <m>GF[p^n]</m>. Under what conditions will <m>T</m>, <m>T_1</m> in the indices
+            <m>\xi_i</m>, have its coefficients in the <m>GF[p^n]</m>? We have shown that
+            <m>T_1</m> replaces <m>\eta_{ij}</m> by a function of the form
+            <m>\sum\limits_{u=1}^{\alpha} D_{iu}^{ij} \eta_{iu}</m>. Recurring to the
+            properties <xref ref="ch15-property-1" text="custom">1)</xref> and
+            <xref ref="ch15-property-2" text="custom">2)</xref>,
+            <xref ref="ch15-art-214" text="custom">§ 214</xref>, of the indices
+            <m>\eta_{ij}</m>, we must have as the <m>D_{iu}^{ij}</m> certain polynomials in
+            the quantity <m>K_i</m> with coefficients in the <m>GF[p^n]</m>, such that
+            <md>
+                <mrow>D_{iu}^{ij} \equiv D_{0u}^{0j} (K_i) = [D_{0u}^{0j} (K_0)]^{p^{ni}} \equiv (D_{0u}^{0j})^{p^{ni}}.</mrow>
+            </md>
+            <!-- page 232 (PDF 248) -->
+            Similar remarks hold for the indices <m>\zeta_{ij}</m> and <m>\psi_{ij}</m>. We
+            may now state our results in the following form:
+        </p>
+        <!-- Original: Theorem (§ 217) -->
+        <!-- H_i and Z_i (and H_0, Z_0) are printed in upright sans-serif capitals, Ψ_i upright; written \mathsf{H}, \mathsf{Z}, \Psi -->
+        <theorem xml:id="ch15-thm-217">
+            <statement>
+                <p>
+                    To determine the most general linear homogeneous substitution <m>T</m>
+                    on <m>m</m> indices with coefficients in the <m>GF[p^n]</m> which shall be
+                    commutative with a particular one <m>S</m>, we apply the transformation
+                    of indices which reduces <m>S</m> to its canonical form <m>S_1</m> and
+                    <m>T</m> to some form <m>T_1</m>. Then <m>S_1</m> may be expressed as a
+                    product
+                    <md>
+                        <mrow>S_1 \equiv \eta_0 \eta_1 \dots \eta_{k-1} \zeta_0 \zeta_1 \dots \zeta_{l-1} \psi_0 \psi_1 \dots \psi_{q-1}</mrow>
+                    </md>
+                    where each substitution <m>\eta_i</m>, <m>\zeta_i</m>, <m>\psi_i</m> is
+                    defined thus:
+                    <md>
+                        <mrow>\eta_i\colon \quad \eta'_{ia} \amp = K_i \eta_{ia}, \amp \eta'_{iA} \amp = K_i \eta_{iA} + K_i \eta_{i\,A-1} \amp \amp (\text{for every } a, A)</mrow>
+                        <mrow>\zeta_i\colon \quad \zeta'_{ib} \amp = L_i \zeta_{ib}, \amp \zeta'_{iB} \amp = L_i \zeta_{iB} + L_i \zeta_{i\,B-1} \amp \amp (\text{for every } b, B)</mrow>
+                        <mrow>\psi_i\colon \quad \psi'_{ic} \amp = Q_i \psi_{ic}, \amp \psi'_{iC} \amp = Q_i \psi_{iC} + Q_i \psi_{i\,C-1} \amp \amp (\text{for every } c, C).</mrow>
+                    </md>
+                    The most general <m>T_1</m> must be expressible as a product
+                    <md>
+                        <mrow>T_1 \equiv \mathsf{H}_0 \mathsf{H}_1 \dots \mathsf{H}_{k-1} \mathsf{Z}_0 \mathsf{Z}_1 \dots \mathsf{Z}_{l-1} \Psi_0 \Psi_1 \dots \Psi_{q-1},</mrow>
+                    </md>
+                    where the individual substitutions have the forms:
+                    <md>
+                        <mrow>\mathsf{H}_i\colon \amp \qquad \eta'_{ij} = \sum_{u=1}^{\alpha} \delta_{ju}^{p^{ni}} \eta_{iu} \amp \amp (j = 1, \dots, \alpha)</mrow>
+                        <mrow>\mathsf{Z}_i\colon \amp \qquad \zeta'_{ij} = \sum_{v=1}^{\beta} \varrho_{jv}^{p^{ni}} \zeta_{iv} \amp \amp (j = 1, \dots, \beta)</mrow>
+                        <mrow>\Psi_i\colon \amp \qquad \psi'_{ij} = \sum_{w=1}^{\gamma} \sigma_{jw}^{p^{ni}} \psi_{iw} \amp \amp (j = 1, \dots, \gamma),</mrow>
+                    </md>
+                    the coefficients <m>\delta_{ju}</m>, <m>\varrho_{jv}</m>,
+                    <m>\sigma_{jw}</m> being polynomials in <m>K_0</m>, <m>L_0</m>,
+                    <m>Q_0</m>, respectively, with coefficients in the <m>GF[p^n]</m>.
+                    Furthermore, <m>\mathsf{H}_0</m> must be commutative with <m>\eta_0</m>,
+                    <m>\mathsf{Z}_0</m> with <m>\zeta_0</m>, <m>\Psi_0</m> with
+                    <m>\psi_0</m>.
+                </p>
+                <p>
+                    Inversely, if these conditions on <m>\mathsf{H}_i</m>,
+                    <m>\mathsf{Z}_i</m>, <m>\Psi_i</m> be satisfied, then the substitution
+                    <m>T</m> corresponding to the product <m>T_1</m> will be commutative with
+                    <m>S</m> and will have its coefficients in the <m>GF[p^n]</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 218 -->
+    <section xml:id="ch15-art-218">
+        <title/>
+        <p>
+            In order that the substitutions <m>\mathsf{H}_0</m> and <m>\eta_0</m> be
+            commutative, it is necessary and sufficient that, for every <m>a, A</m> and
+            <m>A'</m>,
+            <!-- Original: 234) -->
+            <!-- The third relation's second subscript is printed as α (Greek), the first relation's as a (Latin); kept as printed -->
+            <md>
+                <mrow xml:id="ch15-eq-234" number="yes">\delta_{aA} = 0, \quad \delta_{A-1\,a-1} = 0 \ (a \gt 1), \quad \delta_{A-1\,\alpha} = 0, \quad \delta_{A-1\,A'-1} = \delta_{AA'}.</mrow>
+            </md>
+            Indeed, <m>\eta_0 \mathsf{H}_0</m> and <m>\mathsf{H}_0 \eta_0</m> replace
+            <m>\eta_{0a}</m> by the same function only if every <m>\delta_{aA} = 0</m>. In
+            order that they shall replace <m>\eta_{0A}</m> by the same function, we must
+            have
+            <md>
+                <mrow>\sum_{A'} \delta_{AA'} \eta_{0\,A'-1} = \sum_{u=1}^{\alpha} \delta_{A-1\,u} \eta_{0u}.</mrow>
+            </md>
+            If <m>u</m> is not of the form <m>A' - 1</m>, it must be of the form
+            <m>a - 1</m> or else <m>\alpha</m>.
+        </p>
+        <p>
+            <!-- page 233 (PDF 249) -->
+            To take an example, let <m>r = 2</m> and <m>a_1 = 3</m>, <m>a_2 = 3</m>,
+            <m>a_3 = 2</m>. Then
+            <md>
+                <mrow>\delta_{1A} = \delta_{4A} = \delta_{7A} = 0 \ (A = 2, 3, 5, 6, 8); \quad \delta_{2u} = \delta_{5u} = 0 \ (u = 3, 6, 8)</mrow>
+                <mrow>\delta_{AA'} = \delta_{A-1\,A'-1} \quad (A, A' = 2, 3, 5, 6, 8).</mrow>
+            </md>
+            Setting <m>\eta_{0u} \equiv \eta_u</m>, we find that <m>\mathsf{H}_0</m> has the
+            following form<!-- Original: footnote 1) --><fn xml:id="ch15-fn-zero-deltas"><m>\delta_{17}</m>, <m>\delta_{47}</m>, <m>\delta_{83}</m>, <m>\delta_{86}</m> are zero, being equal to <m>\delta_{28}</m>, <m>\delta_{58}</m>, <m>\delta_{72}</m>, <m>\delta_{75}</m> respectively.</fn>:
+            <md>
+                <mrow>\begin{array}{r|ccc|ccc|cc|} \amp \eta_1 \amp \eta_2 \amp \eta_3 \amp \eta_4 \amp \eta_5 \amp \eta_6 \amp \eta_7 \amp \eta_8 \\ \hline \eta'_1 = \amp \delta_{11} \amp \amp \amp \delta_{14} \amp \amp \amp \amp \\ \eta'_2 = \amp \delta_{21} \amp \delta_{11} \amp \amp \delta_{24} \amp \delta_{14} \amp \amp \delta_{27} \amp \\ \eta'_3 = \amp \delta_{31} \amp \delta_{21} \amp \delta_{11} \amp \delta_{34} \amp \delta_{24} \amp \delta_{14} \amp \delta_{37} \amp \delta_{27} \\ \hline \eta'_4 = \amp \delta_{41} \amp \amp \amp \delta_{44} \amp \amp \amp \amp \\ \eta'_5 = \amp \delta_{51} \amp \delta_{41} \amp \amp \delta_{54} \amp \delta_{44} \amp \amp \delta_{57} \amp \\ \eta'_6 = \amp \delta_{61} \amp \delta_{51} \amp \delta_{41} \amp \delta_{64} \amp \delta_{54} \amp \delta_{44} \amp \delta_{67} \amp \delta_{57} \\ \hline \eta'_7 = \amp \delta_{71} \amp \amp \amp \delta_{74} \amp \amp \amp \delta_{77} \amp \\ \eta'_8 = \amp \delta_{81} \amp \delta_{71} \amp \amp \delta_{84} \amp \delta_{74} \amp \amp \delta_{87} \amp \delta_{77} \\ \hline \end{array}</mrow>
+            </md>
+            Its determinant is readily seen to equal
+            <md>
+                <mrow>\delta_{77}^2 \begin{vmatrix} \delta_{11} \amp \delta_{14} \\ \delta_{41} \amp \delta_{44} \end{vmatrix}^3.</mrow>
+            </md>
+        </p>
+        <p>
+            In the general case, <m>\mathsf{H}_0</m> is seen to take the form:
+            <md>
+                <mrow>\begin{array}{r|cccc|ccc|} \amp \eta_{0\,1} \amp \eta_{0\,2} \amp \eta_{0\,3} \amp \dots\, \eta_{0\,a_1} \amp \eta_{0\,a_1+1} \amp \eta_{0\,a_1+2} \amp \dots\, \eta_{0\,a_1+a_2} \\ \hline \eta'_{0\,1} = \amp \delta_{11} \amp 0 \amp 0 \amp \dots\, 0 \amp \delta_{1\,a_1+1} \amp 0 \amp \dots\, 0 \\ \eta'_{0\,2} = \amp \delta_{21} \amp \delta_{11} \amp 0 \amp \dots\, 0 \amp \delta_{2\,a_1+1} \amp \delta_{1\,a_1+1} \amp \dots\, 0 \\ \eta'_{0\,3} = \amp \delta_{31} \amp \delta_{21} \amp \delta_{11} \amp \dots\, 0 \amp \delta_{3\,a_1+1} \amp \delta_{2\,a_1+1} \amp \dots\, 0 \\ \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \\ \eta'_{0\,a_1} = \amp \delta_{a_1\,1} \amp \delta_{a_1-1\,1} \amp \delta_{a_1-2\,1} \amp \dots\, \delta_{11} \amp \delta_{a_1\,a_1+1} \amp \delta_{a_1-1\,a_1+1} \amp \dots\, \delta'' \\ \hline \eta'_{0\,a_1+1} = \amp \delta_{a_1+1\,1} \amp 0 \amp 0 \amp \dots\, 0 \amp \delta_{a_1+1\,a_1+1} \amp 0 \amp \dots\, 0 \\ \eta'_{0\,a_1+2} = \amp \delta_{a_1+2\,1} \amp \delta_{a_1+1\,1} \amp 0 \amp \dots\, 0 \amp \delta_{a_1+2\,a_1+1} \amp \delta_{a_1+1\,a_1+1} \amp \dots\, 0 \\ \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \\ \eta'_{0\,a_1+a_2} = \amp \delta_{a_1+a_2\,1} \amp \delta_{a_1+a_2-1\,1} \amp \delta_{a_1+a_2-2\,1} \amp \dots\, \delta' \amp \delta_{a_1+a_2\,a_1+1} \amp \delta_{a_1+a_2-1\,a_1+1} \amp \dots\, \delta_{a_1+1\,a_1+1} \\ \hline \end{array}</mrow>
+            </md>
+            If <m>a_1 = a_2</m>, <m>\delta' = \delta_{a_1+1\,1}</m> and
+            <m>\delta'' = \delta_{1\,a_1+1}</m>. If <m>a_1 \gt a_2</m>, we have
+            <md>
+                <mrow>\delta' \equiv \delta_{a_1+a_2\,a_1} = \delta_{a_1+1\,a_1-a_2+1} = 0, \quad \delta'' \equiv \delta_{a_1\,a_1+a_2} = \delta_{a_1-a_2+1\,a_1+1},</mrow>
+            </md>
+            and <m>\delta_{1\,a_1+1} = \delta_{2\,a_1+1} = \cdots = \delta_{a_1-a_2\,a_1+1} = 0</m>.
+            Finally, if <m>a_1 \lt a_2</m>, we have
+            <md>
+                <mrow>\delta'' = 0, \quad \delta' = \delta_{a_2+1\,1}, \quad \delta_{a_1+1\,1} = \cdots = \delta_{a_2\,1} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 234 (PDF 250) -->
+            The matrix of the coefficients of <m>\mathsf{H}_0</m> is made up of
+            <m>(r + 1)^2</m> rectangles, of which the general one <m>R_{ij}</m> is of height
+            <m>a_i</m> and of base <m>a_j</m>. Let <m>t</m> be the smaller of the integers
+            <m>i</m>, <m>j</m> or their common value if <m>i = j</m>. Then <m>R_{ij}</m>
+            includes at its left or bottom a square array <m>S_t</m> of coefficients
+            <m>a_t</m> to a side. The coefficients in its diagonal are all equal; likewise
+            those in any parallel to the diagonal. All the coefficients in <m>R_{ij}</m>
+            which lie above or to the right of the diagonal of the square <m>S_t</m> are
+            zeros.
+        </p>
+    </section>
+
+    <!-- Original: § 219 -->
+    <section xml:id="ch15-art-219">
+        <title/>
+        <p>
+            <!-- From here to the end of the chapter H_0 is printed as an italic H, not the sans-serif H of §§ 217-218; kept as printed -->
+            The results of <xref ref="ch15-art-218" text="custom">§ 218</xref> will be
+            applied only in such simple cases that the determinant <m>D</m> of <m>H_0</m>
+            can be simplified by inspection. It will therefore be sufficient to state
+            without proof<!-- Original: footnote 1) --><fn xml:id="ch15-fn-method-proof">A method of proof is given by the author in the <pubtitle>American Journal</pubtitle>, vol. 22, pp. 133<mdash/>134.</fn>
+            the simplest expression which can be given to <m>D</m>. Our notations may be
+            <!-- The page sets "=" above ">" (two bars over the sign); written \geqq -->
+            fixed so that <m>a_1 \geqq a_2 \geqq a_3 \geqq \cdots \geqq a_{r+1}</m>. Let
+            <md>
+                <mrow>a_1 = a_2 = \cdots = a_{\lambda_1} \equiv A_1, \quad a_{\lambda_1+1} = \cdots = a_{\lambda_1+\lambda_2} \equiv A_2, \dots,</mrow>
+                <mrow>a_{\lambda_1+\lambda_2+\cdots+\lambda_{\tau-1}+1} = \cdots = a_{\lambda_1+\cdots+\lambda_{\tau}} \equiv A_{\tau},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\lambda_1 + \lambda_2 + \cdots + \lambda_{\tau} \equiv r + 1.</mrow>
+            </md>
+        </p>
+        <!-- Original: unnumbered statement set in italics, page 234 -->
+        <theorem xml:id="ch15-thm-219-determinant">
+            <statement>
+                <p>
+                    The determinant <m>D</m> equals
+                    <m>D_{\lambda_1}^{A_1} D_{\lambda_2}^{A_2} \dots D_{\lambda_{\tau}}^{A_{\tau}}</m>,
+                    where, if <m>(i, j) \equiv \delta_{ij}</m>,
+                    <!-- As printed: the second entry of the last row of D_{λ_1} is "(λ_1 A_1 - A_1 + 1, 1)", the same as the first -->
+                    <!-- UNREADABLE: PDF page 250, the right end of the last row of D_{λ_3} runs off the edge of the scan after "+1"; the closing parenthesis and the bar are supplied as in D_{λ_1} and D_{λ_2} -->
+                    <md>
+                        <mrow>D_{\lambda_1} \equiv \begin{vmatrix} (1, 1) \amp (1, A_1 + 1) \amp (1, 2 A_1 + 1) \amp \dots (1, \lambda_1 A_1 - A_1 + 1) \\ (A_1 + 1, 1) \amp (A_1 + 1, A_1 + 1) \amp (A_1 + 1, 2 A_1 + 1) \amp \dots (A_1 + 1, \lambda_1 A_1 - A_1 + 1) \\ \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \\ (\lambda_1 A_1 - A_1 + 1, 1) \amp (\lambda_1 A_1 - A_1 + 1, 1) \amp \amp \dots (\lambda_1 A_1 - A_1 + 1, \lambda_1 A_1 - A_1 + 1) \end{vmatrix}</mrow>
+                        <mrow>D_{\lambda_2} \equiv \begin{vmatrix} (\lambda_1 A_1 + 1, \lambda_1 A_1 + 1) \amp (\lambda_1 A_1 + 1, \lambda_1 A_1 + A_2 + 1) \amp \dots (\lambda_1 A_1 + 1, \lambda_1 A_1 + \lambda_2 A_2 - A_2 + 1) \\ \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \\ (\lambda_1 A_1 + \lambda_2 A_2 - A_2 + 1, \lambda_1 A_1 + 1) \amp \amp \dots (\lambda_1 A_1 + \lambda_2 A_2 - A_2 + 1, \lambda_1 A_1 + \lambda_2 A_2 - A_2 + 1) \end{vmatrix}</mrow>
+                        <mrow>D_{\lambda_3} \equiv \begin{vmatrix} (\lambda_1 A_1 + \lambda_2 A_2 + 1, \lambda_1 A_1 + \lambda_2 A_2 + 1) \amp \dots (\lambda_1 A_1 + \lambda_2 A_2 + 1, \lambda_1 A_1 + \lambda_2 A_2 + \lambda_3 A_3 - A_3 + 1) \\ \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \\ (\lambda_1 A_1 + \lambda_2 A_2 + \lambda_3 A_3 - A_3 + 1, \lambda_1 A_1 + \lambda_2 A_2 + 1) \amp \dots (\lambda_1 A_1 + \lambda_2 A_2 + \lambda_3 A_3 - A_3 + 1, \lambda_1 A_1 + \lambda_2 A_2 + \lambda_3 A_3 - A_3 + 1) \end{vmatrix}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Since the coefficients <m>\delta_{ij}</m> are functions of <m>K_0</m>, a root of an
+            equation of degree <m>k</m> belonging to and irreducible in the
+            <m>GF[p^n]</m>, the number of sets of values for the <m>\lambda_{\sigma}^2</m>
+            coefficients entering <m>D_{\lambda_{\sigma}}</m> for which this determinant is
+            not zero is (§ 99<!-- XREF: ch6, § 99 -->)
+            <md>
+                <mrow>\Omega(\lambda_{\sigma}, p^{nk}) \equiv (p^{nk\lambda_{\sigma}} - 1) (p^{nk\lambda_{\sigma}} - p^{nk}) \dots (p^{nk\lambda_{\sigma}} - p^{nk\lambda_{\sigma} - nk}).</mrow>
+            </md>
+        </p>
+        <p>
+            Excluding the coefficients of <m>H_0</m> which are always zero, there remains
+            the following number of distinct coefficients <m>\delta_{ij}</m>:
+            <!-- page 235 (PDF 251) -->
+            <md>
+                <mrow>\omega \equiv \amp (a_1 + a_2 + a_3 + \cdots + a_{r+1}) + (2 a_2 + a_3 + \cdots + a_{r+1})</mrow>
+                <mrow>\amp + (3 a_3 + a_4 + \cdots + a_{r+1}) + \cdots + (\overline{r + 1}\, a_{r+1})</mrow>
+            </md>
+            the <m>q^{\text{th}}</m> parenthesis giving the number of such <m>\delta_{ij}</m> in
+            the <m>q^{\text{th}}</m> row of rectangles. On account of the equalities among
+            the <m>a</m>'s, we find
+            <md>
+                <mrow>\omega \equiv \amp A_1 \lambda_1^2 + A_2 \lambda_2 (\lambda_2 + 2 \lambda_1) + A_3 \lambda_3 (\lambda_3 + 2 \lambda_1 + 2 \lambda_2) + \cdots</mrow>
+                <mrow>\amp + A_{\tau} \lambda_{\tau} (\lambda_{\tau} + 2 \lambda_1 + \cdots + 2 \lambda_{\tau-1}).</mrow>
+            </md>
+            Excluding also the <m>\lambda_1^2 + \lambda_2^2 + \cdots + \lambda_{\tau}^2</m>
+            coefficients in the determinants <m>D_{\lambda_{\sigma}}</m>, there remains the
+            following number of wholly arbitrary <m>\delta_{ij}</m>:
+            <md>
+                <mrow>\Omega \equiv \amp \sum_{\sigma=1}^{\tau} \lambda_{\sigma}^2 (A_{\sigma} - 1) + 2 A_2 \lambda_2 \lambda_1 + 2 A_3 \lambda_3 (\lambda_2 + \lambda_1) + \cdots</mrow>
+                <mrow>\amp + 2 A_{\tau} \lambda_{\tau} (\lambda_{\tau-1} + \cdots + \lambda_2 + \lambda_1).</mrow>
+            </md>
+            Each one of these <m>\Omega</m> coefficients may take <m>p^{nk}</m> values. The
+            total number of substitutions <m>H_0</m> is therefore
+            <md>
+                <mrow>f(a_1, \dots, a_{r+1}, k, p^n) \equiv \Omega(\lambda_1, p^{nk}) \, \Omega(\lambda_2, p^{nk}) \dots \Omega(\lambda_{\tau}, p^{nk}) \cdot p^{nk\Omega}.</mrow>
+            </md>
+        </p>
+        <!-- Original: unnumbered statement set in italics, page 235 -->
+        <theorem xml:id="ch15-thm-219-total">
+            <statement>
+                <p>
+                    The total number of <m>m</m>-ary linear homogeneous substitutions
+                    <m>T</m> in the <m>GF[p^n]</m> commutative with a particular one
+                    <m>S</m>, whose canonical form is expressed in the notations of
+                    <xref ref="ch15-art-217" text="custom">§ 217</xref>, is given by the
+                    product<!-- Original: footnote 1) --><fn xml:id="ch15-fn-jordan-accord">This result is in accord with that of Jordan, who treats the case <m>n = 1</m>. His method of proof is merely illustrated by the consideration of a particular example, <pubtitle>Traité</pubtitle>, pp. 128<mdash/>136. Moreover, it does not give the explicit form of the commutative substitutions.</fn>
+                    <md>
+                        <mrow>f(a_1, \dots, a_{r+1}, k, p^n) \cdot f(b_1, \dots, b_{s+1}, l, p^n) \cdot f(c_1, \dots, c_{t+1}, q, p^n) \dots</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Recurring to the above example, <m>a_1 = 3</m>, <m>a_2 = 3</m>, <m>a_3 = 2</m>,
+            we have
+            <md>
+                <mrow>f(a_1, a_2, a_3, k, p^n) \equiv (p^{2nk} - 1) (p^{2nk} - p^{nk}) \cdot (p^{nk} - 1) \cdot p^{17nk},</mrow>
+            </md>
+            as is directly evident from the form of <m>H_0</m> and its determinant.
+        </p>
+    </section>
+
+    <!-- Original: § 220 -->
+    <section xml:id="ch15-art-220">
+        <title/>
+        <p>
+            <!-- "important": the o is printed broken, so that it looks like a c -->
+            As an important example, suppose that <m>S</m> has the canonical form
+            <md>
+                <mrow>\eta'_i \amp = K_i \eta_i \amp \amp (i = 0, 1, \dots, k - 1)</mrow>
+                <mrow>\zeta'_i \amp = L_i \zeta_i \amp \amp (i = 0, 1, \dots, l - 1)</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\psi'_i \amp = Q_i \psi_i \amp \amp (i = 0, 1, \dots, q - 1).</mrow>
+            </md>
+            The most general substitution <m>T_1</m> commutative with <m>S</m> replaces
+            <m>\eta_0, \zeta_0, \dots, \psi_0</m> by <m>\varkappa(K_0) \eta_0</m>,
+            <m>\lambda(L_0) \zeta_0, \dots, \varrho(Q_0) \psi_0</m> respectively, in which the
+            coefficients of the functions <m>\varkappa, \lambda, \dots, \varrho</m> belong to
+            the <m>GF[p^n]</m>. If <m>K, L, \dots, Q</m> be primitive roots of the Galois
+            fields of orders <m>p^{nk}</m>, <m>p^{nl}, \dots, p^{nq}</m> respectively, we may
+            set
+            <md>
+                <mrow>\varkappa(K_0) \equiv K^d, \quad \lambda(L_0) \equiv L^e, \dots, \varrho(Q_0) \equiv Q^f.</mrow>
+            </md>
+            <!-- page 236 (PDF 252) -->
+            If, upon returning to the initial indices <m>\xi_i</m> upon which <m>S</m> is a
+            substitution with coefficients in the <m>GF[p^n]</m>, <m>T_1</m> shall become a
+            substitution with coefficients in that field, <m>T_1</m> must have the form
+            <md>
+                <mrow>\eta'_i \amp = K^{dp^{ni}} \eta_i \amp \amp (i = 0, 1, \dots, k - 1)</mrow>
+                <mrow>\zeta'_i \amp = L^{ep^{ni}} \zeta_i \amp \amp (i = 0, 1, \dots, l - 1)</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\psi'_i \amp = Q^{fp^{ni}} \psi_i \amp \amp (i = 0, 1, \dots, q - 1).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 221 -->
+    <section xml:id="ch15-art-221">
+        <title/>
+        <!-- The page prints this italic heading above "221."; it covers §§ 221-223, so it is set as the first paragraph of § 221 -->
+        <p>
+            <em>Distribution of the substitutions of the general linear homogeneous group into complete sets of conjugate substitutions</em>,
+            <xref ref="ch15-art-221" text="custom">§§ 221</xref><mdash/><xref ref="ch15-art-223" text="custom">223</xref>.
+        </p>
+        <p>
+            The substitutions of the group <m>G_m \equiv GLH(m, p^n)</m> are to be
+            classified into complete sets of conjugate substitutions and the number of
+            substitutions in each set determined. Although a complete solution of this
+            problem is furnished by the preceding general theorems, their generality and
+            complexity make it desirable to consider in detail the special cases
+            <m>m = 3</m> and <m>m = 4</m>.
+        </p>
+        <p>
+            The classification employed is based upon the canonical forms of the
+            substitutions of <m>G_m</m>. These in turn depend upon the characteristic
+            determinants of the substitutions <m>(\alpha_{ij})</m>, viz.,
+            <md>
+                <mrow>\Delta(\lambda) \amp \equiv \begin{vmatrix} \alpha_{11} - \lambda \amp \alpha_{12} \amp \dots\, \alpha_{1m} \\ \alpha_{21} \amp \alpha_{22} - \lambda \amp \dots\, \alpha_{2m} \\ \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \\ \alpha_{m1} \amp \alpha_{m2} \amp \dots\, \alpha_{mm} - \lambda \end{vmatrix}</mrow>
+                <mrow>\amp \equiv (-1)^m \{ \lambda^m - \alpha_1 \lambda^{m-1} - \alpha_2 \lambda^{m-2} - \cdots - \alpha_{m-1} \lambda - \alpha_m \}.</mrow>
+            </md>
+            Furthermore, <m>G_m</m> contains a substitution in whose characteristic
+            determinant the coefficients <m>\alpha_1, \alpha_2, \dots, \alpha_m</m> are any
+            preassigned marks of the <m>GF[p^n]</m> such that <m>\alpha_m \neq 0</m>. The
+            required substitution is
+            <md>
+                <mrow>(\alpha_{ij}) \equiv \left\{ \begin{matrix} \alpha_1 \amp \alpha_2 \amp \alpha_3 \dots \alpha_{m-1} \amp \alpha_m \\ 1 \amp 0 \amp 0 \dots 0 \amp 0 \\ 0 \amp 1 \amp 0 \dots 0 \amp 0 \\ 0 \amp 0 \amp 1 \dots 0 \amp 0 \\ \cdot \quad \cdot \amp \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \\ 0 \amp 0 \amp 0 \dots 1 \amp 0 \end{matrix} \right\}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 222 -->
+    <section xml:id="ch15-art-222">
+        <title/>
+        <p>
+            Consider first the group <m>G_3</m> of order
+            <md>
+                <mrow>N \equiv (p^{3n} - 1) (p^{3n} - p^n) (p^{3n} - p^{2n}).</mrow>
+            </md>
+            By <xref ref="ch15-art-214" text="custom">§§ 214</xref><mdash/><xref ref="ch15-art-215" text="custom">215</xref>,
+            every linear homogeneous substitution in the <m>GF[p^n]</m> on <m>m = 3</m>
+            indices can be reduced by a linear ternary transformation
+            <!-- page 237 (PDF 253) -->
+            (not necessarily in the <m>GF[p^n]</m>) to one of the following five types of
+            canonical forms:
+            <md>
+                <mrow>A\colon \amp \quad x' = \lambda x, \amp y' \amp = \lambda^{p^n} y, \amp z' \amp = \lambda^{p^{2n}} z</mrow>
+                <mrow>B\colon \amp \quad x' = \mu x, \amp y' \amp = \mu^{p^n} y, \amp z' \amp = \alpha z</mrow>
+                <mrow>C\colon \amp \quad x' = \alpha x, \amp y' \amp = \beta y, \amp z' \amp = \gamma z</mrow>
+                <mrow>D\colon \amp \quad x' = \alpha x, \amp y' \amp = \beta y, \amp z' \amp = \beta (z + y)</mrow>
+                <mrow>E\colon \amp \quad x' = \alpha x, \amp y' \amp = \alpha (y + x), \amp z' \amp = \alpha (z + y),</mrow>
+            </md>
+            where <m>\lambda</m> satisfies a cubic equation and <m>\mu</m> a quadratic
+            equation each belonging to and irreducible in the <m>GF[p^n]</m>, while
+            <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> denote marks <m>\neq 0</m> of the
+            <m>GF[p^n]</m>.
+        </p>
+        <p>
+            Upon replacing <m>\lambda</m> by <m>\lambda^{p^n}</m> or by
+            <m>\lambda^{p^{2n}}</m>, we obtain from <m>A</m> a substitution conjugate with
+            <m>A</m>. Any other replacement of <m>\lambda</m> leads to a substitution not
+            conjugate with <m>A</m> (§ 102, Corollary<!-- XREF: ch6, § 102, Corollary -->),
+            since its characteristic determinant differs from that of <m>A</m>. Hence the
+            type <m>A</m> includes <m>\frac{1}{3} (p^{3n} - p^n)</m> distinct sets of
+            conjugate substitutions, those in different sets being not conjugate under
+            <m>G_3</m>.
+        </p>
+        <p>
+            Let <m>S</m> be a substitution of <m>G_3</m> having the canonical form <m>A</m>,
+            where <m>\lambda</m> is a definite mark of the <m>GF[p^{3n}]</m> not in the
+            <m>GF[p^n]</m>. If a substitution <m>T</m> of <m>G_3</m> be commutative with
+            <m>S</m> and if we apply to <m>T</m> the same transformation of indices which
+            reduces <m>S</m> to the form <m>A</m>, then
+            (<xref ref="ch15-art-220" text="custom">§ 220</xref>) <m>T</m> will take the
+            form
+            <md>
+                <mrow>x' = \sigma^r x, \quad y' = \sigma^{rp^n} y, \quad z' = \sigma^{rp^{2n}} z,</mrow>
+            </md>
+            where <m>\sigma</m> is a primitive root of the <m>GF[p^{3n}]</m> and <m>r</m> is
+            some positive integer <m>\leqq p^{3n} - 1</m>. Hence <m>S</m> is commutative with
+            exactly <m>p^{3n} - 1</m> substitutions of <m>G_3</m>, so that <m>S</m> is one of
+            <m>N \div (p^{3n} - 1)</m> conjugate substitutions within <m>G_3</m>. The total
+            number of substitutions of <m>G_3</m> reducible to the canonical forms <m>A</m>
+            is therefore
+            <!-- Original: a) -->
+            <md>
+                <mrow xml:id="ch15-count-a">\frac{1}{3} (p^{3n} - p^n) (p^{3n} - p^n) (p^{3n} - p^{2n}). \tag{a}</mrow>
+            </md>
+        </p>
+        <p>
+            Type <m>B</m> includes <m>\frac{1}{2} (p^{2n} - p^n) (p^n - 1)</m> distinct sets
+            of conjugate substitutions. In fact, the replacement of <m>\mu</m> by
+            <m>\mu^{p^n}</m> leads to a substitution conjugate with <m>B</m>, while any other
+            replacement of <m>\mu</m> or any change in <m>\alpha</m> leads to a substitution
+            not conjugate with <m>B</m>. A substitution of <m>G_3</m> commutative with a
+            particular substitution reducible to a type <m>B</m> has the canonical form
+            <!-- page 238 (PDF 254) -->
+            <md>
+                <mrow>x' = \varrho^r x, \quad y' = \varrho^{rp^n} y, \quad z' = \delta z,</mrow>
+            </md>
+            where <m>\varrho</m> is a primitive root of the <m>GF[p^{2n}]</m> and
+            <m>\delta</m> belongs to the <m>GF[p^n]</m>, <m>r</m> being an integer
+            <m>\leqq p^{2n} - 1</m>. The number of such substitutions is
+            <m>(p^{2n} - 1) (p^n - 1)</m>. Hence the total number of substitutions of
+            <m>G_3</m> reducible to the canonical forms <m>B</m> is
+            <!-- Original: b) -->
+            <md>
+                <mrow xml:id="ch15-count-b">\frac{1}{2} (p^{2n} - p^n) (p^n - 1) (p^{3n} - 1) p^{3n}. \tag{b}</mrow>
+            </md>
+        </p>
+        <p>
+            Type <m>C</m> includes <m>p^n - 1</m> canonical forms with
+            <m>\alpha = \beta = \gamma</m>; <m>(p^n - 1) (p^n - 2)</m> canonical forms with
+            <m>\alpha = \beta \neq \gamma</m>; a like number with
+            <m>\alpha = \gamma \neq \beta</m>; a like number with
+            <m>\beta = \gamma \neq \alpha</m>; and <m>(p^n - 1) (p^n - 2) (p^n - 3)</m> with
+            <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> all distinct. By a suitable
+            transformation of indices the multipliers <m>\alpha</m>, <m>\beta</m>,
+            <m>\gamma</m> in <m>C</m> are permuted in an arbitrary manner. We have therefore
+            the following numbers of distinct sets of conjugate canonical substitutions
+            <m>C</m>:
+            <ul marker="">
+                <li>
+                    <m>p^n - 1</m> of type <m>C_1</m> with <m>\alpha = \beta = \gamma</m>;
+                </li>
+                <li>
+                    <m>(p^n - 1) (p^n - 2)</m> of type <m>C_2</m> with only two equal
+                    multipliers, say <m>\alpha = \beta \neq \gamma</m>;
+                </li>
+                <li>
+                    <m>\frac{1}{6} (p^n - 1) (p^n - 2) (p^n - 3)</m> of type <m>C_3</m> with
+                    all three multipliers distinct.
+                </li>
+            </ul>
+        </p>
+        <p>
+            The most general substitution of <m>G_3</m> commutative with <m>C_3</m> is
+            <md>
+                <mrow>x' = a x, \quad y' = b y, \quad z' = c z \qquad (a, b, c \text{ in the } GF[p^n]).</mrow>
+            </md>
+            <!-- As printed: no period after "within G_3" -->
+            Hence <m>C_3</m> is one of <m>N \div (p^n - 1)^3</m> conjugate substitutions
+            within <m>G_3</m> The most general substitution of <m>G_3</m> commutative with
+            <m>C_2</m> is
+            <md>
+                <mrow>x' = a x + b y, \quad y' = c x + d y, \quad z' = e z.</mrow>
+            </md>
+            Hence <m>C_2</m> is one of
+            <m>N \div (p^{2n} - 1) (p^{2n} - p^n) (p^n - 1)</m> conjugate substitutions.
+            Finally, <m>C_1</m> is commutative with every substitution of <m>G_3</m> and thus
+            is conjugate only with itself. The total number of substitutions of <m>G_3</m>
+            reducible to the canonical forms <m>C</m> is thus
+            <!-- Original: c) -->
+            <md>
+                <mrow xml:id="ch15-count-c">\begin{aligned} \amp (p^n - 1) + (p^{3n} - 1) (p^n - 2) p^{2n} \\ \amp \qquad + \frac{1}{6} (p^n - 2) (p^n - 3) (p^{3n} - 1) (p^n + 1) p^{3n}. \end{aligned} \tag{c}</mrow>
+            </md>
+        </p>
+        <p>
+            Of the substitutions of type <m>D</m>, there are <m>p^n - 1</m> with
+            <m>\alpha = \beta</m> and <m>(p^n - 1) (p^n - 2)</m> with
+            <m>\alpha \neq \beta</m>, no two being conjugate under <m>G_3</m>. A
+            <!-- page 239 (PDF 255) -->
+            substitution <m>D</m> with <m>\alpha = \beta</m> is commutative only with the
+            <m>p^{3n} (p^n - 1)^2</m> substitutions of <m>G_3</m>
+            <md>
+                <mrow>x' = d y + e x, \quad y' = a y, \quad z' = b y + a z + c x \qquad (a, b, c, d, e \text{ in the } GF[p^n]).</mrow>
+            </md>
+            A substitution <m>D</m> with <m>\alpha \neq \beta</m> is commutative only with the
+            <m>p^n (p^n - 1)^2</m> substitutions of <m>G_3</m>
+            <md>
+                <mrow>x' = e x, \quad y' = a y, \quad z' = b y + a z.</mrow>
+            </md>
+            The total number of substitutions of <m>G_3</m> reducible to the types <m>D</m>
+            is thus
+            <!-- Original: d) -->
+            <md>
+                <mrow xml:id="ch15-count-d">(p^n - 1) (p^{3n} - 1) (p^n + 1) + (p^n - 1) (p^n - 2) (p^{3n} - 1) (p^n + 1) p^{2n}. \tag{d}</mrow>
+            </md>
+        </p>
+        <p>
+            No two of the <m>p^n - 1</m> substitutions of type <m>E</m> are conjugate under
+            <m>G_3</m>. Each is commutative only with the <m>p^{2n} (p^n - 1)</m>
+            substitutions of <m>G_3</m>
+            <md>
+                <mrow>x' = a x, \quad y' = b x + a y, \quad z' = c x + b y + a z.</mrow>
+            </md>
+            The number of substitutions reducible to the canonical forms <m>E</m> is
+            <!-- Original: e) -->
+            <md>
+                <mrow xml:id="ch15-count-e">(p^n - 1) (p^{3n} - 1) (p^{2n} - 1) p^n. \tag{e}</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- As printed: "consists is verifying"; confirmed on a zoom -->
+            A check on the above enumeration of the substitutions of <m>G_3</m> consists is
+            verifying that the sum of the numbers
+            <xref ref="ch15-count-a" text="custom">a)</xref>,
+            <xref ref="ch15-count-b" text="custom">b)</xref>,
+            <xref ref="ch15-count-c" text="custom">c)</xref>,
+            <xref ref="ch15-count-d" text="custom">d)</xref>,
+            <xref ref="ch15-count-e" text="custom">e)</xref> equals the order <m>N</m> of
+            <m>G_3</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 223 -->
+    <section xml:id="ch15-art-223">
+        <title/>
+        <p>
+            Consider next the group<!-- Original: footnote 1) --><fn xml:id="ch15-fn-putnam">Cf. T. M. Putnam, <pubtitle>Amer. Journ. Math.</pubtitle>, vol. XXIII, pp. 41<mdash/>48. For the author's treatment of the case <m>n = 3</m>, <em>ibid</em>, pp. 37<mdash/>40.</fn>
+            <m>G_4</m> of order
+            <md>
+                <mrow>N \equiv (p^{4n} - 1) (p^{4n} - p^n) (p^{4n} - p^{2n}) (p^{4n} - p^{3n}).</mrow>
+            </md>
+            By <xref ref="ch15-art-221" text="custom">§ 221</xref>, <m>G_4</m> contains a
+            substitution in whose characteristic determinant
+            <m>\Delta(\lambda) \equiv \lambda^4 - \alpha_1 \lambda^3 - \alpha_2 \lambda^2 - \alpha_3 \lambda - \alpha_4</m>
+            the coefficients <m>\alpha_1</m>, <m>\alpha_2</m>, <m>\alpha_3</m>,
+            <m>\alpha_4</m> are arbitrary marks of the <m>GF[p^n]</m>,
+            <m>\alpha_4 \neq 0</m>. According to the possible factorizations of
+            <m>\Delta(\lambda)</m> in the <m>GF[p^n]</m>, we distinguish the cases:
+            I) irreducible; II) linear factor and irreducible cubic; III) two distinct
+            irreducible quadratic factors; IV) equal irreducible quadratic factors;
+            V) irreducible quadratic and two distinct linear factors; VI) irreducible
+            quadratic and two equal linear factors; VII)<mdash/>XI) four linear factors,
+            according to the number of equal factors. Denote by <m>\lambda_t</m>,
+            <m>\mu_t</m> marks of the <m>GF[p^{nt}]</m> not in the <m>GF[p^{n\tau}]</m>,
+            <m>\tau \lt t</m>. For simplicity, the subscript unity is omitted from the marks
+            <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> of the
+            <m>GF[p^n]</m>. The types of canonical forms of the substitutions of <m>G_4</m>
+            may be exhibited in the following complete list:
+        </p>
+        <!-- page 240 (PDF 256) -->
+        <!-- The table has no caption on the page; it is set as a bare tabular -->
+            <tabular halign="center">
+                <col right="major"/>
+                <col right="minor"/>
+                <col right="minor"/>
+                <col right="minor"/>
+                <col right="major"/>
+                <col/>
+                <row bottom="major">
+                    <cell>Type</cell>
+                    <cell colspan="4">Canonical substitutions<!-- Original: footnote 1), set at the foot of the page; a table note here, since PreTeXt allows no footnote in a table --><tn>The notation <m>\alpha x</m>, <m>\beta y</m>, <m>\gamma z</m>, <m>\gamma (w + z)</m>, for example, is used for the substitution <m>x' = \alpha x</m>, <m>y' = \beta y</m>, <m>z' = \gamma z</m>, <m>w' = \gamma (w + z)</m>.</tn></cell>
+                    <cell>Number <m>M</m> of distinct canonical forms</cell>
+                </row>
+                <row>
+                    <cell>I</cell>
+                    <cell><m>\lambda_4 x</m></cell>
+                    <cell><m>\lambda_4^{p^n} y</m></cell>
+                    <cell><m>\lambda_4^{p^{2n}} z</m></cell>
+                    <cell><m>\lambda_4^{p^{3n}} w</m></cell>
+                    <cell halign="left"><m>\frac{1}{4} (p^{4n} - p^{2n})</m></cell>
+                </row>
+                <row>
+                    <cell>II</cell>
+                    <cell><m>\lambda_3 x</m></cell>
+                    <cell><m>\lambda_3^{p^n} y</m></cell>
+                    <cell><m>\lambda_3^{p^{2n}} z</m></cell>
+                    <cell><m>\lambda_1 w</m></cell>
+                    <cell halign="left"><m>\frac{1}{3} (p^{3n} - p^n) (p^n - 1)</m></cell>
+                </row>
+                <row>
+                    <cell>III</cell>
+                    <cell><m>\lambda_2 x</m></cell>
+                    <cell><m>\lambda_2^{p^n} y</m></cell>
+                    <cell><m>\mu_2 z</m></cell>
+                    <cell><m>\mu_2^{p^n} w</m></cell>
+                    <cell halign="left"><m>\frac{1}{8} (p^{2n} - p^n) (p^{2n} - p^n - 2)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{IV}_1</m></cell>
+                    <cell><m>\lambda_2 x</m></cell>
+                    <cell><m>\lambda_2 (y + x)</m></cell>
+                    <cell><m>\lambda_2^{p^n} z</m></cell>
+                    <cell><m>\lambda_2^{p^n} (w + z)</m></cell>
+                    <cell halign="left"><m>\frac{1}{2} (p^{2n} - p^n)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{IV}_2</m></cell>
+                    <cell><m>\lambda_2 x</m></cell>
+                    <cell><m>\lambda_2 y</m></cell>
+                    <cell><m>\lambda_2^{p^n} z</m></cell>
+                    <cell><m>\lambda_2^{p^n} w</m></cell>
+                    <cell halign="left"><m>\frac{1}{2} (p^{2n} - p^n)</m></cell>
+                </row>
+                <row>
+                    <cell>V</cell>
+                    <cell><m>\lambda_1 x</m></cell>
+                    <cell><m>\mu_1 y</m></cell>
+                    <cell><m>\lambda_2 z</m></cell>
+                    <cell><m>\lambda_2^{p^n} w</m></cell>
+                    <cell halign="left"><m>\frac{1}{4} (p^{2n} - p^n) (p^n - 1) (p^n - 2)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{VI}_1</m></cell>
+                    <cell><m>\lambda_1 x</m></cell>
+                    <cell><m>\lambda_1 (y + x)</m></cell>
+                    <cell><m>\lambda_2 z</m></cell>
+                    <cell><m>\lambda_2^{p^n} w</m></cell>
+                    <cell halign="left"><m>\frac{1}{2} (p^{2n} - p^n) (p^n - 1)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{VI}_2</m></cell>
+                    <cell><m>\lambda_1 x</m></cell>
+                    <cell><m>\lambda_1 y</m></cell>
+                    <cell><m>\lambda_2 z</m></cell>
+                    <cell><m>\lambda_2^{p^n} w</m></cell>
+                    <cell halign="left"><m>\frac{1}{2} (p^{2n} - p^n) (p^n - 1)</m></cell>
+                </row>
+                <row>
+                    <cell>VII</cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\beta y</m></cell>
+                    <cell><m>\gamma z</m></cell>
+                    <cell><m>\delta w</m></cell>
+                    <cell halign="left"><m>\frac{1}{24} (p^n - 1) (p^n - 2) (p^n - 3) (p^n - 4)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{VIII}_1</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\beta y</m></cell>
+                    <cell><m>\gamma z</m></cell>
+                    <cell><m>\gamma (w + z)</m></cell>
+                    <cell halign="left"><m>\frac{1}{2} (p^n - 1) (p^n - 2) (p^n - 3)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{VIII}_2</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\beta y</m></cell>
+                    <cell><m>\gamma z</m></cell>
+                    <cell><m>\gamma w</m></cell>
+                    <cell halign="left"><m>\frac{1}{2} (p^n - 1) (p^n - 2) (p^n - 3)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{IX}_1</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\beta y</m></cell>
+                    <cell><m>\beta (z + y)</m></cell>
+                    <cell><m>\beta (w + z)</m></cell>
+                    <cell><m>(p^n - 1) (p^n - 2)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{IX}_2</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\beta y</m></cell>
+                    <cell><m>\beta (z + y)</m></cell>
+                    <cell><m>\beta w</m></cell>
+                    <cell><m>(p^n - 1) (p^n - 2)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{IX}_3</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\beta y</m></cell>
+                    <cell><m>\beta z</m></cell>
+                    <cell><m>\beta w</m></cell>
+                    <cell><m>(p^n - 1) (p^n - 2)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{X}_1</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\alpha (y + x)</m></cell>
+                    <cell><m>\alpha (z + y)</m></cell>
+                    <cell><m>\alpha (w + z)</m></cell>
+                    <cell><m>p^n - 1</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{X}_2</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\alpha (y + x)</m></cell>
+                    <cell><m>\alpha (z + y)</m></cell>
+                    <cell><m>\alpha w</m></cell>
+                    <cell><m>p^n - 1</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{X}_3</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\alpha (y + x)</m></cell>
+                    <cell><m>\alpha z</m></cell>
+                    <cell><m>\alpha (w + z)</m></cell>
+                    <cell><m>p^n - 1</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{X}_4</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\alpha (y + x)</m></cell>
+                    <cell><m>\alpha z</m></cell>
+                    <cell><m>\alpha w</m></cell>
+                    <cell><m>p^n - 1</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{X}_5</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\alpha y</m></cell>
+                    <cell><m>\alpha z</m></cell>
+                    <cell><m>\alpha w</m></cell>
+                    <cell><m>p^n - 1</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{XI}_1</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\alpha (y + x)</m></cell>
+                    <cell><m>\gamma z</m></cell>
+                    <cell><m>\gamma (w + z)</m></cell>
+                    <cell halign="left"><m>\frac{1}{2} (p^n - 1) (p^n - 2)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{XI}_2</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\alpha (y + x)</m></cell>
+                    <cell><m>\gamma z</m></cell>
+                    <cell><m>\gamma w</m></cell>
+                    <cell><m>(p^n - 1) (p^n - 2)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{XI}_3</m></cell>
+                    <cell><m>\alpha x</m></cell>
+                    <cell><m>\alpha y</m></cell>
+                    <cell><m>\gamma z</m></cell>
+                    <cell><m>\gamma w</m></cell>
+                    <cell halign="left"><m>\frac{1}{2} (p^n - 1) (p^n - 2)</m></cell>
+                </row>
+            </tabular>
+        <!-- page 241 (PDF 257) -->
+        <p>
+            Table giving the form and number <m>C</m> of the substitutions of the group
+            <m>G_4</m> commutative with the various types of canonical forms:
+        </p>
+        <!-- The table has no caption and no heading row on the page; it is set as a bare tabular -->
+        <!-- Row IV_1: a speck after ϱ^{p^n} z is not transcribed -->
+            <tabular halign="center" top="major">
+                <col right="major"/>
+                <col right="minor"/>
+                <col right="minor"/>
+                <col right="minor"/>
+                <col right="major"/>
+                <col halign="left"/>
+                <row>
+                    <cell>I</cell>
+                    <cell><m>\lambda x</m></cell>
+                    <cell><m>\lambda^{p^n} y</m></cell>
+                    <cell><m>\lambda^{p^{2n}} z</m></cell>
+                    <cell><m>\lambda^{p^{3n}} w</m></cell>
+                    <cell><m>p^{4n} - 1</m></cell>
+                </row>
+                <row>
+                    <cell>II</cell>
+                    <cell><m>\mu x</m></cell>
+                    <cell><m>\mu^{p^n} y</m></cell>
+                    <cell><m>\mu^{p^{2n}} z</m></cell>
+                    <cell><m>a w</m></cell>
+                    <cell><m>(p^{3n} - 1) (p^n - 1)</m></cell>
+                </row>
+                <row>
+                    <cell>III</cell>
+                    <cell><m>\varrho x</m></cell>
+                    <cell><m>\varrho^{p^n} y</m></cell>
+                    <cell><m>\sigma z</m></cell>
+                    <cell><m>\sigma^{p^n} w</m></cell>
+                    <cell><m>(p^{2n} - 1)^2</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{IV}_1</m></cell>
+                    <cell><m>\varrho x</m></cell>
+                    <cell><m>\sigma x + \varrho y</m></cell>
+                    <cell><m>\varrho^{p^n} z</m></cell>
+                    <cell><m>\sigma^{p^n} z + \varrho^{p^n} w</m></cell>
+                    <cell><m>(p^{2n} - 1) p^{2n}</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{IV}_2</m></cell>
+                    <cell><m>\sigma x + \varrho y</m></cell>
+                    <cell><m>\varkappa x + \tau y</m></cell>
+                    <cell><m>\sigma^{p^n} z + \varrho^{p^n} w</m></cell>
+                    <cell><m>\varkappa^{p^n} z + \tau^{p^n} w</m></cell>
+                    <cell><m>(p^{4n} - 1) (p^{4n} - p^{2n})</m></cell>
+                </row>
+                <row>
+                    <cell>V</cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b y</m></cell>
+                    <cell><m>\varrho z</m></cell>
+                    <cell><m>\varrho^{p^n} w</m></cell>
+                    <cell><m>(p^{2n} - 1) (p^n - 1)^2</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{VI}_1</m></cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b x + a y</m></cell>
+                    <cell><m>\varrho z</m></cell>
+                    <cell><m>\varrho^{p^n} w</m></cell>
+                    <cell><m>(p^{2n} - 1) (p^{2n} - p^n)</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{VI}_2</m></cell>
+                    <cell><m>a x + b y</m></cell>
+                    <cell><m>c x + d y</m></cell>
+                    <cell><m>\varrho z</m></cell>
+                    <cell><m>\varrho^{p^n} w</m></cell>
+                    <cell><m>(p^{2n} - 1)^2 (p^{2n} - p^n)</m></cell>
+                </row>
+                <row>
+                    <cell>VII</cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b y</m></cell>
+                    <cell><m>c z</m></cell>
+                    <cell><m>d w</m></cell>
+                    <cell><m>(p^n - 1)^4</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{VIII}_1</m></cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b y</m></cell>
+                    <cell><m>c z</m></cell>
+                    <cell><m>d z + c w</m></cell>
+                    <cell><m>(p^n - 1)^3 p^n</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{VIII}_2</m></cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b y</m></cell>
+                    <cell><m>c z + d w</m></cell>
+                    <cell><m>e z + f w</m></cell>
+                    <cell><m>(p^{2n} - p^n) (p^{2n} - 1) (p^n - 1)^2</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{IX}_1</m></cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b y</m></cell>
+                    <cell><m>c y + b z</m></cell>
+                    <cell><m>d y + c z + b w</m></cell>
+                    <cell><m>(p^n - 1)^2 p^{2n}</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{IX}_2</m></cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b y</m></cell>
+                    <cell><m>c y + b z + e w</m></cell>
+                    <cell><m>f y + d w</m></cell>
+                    <cell><m>(p^n - 1)^3 p^{3n}</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{IX}_3</m></cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b y + c z + d w</m></cell>
+                    <cell><m>e y + f z + g w</m></cell>
+                    <cell><m>h y + i z + j w</m></cell>
+                    <cell><m>(p^{3n} - 1) (p^{2n} - 1) (p^n - 1)^2 p^{3n}</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{X}_1</m></cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b x + a y</m></cell>
+                    <cell><m>c x + b y + a z</m></cell>
+                    <cell><m>d x + c y + b z + a w</m></cell>
+                    <cell><m>(p^n - 1) p^{3n}</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{X}_2</m></cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b x + a y</m></cell>
+                    <cell><m>c x + b y + a z + e w</m></cell>
+                    <cell><m>f x + d w</m></cell>
+                    <cell><m>(p^n - 1)^2 p^{4n}</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{X}_3</m></cell>
+                    <cell><m>a x + e z</m></cell>
+                    <cell><m>b x + a y + f z + e w</m></cell>
+                    <cell><m>g x + c z</m></cell>
+                    <cell><m>h x + g y + d z + c w</m></cell>
+                    <cell><m>(p^{2n} - 1) (p^{2n} - p^n) p^{4n}</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{X}_4</m></cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b x + a y + f z + e w</m></cell>
+                    <cell><m>g x + c z + k w</m></cell>
+                    <cell><m>h x + d z + l w</m></cell>
+                    <cell><m>(p^{2n} - 1) (p^{2n} - p^n) (p^n - 1) p^{5n}</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{X}_5</m></cell>
+                    <cell colspan="4">arbitrary</cell>
+                    <cell halign="center"><m>N</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{XI}_1</m></cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b x + a y</m></cell>
+                    <cell><m>c z</m></cell>
+                    <cell><m>d z + c w</m></cell>
+                    <cell><m>(p^n - 1)^2 p^{2n}</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{XI}_2</m></cell>
+                    <cell><m>a x</m></cell>
+                    <cell><m>b x + a y</m></cell>
+                    <cell><m>c z + d w</m></cell>
+                    <cell><m>e z + f w</m></cell>
+                    <cell><m>(p^{2n} - 1) (p^{2n} - p^n) (p^n - 1) p^n</m></cell>
+                </row>
+                <row>
+                    <cell><m>\mathrm{XI}_3</m></cell>
+                    <cell><m>a x + b y</m></cell>
+                    <cell><m>g x + h y</m></cell>
+                    <cell><m>c z + d w</m></cell>
+                    <cell><m>e z + f w</m></cell>
+                    <cell><m>(p^{2n} - 1)^2 (p^{2n} - p^n)^2</m></cell>
+                </row>
+            </tabular>
+        <p>
+            Here <m>\lambda</m> belongs to the <m>GF[p^{4n}]</m>, <m>\mu</m> to the
+            <m>GF[p^{3n}]</m>, <m>\varrho</m>, <m>\sigma</m>, <m>\varkappa</m>,
+            <m>\tau</m> to the <m>GF[p^{2n}]</m>, and <m>a, b, c, \dots, j</m> belong to the
+            <m>GF[p^n]</m>. If <m>M</m> denote the number of distinct canonical forms in a
+            general type, and <m>C</m> the number of substitutions of <m>G_4</m> commutative
+            with each, the number of substitutions of <m>G_4</m> reducible to that type is
+            <m>MN/C</m>. The sum of these numbers is found to equal <m>N</m>, the total
+            number of the substitutions of <m>G_4</m>.
+        </p>
+    </section>
 </chapter>
