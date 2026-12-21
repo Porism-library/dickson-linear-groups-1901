@@ -1,0 +1,51 @@
+entry: ch11
+decisions:
+  - pdf_page: 161
+    where: "Chapter heading, footnote 1)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page does put 1) on the heading, but PreTeXt allows no fn in a title. The skill (references/scans.md) says to hang it on the first words, and the existing comment records this."
+  - pdf_page: 163
+    where: "§ 156, Pfaffian [1 2 … m]"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The short left bar is how the book typesets a Pfaffian. LaTeX array delimiters cannot draw a bar that covers only some rows. The mathematics is unaffected."
+  - pdf_page: 165
+    where: "§ 157, the three Pfaffian arrays after “Indeed”"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Same as § 156: the short left bar of a Pfaffian cannot be expressed with \\left| … \\right|."
+  - pdf_page: 167
+    where: "§ 160, display 139), entry α_{2l-1 j}"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed: a small speck sits after j on the baseline. It is a stray ink mark with no mathematical meaning, so the transcription is unchanged."
+  - pdf_page: 168
+    where: "§ 160, “In virtue of 139)”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The line has the paragraph indent (“Inversely” on the same page is flush), so it now opens a new p."
+  - pdf_page: 169
+    where: "§ 162, “For example”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Indented at the top of p. 153 (“which becomes” and “Similarly” are flush), so it now opens a new p."
+  - pdf_page: 169
+    where: "§ 162, display after “By means of the Abelian relations”"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The mrow already ends with the period the page prints."
+  - pdf_page: 169
+    where: "§ 162, “Chapters VII and VIII”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch12 and ch13 are still placeholders. The xrefs are replaced by the printed words, each with an XREF comment."
+summary: "Three structural findings were real and are fixed: two paragraph breaks (PDF 168, 169) and the placeholder chapter references, now printed words with XREF comments. The other five are rejected: a title footnote PreTeXt cannot hold, Pfaffian short bars it cannot draw, a stray speck, and a period that was already transcribed."
