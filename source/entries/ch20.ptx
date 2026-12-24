@@ -11,7 +11,7 @@
         <p>
             In the preceding chapters were derived the following systems of simple groups,
             with the specified restrictions upon the prime number <m>p</m> and the positive
-            integers <m>m</m> and <m>n</m><!-- Original: footnote 3) --><fn xml:id="ch20-fn-notations">The notations were introduced in §§ 108<!-- XREF: ch6, § 108 -->, 119<!-- XREF: ch7, § 119 -->, <xref ref="ch10-art-148" text="custom">148</xref>, <xref ref="ch12-art-194" text="custom">194</xref> and end of <xref ref="ch13-art-209" text="custom">209</xref>.</fn>:
+            integers <m>m</m> and <m>n</m><!-- Original: footnote 3) --><fn xml:id="ch20-fn-notations">The notations were introduced in <xref ref="ch6-art-108" text="custom">§§ 108</xref>, <xref ref="ch7-art-119" text="custom">119</xref>, <xref ref="ch10-art-148" text="custom">148</xref>, <xref ref="ch12-art-194" text="custom">194</xref> and end of <xref ref="ch13-art-209" text="custom">209</xref>.</fn>:
             <md>
                 <mrow>LF(m, p^n)\colon \frac{1}{d} (p^{nm} - 1) p^{n(m-1)} (p^{n(m-1)} - 1) p^{n(m-2)} \dots (p^{2n} - 1) p^n</mrow>
             </md>
@@ -112,8 +112,8 @@
         <!-- A speck before "The" at the start of the next line is not a mark of the text -->
         <p>
             The proof consists in showing that the orthogonal group contains a greater number
-            of sets of conjugate operators of period two than the Abelian group. By §
-            122<!-- XREF: ch7, § 122 -->, <m>A(2m, p^n)</m>, <m>p \gt 2</m>, has exactly
+            of sets of conjugate operators of period two than the Abelian group. By <xref ref="ch7-art-122" text="custom">§
+            122</xref>, <m>A(2m, p^n)</m>, <m>p \gt 2</m>, has exactly
             <m>\frac{1}{2} (m + 2)</m> or <m>\frac{1}{2} (m + 1)</m> distinct sets of conjugate
             operators of period two according as <m>m</m> is even or odd. But
             <m>FO(2m + 1, p^n)</m> contains the following <m>m</m> distinct substitutions of
@@ -125,7 +125,7 @@
             <md>
                 <mrow>(1 + K)^2 (1 - K)^{2m-1}, \quad (1 + K)^4 (1 - K)^{2m-3}, \dots, (1 + K)^{2m} (1 - K).</mrow>
             </md>
-            By § 102<!-- XREF: ch6, § 102 -->, no two of these <m>m</m> substitutions are
+            By <xref ref="ch6-art-102" text="custom">§ 102</xref>, no two of these <m>m</m> substitutions are
             conjugate under linear transformation.
         </p>
         <p>

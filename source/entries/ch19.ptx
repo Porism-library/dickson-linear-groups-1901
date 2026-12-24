@@ -218,21 +218,21 @@
             Certain subgroups of the abstract group <m>O</m> of order 25920 appear at once
             by considering the various isomorphic linear groups.
             <!-- page 307 (PDF 323) -->
-            By §§ 118 and 133<!-- XREF: ch7, § 118; ch9, § 133 -->, the simple group
+            By <xref ref="ch7-art-118" text="custom">§§ 118</xref> and <xref ref="ch9-art-133" text="custom">133</xref>, the simple group
             <m>HA(4, 2^2)</m>, which is isomorphic with <m>O</m> by
             <xref ref="ch18-art-275" text="custom">§ 275</xref>, has a complete set of 36 conjugate subgroups
             <m>A(4, 2)</m> holoedrically isomorphic with the symmetric group on 6 letters.
-            By § 136<!-- XREF: ch9, § 136 -->, <m>HA(4, 2^2)</m> has a complete set of 216
+            By <xref ref="ch9-art-136" text="custom">§ 136</xref>, <m>HA(4, 2^2)</m> has a complete set of 216
             conjugate subgroups <m>LF(2, 2^2)</m>, holoedrically isomorphic with the
             alternating group on 5 letters. By <xref ref="ch18-art-270" text="custom">§§ 270</xref><mdash/><xref ref="ch18-art-274" text="custom">274</xref>,
             <m>O</m> has a subgroup <m>G_{960}</m> of index 27. The quotient-group
             <m>A(4, 3)</m> of the special Abelian group <m>SA(4, 3)</m> is
             (<xref ref="ch12-art-189" text="custom">§ 189</xref>) holoedrically isomorphic with
             <m>FO(5, 3)</m> and therefore with the abstract group <m>O</m>. By
-            § 114<!-- XREF: ch7, § 114 -->, <m>SA(4, 3)</m> contains
+            <xref ref="ch7-art-114" text="custom">§ 114</xref>, <m>SA(4, 3)</m> contains
             <m>3^3 (3^2 - 1) 3</m> substitutions which leave <m>\xi_1</m> fixed, so that
             <m>A(4, 3)</m> contains a subgroup of index
-            <m>25920 \div 8 \cdot 3^4 \equiv 40</m>. By § 121<!-- XREF: ch7, § 121 -->,
+            <m>25920 \div 8 \cdot 3^4 \equiv 40</m>. By <xref ref="ch7-art-121" text="custom">§ 121</xref>,
             <m>SA(4, 3)</m> contains exactly <m>(3^2 + 1) 3^2</m> substitutions conjugate
             with <m>T_{1,-1}</m>. But the latter is conjugate with <m>T_{2,-1}</m>, the two
             being identical in the quotient-group <m>A(4, 3)</m>. Hence <m>A(4, 3)</m> has a

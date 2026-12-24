@@ -38,7 +38,7 @@
             </md>
             <!-- The page sets "=" above "<" (0 ≦ r); written \leqq, as in ch2 -->
             where <m>0 \leqq r \lt e</m>, then <m>F(x)</m>, dividing <m>x^e - 1</m>, must
-            divide <m>x^{ke} - 1</m> and, by § 23<!-- XREF: ch2, § 23 -->, also
+            divide <m>x^{ke} - 1</m> and, by <xref ref="ch2-art-23" text="custom">§ 23</xref>, also
             <m>x^{ke+r} - 1</m>. It must therefore divide their difference,
             <md>
                 <mrow>x^{ke} (x^r - 1).</mrow>
@@ -82,7 +82,7 @@
         </theorem>
         <p>
             Let <m>q_1, q_2, \dots, q_s</m> be the distinct prime factors of <m>e</m>.
-            Proceeding as in § 26<!-- XREF: ch2, § 26 -->, we rid <m>x^e - 1</m> of those
+            Proceeding as in <xref ref="ch2-art-26" text="custom">§ 26</xref>, we rid <m>x^e - 1</m> of those
             of its factors which are irreducible in the <m>GF[p^n]</m> and belong to an
             exponent <m>\lt e</m>. We obtain the expression
             <!-- The products are printed with an italic capital Pi; written \prod -->
@@ -138,13 +138,13 @@
         </theorem>
         <!-- page 21 (PDF 37) -->
         <p>
-            By § 24<!-- XREF: ch2, § 24 --> we have in the <m>GF[p^n]</m> the identity
+            By <xref ref="ch2-art-24" text="custom">§ 24</xref> we have in the <m>GF[p^n]</m> the identity
             <md>
                 <mrow>\varphi(X^{p^{nr}}) = \{\varphi(X)\}^{p^{nr}}.</mrow>
             </md>
             Hence, if <m>X_1</m> be a root of <xref ref="ch3-eq-10" text="custom">10)</xref>,
             so is every <m>X_1^{p^{nr}}</m>. Since <m>\varphi(X)</m> is an
-            <m>IQ[t, p^n]</m>, we have (§ 23<!-- XREF: ch2, § 23 -->) in the
+            <m>IQ[t, p^n]</m>, we have (<xref ref="ch2-art-23" text="custom">§ 23</xref>) in the
             <m>GF[p^n]</m>,
             <md>
                 <mrow>X_1^{p^{nt}} - X_1 \equiv \varphi(X_1) \cdot \psi(X_1) \equiv 0 \quad [\operatorname{mod} F(x)].</mrow>
@@ -163,7 +163,7 @@
             <md>
                 <mrow>X_1^{p^{nm}} \equiv X_1 \equiv X_1^{p^{n(m+b-a)}} \quad [\operatorname{mod} F(x)],</mrow>
             </md>
-            so that, by § 25<!-- XREF: ch2, § 25 -->, <m>m + b - a</m> would be divisible
+            so that, by <xref ref="ch2-art-25" text="custom">§ 25</xref>, <m>m + b - a</m> would be divisible
             by <m>m</m>. Hence <m>b = a</m>.
         </p>
         <!-- Original: Corollary (§ 31) -->
@@ -299,7 +299,7 @@
             </md>
             Since <m>e</m> divides <m>p^{nm} - 1</m>, the irreducible factors of
             <!-- The page sets "=" above "<" (≦ m); written \leqq -->
-            <m>x^e - 1</m> are of degree <m>\leqq m</m> (§ 25<!-- XREF: ch2, § 25 -->).
+            <m>x^e - 1</m> are of degree <m>\leqq m</m> (<xref ref="ch2-art-25" text="custom">§ 25</xref>).
             Hence, in the notation of the theorem,
             <md>
                 <mrow>x^e - 1 = F_1(x) F_2(x) \dots F_N(x) \cdot Q(x)</mrow>
@@ -418,7 +418,7 @@
             have no factor in common, since otherwise <m>x^\lambda - \varrho^t</m> would be
             algebraically reducible. On the other hand, if <m>\lambda</m> contains a prime
             factor <m>\theta</m>, not a factor of <m>p^n - 1</m>, we can determine
-            (§ 7, Note<!-- XREF: ch1, § 7, Note -->) an integer <m>\theta_1</m>, such that
+            (<xref ref="ch1-art-7" text="custom">§ 7</xref>, Note) an integer <m>\theta_1</m>, such that
             <md>
                 <mrow>\theta \theta_1 \equiv 1 \quad [\operatorname{mod} p^n - 1].</mrow>
             </md>
@@ -600,7 +600,7 @@
         </p>
         <p>
             Since <m>2^{i-1}</m> and <m>(p^n - 1)/2</m> are relatively prime, we can
-            determine (§ 7, Note<!-- XREF: ch1, § 7, Note -->) two integers <m>l_1</m> and
+            determine (<xref ref="ch1-art-7" text="custom">§ 7</xref>, Note) two integers <m>l_1</m> and
             <m>h_1</m> such that
             <md>
                 <mrow>l_1 2^{i-1} - h_1 (p^n - 1)/2 = 1.</mrow>
@@ -658,12 +658,12 @@
             </md>
         </p>
         <p>
-            Applying § 24<!-- XREF: ch2, § 24 -->, we have modulo <m>p</m>,
+            Applying <xref ref="ch2-art-24" text="custom">§ 24</xref>, we have modulo <m>p</m>,
             <!-- As printed: the first u^{p^n} after the first "≡" has no subscript j -->
             <md>
                 <mrow>\xi_j^{p^n} \equiv \left(u_j - \frac{1}{u_j}\right)^{p^n} \equiv u^{p^n} - 1/u_j^{p^n} = -\frac{1}{u_j} + u_j \equiv \xi_j,</mrow>
             </md>
-            so that every root<!-- Original: footnote 1) --><fn xml:id="ch3-fn-serret-roots">For another proof see Serret, <pubtitle>Cours d'Algèbre supérieure</pubtitle>, II, pp. 160<mdash/>3. Compare § 82<!-- XREF: ch5, § 82 --> below.</fn>
+            so that every root<!-- Original: footnote 1) --><fn xml:id="ch3-fn-serret-roots">For another proof see Serret, <pubtitle>Cours d'Algèbre supérieure</pubtitle>, II, pp. 160<mdash/>3. Compare <xref ref="ch5-art-82" text="custom">§ 82</xref> below.</fn>
             of <m>E(\xi) = 0</m> belongs to the <m>GF[p^n]</m>. Hence
             <md>
                 <mrow>u^{2^{i-1}} + u^{-2^{i-1}} \equiv \prod_{j=1}^{2^{i-1}} (\xi - \xi_j).</mrow>
@@ -735,7 +735,7 @@
             <md>
                 <mrow xml:id="ch3-eq-17" number="yes">X_{p^r} \equiv x^{p^{np^r}} - x \pmod{p}.</mrow>
             </md>
-            Hence, by § 26<!-- XREF: ch2, § 26 -->, the product of all the
+            Hence, by <xref ref="ch2-art-26" text="custom">§ 26</xref>, the product of all the
             <m>IQ[p^s, p^n]</m> is given by
             <!-- Original: 18) -->
             <md>
@@ -959,7 +959,7 @@
             <md>
                 <mrow>I^{p^n} = I + 1.</mrow>
             </md>
-            Hence, by § 24<!-- XREF: ch2, § 24 -->, we have for any integer <m>m</m>,
+            Hence, by <xref ref="ch2-art-24" text="custom">§ 24</xref>, we have for any integer <m>m</m>,
             <md>
                 <mrow>[f(I)]^{p^{nm}} = f(I^{p^{nm}}) = f(I + m).</mrow>
             </md>
@@ -1155,7 +1155,7 @@
             in virtue of the single relation <m>F(x) = 0</m>. But this requires that
             <m>tn</m> shall be a multiple of <m>m</m>, and therefore that <m>t</m> be a
             multiple of <m>m</m>, in contradiction with <m>t \lt m</m>. In fact, by
-            § 23<!-- XREF: ch2, § 23 -->, <m>F(x)</m> divides in the <m>GF[p^d]</m> the
+            <xref ref="ch2-art-23" text="custom">§ 23</xref>, <m>F(x)</m> divides in the <m>GF[p^d]</m> the
             function <m>x^{p^{kd}} - x</m> if, and only if, <m>k</m> be a multiple of
             <m>m</m>.
         </p>
@@ -1280,7 +1280,7 @@
             <md>
                 <mrow>F(\xi^p - \xi) \equiv \prod_{i=0}^{m-1} X_i.</mrow>
             </md>
-            By § 22<!-- XREF: ch2, § 22 -->, it has in the <m>GF[p^{nm}]</m> no
+            By <xref ref="ch2-art-22" text="custom">§ 22</xref>, it has in the <m>GF[p^{nm}]</m> no
             irreducible factors other than the <m>X_i</m>. Hence if
             <m>F(\xi^p - \xi)</m> have a factor <m>f(\xi)</m> belonging to and
             irreducible in the <m>GF[p^n]</m>, <m>f(\xi)</m> must be in the
@@ -1352,7 +1352,7 @@
         <p>
             Suppose first that <m>\varphi(X)</m> is an <m>IQ[m_1, p^n]</m> belonging to
             the exponent <m>e</m>, where <m>m_1</m> is a divisor of <m>m</m>. By
-            § 23<!-- XREF: ch2, § 23 -->, <m>\varphi(X)</m> divides
+            <xref ref="ch2-art-23" text="custom">§ 23</xref>, <m>\varphi(X)</m> divides
             <m>X^{p^{nm}} - X</m> in the <m>GF[p^n]</m>, so that any root <m>X_1</m> of
             <m>\varphi(X) = 0</m> belongs to the <m>GF[p^{nm}]</m>. We may therefore set
             <m>X_1 = R^t</m>. Then, by <xref ref="ch3-art-31" text="custom">§ 31</xref>,
@@ -1580,7 +1580,7 @@
             </md>
             belongs to the exponent 16. If then we find a mark <m>\sigma</m> belonging to
             the exponent 5, <m>\varrho \equiv i\sigma</m> will, by
-            § 14<!-- XREF: ch1, § 14 -->, be a primitive root of <m>x^{80} = 1</m>. We
+            <xref ref="ch1-art-14" text="custom">§ 14</xref>, be a primitive root of <m>x^{80} = 1</m>. We
             readily verify that the fifth power of <m>i^2 \pm i</m> is congruent to unity
             modulo 3. To find the irreducible congruence satisfied by the primitive root
             <m>\varrho = i(i^2 \pm i)</m>, we form its powers,
@@ -1909,7 +1909,7 @@
             Hence if <m>x</m> belong to the exponent <m>p^p - 1</m>, then <m>\alpha</m> is
             a primitive root modulo <m>p</m> and <m>y</m> belongs to the exponent
             <m>(p^p - 1)/(p - 1)</m>. The inverse is true by
-            § 14<!-- XREF: ch1, § 14 -->, since <m>p - 1</m> and
+            <xref ref="ch1-art-14" text="custom">§ 14</xref>, since <m>p - 1</m> and
             <m>(p^p - 1)/(p - 1)</m> are relatively prime.
         </p>
     </section>

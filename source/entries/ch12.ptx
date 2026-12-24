@@ -42,7 +42,7 @@
             </statement>
         </theorem>
         <p>
-            In view of § 100<!-- XREF: ch6, § 100 -->, it suffices to prove the theorem
+            In view of <xref ref="ch6-art-100" text="custom">§ 100</xref>, it suffices to prove the theorem
             for the types of transformations considered in the cases 1<degree/> and
             2<degree/> following.
         </p>
@@ -170,7 +170,7 @@
                 <mrow>\xi'_i = \alpha \xi_i - \beta \xi_j, \quad \xi'_j = \beta \xi_i + \alpha \xi_j</mrow>
             </md>
             transforms <m>\xi_i^2 + \xi_j^2</m> into
-            <m>(\alpha^2 + \beta^2)(\xi_i^2 + \xi_j^2)</m>. By § 64<!-- XREF: ch4, § 64 -->,
+            <m>(\alpha^2 + \beta^2)(\xi_i^2 + \xi_j^2)</m>. By <xref ref="ch4-art-64" text="custom">§ 64</xref>,
             <m>\alpha</m> and <m>\beta</m> may be chosen in the <m>GF[p^n]</m>,
             <m>p \gt 2</m>, such that
             <md>
@@ -345,7 +345,7 @@
             <md>
                 <mrow>\alpha_1^2 + \alpha_2^2 + \cdots + \alpha_{k-1}^2 + \frac{1}{\mu} \alpha_k^2 = 1,</mrow>
             </md>
-            and hence, by §§ 65<mdash/>66<!-- XREF: ch4, §§ 65-66 -->,
+            and hence, by <xref ref="ch4-art-65" text="custom">§§ 65</xref><mdash/><xref ref="ch4-art-66" text="custom">66</xref>,
             <m>P_{\mu}(k, p^n) =</m>
             <md>
                 <mrow>p^{n(k-1)} \mp \varepsilon^{\frac{k}{2}} p^{n \left( \frac{k}{2} - 1 \right)} \amp\amp (k \text{ even})</mrow>
@@ -482,7 +482,7 @@
         <title/>
         <p>
             Consider first the case in which <m>-1</m> is a not-square in the
-            <m>GF[p^n]</m>. By § 64<!-- XREF: ch4, § 64 -->, there are <m>p^n + 1</m>
+            <m>GF[p^n]</m>. By <xref ref="ch4-art-64" text="custom">§ 64</xref>, there are <m>p^n + 1</m>
             sets of solutions <m>\varrho</m>, <m>\sigma</m> in the field of the equation
             <m>\varrho^2 + \sigma^2 = 1</m>. Not more than two of these sets of solutions
             give the same value to
@@ -492,7 +492,7 @@
             Indeed, upon eliminating <m>\sigma</m>, we obtain a quadratic for
             <m>\varrho</m>. Hence <m>\alpha'_2</m> takes at least
             <m>\frac{1}{2}(p^n + 1)</m> distinct values. But, by
-            § 67<!-- XREF: ch4, § 67 -->, there are exactly
+            <xref ref="ch4-art-67" text="custom">§ 67</xref>, there are exactly
             <m>\frac{1}{2}(p^n - 3)</m> distinct marks <m>\eta \neq 0</m> for which
             <m>\eta^2 - 1</m> is a square<!-- Original: footnote 1) --><fn xml:id="ch12-fn-zero-square">Zero is not reckoned as a square.</fn>,
             so that <m>1 - \eta^2</m> is a not-square. Hence there exist at least two
@@ -532,7 +532,7 @@
             <m>\alpha''_1 \equiv \alpha'_1 (\beta \mp \gamma)</m> may be made to assume an
             arbitrary value except zero, and hence, if <m>p^n \gt 3</m>, a value for which
             <m>1 - \alpha_1^{\prime\prime 2}</m> is a square in the field
-            (§ 64<!-- XREF: ch4, § 64 -->). For <m>p^n = 3</m>, <m>\alpha'_1</m>,
+            (<xref ref="ch4-art-64" text="custom">§ 64</xref>). For <m>p^n = 3</m>, <m>\alpha'_1</m>,
             <m>\alpha'_2</m>, <m>\alpha'_3</m> are each <m>\pm 1</m>, so that we may
             evidently take
             <md>
@@ -574,7 +574,7 @@
             There are at least <m>\frac{1}{2}(p^n + 1)</m> sets of solutions of
             <xref ref="ch12-eq-149" text="custom">149)</xref> for which the values of
             <m>\alpha'_2</m> are distinct; for, upon eliminating <m>\beta</m>, we obtain a
-            quadratic for <m>\gamma</m>. But, by § 67<!-- XREF: ch4, § 67 -->, there exist
+            quadratic for <m>\gamma</m>. But, by <xref ref="ch4-art-67" text="custom">§ 67</xref>, there exist
             only <m>\frac{1}{2}(p^n - 1)</m> marks <m>i \xi</m>, and hence as many
             distinct marks <m>\xi</m>, for which
             <md>
@@ -625,7 +625,7 @@
             <md>
                 <mrow xml:id="ch12-eq-150" number="yes">\alpha_1^2 + \alpha_2^2 + \alpha_3^2 = 1.</mrow>
             </md>
-            By § 66<!-- XREF: ch4, § 66 -->, this equation has <m>p^{2n} + p^n</m> sets of
+            By <xref ref="ch4-art-66" text="custom">§ 66</xref>, this equation has <m>p^{2n} + p^n</m> sets of
             solutions in the <m>GF[p^n]</m>, <m>-1</m> being a square. The order of
             <m>O_1(3, p^n)</m> is thus <em>at most</em> <m>(p^{2n} + p^n)(p^n - 1)</m>.
             From the two results it follows that this number equals the order of
@@ -673,7 +673,7 @@
                 <mrow>X \equiv \begin{pmatrix} \alpha\delta + \beta\gamma \amp i(\alpha\gamma + \beta\delta) \amp \alpha\gamma - \beta\delta \\ - i(\alpha\beta + \gamma\delta) \amp \frac{1}{2}(\alpha^2 + \beta^2 + \gamma^2 + \delta^2) \amp \frac{i}{2}(- \alpha^2 + \beta^2 - \gamma^2 + \delta^2) \\ \alpha\beta - \gamma\delta \amp \frac{i}{2}(\alpha^2 + \beta^2 - \gamma^2 - \delta^2) \amp \frac{1}{2}(\alpha^2 - \beta^2 - \gamma^2 + \delta^2) \end{pmatrix}.</mrow>
             </md>
             It follows that <m>X</m> has determinant unity
-            (§ 101<!-- XREF: ch6, § 101 -->) and leaves
+            (<xref ref="ch6-art-101" text="custom">§ 101</xref>) and leaves
             <m>\xi_1^2 + \xi_2^2 + \xi_3^2</m> absolutely invariant. Giving to the
             substitution <m>Y</m> the notation
             <!-- Original: 151) -->
@@ -701,7 +701,7 @@
             If <m>-1</m> be a not-square in the <m>GF[p^n]</m>, the coefficients of
             <m>X</m> will belong to the <m>GF[p^n]</m> if we choose <m>\alpha</m>,
             <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> in the <m>GF[p^{2n}]</m> such that
-            <m>\alpha</m> is conjugate (§ 73<!-- XREF: ch4, § 73 -->) with <m>\delta</m>,
+            <m>\alpha</m> is conjugate (<xref ref="ch4-art-73" text="custom">§ 73</xref>) with <m>\delta</m>,
             <m>\beta</m> with <m>-\gamma</m>, with respect to the <m>GF[p^n]</m>. By
             <xref ref="ch10-art-144" text="custom">§ 144</xref>, the resulting substitutions
             <xref ref="ch12-eq-151" text="custom">151)</xref> of determinant unity form a
@@ -748,7 +748,7 @@
             We proceed to the proof that, if <m>-1</m> be a square <m>i^2</m> in the
             <m>GF[p^n]</m>, the group <m>O_1(3, p^n)</m> is generated by the substitutions
             <m>O_{i,j}^{\alpha,\beta}</m> together with <m>R_{123}</m> if <m>p^n = 5</m>.
-            If <m>p^n \gt 5</m>, there exist (§ 64<!-- XREF: ch4, § 64 -->) marks
+            If <m>p^n \gt 5</m>, there exist (<xref ref="ch4-art-64" text="custom">§ 64</xref>) marks
             <m>\beta</m> and <m>\tau</m> in the <m>GF[p^n]</m> such that
             <md>
                 <mrow>1 + \beta^2 = \tau^2 \qquad (\beta \neq 0, \ \tau \neq 0).</mrow>
@@ -766,7 +766,7 @@
             <md>
                 <mrow>\begin{bmatrix} 1 \amp \beta\alpha_1^2 \\ 0 \amp 1 \end{bmatrix} \begin{bmatrix} 1 \amp \beta\alpha_2^2 \\ 0 \amp 1 \end{bmatrix} = \begin{bmatrix} 1 \amp \beta(\alpha_1^2 + \alpha_2^2) \\ 0 \amp 1 \end{bmatrix}.</mrow>
             </md>
-            Since <m>\beta \neq 0</m>, we can (§ 64<!-- XREF: ch4, § 64 -->) find marks
+            Since <m>\beta \neq 0</m>, we can (<xref ref="ch4-art-64" text="custom">§ 64</xref>) find marks
             <m>\alpha_1</m> and <m>\alpha_2</m> in the field such that
             <m>\beta(\alpha_1^2 + \alpha_2^2) = \kappa</m>, where <m>\kappa</m> is an
             arbitrary mark <m>\neq 0</m>. Also
@@ -778,7 +778,7 @@
             <md>
                 <mrow>\begin{bmatrix} 1 \amp \kappa \\ 0 \amp 1 \end{bmatrix}, \quad \begin{bmatrix} 1 \amp 0 \\ \kappa \amp 1 \end{bmatrix} \qquad (\kappa \text{ arbitrary}).</mrow>
             </md>
-            By §§ 100 and 108<!-- XREF: ch6, §§ 100 and 108 -->, these substitutions
+            By <xref ref="ch6-art-100" text="custom">§§ 100</xref> and <xref ref="ch6-art-108" text="custom">108</xref>, these substitutions
             generate the group <m>LF(2, p^n)</m>. Hence the <m>O_{i,j}^{\alpha,\beta}</m>
             from which they were derived generate the isomorphic
             <!-- page 167 (PDF 183) -->
@@ -927,7 +927,7 @@
                 <mrow>\left\{ \beta (\alpha_1^2 + \alpha_2^2) + \frac{\alpha_2 \alpha_m}{\mu} \gamma \right\}^2 + \frac{\gamma^2 \alpha_1^2}{\mu} \left( \alpha_1^2 + \alpha_2^2 + \frac{\alpha_m^2}{\mu} \right) = \alpha_1^2 (\alpha_1^2 + \alpha_2^2).</mrow>
             </md>
             Since the coefficient of <m>\gamma^2</m> is not zero, this equation has in the
-            <m>GF[p^n]</m> (by § 64<!-- XREF: ch4, § 64 -->) <m>p^n \pm 1</m> sets of
+            <m>GF[p^n]</m> (by <xref ref="ch4-art-64" text="custom">§ 64</xref>) <m>p^n \pm 1</m> sets of
             solutions for <m>\gamma</m> and
             <md>
                 <mrow>\left\{ \beta (\alpha_1^2 + \alpha_2^2) + \frac{\alpha_2 \alpha_m}{\mu} \gamma \right\}</mrow>
@@ -961,7 +961,7 @@
             <md>
                 <mrow>O_{i,j}^{\varrho',\sigma'} O_{i,j}^{\varrho,\sigma}\colon \qquad \begin{cases} \xi'_i = \left( \varrho\varrho' - \dfrac{\sigma\sigma'}{\lambda} \right) \xi_i + (\varrho\sigma' + \varrho'\sigma) \xi_j, \\ \xi'_j = - \left( \dfrac{\varrho\sigma' + \varrho'\sigma}{\lambda} \right) \xi_i + \left( \varrho\varrho' - \dfrac{\sigma\sigma'}{\lambda} \right) \xi_j. \end{cases}</mrow>
             </md>
-            By § 64<!-- XREF: ch4, § 64 -->, the order of <m>O_{ij}</m> is
+            By <xref ref="ch4-art-64" text="custom">§ 64</xref>, the order of <m>O_{ij}</m> is
             <m>p^n - \varepsilon_{ij}</m>, where <m>\varepsilon_{ij} = +1</m> or <m>-1</m>
             according as <m>-1/\lambda</m> is a square or a not-square in the
             <m>GF[p^n]</m>.
@@ -1495,7 +1495,7 @@
                 <mrow>(12)(34) = (124)(134), \ (12)(45) = (12)(34) \cdot (354).</mrow>
             </md>
             But <m>(123)</m>, <m>(12)(34)</m> and <m>(12)(45)</m> generate the alternating
-            group on five letters (Cf. §§ 265<mdash/>266<!-- XREF: ch18, §§ 265-266 -->).
+            group on five letters (Cf. <xref ref="ch18-art-265" text="custom">§§ 265</xref><mdash/><xref ref="ch18-art-266" text="custom">266</xref>).
         </p>
         <p>
             For <m>p^n = 3</m>, <m>O'_{-1}(6, p^n)</m> requires an additional generator
@@ -1570,7 +1570,7 @@
             </md>
             <!-- page 180 (PDF 196) -->
             Since <m>Q</m> is holoedrically isomorphic with <m>A(4, p^n)</m>, its order
-            is, by § 115<!-- XREF: ch7, § 115 -->, half of that of <m>O_1(5, p^n)</m>. To
+            is, by <xref ref="ch7-art-115" text="custom">§ 115</xref>, half of that of <m>O_1(5, p^n)</m>. To
             complete the proof of the theorem, we then show that <m>Q</m> is holoedrically
             isomorphic with a subgroup of <m>O_1(5, p^n)</m> containing all the generators
             of the group <m>O'_1(5, p^n)</m> defined in
@@ -1917,7 +1917,7 @@
             <m>H_{4,2}</m> and <m>O'_{\mu}(6, p^n)</m> are holoedrically isomorphic.
         </p>
         <p>
-            By § 132<!-- XREF: ch9, § 132 -->, we pass from <m>H'</m> to the
+            By <xref ref="ch9-art-132" text="custom">§ 132</xref>, we pass from <m>H'</m> to the
             quotient-group <m>HA(4, p^{2n})</m> by making the substitutions
             <m>T_{\kappa}</m> (106)<!-- XREF: as printed "(106)"; probably formula 106) (ch9, near § 132), possibly page 106 --> correspond to the
             identity. The corresponding substitutions of <m>H_{4,2}</m> are the identity
@@ -2288,7 +2288,7 @@
             <m>O'_1(m, p^n)</m> by its maximal self-conjugate subgroup <m>\{I, C\}</m>, when
             <m>m</m> is even and <m>\gt 4</m>. By
             <!-- As printed: "§ 72" (zoom p207s); the order formula is that of § 172 -->
-            § 72<!-- XREF: § 72 as printed (ch4); the order formula cited is that of § 172, ch12-art-172 -->,
+            <xref ref="ch4-art-72" text="custom">§ 72</xref><!-- XREF: the order formula cited is that of § 172, ch12-art-172 -->,
             <m>FO(m, p^n)</m> has the order
             <md>
                 <mrow>FO[m, p^n] \equiv \frac{1}{2} (p^{n(m-1)} - 1) p^{n(m-2)} (p^{n(m-3)} - 1) p^{n(m-4)} \dots (p^{2n} - 1) p^n</mrow>
@@ -2443,7 +2443,7 @@
         </p>
         <p>
             The substitution <m>T_{2,\kappa}</m>, defined in
-            § 114<!-- XREF: ch7, § 114 -->, will be of the form
+            <xref ref="ch7-art-114" text="custom">§ 114</xref>, will be of the form
             <xref ref="ch12-eq-183" text="custom">183)</xref> only if
             <md>
                 <mrow>\alpha A = \delta D = 1, \quad \alpha D = \kappa, \quad \delta A = \kappa^{-1}, \quad \beta = \gamma = B = C = 0.</mrow>
@@ -2483,7 +2483,7 @@
             <xref ref="ch12-eq-183" text="custom">183)</xref> which satisfy
             <xref ref="ch12-eq-185" text="custom">185)</xref> form a subgroup
             <m>L'_{2, 2^n}</m> of index two under <m>L_{2, 2^n}</m>. In fact, by
-            § 204<!-- XREF: ch13, § 204 -->, the order of <m>L_{2, 2^n}</m> is
+            <xref ref="ch13-art-204" text="custom">§ 204</xref>, the order of <m>L_{2, 2^n}</m> is
             <m>2(2^{2n} - 1)^2 2^{2n}</m>, which is double the order of
             <m>L'_{2, 2^n}</m>. The transposition <m>(\xi_1 \eta_1)</m> serves to extend
             <!-- As printed: "extend L_{2,2^n} to L_{2,2^n}", neither with a prime (zoom p209l1) -->
@@ -2685,7 +2685,7 @@
             <xref ref="ch12-art-172" text="custom">§ 172</xref>. For <m>p = 2</m>,
             <m>E_{4, 2^n}</m> is holoedrically isomorphic with the group leaving
             <m>\xi_1 \eta_1 + \xi_2 \eta_2 + \lambda \xi_1^2 + \lambda \eta_1^2</m>
-            absolutely invariant, whose order is shown in § 204<!-- XREF: ch13, § 204 -->
+            absolutely invariant, whose order is shown in <xref ref="ch13-art-204" text="custom">§ 204</xref>
             to be <m>2(2^{4n} - 1) 2^{2n}</m>. Hence <m>\{W\}</m> is of index 2 under
             <m>E_{4, p^n}</m>.
         </p>

@@ -47,7 +47,7 @@
             </statement>
         </theorem>
         <p>
-            The proof is quite analogous to that of § 7<!-- XREF: ch1, § 7 -->.
+            The proof is quite analogous to that of <xref ref="ch1-art-7" text="custom">§ 7</xref>.
         </p>
     </section>
 
@@ -251,7 +251,7 @@
             </md>
             is satisfied by the <m>p^{nm}</m> expressions <m>f(x)</m>, which are
             distinct modulo <m>F(x)</m>, the latter being an irreducible function of
-            degree <m>m</m>. Since <m>r \lt m</m>, it follows from § 15<!-- XREF: ch1, § 15 -->
+            degree <m>m</m>. Since <m>r \lt m</m>, it follows from <xref ref="ch1-art-15" text="custom">§ 15</xref>
             that the congruence must be an identity, whence <m>r = 0</m>.
         </p>
     </section>
@@ -297,7 +297,7 @@
         <p>
             For example, if <m>m</m> be prime, the irreducible factors of
             <m>x^{p^{nm}} - x</m> are of degree <m>m</m> or 1. By
-            § 13<!-- XREF: ch1, § 13 -->, the product of the distinct linear factors is
+            <xref ref="ch1-art-13" text="custom">§ 13</xref>, the product of the distinct linear factors is
             <m>x^{p^n} - x</m>. Hence, if <m>m</m> be prime,
             <!-- In the fraction for V the exponent p of x is set larger than usual but raised above the line of x (PDF 33); read as x^{p^{nm}}, x^{p^n} -->
             <md>
@@ -406,7 +406,7 @@
     <section xml:id="ch2-art-28">
         <title/>
         <p>
-            Let <m>F(x)</m> be an <m>IQ[m,p^n]</m>. As in § 6<!-- XREF: ch1, § 6 -->,
+            Let <m>F(x)</m> be an <m>IQ[m,p^n]</m>. As in <xref ref="ch1-art-6" text="custom">§ 6</xref>,
             the totality of rational functions of <m>x</m> belonging to the
             <m>GF[p^n]</m> can be separated into <m>p^{nm}</m>
             <!-- page 19 (PDF 35) -->
@@ -417,7 +417,7 @@
             </md>
         </p>
         <p>
-            Proceeding as in § 6<!-- XREF: ch1, § 6 -->, we find that these classes of
+            Proceeding as in <xref ref="ch1-art-6" text="custom">§ 6</xref>, we find that these classes of
             residues form the <m>GF[p^{nm}]</m>. We can therefore construct the
             <m>GF[p^r]</m> in as many ways as we can express <m>r</m> as the product of
             two positive integers <m>n</m>, <m>m</m>; viz., by using an
