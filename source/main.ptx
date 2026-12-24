@@ -10,6 +10,12 @@
         <macros>
             \newcommand{\umbral}[2]{\left|\begin{matrix}#1\\#2\end{matrix}\right|}
         </macros>
+        <!-- PreTeXt's PDF font lacks these characters, so these lines draw them in print. The -->
+        <!-- web edition shows them as they are.                                               -->
+        <latex-image-preamble>
+            \usepackage{newunicodechar}
+            \newunicodechar{ⁿ}{\texorpdfstring{\ensuremath{{}^n}}{\stringⁿ}}
+        </latex-image-preamble>
     </docinfo>
 
     <book xml:id="book-dickson-linear-groups-1901">
