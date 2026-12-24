@@ -17,12 +17,14 @@
         <subtitle>With an Exposition of the Galois Field Theory</subtitle>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>Leonard Eugene Dickson</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Preface, printed pages iii-iv -->
             <xi:include href="entries/preface.ptx"/>
             <!-- contents: Table of contents, made by PreTeXt -->
