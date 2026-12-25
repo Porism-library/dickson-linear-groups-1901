@@ -100,7 +100,7 @@
         <p>
             Inversely, there are <m>(p^n - 1)/d</m> roots of
             <xref ref="ch4-eq-37" text="custom">37)</xref> in the <m>GF[p^n]</m> by
-            § 16<!-- XREF: ch1, § 16 --> and each root is an <m>m^{\text{th}}</m> power in
+            <xref ref="ch1-art-16" text="custom">§ 16</xref> and each root is an <m>m^{\text{th}}</m> power in
             the <m>GF[p^n]</m>. To prove the last statement, we note first that such a root
             <m>\mu</m> is a <m>d^{\text{th}}</m> power. In fact, the roots of
             <xref ref="ch4-eq-37" text="custom">37)</xref> may be exhibited as follows:
@@ -212,7 +212,7 @@
                 <mrow>\varphi^2 = -\alpha_1 \alpha_2</mrow>
             </md>
             is irreducible in the field. If one root be <m>i</m>, the other is
-            <m>i^{p^n} \equiv -i</m> by the corollary of § 31<!-- XREF: ch3, § 31, corollary -->.
+            <m>i^{p^n} \equiv -i</m> by the corollary of <xref ref="ch3-art-31" text="custom">§ 31</xref>.
             We therefore have the identity
             <md>
                 <mrow>\eta^2 + \alpha_1 \alpha_2 \xi_2^2 = (\eta + i \xi_2)(\eta + i^{p^n} \xi_2) = (\eta + i \xi_2)^{p^n+1}.</mrow>
@@ -454,7 +454,7 @@
             <em>with respect to the</em> <m>GF[p]</m> and the marks
             <m>\lambda_1, \lambda_2, \dots, \lambda_m</m> are said to form its
             <em>basis-system</em>. In particular, the <m>GF[p^n]</m> may be exhibited as an
-            additive-group of rank <m>n</m> (§ 10<!-- XREF: ch1, § 10 -->).
+            additive-group of rank <m>n</m> (<xref ref="ch1-art-10" text="custom">§ 10</xref>).
         </p>
         <p>
             These conceptions are capable of the following direct generalization. Any
@@ -737,7 +737,7 @@
             <m>GF[p^n]</m>.
         </p>
         <p>
-            By § 31<!-- XREF: ch3, § 31 -->, the roots of an equation of degree <m>m</m>
+            By <xref ref="ch3-art-31" text="custom">§ 31</xref>, the roots of an equation of degree <m>m</m>
             belonging to and irreducible in the <m>GF[p^n]</m> are conjugate with respect
             to the <m>GF[p^n]</m>.
         </p>

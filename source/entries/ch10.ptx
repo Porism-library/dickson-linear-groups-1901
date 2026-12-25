@@ -41,7 +41,7 @@
                 <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij}\, \xi_j \qquad (i = 1, \dots, m)</mrow>
             </md>
             shall leave <m>\Phi_r</m> formally invariant, the following conditions upon
-            its coefficients must be satisfied<!-- Original: footnote 1) --><fn xml:id="ch10-fn-formal">If, as in § 97<!-- XREF: ch6, § 97 -->, the indices are to belong to the <m>GF[p^n]</m> so that the invariance of <m>\Phi_r</m> is numerical and not formal, we must take <m>r \lt p^n</m> in order that our results shall still hold true. Cf. <xref ref="ch10-art-152" text="custom">§ 152</xref>.</fn>:
+            its coefficients must be satisfied<!-- Original: footnote 1) --><fn xml:id="ch10-fn-formal">If, as in <xref ref="ch6-art-97" text="custom">§ 97</xref>, the indices are to belong to the <m>GF[p^n]</m> so that the invariance of <m>\Phi_r</m> is numerical and not formal, we must take <m>r \lt p^n</m> in order that our results shall still hold true. Cf. <xref ref="ch10-art-152" text="custom">§ 152</xref>.</fn>:
             <!-- Original: 115) -->
             <md>
                 <mrow xml:id="ch10-eq-115" number="yes">\sum_{i=1}^{m} \lambda_i \alpha_{ij}^r = \lambda_j \qquad (j = 1, \dots, m)</mrow>
@@ -321,7 +321,7 @@
             <m>m</m>-ary substitutions in the <m>GF[p^{2s}]</m> which leave <m>\Phi</m>
             invariant. For <m>p \gt 2</m>, those of its substitutions whose coefficients
             belong to the <m>GF[p^s]</m> constitute the first orthogonal
-            group<!-- Original: footnote 1) --><fn xml:id="ch10-fn-orthogonal">See <xref ref="ch12" text="custom">Chapter VII</xref>, § 171<!-- XREF: ch12, § 171 -->. For <m>p = 2</m>, see Ex. 4 of § 210<!-- XREF: ch13, § 210, Ex. 4 -->.</fn>
+            group<!-- Original: footnote 1) --><fn xml:id="ch10-fn-orthogonal">See <xref ref="ch12" text="custom">Chapter VII</xref>, <xref ref="ch12-art-171" text="custom">§ 171</xref>. For <m>p = 2</m>, see <xref ref="ch13-ex-4" text="custom">Ex. 4</xref> of § 210.</fn>
             in the <m>GF[p^s]</m> on <m>m</m> indices. Indeed, relations
             <xref ref="ch10-eq-117" text="custom">117)</xref> and
             <xref ref="ch10-eq-118" text="custom">118)</xref>, for <m>\lambda_i = 1</m>,
@@ -394,9 +394,9 @@
             </md>
             The quotient group (obtained concretely by taking the substitutions
             <xref ref="ch10-eq-122" text="custom">122)</xref> fractionally) is, by
-            §§ 137<mdash/>138<!-- XREF: ch9, §§ 137-138 -->, simply isomorphic with the
+            <xref ref="ch9-art-137" text="custom">§§ 137</xref><mdash/><xref ref="ch9-art-138" text="custom">138</xref>, simply isomorphic with the
             group of linear fractional substitutions of determinant unity in the
-            <m>GF[p^s]</m>. By § 109<!-- XREF: ch6, § 109 -->, it is a simple group when
+            <m>GF[p^s]</m>. By <xref ref="ch6-art-109" text="custom">§ 109</xref>, it is a simple group when
             <m>p^s \gt 3</m>.
         </p>
         <!-- Original: Corollary (§ 144) -->
@@ -424,8 +424,8 @@
             </md>
             <!-- page 133 (PDF 149) -->
             The group may be transformed into the group of all linear fractional
-            substitutions in the <m>GF[p^s]</m> (see § 138<!-- XREF: ch9, § 138 -->,
-            § 137<!-- XREF: ch9, § 137 -->, corollary II).
+            substitutions in the <m>GF[p^s]</m> (see <xref ref="ch9-art-138" text="custom">§ 138</xref>,
+            <xref ref="ch9-art-137" text="custom">§ 137</xref>, corollary II).
         </p>
     </section>
 
@@ -543,7 +543,7 @@
             <md>
                 <mrow>\sum_{i=1}^{n} \eta_i^{p^s+1} \equiv \sum_{i=1}^{n} (\alpha_i^2 - \nu \beta_i^2) = 1.</mrow>
             </md>
-            By § 65<!-- XREF: ch4, § 65 -->, this quadratic equation has
+            By <xref ref="ch4-art-65" text="custom">§ 65</xref>, this quadratic equation has
             <m>p^{s(2n-1)} - (-1)^n p^{s(n-1)}</m> sets of solutions
             <m>\alpha_1, \dots, \alpha_n, \beta_1, \dots, \beta_n</m> in the
             <m>GF[p^s]</m>. Hence <m>\Omega_{m,p,s}</m> equals

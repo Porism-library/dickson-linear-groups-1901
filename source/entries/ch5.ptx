@@ -97,7 +97,7 @@
             </md>
             the equation <m>\Phi(\xi) - \Psi(\xi) = 0</m> would have in the field <m>p^n</m>
             distinct roots <m>\mu_i</m>, whereas its degree is less than <m>p^n</m>. By
-            § 15<!-- XREF: ch1, § 15 (ch1-art-15) -->, it must be an identity in <m>\xi</m>.
+            <xref ref="ch1-art-15" text="custom">§ 15</xref>, it must be an identity in <m>\xi</m>.
         </p>
     </section>
 
@@ -133,7 +133,7 @@
             </md>
             Raising the members of equations <xref ref="ch5-eq-46" text="custom">46)</xref> and
             <xref ref="ch5-eq-47" text="custom">47)</xref> to the respective powers <m>t</m> and
-            <m>\tau</m>, chosen (§ 7, note<!-- XREF: ch1, § 7, its footnote (ch1-art-7) -->) so
+            <m>\tau</m>, chosen (<xref ref="ch1-art-7" text="custom">§ 7</xref>, note) so
             that <m>tm + \tau(p^n - 1) = 1</m>, and forming the product of the resulting
             equations, we find that <m>\xi_1 = \xi_2</m>.
         </p>
@@ -1150,7 +1150,7 @@
             evidently yields the <m>\xi_j</m> as functions of the <m>\xi_j'</m>, so that
             equations <xref ref="ch5-eq-63" text="custom">63)</xref> are solvable in the field
             <m>GF[p^n]</m>. Hence <m>|\alpha_{ij}| \neq 0</m>. According to the definition given
-            in § 97<!-- XREF: ch6, § 97 (ch6-art-97) -->, the transformation
+            in <xref ref="ch6-art-97" text="custom">§ 97</xref>, the transformation
             <xref ref="ch5-eq-63" text="custom">63)</xref> belongs to Jordan's linear
             homogeneous group.
         </p>

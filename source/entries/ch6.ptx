@@ -10,7 +10,7 @@
     <section xml:id="ch6-art-97">
         <title>First definition</title>
         <p>
-            <!-- Original: footnote 1), on the chapter heading --><fn xml:id="ch6-fn-title">Jordan, <pubtitle>Traité des substitutions</pubtitle>, Nos. 119, 169; author's dissertation, Part II. Cf. § 95<!-- XREF: ch5, § 95 --> above.</fn>Consider
+            <!-- Original: footnote 1), on the chapter heading --><fn xml:id="ch6-fn-title">Jordan, <pubtitle>Traité des substitutions</pubtitle>, Nos. 119, 169; author's dissertation, Part II. Cf. <xref ref="ch5-art-95" text="custom">§ 95</xref> above.</fn>Consider
             the <m>p^{nm}</m> letters, or symbols,
             <md>
                 <mrow>l_{\xi_1, \xi_2, \dots, \xi_m}</mrow>
@@ -498,7 +498,7 @@
             </md>
             Hence, if <m>d</m> be the greatest common divisor of <m>m</m> and
             <m>p^n - 1</m>, we find (by the method of proof used in
-            § 79<!-- XREF: ch5, § 79 -->) that
+            <xref ref="ch5-art-79" text="custom">§ 79</xref>) that
             <!-- Original: 68) -->
             <md>
                 <mrow xml:id="ch6-eq-68" number="yes">\mu^d = 1.</mrow>
@@ -507,12 +507,12 @@
         <p>
             Inversely, each of the <m>d</m> distinct solutions in the <m>GF[p^n]</m> of
             <xref ref="ch6-eq-68" text="custom">68)</xref>
-            [see § 16<!-- XREF: ch1, § 16 -->], leads to a substitution <m>M_\mu</m>
+            [see <xref ref="ch1-art-16" text="custom">§ 16</xref>], leads to a substitution <m>M_\mu</m>
             belonging to the group <m>H</m>. The order of <m>H</m> is therefore <m>d</m>.
         </p>
         <p>
             If <m>\delta</m> be a mark of the <m>GF[p^n]</m> which belongs to the exponent
-            <m>d</m> (§ 17, Corollary<!-- XREF: ch1, § 17, Corollary -->), then <m>\mu</m>
+            <m>d</m> (<xref ref="ch1-art-17" text="custom">§ 17</xref>, Corollary), then <m>\mu</m>
             is a power of <m>\delta</m>. Suppose that
             <md>
                 <mrow>d = q_1 q_2 \dots q_l \quad (\text{each } q_i \text{ a prime}).</mrow>

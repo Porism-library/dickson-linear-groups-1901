@@ -372,7 +372,7 @@
             The quotient-group will be denoted by the symbol <m>HA(2m, p^{2n})</m>. It will
             be proven <em>simple</em> except in the special cases <m>m = 1</m>,
             <m>p^n = 2</m> or <m>3</m> (<xref ref="ch9-art-138" text="custom">§§ 138</xref>,
-            145, 148<!-- XREF: §§ 145, 148 (ch10-art-145, ch10-art-148), in Chapter V -->).
+            <xref ref="ch10-art-145" text="custom">145</xref>, <xref ref="ch10-art-148" text="custom">148</xref>).
             By the same references its order <m>HA[2m, p^{2n}]</m> is
             <md>
                 <mrow>\frac{1}{q} (p^{2mn} - 1) p^{n(2m-1)} (p^{n(2m-1)} + 1) p^{n(2m-2)} \dots (p^{2n} - 1) p^n,</mrow>
@@ -388,7 +388,7 @@
             identity and <m>T_{-1}</m>. The quotient-group <m>A(2m, p^n)</m> is simple
             except in the three cases <m>m = 1</m>, <m>p^n = 2</m>; <m>m = 1</m>,
             <m>p^n = 3</m>; <m>m = 2</m>, <m>p^n = 2</m>
-            (§ 119<!-- XREF: § 119 (ch7-art-119), in Chapter II -->). But
+            (<xref ref="ch7-art-119" text="custom">§ 119</xref>). But
             <m>H(2m, p^{2n})</m> contains <m>SA(2m, p^n)</m> as a subgroup. In order that
             <m>T_{\kappa}</m> shall belong to the latter, the coefficient <m>\kappa</m>
             must belong to the <m>GF[p^n]</m>. But <m>\kappa^{p^n} = \kappa</m> and
@@ -654,7 +654,7 @@
         </p>
         <p>
             The order of <m>G</m> is <m>(p^{4n} - 1)(p^{4n} - p^{2n})</m> by
-            § 99<!-- XREF: § 99 (ch6-art-99), in Chapter I -->. The order of
+            <xref ref="ch6-art-99" text="custom">§ 99</xref>. The order of
             <m>H(4, p^{2n})</m> is
             <m>(p^{4n} - 1) p^{3n} (p^{3n} + 1) p^{2n} (p^{2n} - 1) p^n (p^n + 1)</m> by
             <xref ref="ch9-art-132" text="custom">§ 132</xref>.

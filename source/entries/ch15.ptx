@@ -225,7 +225,7 @@
         <p>
             <!-- page 225 (PDF 241) -->
             Since the determinant of a linear substitution is not altered by a linear
-            transformation of indices (§ 101<!-- XREF: ch6, § 101 -->), the determinant of
+            transformation of indices (<xref ref="ch6-art-101" text="custom">§ 101</xref>), the determinant of
             <m>S'</m> equals the determinant of <m>S</m>:
             <md>
                 <mrow>K_0 K_1 \dots K_{k-1} \cdot | \beta_{ij} | = D.</mrow>
@@ -825,7 +825,7 @@
             equation of degree <m>k</m> belonging to and irreducible in the
             <m>GF[p^n]</m>, the number of sets of values for the <m>\lambda_{\sigma}^2</m>
             coefficients entering <m>D_{\lambda_{\sigma}}</m> for which this determinant is
-            not zero is (§ 99<!-- XREF: ch6, § 99 -->)
+            not zero is (<xref ref="ch6-art-99" text="custom">§ 99</xref>)
             <md>
                 <mrow>\Omega(\lambda_{\sigma}, p^{nk}) \equiv (p^{nk\lambda_{\sigma}} - 1) (p^{nk\lambda_{\sigma}} - p^{nk}) \dots (p^{nk\lambda_{\sigma}} - p^{nk\lambda_{\sigma} - nk}).</mrow>
             </md>
@@ -982,7 +982,7 @@
             Upon replacing <m>\lambda</m> by <m>\lambda^{p^n}</m> or by
             <m>\lambda^{p^{2n}}</m>, we obtain from <m>A</m> a substitution conjugate with
             <m>A</m>. Any other replacement of <m>\lambda</m> leads to a substitution not
-            conjugate with <m>A</m> (§ 102, Corollary<!-- XREF: ch6, § 102, Corollary -->),
+            conjugate with <m>A</m> (<xref ref="ch6-art-102" text="custom">§ 102</xref>, Corollary),
             since its characteristic determinant differs from that of <m>A</m>. Hence the
             type <m>A</m> includes <m>\frac{1}{3} (p^{3n} - p^n)</m> distinct sets of
             conjugate substitutions, those in different sets being not conjugate under

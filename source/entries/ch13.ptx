@@ -193,7 +193,7 @@
             </md>
             in order that it leave <m>\Psi</m> absolutely invariant are seen to be the
             special Abelian relations<!-- Original: footnote 1) --><fn xml:id="ch13-fn-minus-one">Since <m>p = 2</m>, we have <m>-1 = +1</m> in the field.</fn>
-            76)<!-- XREF: ch7, relations 76) --> for <m>\mu = 1</m> together with the
+            <xref ref="ch7-eq-76" text="custom">76)</xref> for <m>\mu = 1</m> together with the
             following:
             <!-- Original: 190) -->
             <md>
@@ -205,7 +205,7 @@
             </md>
         </p>
         <p>
-            It follows from § 114<!-- XREF: ch7, § 114 --> that every set of solutions
+            It follows from <xref ref="ch7-art-114" text="custom">§ 114</xref> that every set of solutions
             <m>\alpha_{ij}</m>, <m>\beta_{ij}</m>, <m>\gamma_{ij}</m>, <m>\delta_{ij}</m> in
             the <m>GF[2^n]</m> of the relations <m>76)_{\mu=1}</m><!-- XREF: ch7, relations 76) -->
             leads to a special Abelian substitution
@@ -228,10 +228,10 @@
                 <mrow>S'\colon \left\{ \begin{array}{l} \xi'_i = \sum\limits_{j=1}^{m} (\alpha_{ij} \xi_j + \gamma_{ij} \eta_j), \quad \eta'_i = \sum\limits_{j=1}^{m} (\beta_{ij} \xi_j + \delta_{ij} \eta_j) \quad i = 1, \dots, m) \\ \xi'_0 = \xi_0 + \sum\limits_{j=1}^{m} \left\{ \left( \sum\limits_{i=1}^{m} \alpha_{ij} \beta_{ij} \right)^{1/2} \xi_j + \left( \sum\limits_{i=1}^{m} \gamma_{ij} \delta_{ij} \right)^{1/2} \eta_j \right\}, \end{array} \right.</mrow>
             </md>
             the coefficients of <m>S'</m> being subject to the Abelian conditions
-            76)<!-- XREF: ch7, relations 76) --> only. The group of the substitutions
+            <xref ref="ch7-eq-76" text="custom">76)</xref> only. The group of the substitutions
             <m>S</m> is therefore holoedrically isomorphic with the special Abelian group
             <m>SA(2m, 2^n)</m> of the substitutions <m>\Sigma</m>. The structure of the
-            latter group is given in § 117<!-- XREF: ch7, § 117 -->.
+            latter group is given in <xref ref="ch7-art-117" text="custom">§ 117</xref>.
         </p>
     </section>
 
@@ -256,7 +256,7 @@
             which leave <m>f_\lambda</m> absolutely invariant. The conditions upon the
             coefficients of <m>S</m> are the Abelian
             relations<!-- Original: footnote 1) --><fn xml:id="ch13-fn-polar">This also follows from the fact that the invariance of <m>f_\lambda</m> implies that of its polar. Hence, if <m>p = 2</m>, <m>G_\lambda</m> leaves invariant <m>\sum_{i=1}^{m} (\xi_{i1} \eta_{i2} + \xi_{i2} \eta_{i1})</m>, where <m>\xi_{i1}</m>, <m>\eta_{i1}</m> and <m>\xi_{i2}</m>, <m>\eta_{i2}</m> are sets of cogredient variables.</fn>
-            76)<!-- XREF: ch7, relations 76) -->, for <m>\mu = 1</m>, together with
+            <xref ref="ch7-eq-76" text="custom">76)</xref>, for <m>\mu = 1</m>, together with
             <!-- Original: 193) -->
             <md>
                 <mrow xml:id="ch13-eq-193" number="yes">\left\{ \begin{array}{ll} \sum\limits_{i=1}^{m} \alpha_{ij} \beta_{ij} + \lambda \alpha_{mj}^2 + \lambda \beta_{mj}^2 = \begin{array}{l} 0 \\ \lambda \end{array} \amp \begin{array}{l} (j \lt m) \\ (j = m), \end{array} \\ \sum\limits_{i=1}^{m} \gamma_{ij} \delta_{ij} + \lambda \gamma_{mj}^2 + \lambda \delta_{mj}^2 = \begin{array}{l} 0 \\ \lambda \end{array} \amp \begin{array}{l} (j \lt m) \\ (j = m). \end{array} \end{array} \right.</mrow>
@@ -265,9 +265,9 @@
             reciprocal is obtained by replacing <m>\alpha_{ij}</m>, <m>\beta_{ij}</m>,
             <m>\gamma_{ij}</m>, <m>\delta_{ij}</m> by respectively <m>\delta_{ji}</m>,
             <m>\beta_{ji}</m>, <m>\gamma_{ji}</m>, <m>\alpha_{ji}</m>. Writing for
-            <m>S^{-1}</m> the conditions 76)<!-- XREF: ch7, relations 76) --> and
+            <m>S^{-1}</m> the conditions <xref ref="ch7-eq-76" text="custom">76)</xref> and
             <xref ref="ch13-eq-193" text="custom">193)</xref>, we obtain the equivalent
-            set of conditions 78)<!-- XREF: ch7, relations 78) -->, for
+            set of conditions <xref ref="ch7-eq-78" text="custom">78)</xref>, for
             <m>\mu = 1</m>, and
             <!-- Original: 194) -->
             <md>
@@ -286,7 +286,7 @@
                 <mrow>Q_{j,m,\varkappa}\colon \quad \eta'_m = \eta_m + \varkappa \eta_j, \quad \xi'_j = \xi_j + \lambda \varkappa^2 \eta_j + \varkappa \xi_m \amp</mrow>
             </md>
             which reduce, when <m>\lambda = 0</m>, to the <m>N_{m,j,\varkappa}</m>,
-            <m>R_{m,j,\varkappa}</m>, etc., defined in § 114<!-- XREF: ch7, § 114 -->.
+            <m>R_{m,j,\varkappa}</m>, etc., defined in <xref ref="ch7-art-114" text="custom">§ 114</xref>.
         </p>
         <p>
             According as <m>\lambda = 0</m> or <m>\lambda = \lambda'</m>,
@@ -404,7 +404,7 @@
             <md>
                 <mrow>f' \equiv \sum_{j=1}^{m} (\beta_{1j} \xi_j + \delta_{1j} \eta_j),</mrow>
             </md>
-            where, by 78)<!-- XREF: ch7, relations 78) -->, <m>\mu = 1</m>, and
+            where, by <xref ref="ch7-eq-78" text="custom">78)</xref>, <m>\mu = 1</m>, and
             <xref ref="ch13-eq-194" text="custom">194)</xref>,
             <!-- Original: 198) -->
             <md>
@@ -424,13 +424,13 @@
         <p>
             We may therefore set <m>S_1 = S' S_2</m>, where <m>S_2</m> is a substitution
             of <m>G_\lambda</m> which leaves <m>\xi_1</m> and <m>\eta_1</m> fixed. Then by
-            78)<!-- XREF: ch7, relations 78) -->,
+            <xref ref="ch7-eq-78" text="custom">78)</xref>,
             <md>
                 <mrow>\alpha_{i1} = \beta_{i1} = \gamma_{i1} = \delta_{i1} = 0 \qquad (i = 2, \dots, m).</mrow>
             </md>
             The relations holding between <m>\alpha_{ij}</m>, <m>\beta_{ij}</m>,
             <m>\gamma_{ij}</m>, <m>\delta_{ij}</m> <m>(i, j = 2, \dots, m)</m> are seen to
-            be the relations 78)<!-- XREF: ch7, relations 78) --> and
+            be the <xref ref="ch7-eq-78" text="custom">relations 78)</xref> and
             <xref ref="ch13-eq-194" text="custom">194)</xref> when <m>m - 1</m> is
             written for <m>m</m>. Proceeding with <m>S_2</m> as we did with <m>S</m>,
             etc., we find ultimately that <m>S = T' \Sigma</m>, where <m>T'</m> is derived
@@ -440,7 +440,7 @@
             <md>
                 <mrow>\Sigma\colon \qquad \xi'_m = \alpha \xi_m + \gamma \eta_m, \quad \eta'_m = \beta \xi_m + \delta \eta_m.</mrow>
             </md>
-            The conditions 78)<!-- XREF: ch7, relations 78) -->,
+            The conditions <xref ref="ch7-eq-78" text="custom">78)</xref>,
             <xref ref="ch13-eq-193" text="custom">193)</xref> and
             <xref ref="ch13-eq-194" text="custom">194)</xref> become, for <m>m = 1</m>,
             <md>
@@ -733,7 +733,7 @@
                 <mrow>\amp = I(\alpha, \beta, \gamma, \delta) + \sum_{i=1}^{m} (\gamma_{ij} \beta_{ij} - \alpha_{ij} \delta_{ij}) = m + 1,</mrow>
             </md>
             upon applying <xref ref="ch13-eq-209" text="custom">209)</xref> and
-            76)<!-- XREF: ch7, relations 76) -->. Hence <m>M_j \Sigma</m> does not satisfy
+            <xref ref="ch7-eq-76" text="custom">76)</xref>. Hence <m>M_j \Sigma</m> does not satisfy
             <xref ref="ch13-eq-209" text="custom">209)</xref>, while
             <m>M_i M_j \Sigma</m> does.
         </p>
@@ -752,7 +752,7 @@
                 <mrow>\amp \qquad + \lambda^2 \{ \alpha_{mm}^2 + \beta_{mm}^2 + (\gamma_{mm} + \varkappa \alpha_{mj})^2 + (\delta_{mm} + \varkappa \beta_{mj})^2 \}</mrow>
                 <mrow>\amp = I(\alpha, \beta, \gamma, \delta) + \varkappa \sum_{r=1}^{m} (\alpha_{rm} \beta_{rj} + \alpha_{rj} \beta_{rm}) + \lambda \varkappa^2 \left( \sum_{r=1}^{m} \alpha_{rj} \beta_{rj} + \lambda \alpha_{mj}^2 + \lambda \beta_{mj}^2 \right).</mrow>
             </md>
-            But the last two sums are zero by 76)<!-- XREF: ch7, relations 76) --> and
+            But the last two sums are zero by <xref ref="ch7-eq-76" text="custom">76)</xref> and
             <xref ref="ch13-eq-193" text="custom">193)</xref>.
         </p>
         <p>
@@ -809,14 +809,14 @@
         <p>
             The fact that <m>M_1 M_2</m> and <m>N_{1,2,\varkappa}</m> do not generate
             <m>J_0</m>, for <m>m = 2</m>, follows readily from
-            § 196<!-- XREF: ch12, § 196 -->. Since <m>M_1 M_2</m> transforms
+            <xref ref="ch12-art-196" text="custom">§ 196</xref>. Since <m>M_1 M_2</m> transforms
             <m>N_{1,2,\varkappa}</m> into <m>R_{1,2,\varkappa}</m>, every substitution
             derived from the two former may be given the form <m>V</m> or
             <m>V M_1 M_2</m>, where <m>V</m> is derived from <m>N_{1,2,\varkappa}</m> and
             <m>R_{1,2,\varkappa}</m>. The latter two are of the form
-            181)<!-- XREF: ch12, formula 181) -->. Hence the group of the substitutions
+            <xref ref="ch12-eq-181" text="custom">181)</xref>. Hence the group of the substitutions
             <m>V</m> is a subgroup of the group of the substitutions
-            181)<!-- XREF: ch12, formula 181) --> having the order
+            <xref ref="ch12-eq-181" text="custom">181)</xref> having the order
             <md>
                 <mrow>v \equiv (2^{2n} - 1) 2^n.</mrow>
             </md>
@@ -825,7 +825,7 @@
             of <m>J_0</m> for <m>m = 2</m>.
         </p>
         <p>
-            It follows similarly from §§ 197<ndash/>198<!-- XREF: ch12, §§ 197-198 -->
+            It follows similarly from <xref ref="ch12-art-197" text="custom">§§ 197</xref><ndash/><xref ref="ch12-art-198" text="custom">198</xref>
             that <m>M_1 M_2</m> and <m>N_{2,1,\varkappa}</m> do not generate
             <m>J_{\lambda'}</m> for <m>m = 2</m>. This result may be shown directly for the
             case <m>n = 1</m>, when <m>J_{\lambda'}</m> has the order 60
@@ -839,8 +839,8 @@
         </p>
         <p>
             For <m>m = 2</m>, the structure of <m>J_0</m> was determined in
-            § 196<!-- XREF: ch12, § 196 --> and that of <m>J_{\lambda'}</m> in
-            §§ 197<ndash/>198<!-- XREF: ch12, §§ 197-198 -->.
+            <xref ref="ch12-art-196" text="custom">§ 196</xref> and that of <m>J_{\lambda'}</m> in
+            <xref ref="ch12-art-197" text="custom">§§ 197</xref><ndash/><xref ref="ch12-art-198" text="custom">198</xref>.
         </p>
     </section>
 
@@ -901,7 +901,7 @@
             </statement>
         </theorem>
         <p>
-            We begin as in § 190<!-- XREF: ch12, § 190 -->, but make the following
+            We begin as in <xref ref="ch12-art-190" text="custom">§ 190</xref>, but make the following
             transformation of indices, including the transformation
             <xref ref="ch13-eq-204" text="custom">204)</xref> for <m>m = 3</m>:
             <md>
@@ -984,7 +984,7 @@
                 <mrow>(2^{4n} - 1) 2^{3n} (2^{2n} - 1) 2^n</mrow>
             </md>
             of the quaternary Abelian group <m>SA(4, 2^n)</m>
-            (§ 115<!-- XREF: ch7, § 115 -->), which was shown above to be holoedrically
+            (<xref ref="ch7-art-115" text="custom">§ 115</xref>), which was shown above to be holoedrically
             isomorphic with the group of the substitutions
             <xref ref="ch13-eq-211" text="custom">211)</xref> leaving <m>\eta_3</m> fixed.
             We prove in the next section that this number equals the total number of
@@ -1032,7 +1032,7 @@
             <md>
                 <mrow>f_m \equiv \sum_{j=1}^{m} (\beta_{mj} \xi_j + \delta_{mj} \eta_j)</mrow>
             </md>
-            we must have, in virtue of the relations 78)<!-- XREF: ch7, relations 78) -->
+            we must have, in virtue of the <xref ref="ch7-eq-78" text="custom">relations 78)</xref>
             and <xref ref="ch13-eq-194" text="custom">194)</xref>,
             <!-- Original: 212) -->
             <md>
@@ -1227,7 +1227,7 @@
             substitution <m>S \neq I</m> which replaces <m>\xi_1</m> by
             <m>\alpha \xi_1</m>. Let it replace <m>\eta_1</m> by
             <m>\sum_{j=1}^{m} (\beta_{1j} \xi_j + \delta_{1j} \eta_j)</m>. By an Abelian
-            relation 78)<!-- XREF: ch7, relations 78) -->, <m>\delta_{11} = \alpha^{-1}</m>.
+            <xref ref="ch7-eq-78" text="custom">relation 78)</xref>, <m>\delta_{11} = \alpha^{-1}</m>.
             By <xref ref="ch13-eq-194" text="custom">194)</xref>, we have
             <!-- Original: 214) -->
             <md>
@@ -1242,8 +1242,8 @@
             <m>\beta_{1m} = \delta_{1m} = 0</m> by
             <xref ref="ch13-eq-214" text="custom">214)</xref>. Evidently
             <m>S = T_{1,\alpha} S_1</m>, where <m>S_1</m> leaves <m>\xi_1</m> and
-            <m>\eta_1</m> fixed. By the Abelian relations
-            78)<!-- XREF: ch7, relations 78) -->, <m>S_1</m> involves only the indices
+            <m>\eta_1</m> fixed. By the Abelian <xref ref="ch7-eq-78" text="custom">relations
+            78)</xref>, <m>S_1</m> involves only the indices
             <m>\xi_i</m>, <m>\eta_i</m> <m>(i = 2, \dots, m)</m>. If <m>S_1</m> be not
             commutative with every substitution <m>\Sigma_1</m> of <m>J_\lambda</m> which
             does not involve <m>\xi_1</m>, <m>\eta_1</m>, then <m>K</m> will contain a
@@ -1377,7 +1377,7 @@
             <md>
                 <mrow>\xi_i, \quad \eta_i \qquad (i = 1, 2, 3, m)</mrow>
             </md>
-            only. But, by the relations 78)<!-- XREF: ch7, relations 78) --> and
+            only. But, by the <xref ref="ch7-eq-78" text="custom">relations 78)</xref> and
             <xref ref="ch13-eq-194" text="custom">194)</xref> <m>S</m> is a hypoabelian
             substitution on the indices <m>\xi_i</m>, <m>\eta_i</m>
             <m>(i = 2, \dots, m)</m>. Hence, if <m>m \gt 4</m>, a repetition of the
@@ -1401,7 +1401,7 @@
             they will be designated by the more explicit notation <m>FH(2m, 2^n)</m> and
             <m>SH(2m, 2^n)</m>. They are both simple when <m>m \geqq 3</m>. The second is
             simple and the first is composite for <m>m = 2</m>
-            (§§ 196<ndash/>198<!-- XREF: ch12, §§ 196-198 -->).
+            (<xref ref="ch12-art-196" text="custom">§§ 196</xref><ndash/><xref ref="ch12-art-198" text="custom">198</xref>).
         </p>
     </section>
 
@@ -1580,7 +1580,7 @@
                 <p>
                     The squares of the substitutions of the first orthogonal group
                     <m>O_1(m, p^n)</m> generate the subgroup <m>O'_1(m, p^n)</m> of
-                    § 181<!-- XREF: ch12, § 181 -->.
+                    <xref ref="ch12-art-181" text="custom">§ 181</xref>.
                 </p>
             </statement>
         </exercise>
@@ -1591,7 +1591,7 @@
                     <!-- The subscript of O is read as Greek ν (pointed at the foot); see the notes -->
                     To the subgroup <m>E'_{4,p^n}</m> of <m>E_{4,p^n}</m> corresponds, for
                     <m>p \gt 2</m>, the subgroup <m>O'_\nu(4, p^n)</m> of
-                    <m>O_\nu(4, p^n)</m> defined in § 181<!-- XREF: ch12, § 181 -->.
+                    <m>O_\nu(4, p^n)</m> defined in <xref ref="ch12-art-181" text="custom">§ 181</xref>.
                 </p>
             </statement>
         </exercise>

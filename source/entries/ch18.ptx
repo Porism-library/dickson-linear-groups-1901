@@ -279,7 +279,7 @@
             <m>k = 8</m> and therefore generate a subgroup <m>L</m> which is isomorphic with
             the alternating group on the letters <m>1, 2, \dots, 8</m>. The latter group being
             simple, the isomorphism is holoedric. Since the order of <m>GLH(4, 2)</m> equals
-            <m>\frac{1}{2} 8!</m> by § 99<!-- XREF: ch6, § 99 -->, it coincides with its
+            <m>\frac{1}{2} 8!</m> by <xref ref="ch6-art-99" text="custom">§ 99</xref>, it coincides with its
             subgroup <m>L</m>. The correspondence of generators of
             <m>L \equiv GLH(4, 2)</m> and <m>G_{\frac{1}{2} 8!}</m> is as follows:
             <md>
@@ -344,7 +344,7 @@
                         <mrow>B_{14} \sim (18)(23)(46)(57), \qquad B_{24} \sim (17)(26)(34)(58),</mrow>
                         <mrow>B_{43} \sim (12)(37)(48)(56).</mrow>
                     </md>
-                    By § 100<!-- XREF: ch6, § 100 -->, these relations enable us to pass from
+                    By <xref ref="ch6-art-100" text="custom">§ 100</xref>, these relations enable us to pass from
                     an arbitrary substitution of the linear group on 4 indices modulo 2 to the
                     corresponding even substitution on 8 letters.
                 </p>
@@ -820,7 +820,7 @@
         <p>
             Indeed, it may be verified that these correspondences preserve the generational
             relations (<xref ref="ch18-art-273" text="custom">§ 273</xref>) prescribed for the
-            generators of <m>O</m>. Furthermore, by § 132<!-- XREF: ch9, § 132 --> the order
+            generators of <m>O</m>. Furthermore, by <xref ref="ch9-art-132" text="custom">§ 132</xref> the order
             of <m>HA(4, 2^2)</m> is 25920, so that the isomorphism is holoedric.
         </p>
     </section>
@@ -898,7 +898,7 @@
             <md>
                 <mrow>T = \begin{pmatrix} 0, \amp -1 \\ 1, \amp 0 \end{pmatrix}, \quad S_\lambda = \begin{pmatrix} 1, \amp \lambda \\ 0, \amp 1 \end{pmatrix}</mrow>
             </md>
-            which (§ 100<!-- XREF: ch6, § 100 -->, Cor. II) serve to generate
+            which (<xref ref="ch6-art-100" text="custom">§ 100</xref>, Cor. II) serve to generate
             <m>SLH(2, p^n)</m>, the order <m>l</m> of the abstract group is at least
             <m>p^n (p^{2n} - 1)</m>. We proceed to prove that <m>l</m> is at most
             <m>p^n (p^{2n} - 1)</m>. Then will <m>SLH(2, p^n)</m> and <m>L</m> be of equal

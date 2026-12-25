@@ -13,7 +13,7 @@
         <p>
             <!-- The page prints a broken opening parenthesis in "LF(3, p^n)" -->
             By<!-- Original: footnote 1) on the chapter heading --><fn xml:id="ch16-fn-heading">For <m>n = 1</m>, Burnside, <pubtitle>Proceed. Lond. Math. Soc.</pubtitle>, vol. 26, pp. 58<mdash/>106; for general <m>n</m>, Dickson, <pubtitle>Amer. Journ.</pubtitle>, vol. 22, pp. 231<mdash/>252, where certain errors in Burnside's paper are pointed out.</fn>
-            § 108<!-- XREF: ch6, § 108 --> the group <m>G \equiv LF(3, p^n)</m> of all
+            <xref ref="ch6-art-108" text="custom">§ 108</xref> the group <m>G \equiv LF(3, p^n)</m> of all
             substitutions of determinant 1,
             <md>
                 <mrow>S\colon \quad x' = \frac{\alpha_{11} x + \alpha_{12} y + \alpha_{13}}{\alpha_{31} x + \alpha_{32} y + \alpha_{33}}, \quad y' = \frac{\alpha_{21} x + \alpha_{22} y + \alpha_{23}}{\alpha_{31} x + \alpha_{32} y + \alpha_{33}}, \quad | \alpha_{ij} | = 1,</mrow>
@@ -59,13 +59,13 @@
             Any substitution of <m>G</m> can be reduced by a linear ternary transformation of
             indices (not necessarily in the <m>GF[p^n]</m> and not necessarily of determinant
             unity) to one of the canonical forms <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>,
-            <m>E</m> of § 222<!-- XREF: ch15, § 222 -->. In the present case, the determinants
+            <m>E</m> of <xref ref="ch15-art-222" text="custom">§ 222</xref>. In the present case, the determinants
             of <m>A, \dots, E</m> must be unity.
         </p>
         <!-- page 243 (PDF 259) -->
         <p>
             If two substitutions <m>S</m> and <m>T</m> of the group <m>G</m> have the same
-            canonical form, there exists (§ 216<!-- XREF: ch15, § 216 -->) a ternary
+            canonical form, there exists (<xref ref="ch15-art-216" text="custom">§ 216</xref>) a ternary
             homogeneous substitution <m>W</m> belonging to the <m>GF[p^n]</m> such that
             <m>T = W^{-1} S W</m>. It remains to consider whether or not there exists a
             ternary homogeneous substitution <m>W_1</m> belonging to the <m>GF[p^n]</m>
@@ -112,7 +112,7 @@
         <p>
             For type <m>E</m> there arise two cases. If <m>d = 1</m>, so that 3 is prime to
             <m>p^n - 1</m>, every mark of the <m>GF[p^n]</m> is a cube
-            (§ 63<!-- XREF: ch4, § 63 -->, Corollary). Hence an integer <m>r</m> may be
+            (<xref ref="ch4-art-63" text="custom">§ 63</xref>, Corollary). Hence an integer <m>r</m> may be
             determined so that <m>\tau^{3r}</m> shall be an arbitrary mark <m>\neq 0</m> in
             the field. Hence the above argument holds if we choose as <m>V</m> the
             substitution
@@ -165,7 +165,7 @@
                 <mrow>x' = \beta^{-1} c x, \quad y' = c y + \beta b x, \quad z' = c z + b y + \beta a x,</mrow>
             </md>
             of determinant <m>\beta^{-1} c^3 \neq 1</m>. Finally, by
-            § 102<!-- XREF: ch6, § 102 -->, <m>E_0</m> can not be transformed into
+            <xref ref="ch6-art-102" text="custom">§ 102</xref>, <m>E_0</m> can not be transformed into
             <m>\Theta E_1</m>, nor <m>E_1</m> into <m>\Theta E_2</m>, by a linear
             substitution. The results now proven may be stated in the explicit form:
         </p>
@@ -244,7 +244,7 @@
             Consider a substitution <m>S</m> of <m>G</m> of canonical form <m>A</m> for which
             <m>\lambda</m> is a primitive root of equation
             <xref ref="ch16-eq-235" text="custom">235)</xref>. By
-            § 220<!-- XREF: ch15, § 220 -->, the only substitutions of <m>G</m> which are
+            <xref ref="ch15-art-220" text="custom">§ 220</xref>, the only substitutions of <m>G</m> which are
             commutative with <m>S</m> have, simultaneously with the canonical form <m>A</m> of
             <m>S</m>, the canonical form
             <md>
@@ -336,7 +336,7 @@
         </p>
         <!-- page 247 (PDF 263) -->
         <p>
-            By § 220<!-- XREF: ch15, § 220 -->, the most general substitution of <m>G</m>
+            By <xref ref="ch15-art-220" text="custom">§ 220</xref>, the most general substitution of <m>G</m>
             commutative with <m>T</m> has the canonical form
             <md>
                 <mrow>x' = \mu^r x, \quad y' = \mu^{r p^n} y, \quad z' = \mu^{-r (p^n + 1)} z</mrow>
@@ -884,7 +884,7 @@
                 <!-- Original: 244) -->
                 <mrow xml:id="ch16-eq-244" number="yes">\frac{N}{(p^n - 1)^2} \cdot \frac{p^{2n} - 5 p^n + 4 + 2d}{6}.</mrow>
             </md>
-            By § 220<!-- XREF: ch15, § 220 -->, the only ternary homogeneous substitutions
+            By <xref ref="ch15-art-220" text="custom">§ 220</xref>, the only ternary homogeneous substitutions
             commutative with <m>C</m> with <m>\alpha, \beta, \gamma</m> distinct are the
             <m>(p^n - 1)^2</m> substitutions
             <md>
@@ -894,7 +894,7 @@
             <m>N/(p^n - 1)^2</m> conjugate substitutions, so that we obtain the number
             <xref ref="ch16-eq-244" text="custom">244)</xref>. For <m>d = 3</m>, the
             substitutions <m>T</m> give only <m>\frac{1}{d} (p^n - 1)^2</m> distinct
-            substitutions in <m>G</m>. Furthermore, by § 102<!-- XREF: ch6, § 102 -->,
+            substitutions in <m>G</m>. Furthermore, by <xref ref="ch6-art-102" text="custom">§ 102</xref>,
             <m>C</m> can be transformed into <m>\Theta C</m> if, and only if, the multipliers
             <m>\alpha, \beta, \gamma</m> form a permutation of <m>1, \theta, \theta^2</m>.
             The special substitution <m>C</m>,
@@ -917,7 +917,7 @@
                 <mrow>C'\colon \qquad x' = \alpha x, \quad y' = \alpha y, \quad z' = \gamma z \qquad (\alpha^2 \gamma = 1, \ \gamma \neq \alpha)</mrow>
             </md>
             cannot be transformed into <m>\Theta C'</m>. By
-            § 218<!-- XREF: ch15, § 218 -->, the most general ternary linear homogeneous
+            <xref ref="ch15-art-218" text="custom">§ 218</xref>, the most general ternary linear homogeneous
             substitution which transforms <m>C'</m> into itself is
             <md>
                 <mrow>x' = a x + b y, \quad y' = a' x + b' y, \quad z' = c'' z.</mrow>

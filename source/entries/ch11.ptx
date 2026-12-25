@@ -10,7 +10,7 @@
         <title/>
         <p>
             It was shown<!-- Original: footnote 1) on the chapter heading --><fn xml:id="ch11-fn-heading">This chapter gives a new exposition of results published by the author in the following journals: <pubtitle>Bulletin of the Amer. Math. Soc.</pubtitle>, vol. 5 (1898), pp. 120<mdash/>135; <pubtitle>Proceed. Lond. Math. Soc.</pubtitle>, vol. 30 (1898), pp. 70<mdash/>98; <pubtitle>Transactions of the Amer. Math. Soc.</pubtitle>, vol. 1 (1900), pp. 91<mdash/>96.</fn>
-            in § 98<!-- XREF: ch6, § 98 --> that the linear substitutions
+            in <xref ref="ch6-art-98" text="custom">§ 98</xref> that the linear substitutions
             <md>
                 <mrow>A\colon \qquad \xi'_i = \sum_{j=1}^{m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, m)</mrow>
             </md>
@@ -96,7 +96,7 @@
             <m>G_m \equiv GLH(m, p^n)</m> correspond to the identical substitution in its
             <m>q^{\text{th}}</m> compound <m>G_{m,q}</m>. In fact, there exist in the
             <m>GF[p^n]</m> exactly <m>d</m> marks <m>\delta</m> for which
-            <m>\delta^d = 1</m> (§ 16<!-- XREF: ch1, § 16 -->). For every such mark
+            <m>\delta^d = 1</m> (<xref ref="ch1-art-16" text="custom">§ 16</xref>). For every such mark
             <m>\delta</m>, the substitution belonging to <m>G_m</m>,
             <md>
                 <mrow>(\alpha_{ij}) \equiv \left( \begin{matrix} \delta \amp 0 \dots 0 \\ 0 \amp \delta \dots 0 \\ \cdot \amp \cdot \quad \cdot \quad \cdot \\ 0 \amp 0 \dots \delta \end{matrix} \right)</mrow>
@@ -186,7 +186,7 @@
             where <m>Y_{ij} \equiv -Y_{ji}</m>.
         </p>
         <p>
-            By § 100<!-- XREF: ch6, § 100 -->, <m>G \equiv GLH(m, p^n)</m> is generated
+            By <xref ref="ch6-art-100" text="custom">§ 100</xref>, <m>G \equiv GLH(m, p^n)</m> is generated
             by the substitutions <m>B_{r,s,\lambda}</m> and <m>D_m</m>. The corresponding
             substitutions of the second compound <m>G_{m,2}</m> will therefore generate
             the latter group. To <m>B_{1,2,\lambda}</m> and <m>D_1</m> there correspond
@@ -430,12 +430,12 @@
         <p>
             It will be convenient to employ a notation for the general substitution
             <m>S</m> of <m>GA(2m, p^n)</m> more compact than that of
-            § 110<!-- XREF: ch7, § 110 -->, viz.,
+            <xref ref="ch7-art-110" text="custom">§ 110</xref>, viz.,
             <md>
                 <mrow>S\colon \qquad \xi'_i = \sum_{j=1}^{2m} \alpha_{ij} \xi_j \qquad (i = 1, \dots, 2m).</mrow>
             </md>
             The Abelian conditions 76)<!-- XREF: ch7, display 76) --> then take the
-            form (see § 112<!-- XREF: ch7, § 112 -->)
+            form (see <xref ref="ch7-art-112" text="custom">§ 112</xref>)
             <!-- Original: 139) -->
             <!-- The page sets "=" above "<" in "j ≦ k"; written \leqq -->
             <md alignment="gather">
@@ -443,7 +443,7 @@
                 <mrow>\qquad\qquad\qquad\qquad\qquad\qquad (j, k = 1, \dots, 2m;\ j \leqq k).</mrow>
             </md>
             These conditions may also be obtained by the method of
-            § 129<!-- XREF: ch9, § 129 -->.
+            <xref ref="ch9-art-129" text="custom">§ 129</xref>.
         </p>
         <!-- page 152 (PDF 168) -->
         <p>
@@ -480,13 +480,13 @@
             If <m>S</m> belong to the special Abelian group <m>SA(2m, p^n)</m>, so that
             <m>\mu = 1</m>, the corresponding substitution <m>[\alpha]_2</m> of the
             second compound will leave <m>Z</m> absolutely invariant. Since <m>S</m> then
-            has determinant unity (§ 114<!-- XREF: ch7, § 114 -->), <m>[\alpha]_2</m>
+            has determinant unity (<xref ref="ch7-art-114" text="custom">§ 114</xref>), <m>[\alpha]_2</m>
             will leave absolutely invariant the Pfaffian <m>[1\ \ 2 \dots 2m]</m>
             (<xref ref="ch11-art-156" text="custom">§ 156</xref>). If in
             <m>SA(2m, p^n)</m> we consider <m>S</m> and <m>TS</m> to be identical, we
             obtain the quotient-group <m>A(2m, p^n)</m>. The latter is therefore simply
             isomorphic with the second compound of <m>SA(2m, p^n)</m>. Applying
-            § 119<!-- XREF: ch7, § 119 -->, we may state the theorem:
+            <xref ref="ch7-art-119" text="custom">§ 119</xref>, we may state the theorem:
         </p>
         <!-- Original: unheaded theorem in italics (§ 161) -->
         <theorem xml:id="ch11-thm-161">
@@ -560,8 +560,8 @@
         <p>
             This theorem and the results of
             <xref ref="ch11-art-163" text="custom">§ 163</xref><mdash/><xref ref="ch11-art-165" text="custom">165</xref>
-            find application in Chapters VII<!-- XREF: ch12 --> and
-            VIII<!-- XREF: ch13 -->.
+            find application in Chapters <xref ref="ch12" text="custom">VII</xref> and
+            <xref ref="ch13" text="custom">VIII</xref>.
         </p>
     </section>
 
@@ -572,7 +572,7 @@
             By <xref ref="ch11-art-155" text="custom">§ 155</xref>, the quaternary linear
             group of determinant unity <m>SLH(4, p^n) \equiv G'_4</m> is holoedrically or
             hemiedrically isomorphic with its second compound <m>G'_{4,2}</m> according
-            as <m>p = 2</m> or <m>p \gt 2</m>. By §§ 103<mdash/>104<!-- XREF: ch6, §§ 103-104 -->,
+            as <m>p = 2</m> or <m>p \gt 2</m>. By <xref ref="ch6-art-103" text="custom">§§ 103</xref><mdash/><xref ref="ch6-art-104" text="custom">104</xref>,
             <m>G'_4</m> has as maximal invariant subgroup the group generated by the
             substitution
             <md>
