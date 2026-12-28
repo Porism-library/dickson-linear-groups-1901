@@ -970,27 +970,27 @@
             </md>
         </p>
         <p>
-            <!-- The page prints the letter as rho with a curled tail (varrho) and kappa as varkappa; written \rho and \kappa -->
-            We next apply <m>S_\rho</m> as a right-hand multiplier.
-            <m>S_\sigma T S_\alpha T S_{\alpha^{-1}} S_\rho</m> will be of the form
+            <!-- The page prints the letter as rho with a curled tail (varrho) and kappa as varkappa; written \varrho and \varkappa -->
+            We next apply <m>S_\varrho</m> as a right-hand multiplier.
+            <m>S_\sigma T S_\alpha T S_{\alpha^{-1}} S_\varrho</m> will be of the form
             <!-- The first two T's are printed with a worn crossbar (I-like) -->
             <m>S_{\sigma_1} T S_{\alpha_1} T S_{\tau_1} T^3</m>, and consequently belong to the
             sets by the previous proof, if we have
             <md>
-                <mrow>S_\alpha T S_{\alpha^{-1} + \rho} T S_{-\tau_1} T S_{-\alpha_1} T S_{-\sigma_1 + \sigma} T = I.</mrow>
+                <mrow>S_\alpha T S_{\alpha^{-1} + \varrho} T S_{-\tau_1} T S_{-\alpha_1} T S_{-\sigma_1 + \sigma} T = I.</mrow>
             </md>
-            Since <m>\alpha (\alpha^{-1} + \rho) \equiv 1 + \alpha \rho \neq 1</m>, this
+            Since <m>\alpha (\alpha^{-1} + \varrho) \equiv 1 + \alpha \varrho \neq 1</m>, this
             condition is of the form <xref ref="ch18-eq-c" text="custom">c)</xref> if
             <m>\alpha_1</m>, <m>\sigma_1</m>, <m>\tau_1</m> be suitably chosen. If
-            <m>\rho = \alpha / (\alpha \tau - 1)</m>, so that <m>\alpha \tau \neq 1</m>, we
+            <m>\varrho = \alpha / (\alpha \tau - 1)</m>, so that <m>\alpha \tau \neq 1</m>, we
             have, by <xref ref="ch18-eq-c" text="custom">c)</xref>,
             <md>
-                <mrow>S_\sigma T S_\alpha T S_\tau T \cdot S_\rho = S_{\sigma + \frac{1 - \tau}{\alpha \tau - 1}} T S_{\alpha \tau - 1} T S_{\frac{1}{\alpha \tau - 1}}.</mrow>
+                <mrow>S_\sigma T S_\alpha T S_\tau T \cdot S_\varrho = S_{\sigma + \frac{1 - \tau}{\alpha \tau - 1}} T S_{\alpha \tau - 1} T S_{\frac{1}{\alpha \tau - 1}}.</mrow>
             </md>
-            For the case <m>A \equiv \alpha - \rho (\alpha \tau - 1) \neq 0</m>, we prove that
+            For the case <m>A \equiv \alpha - \varrho (\alpha \tau - 1) \neq 0</m>, we prove that
             <md>
                 <!-- Original: f); the third T (before the dot) is printed with a worn crossbar (I-like) -->
-                <mrow xml:id="ch18-eq-f">S_\sigma T S_\alpha T S_\tau T \cdot S_\rho = S_{\sigma + \tau \rho A^{-1}} T S_A T S_{\alpha \tau A^{-1}} T. \tag*{f)}</mrow>
+                <mrow xml:id="ch18-eq-f">S_\sigma T S_\alpha T S_\tau T \cdot S_\varrho = S_{\sigma + \tau \varrho A^{-1}} T S_A T S_{\alpha \tau A^{-1}} T. \tag*{f)}</mrow>
             </md>
             If <m>\alpha \tau \neq 1</m>, we replace <m>T S_\alpha T S_\tau T</m> by its
             equivalent derived from <xref ref="ch18-eq-c" text="custom">c)</xref> and find that
@@ -1004,35 +1004,35 @@
             <xref ref="ch18-eq-f" text="custom">f)</xref> takes the simpler form
             <md>
                 <!-- Original: f') -->
-                <mrow xml:id="ch18-eq-fprime">T S_\alpha T S_{\alpha^{-1}} T S_\rho = S_{\alpha^{-2} \rho} T S_\alpha T S_{\alpha^{-1}} T. \tag*{f')}</mrow>
+                <mrow xml:id="ch18-eq-fprime">T S_\alpha T S_{\alpha^{-1}} T S_\varrho = S_{\alpha^{-2} \varrho} T S_\alpha T S_{\alpha^{-1}} T. \tag*{f')}</mrow>
             </md>
-            If also <m>\rho \neq \alpha</m>, we replace <m>T S_{\alpha^{-1}} T S_\rho</m> by its
+            If also <m>\varrho \neq \alpha</m>, we replace <m>T S_{\alpha^{-1}} T S_\varrho</m> by its
             equivalent derived from <xref ref="ch18-eq-c" text="custom">c)</xref> and find the
-            condition, where <m>\nu \equiv \alpha^{-1} \rho - 1</m>
+            condition, where <m>\nu \equiv \alpha^{-1} \varrho - 1</m>
             <md>
                 <!-- The T after S_nu is printed with a worn crossbar (I-like) -->
-                <mrow>T S_{(1 - \alpha)/\nu} T^{-1} S_\nu T S_{(1 - \alpha^{-1})/\nu} T = S_{\alpha^{-2} \rho} T S_\alpha T S_{\alpha^{-1}} T.</mrow>
+                <mrow>T S_{(1 - \alpha)/\nu} T^{-1} S_\nu T S_{(1 - \alpha^{-1})/\nu} T = S_{\alpha^{-2} \varrho} T S_\alpha T S_{\alpha^{-1}} T.</mrow>
             </md>
             This reduces to the identity <xref ref="ch18-eq-c" text="custom">c)</xref> for
-            <m>\lambda = \alpha^{-2} \rho</m>, <m>\mu = \alpha</m>, whence
+            <m>\lambda = \alpha^{-2} \varrho</m>, <m>\mu = \alpha</m>, whence
             <m>\lambda \mu \neq 1</m>. In particular,
             <xref ref="ch18-eq-fprime" text="custom">f')</xref> is true if
-            <m>\rho = \alpha + \kappa</m>, <m>\kappa \neq 0</m>, so that
+            <m>\varrho = \alpha + \varkappa</m>, <m>\varkappa \neq 0</m>, so that
             <md>
-                <mrow>(T S_\alpha T S_{\alpha^{-1}} T S_\alpha) S_\kappa = S_{\alpha^{-2} \kappa} (S_{\alpha^{-1}} T S_\alpha T S_{\alpha^{-1}} T).</mrow>
+                <mrow>(T S_\alpha T S_{\alpha^{-1}} T S_\alpha) S_\varkappa = S_{\alpha^{-2} \varkappa} (S_{\alpha^{-1}} T S_\alpha T S_{\alpha^{-1}} T).</mrow>
             </md>
             The products in the parentheses are identical and so
             <xref ref="ch18-eq-fprime" text="custom">f')</xref> is true for
-            <m>\rho = \alpha</m>, if the following condition be true for any particular mark
-            <m>\kappa \neq 0</m>,
+            <m>\varrho = \alpha</m>, if the following condition be true for any particular mark
+            <m>\varkappa \neq 0</m>,
             <md>
-                <mrow>S_{-\alpha^{-2} \kappa} (T S_\alpha T S_{\alpha^{-1}} T S_\alpha) S_\kappa = (T S_\alpha T S_{\alpha^{-1}} T S_\alpha).</mrow>
+                <mrow>S_{-\alpha^{-2} \varkappa} (T S_\alpha T S_{\alpha^{-1}} T S_\alpha) S_\varkappa = (T S_\alpha T S_{\alpha^{-1}} T S_\alpha).</mrow>
             </md>
             The latter is of the form <xref ref="ch18-eq-fprime" text="custom">f')</xref> for
-            <m>\rho \equiv -\kappa</m> and hence is true if <m>-\kappa \neq \alpha</m>. But
-            marks <m>\kappa \neq 0, -\alpha</m> exist if <m>p^n \gt 2</m>. For
+            <m>\varrho \equiv -\varkappa</m> and hence is true if <m>-\varkappa \neq \alpha</m>. But
+            marks <m>\varkappa \neq 0, -\alpha</m> exist if <m>p^n \gt 2</m>. For
             <m>p^n = 2</m>, <m>\alpha = 1</m>, so that
-            <xref ref="ch18-eq-fprime" text="custom">f')</xref> is true for any <m>\rho</m> by
+            <xref ref="ch18-eq-fprime" text="custom">f')</xref> is true for any <m>\varrho</m> by
             <xref ref="ch18-eq-d" text="custom">d)</xref>.
         </p>
         <!-- page 302 (PDF 318) -->

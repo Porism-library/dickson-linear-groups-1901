@@ -252,9 +252,9 @@
             </md>
             where <m>\sigma</m> is a primitive root of the <m>GF[p^{3n}]</m>. Hence
             <m>r (1 + p^n + p^{2n})</m> must be divisible by <m>p^{3n} - 1</m> and therefore
-            <m>r</m> divisible by <m>p^n - 1</m>. Setting <m>r = \rho (p^n - 1)</m>,
+            <m>r</m> divisible by <m>p^n - 1</m>. Setting <m>r = \varrho (p^n - 1)</m>,
             <md>
-                <mrow>\sigma^r = (\sigma^{p^n - 1})^{\rho} = \lambda^{t \rho},</mrow>
+                <mrow>\sigma^r = (\sigma^{p^n - 1})^{\varrho} = \lambda^{t \varrho},</mrow>
             </md>
             since <m>\sigma^{p^n - 1}</m> is a primitive root of
             <xref ref="ch16-eq-235" text="custom">235)</xref> and hence equal to some power
@@ -384,9 +384,9 @@
             <m>A</m>, <m>B</m>, <m>C</m> are marks not all zero of the <m>GF[p^n]</m>, can be
             put into one of the forms,
             <md>
-                <mrow>\mu (\xi_3 + \rho \xi_2 + \sigma \xi_1), \quad \mu (\xi_2 + \rho \xi_1), \quad \mu \xi_1,</mrow>
+                <mrow>\mu (\xi_3 + \varrho \xi_2 + \sigma \xi_1), \quad \mu (\xi_2 + \varrho \xi_1), \quad \mu \xi_1,</mrow>
             </md>
-            where <m>\mu, \rho, \sigma</m> are marks of the <m>GF[p^n]</m> and
+            where <m>\mu, \varrho, \sigma</m> are marks of the <m>GF[p^n]</m> and
             <m>\mu \neq 0</m>. Combining into one system
             <m>\{A \xi_1 + B \xi_2 + C \xi_3\}</m> the <m>p^n - 1</m> linear functions
             <md>
@@ -395,7 +395,7 @@
             <m>\mu</m> denoting in succession the <m>p^n - 1</m> marks <m>\neq 0</m> of the
             field, we obtain <m>p^{2n} + p^n + 1</m> distinct systems,
             <md>
-                <mrow>\{\xi_3 + \rho \xi_2 + \sigma \xi_1\}, \quad \{\xi_2 + \rho \xi_1\}, \quad \{\xi_1\} \qquad [\rho, \sigma \text{ arbitrary marks}].</mrow>
+                <mrow>\{\xi_3 + \varrho \xi_2 + \sigma \xi_1\}, \quad \{\xi_2 + \varrho \xi_1\}, \quad \{\xi_1\} \qquad [\varrho, \sigma \text{ arbitrary marks}].</mrow>
             </md>
         </p>
         <p>
@@ -534,11 +534,11 @@
             In order that <m>\Theta^r R^t</m> shall be identical with the substitution
             <md>
                 <!-- As printed: the last term ends in z, where x is meant -->
-                <mrow>x' = \alpha^{-2} x, \quad y' = \alpha y, \quad z' = \alpha z + \rho' y + \rho'' z,</mrow>
+                <mrow>x' = \alpha^{-2} x, \quad y' = \alpha y, \quad z' = \alpha z + \varrho' y + \varrho'' z,</mrow>
             </md>
             it is necessary and sufficient that
             <md>
-                <mrow>\theta^r \alpha^{t-1} = 1, \quad t \alpha' = \rho', \quad \alpha'' = \rho''.</mrow>
+                <mrow>\theta^r \alpha^{t-1} = 1, \quad t \alpha' = \varrho', \quad \alpha'' = \varrho''.</mrow>
             </md>
             Let <m>M_i</m> denote any one of the <m>(p^n - 1)/(p - 1)</m> distinct marks
             <m>M_1, M_2, \dots</m> such that no two have as their ratio an integral
@@ -592,12 +592,12 @@
             transforms <xref ref="ch16-eq-238" text="custom">238)</xref> into a like
             substitution with <m>M'</m> in place of <m>M</m>. Also
             <md>
-                <mrow>x' = \lambda^{-1} \rho^{-2} x, \quad y' = \rho y, \quad z' = \lambda \rho z</mrow>
+                <mrow>x' = \lambda^{-1} \varrho^{-2} x, \quad y' = \varrho y, \quad z' = \lambda \varrho z</mrow>
             </md>
             transforms <xref ref="ch16-eq-238" text="custom">238)</xref> into the
             substitution
             <md>
-                <mrow>x' = \alpha^{-2} x, \quad y' = \alpha y, \quad z' = \alpha z + \lambda M_i y + \lambda^2 \rho^3 M x.</mrow>
+                <mrow>x' = \alpha^{-2} x, \quad y' = \alpha y, \quad z' = \alpha z + \lambda M_i y + \lambda^2 \varrho^3 M x.</mrow>
             </md>
             Hence the cyclic subgroups given by <m>\alpha = \beta</m> are all conjugate within
             the group leaving fixed <m>\{x\}</m> and <m>\{y\}</m>. These symbols are
@@ -675,13 +675,13 @@
             conjugate to <m>D'</m> within <m>G</m>. In fact, if <m>\beta \neq 0</m>, the
             substitution
             <md>
-                <mrow>x' = x, \quad y' = y + \rho x, \quad z' = z</mrow>
+                <mrow>x' = x, \quad y' = y + \varrho x, \quad z' = z</mrow>
             </md>
             transforms <xref ref="ch16-eq-240" text="custom">240)</xref> into
             <md>
-                <mrow>x' = x, \quad y' = y, \quad z' = z + (\alpha - \beta \rho) x + \beta y.</mrow>
+                <mrow>x' = x, \quad y' = y, \quad z' = z + (\alpha - \beta \varrho) x + \beta y.</mrow>
             </md>
-            By choice of <m>\rho</m>, we can make <m>\alpha - \beta \rho = 0</m>. If
+            By choice of <m>\varrho</m>, we can make <m>\alpha - \beta \varrho = 0</m>. If
             <m>\beta = 0</m>, we transform <xref ref="ch16-eq-240" text="custom">240)</xref>
             by
             <md>
@@ -705,7 +705,7 @@
             The <m>p^{2n} - 1</m> substitutions 230) determine
             <m>(p^{2n} - 1)/(p - 1)</m> conjugate cyclic subgroups of order <m>p</m>
             contained in the subgroup of <m>G</m> which leaves fixed the symbols
-            <m>\{x\}</m> and <m>\{y\}</m> and hence also <m>\{x + \rho y\}</m>, <m>\rho</m>
+            <m>\{x\}</m> and <m>\{y\}</m> and hence also <m>\{x + \varrho y\}</m>, <m>\varrho</m>
             being an arbitrary mark of the <m>GF[p^n]</m>.
         </p>
         <p>
@@ -1005,11 +1005,11 @@
                     The number of sets of two integers, not both zero, chosen from the series
                     <m>0, 1, \dots, k - 1</m> so that their greatest common divisor is prime to
                     <m>k</m> is
-                    <!-- The upper limit and the subscript are a kappa of the open form (ϰ); written \kappa -->
+                    <!-- The upper limit and the subscript are a kappa of the open form (ϰ); written \varkappa -->
                     <md>
-                        <mrow>F(k) \equiv k^2 - \sum_{i=1}^{\kappa} \frac{k^2}{q_i^2} + \sum_{i, j}^{1, \dots, \kappa} \frac{k^2}{q_i^2 q_j^2} - \cdots \equiv k^2 \left( 1 - \frac{1}{q_1^2} \right) \left( 1 - \frac{1}{q_2^2} \right) \cdots \left( 1 - \frac{1}{q_\kappa^2} \right)</mrow>
+                        <mrow>F(k) \equiv k^2 - \sum_{i=1}^{\varkappa} \frac{k^2}{q_i^2} + \sum_{i, j}^{1, \dots, \varkappa} \frac{k^2}{q_i^2 q_j^2} - \cdots \equiv k^2 \left( 1 - \frac{1}{q_1^2} \right) \left( 1 - \frac{1}{q_2^2} \right) \cdots \left( 1 - \frac{1}{q_\varkappa^2} \right)</mrow>
                     </md>
-                    where <m>q_1, q_2, \dots, q_\kappa</m> are the distinct prime factors of
+                    where <m>q_1, q_2, \dots, q_\varkappa</m> are the distinct prime factors of
                     <m>k</m>.
                 </p>
             </statement>
@@ -1026,7 +1026,7 @@
             indicated by <m>F(k)</m>. Among the latter sets, the couple 0, 0 does not occur
             since
             <md>
-                <mrow>1 - \kappa + \frac{\kappa (\kappa - 1)}{1 \cdot 2} - \frac{\kappa (\kappa - 1)(\kappa - 2)}{1 \cdot 2 \cdot 3} + \cdots \equiv (1 - 1)^{\kappa} = 0.</mrow>
+                <mrow>1 - \varkappa + \frac{\varkappa (\varkappa - 1)}{1 \cdot 2} - \frac{\varkappa (\varkappa - 1)(\varkappa - 2)}{1 \cdot 2 \cdot 3} + \cdots \equiv (1 - 1)^{\varkappa} = 0.</mrow>
             </md>
         </p>
     </section>
@@ -1086,15 +1086,15 @@
         <p>
             <!-- The page sets "=" above ">" in "k ≧ 3" -->
             If <m>2^k</m> be the highest power of 2 contained in <m>p^n - 1</m> and if
-            <m>\kappa = 0</m> when <m>k = 0</m> or 1, <m>\kappa = 1</m> when <m>k = 2</m>,
-            <m>\kappa = 2</m> when <m>k \geqq 3</m>, and if <m>\mu</m> be
+            <m>\varkappa = 0</m> when <m>k = 0</m> or 1, <m>\varkappa = 1</m> when <m>k = 2</m>,
+            <m>\varkappa = 2</m> when <m>k \geqq 3</m>, and if <m>\mu</m> be
             <!-- page 257 (PDF 273) -->
             the number of distinct odd prime factors of <m>p^n - 1</m>, then the congruence
             <xref ref="ch16-eq-246" text="custom">246)</xref> has exactly
-            <m>2^{\kappa + \mu}</m> solutions
+            <m>2^{\varkappa + \mu}</m> solutions
             <m>m</m>.<!-- Original: footnote 1) --><fn xml:id="ch16-fn-dirichlet">Dirichlet, <pubtitle>Zahlentheorie</pubtitle>, § 37.</fn>
             The solution <m>m \equiv 1</m> is to be excluded. Consider the
-            <m>2^{\kappa + \mu} - 1</m> substitutions with the multipliers
+            <m>2^{\varkappa + \mu} - 1</m> substitutions with the multipliers
             <m>\alpha, \alpha^m, \alpha^{-m-1}</m>, <m>m \gt 1</m>. They generate as many
             cyclic groups. In fact, <m>(\alpha^m)^x = \alpha</m> requires
             <m>x \equiv m \pmod{p^n - 1}</m>; while <m>(\alpha^{-m-1})^y = \alpha</m> is
@@ -1102,7 +1102,7 @@
             <m>p^n - 1</m>. Moreover, the sets of multipliers of the substitutions of period
             <m>p^n - 1</m> in each cyclic group are the same in pairs. Hence these special
             cyclic groups contain altogether
-            <m>\frac{1}{2} \Phi(p^n - 1)(2^{\kappa + \mu} - 1)</m> distinct sets of unequal
+            <m>\frac{1}{2} \Phi(p^n - 1)(2^{\varkappa + \mu} - 1)</m> distinct sets of unequal
             multipliers.
         </p>
         <p>
@@ -1157,7 +1157,7 @@
         <p>
             Excluding the special sets of multipliers of types (ii) and (iii), there remain
             <md>
-                <mrow>\frac{1}{6} [F(p^n - 1) - 3 \Phi(p^n - 1)] - \frac{1}{2} \Phi(p^n - 1)(2^{\kappa + \mu} - 1) - \frac{1}{3} \Phi(p^n - 1) 2^{\gamma - 1}</mrow>
+                <mrow>\frac{1}{6} [F(p^n - 1) - 3 \Phi(p^n - 1)] - \frac{1}{2} \Phi(p^n - 1)(2^{\varkappa + \mu} - 1) - \frac{1}{3} \Phi(p^n - 1) 2^{\gamma - 1}</mrow>
             </md>
             sets of unequal multipliers, the last term occurring only for certain values of
             <m>p^n</m>. The corresponding substitutions <m>C</m> lie in sets of
@@ -1182,9 +1182,9 @@
                             <m>\alpha, \alpha, \alpha^{-2}</m>;
                         </li>
                         <li xml:id="ch16-li-type-b">
-                            <m>2^{\kappa + \mu} - 1</m> generated by substitutions with
+                            <m>2^{\varkappa + \mu} - 1</m> generated by substitutions with
                             multipliers <m>\alpha, \alpha^m, \alpha^{-m-1}</m>, where
-                            <m>m^2 \equiv 1 \pmod{p^n - 1}</m>, <m>\kappa</m> and <m>\mu</m>
+                            <m>m^2 \equiv 1 \pmod{p^n - 1}</m>, <m>\varkappa</m> and <m>\mu</m>
                             defined in (ii);
                         </li>
                         <li xml:id="ch16-li-type-c">
@@ -1199,7 +1199,7 @@
                             </p>
                         </li>
                         <li xml:id="ch16-li-type-d">
-                            <m>\frac{1}{6} [\Psi(p^n - 1) - 3] - \frac{1}{2} (2^{\kappa + \mu} - 1) - \frac{1}{3} \cdot 2^{\gamma - 1}</m>
+                            <m>\frac{1}{6} [\Psi(p^n - 1) - 3] - \frac{1}{2} (2^{\varkappa + \mu} - 1) - \frac{1}{3} \cdot 2^{\gamma - 1}</m>
                             further groups.
                         </li>
                     </ol>
@@ -1213,14 +1213,14 @@
         <title/>
         <p>
             As a first example, let <m>p^n = 8</m>, so that <m>\mu = 1</m>,
-            <m>\kappa = 0</m>, <m>\gamma = 1</m>. There is just one cyclic group of each of the
+            <m>\varkappa = 0</m>, <m>\gamma = 1</m>. There is just one cyclic group of each of the
             first three types. The generators have the sets of multipliers
             <m>\alpha, \alpha, \alpha^{-2}</m>; <m>\alpha, \alpha^{-1}, 1</m>;
             <m>\alpha, \alpha^2, \alpha^{-3}</m> respectively.
         </p>
         <p>
             As second example, let <m>p^n = 17</m>, so that <m>\mu = 0</m>,
-            <m>\kappa = 2</m>, while the third type of group does not occur. There are three
+            <m>\varkappa = 2</m>, while the third type of group does not occur. There are three
             cyclic groups of the second type determined by the sets of multipliers
             <m>\alpha, \alpha^{-1}, 1</m>; <m>\alpha, \alpha^7, \alpha^8</m>;
             <m>\alpha, \alpha^9, \alpha^6</m>. The two cyclic groups of the fourth type may be
