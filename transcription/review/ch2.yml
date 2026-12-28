@@ -61,4 +61,23 @@ decisions:
     severity: minor
     verdict: rejected
     note: "the transcription already ends the display with a full stop"
+  - pdf_page: 33
+    where: 'p. 17'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<mrow>y \equiv x^{p^{nm_1}} - 1, \quad r'
+    corrected: '<mrow>y \equiv x^{p^{nm_1} - 1}, \quad r'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 30
+    where: 'PDF 30'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>P[x]</m> has no'
+    corrected: '<m>P(x)</m> has no'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two real fixes: the V_{m,p^n} fraction on PDF 33 now reads x^{p^{nm}}, x^{p^n} (the p is raised on the page), and the shorttitle writes GF[pⁿ] instead of TeX source (new rule in conventions.md). The seven missing-full-stop findings and the q_1 glyph finding are rejected: the stops are already there and q_1 is the reading the formula needs."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

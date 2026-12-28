@@ -30,4 +30,14 @@ decisions:
     severity: minor
     verdict: rejected
     note: "The page does print ²) after both, referring to the Miller note. A table note can be neither repeated nor cited, and the comments in those cells and on the 22-letter cell already record the marks."
+  - pdf_page: 325
+    where: 'p. 309'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Group on 9 letters'
+    corrected: 'Group on 11 letters'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The text matched the scan. Cross-references into the chapters that are now transcribed (ch10, ch12, ch13, ch16) were turned into xrefs, and the wrong chapter given for § 238 was corrected. Two placement findings were rejected because PreTeXt cannot express them and comments already record them."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -73,4 +73,23 @@ decisions:
     severity: minor
     verdict: fixed
     note: "The title is printed upright, but the book marks cited titles with pubtitle whatever their type (e.g. 'Traité des substitutions' on PDF 306, also upright; 'The Theory of Groups' in another entry). The title is now wrapped in pubtitle."
+  - pdf_page: 316
+    where: 'p. 300'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'S_\sigma T S_\alpha T S_\alpha^{-1}, \quad S_\sigma'
+    corrected: 'S_\sigma T S_\alpha T S_{\alpha^{-1}}, \quad S_\sigma'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 310
+    where: 'p. 294'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B_2 B_3 \cdot E^{-1} B_4 E_1.'
+    corrected: 'B_2 B_3 \cdot E_1^{-1} B_4 E_1.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed five things: the running-head punctuation, a false paragraph break after 269), xrefs to the now-transcribed § 194, § 189 and § 181 in ch12 on PDF 308 and 315, and pubtitle on Burnside's book. Rejected the footnote and heading placements that PreTeXt cannot express, and the I-like letters on PDF 317–319, which are worn T's that the transcription already reads and comments correctly."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

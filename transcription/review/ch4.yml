@@ -60,4 +60,68 @@ decisions:
     severity: minor
     verdict: rejected
     note: "The page sets the title in quotation marks, and <articletitle> renders those marks. Neither the conventions nor PreTeXt usage calls for <q> here, so the existing markup is right."
+  - pdf_page: 64
+    where: 'p. 48'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'the number of square <m>\tau^2</m>'
+    corrected: 'the number of squares <m>\tau^2</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 63
+    where: 'p. 47, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ \mu(p^{n(m-1)} - p^{n(m-2)}]</mrow>'
+    corrected: '+ \mu(p^{n(m-1)} - p^{n(m-2)})]</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 63
+    where: 'p. 47, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv p^{n(2m-1} + \lambda'
+    corrected: '\equiv p^{n(2m-1)} + \lambda'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 64
+    where: 'p. 48, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>1[p^{n(2m-1)} + \nu(p^{nm} - p^{n(m-1)}]'
+    corrected: '<mrow>1[p^{n(2m-1)} + \nu(p^{nm} - p^{n(m-1)})]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 64
+    where: 'p. 48, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ 2[p^{n(2m-1)} + \nu(p^{nm} - p^{n(m-1)}]'
+    corrected: '+ 2[p^{n(2m-1)} + \nu(p^{nm} - p^{n(m-1)})]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 65
+    where: 'p. 49'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'by letting th <m>\gamma_i</m>''s'
+    corrected: 'by letting the <m>\gamma_i</m>''s'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 69
+    where: 'p. 53'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'to te right member'
+    corrected: 'to the right member'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Of codex's ten findings, four are fixed (a new paragraph for 1° in §§ 64 and 65 and for 'Hence' in § 67, and a live xref for § 23, since ch2 is now transcribed). Six are rejected: the three group headings, the footnote callout on 'Theorem.', a speck read as a period, and the article-title markup. Claude reported nothing, and nothing is left open."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

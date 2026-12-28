@@ -12,4 +12,50 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Chapter III is transcribed and has ch3-art-37; the XREF comment is now <xref ref=\"ch3-art-37\" text=\"custom\">§ 37</xref>."
+  - pdf_page: 87
+    where: 'p. 71'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<mrow>[\lambda^{-1}\lambda, \dots, \lambda^{-1}\lambda_m]'
+    corrected: '<mrow>[\lambda^{-1}\lambda_1, \dots, \lambda^{-1}\lambda_m]'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 72
+    where: 'p. 56'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in the <m>GF[5^n]</m>, <m>n</m> being'
+    corrected: 'in the <m>GF[p^n]</m>, <m>n</m> being'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 75
+    where: 'p. 59'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'indentities'
+    corrected: 'identities'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 85
+    where: 'p. 69, the index of the sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\xi_i'' = \sum_{i=0}^{m-1} \alpha_{ij} \xi_j'
+    corrected: '\xi_i'' = \sum_{j=0}^{m-1} \alpha_{ij} \xi_j'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 87
+    where: 'p. 71'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'z_i^p \equiv 2_i \pmod{p}'
+    corrected: 'z_i^p \equiv z_i \pmod{p}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were real: two references into Chapter III were left as XREF comments even though Chapter III is transcribed. They are now xrefs. The other XREF comments (into Chapters I and VI) stay, because those entries are still placeholders."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

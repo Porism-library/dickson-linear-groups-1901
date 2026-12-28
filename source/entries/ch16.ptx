@@ -84,8 +84,7 @@
                 <mrow>x' = \sigma^r x, \quad y' = \sigma^{r p^n} y, \quad z' = \sigma^{r p^{2n}} z,</mrow>
             </md>
             where <m>\sigma</m> is a primitive root of the <m>GF[p^{3n}]</m> so that
-            <!-- As printed: last exponent p^{n2}, a misprint for p^{2n} -->
-            <m>\tau \equiv \sigma^{1 + p^n + p^{n 2}}</m> is a primitive root of the
+            <m>\tau \equiv \sigma^{1 + p^n + p^{2n}}</m><fn xml:id="ch16-corrected-1">The original prints <m>n 2</m>, an apparent misprint.</fn> is a primitive root of the
             <m>GF[p^n]</m>. The determinant of <m>V</m> is thus <m>\tau^r</m>, which by
             suitable choice of <m>r</m> may be made equal to an arbitrary mark
             <m>\neq 0</m> of the <m>GF[p^n]</m>. For types <m>B</m> and <m>C</m> we may take
@@ -343,9 +342,9 @@
             </md>
             and hence is <m>T^r</m>. Hence <m>T</m> is one of a set of
             <m>d N \div (p^{2n} - 1)</m> distinct conjugate substitutions. The only distinct
-            powers of <!-- As printed: S, where T is meant -->
-            <m>S</m> which have the same multipliers as <m>S</m> are <m>S</m> and
-            <m>S^{p^n}</m>.
+            powers of 
+            <m>T</m> which have the same multipliers as <m>T</m> are <m>T</m> and
+            <m>T^{p^n}</m>.<fn xml:id="ch16-corrected-2">The original prints <m>S</m> throughout, an apparent misprint. The section is about <m>T</m>.</fn>
         </p>
         <!-- Original: unnumbered theorem in italics (§ 227), set as a sentence of the text -->
         <theorem xml:id="ch16-thm-227">
@@ -531,10 +530,9 @@
             <md>
                 <mrow>R^t\colon \quad x' = \alpha^{-2t} x, \quad y' = \alpha^t y, \quad z' = \alpha^t z + t \alpha' \alpha^{t-1} y + \alpha'' \alpha^{t-1} \left( \frac{\alpha^{-3t} - 1}{\alpha^{-3} - 1} \right) x.</mrow>
             </md>
-            In order that <m>\Theta^r R^t</m> shall be identical with the substitution
+            In order that <m>\Theta^r R^t</m> shall be identical with the substitution<fn xml:id="ch16-corrected-3">The original prints <m>z</m> in the last term, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the last term ends in z, where x is meant -->
-                <mrow>x' = \alpha^{-2} x, \quad y' = \alpha y, \quad z' = \alpha z + \varrho' y + \varrho'' z,</mrow>
+                <mrow>x' = \alpha^{-2} x, \quad y' = \alpha y, \quad z' = \alpha z + \varrho' y + \varrho'' x,</mrow>
             </md>
             it is necessary and sufficient that
             <md>
@@ -691,8 +689,7 @@
             <md>
                 <mrow>x' = x, \quad y' = y, \quad z' = z - \alpha y.</mrow>
             </md>
-            <!-- As printed: "230)", where 240) is meant (also at the start of p. 252) -->
-            In either case we reach a substitution of the form 230) but having
+            In either case we reach a substitution of the form 240) but<fn xml:id="ch16-corrected-4">The original prints <q>230)</q>, an apparent typo.</fn> having
             <m>\alpha = 0</m>, <m>\beta \neq 0</m>. It is transformed into <m>D'</m> by the
             substitution of <m>G</m>
             <md>
@@ -701,8 +698,7 @@
         </p>
         <!-- page 252 (PDF 268) -->
         <p>
-            <!-- As printed: "230)", where 240) is meant -->
-            The <m>p^{2n} - 1</m> substitutions 230) determine
+            The <m>p^{2n} - 1</m> substitutions 240) determine<fn xml:id="ch16-corrected-5">The original prints <q>230)</q>, an apparent typo.</fn>
             <m>(p^{2n} - 1)/(p - 1)</m> conjugate cyclic subgroups of order <m>p</m>
             contained in the subgroup of <m>G</m> which leaves fixed the symbols
             <m>\{x\}</m> and <m>\{y\}</m> and hence also <m>\{x + \varrho y\}</m>, <m>\varrho</m>

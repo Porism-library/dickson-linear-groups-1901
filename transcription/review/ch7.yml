@@ -12,4 +12,95 @@ decisions:
     severity: minor
     verdict: rejected
     note: "At 300 dpi (zoom rsub2) the mark between 3 and 2 is a dot, most likely a comma whose tail did not print. Every other subscript in the display uses commas, and the reading does not change the mathematics. The transcription already writes the comma, with a comment recording the dot on the page, so no change is needed."
+  - pdf_page: 109
+    where: 'p. 93'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'or <m>P_{1j} M_j</m>'
+    corrected: 'or <m>P_{1j} M_1</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 109
+    where: 'p. 93'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'N_{1, 2, \gamma_{12}} \dots Q_{1, m, \alpha_{1m}} N_{1, m, \gamma''_{1m}},'
+    corrected: 'N_{1, 2, \gamma''_{12}} \dots Q_{1, m, \alpha''_{1m}} N_{1, m, \gamma''_{1m}},'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 111
+    where: 'p. 95, the first denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{\alpha_{j1}}{a_{21}} \frac{\beta_{j1}}'
+    corrected: '\frac{\alpha_{j1}}{\alpha_{21}} \frac{\beta_{j1}}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 118
+    where: 'p. 102'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'transform it by <m>T_m, \alpha_{1m}</m>. Then'
+    corrected: 'transform it by <m>T_{m,\, \alpha_{1m}}</m>. Then'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 118
+    where: 'p. 102'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'transform also by <m>T_{m-1}^{-1}, \delta_{1\, m-1}</m>'
+    corrected: 'transform also by <m>T_{m-1,\, \delta_{1\, m-1}}^{-1}</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 111
+    where: 'p. 95, the closing bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\omega) - \alpha_{j1} (\eta_j - \beta_{j1} \omega) ] \equiv'
+    corrected: '\omega) - \alpha_{j1} (\eta_j - \beta_{j1} \omega) \} \equiv'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 113
+    where: 'p. 97'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Then <m>I</m> contains the product'
+    corrected: 'Then <m>J</m> contains the product'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 119
+    where: 'p. 103'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\gamma_{im} = \delta_{im} \quad (i = 2, \dots, m - 1), \quad \alpha_{11}'
+    corrected: '\gamma_{im} = \delta_{im} = 0 \quad (i = 2, \dots, m - 1), \quad \alpha_{11}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 123
+    where: 'p. 107'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>S''_1</m> affects only'
+    corrected: '<m>S''</m> affects only'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 124
+    where: 'p. 108'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>R_{1, m}, -\gamma_{11}^{-1}</m> gives'
+    corrected: '<m>R_{1, m, -\gamma_{11}^{-1}}</m> gives'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer's two findings, both about subscript separators on PDF 111, are rejected. The page shows a dot (probably a broken comma) and a missing comma under a superscript; neither changes the mathematics, and the transcription already records both in comments. No changes to ch7.ptx."
+corrections: "2026-12-28: 10 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

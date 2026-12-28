@@ -302,11 +302,10 @@
             <m>p^n + (p^n - 1)\lambda</m> and <m>p^{n(2m-3)} - \mu p^{n(m-2)}</m> sets of
             solutions. Finally, for <m>\eta = \varkappa</m>, they have respectively
             <m>p^n - \lambda</m> and <m>p^{n(2m-3)} + \mu(p^{n(m-1)} - p^{n(m-2)})</m> sets of
-            solutions. The total number of sets of solutions is therefore
-            <!-- As printed: the second line has no ")" before its closing "]" (zoom p63disp). The relation sign of the third line is a worn three-bar sign (zoom p63eq), read as \equiv -->
+            solutions. The total number of sets of solutions is therefore<fn xml:id="ch4-corrected-1">The original prints no closing parenthesis in the second line, an apparent typo.</fn>
             <md>
                 <mrow>(p^n - 2)(p^n - \lambda)(p^{n(2m-3)} - \mu p^{n(m-2)}) + [p^n + (p^n - 1)\lambda][p^{n(2m-3)} - \mu p^{n(m-2)}]</mrow>
-                <mrow>\quad + (p^n - \lambda)[p^{n(2m-3)} + \mu(p^{n(m-1)} - p^{n(m-2)}]</mrow>
+                <mrow>\quad + (p^n - \lambda)[p^{n(2m-3)} + \mu(p^{n(m-1)} - p^{n(m-2)})]</mrow>
                 <mrow>\quad \equiv p^{n(m-1)}(p^{nm} - \lambda \mu).</mrow>
             </md>
             By <xref ref="ch4-art-61" text="custom">§ 61</xref>, <m>\lambda \mu = \nu</m>.
@@ -314,12 +313,11 @@
         </p>
         <p>
             2<degree/>. Let <m>\varkappa = 0</m>. Separating the two cases <m>\eta \neq 0</m> and
-            <m>\eta = 0</m>, we find the total number of solutions to be
-            <!-- As printed: the exponent of the third line reads "n(2m-1" with no closing parenthesis (zoom p63exp) -->
+            <m>\eta = 0</m>, we find the total number of solutions to be<fn xml:id="ch4-corrected-2">The original prints no closing parenthesis in the exponent, an apparent typo.</fn>
             <md>
                 <mrow>(p^n - 1)(p^n - \lambda)(p^{n(2m-3)} - \mu p^{n(m-2)})</mrow>
                 <mrow>\quad + [p^n + \lambda(p^n - 1)][p^{n(2m-3)} + \mu(p^{n(m-1)} - p^{n(m-2)})]</mrow>
-                <mrow>\quad \equiv p^{n(2m-1} + \lambda \mu(p^{nm} - p^{n(m-1)}).</mrow>
+                <mrow>\quad \equiv p^{n(2m-1)} + \lambda \mu(p^{nm} - p^{n(m-1)}).</mrow>
             </md>
         </p>
     </section>
@@ -361,11 +359,10 @@
         </p>
         <p>
             According as <m>\mu = 0</m>, <m>+1</m>, or <m>-1</m>, the total number of sets
-            of solutions of the pair of equations is respectively
-            <!-- As printed: in the first and second lines "\nu(p^{nm} - p^{n(m-1)}]" has no ")" before "]" (zooms p64l1, p64r1). The relation sign of the third line is faint, read as \equiv like the others (zoom p64r2) -->
+            of solutions of the pair of equations is respectively<fn xml:id="ch4-corrected-3">The original prints no closing parenthesis in the second line, an apparent typo.</fn><fn xml:id="ch4-corrected-4">The original prints no closing parenthesis in the first line, an apparent typo.</fn>
             <md>
-                <mrow>1[p^{n(2m-1)} + \nu(p^{nm} - p^{n(m-1)}] + 2\left(\frac{p^n - 1}{2}\right)[p^{n(2m-1)} - \nu p^{n(m-1)}] \equiv p^{2nm},</mrow>
-                <mrow>1[p^{n(2m-1)} - \nu p^{n(m-1)}] + 2[p^{n(2m-1)} + \nu(p^{nm} - p^{n(m-1)}]</mrow>
+                <mrow>1[p^{n(2m-1)} + \nu(p^{nm} - p^{n(m-1)})] + 2\left(\frac{p^n - 1}{2}\right)[p^{n(2m-1)} - \nu p^{n(m-1)}] \equiv p^{2nm},</mrow>
+                <mrow>1[p^{n(2m-1)} - \nu p^{n(m-1)}] + 2[p^{n(2m-1)} + \nu(p^{nm} - p^{n(m-1)})]</mrow>
                 <mrow>\quad + 2\left(\frac{p^n - 3}{2}\right)[p^{n(2m-1)} - \nu p^{n(m-1)}] \equiv p^{2nm} + \nu p^{nm},</mrow>
                 <mrow>1[p^{n(2m-1)} - \nu p^{n(m-1)}] + 2\left(\frac{p^n - 1}{2}\right)[p^{n(2m-1)} - \nu p^{n(m-1)}] \equiv p^{2nm} - \nu p^{nm}.</mrow>
             </md>
@@ -382,12 +379,11 @@
         <!-- Original: Theorem (§ 67), run-in "Theorem. —" -->
         <theorem xml:id="ch4-thm-67">
             <statement>
-                <!-- As printed: "the number of square τ²" (singular) -->
                 <p>
                     If <m>S</m> denote the number of
                     squares<!-- Original: footnote 1) --><fn xml:id="ch4-fn-zero-square">The mark zero is not reckoned as a square.</fn>
                     <m>\sigma^2</m> in the <m>GF[p^n]</m> for which <m>\sigma^2 + 1</m> is a
-                    square and <m>N</m> the number of square <m>\tau^2</m> for which
+                    square and <m>N</m> the number of squares <m>\tau^2</m><fn xml:id="ch4-corrected-5">The original prints <q>square</q>. The author's own list of errata corrects it.</fn> for which
                     <m>\tau^2 + 1</m> is a not-square, we have
                     <md>
                         <mrow>S = \frac{1}{4}(p^n - 5), \quad N = \frac{1}{4}(p^n - 1), \quad \text{if } -1 = \text{square};</mrow>
@@ -472,8 +468,7 @@
             <md>
                 <mrow>\gamma_1 \lambda_1 + \gamma_2 \lambda_2 + \cdots + \gamma_m \lambda_m</mrow>
             </md>
-            <!-- As printed: "th" for "the" (zoom p65th) -->
-            by letting th <m>\gamma_i</m>'s run independently through the series of the
+            by letting the <m>\gamma_i</m>'s<fn xml:id="ch4-corrected-6">The original prints <q>th</q>, an apparent typo.</fn> run independently through the series of the
             marks of the <m>GF[p^r]</m>. These <m>p^{rm}</m> marks are said to form an
             <em>additive-group</em> <m>[\lambda_1, \lambda_2, \dots, \lambda_m]</m>
             <em>of rank</em> <m>m</m> <em>with respect to the</em> <m>GF[p^r]</m>, the
@@ -800,8 +795,7 @@
             </md>
             Multiplying <xref ref="ch4-eq-41" text="custom">41)</xref> by
             <m>x - \alpha_{m+1}</m> and adding <m>f(x)</m> to the left member and
-            <!-- As printed: "te" for "the" (zoom p69te) -->
-            <m>x^m + \cdots + a_m</m> to te right member, we find
+            <m>x^m + \cdots + a_m</m> to the right member<fn xml:id="ch4-corrected-7">The original prints <q>te</q>, an apparent typo.</fn>, we find
             <md>
                 <mrow>\sum_{i=1}^{m} \frac{F(x)}{x - \alpha_i} + \frac{F(x)}{x - \alpha_{m+1}} = (m + 1) x^m + m(a_1 - \alpha_{m+1}) x^{m-1}</mrow>
                 <mrow>\qquad + (m - 1)(a_2 - a_1 \alpha_{m+1}) x^{m-2} + \cdots + 2(a_{m-1} - a_{m-2} \alpha_{m+1}) x</mrow>

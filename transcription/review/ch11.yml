@@ -48,4 +48,50 @@ decisions:
     severity: minor
     verdict: fixed
     note: "ch12 and ch13 are still placeholders. The xrefs are replaced by the printed words, each with an XREF comment."
+  - pdf_page: 168
+    where: 'p. 152'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'text="custom">139,</xref> follow.'
+    corrected: 'text="custom">139)</xref> follow.'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 164
+    where: 'p. 148, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\quad Y_{ij} = Y_{ij}\ (i, j = 2'
+    corrected: '\quad Y''_{ij} = Y_{ij}\ (i, j = 2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 166
+    where: 'p. 150'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the two products <m>R_{r,s,\lambda} S</m>'
+    corrected: 'the two products <m>B_{r,s,\lambda} S</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 167
+    where: 'p. 151'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'function of its <m>C_{m,2}</m> variables'
+    corrected: 'function of its <m>C_{2m,2}</m> variables'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 169
+    where: 'p. 153, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\umbral{3\,4}{3\,4} \right\} Z_1 - Y).'
+    corrected: '\umbral{3\,4}{3\,4} \right\} (Z_1 - Y).'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three structural findings were real and are fixed: two paragraph breaks (PDF 168, 169) and the placeholder chapter references, now printed words with XREF comments. The other five are rejected: a title footnote PreTeXt cannot hold, Pfaffian short bars it cannot draw, a stray speck, and a period that was already transcribed."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

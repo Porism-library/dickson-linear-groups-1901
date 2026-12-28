@@ -109,8 +109,7 @@
             <md>
                 <mrow>\Theta \equiv \xi_1 \xi_2 + \xi_3 \xi_4 + \cdots + \xi_{m-3} \xi_{m-2} + \alpha \xi_{m-1}^2 + \beta \xi_{m-1} \xi_m + \gamma \xi_m^2.</mrow>
             </md>
-            <!-- As printed: "α ξ_{m-1}" with no exponent 2 (the display above has α ξ_{m-1}^2); confirmed on a zoom -->
-            If <m>\alpha \xi_{m-1} + \beta \xi_{m-1} \xi_m + \gamma \xi_m^2</m> be reducible
+            If <m>\alpha \xi_{m-1}^2 + \beta \xi_{m-1} \xi_m + \gamma \xi_m^2</m><fn xml:id="ch13-corrected-1">The original prints <m>\xi_{m-1}</m>, an apparent misprint.</fn> be reducible
             in the <m>GF[2^n]</m>, i. e., be the product of two linear homogeneous
             functions of <m>\xi_{m-1}</m> and <m>\xi_m</m>, an evident substitution will
             reduce <m>\Theta</m> to <m>F_0</m>. In the contrary case, <m>\alpha</m>,
@@ -167,10 +166,9 @@
             </md>
             we must have <m>\lambda_1 = \lambda</m> or <m>\lambda + 1</m>. Hence all
             irreducible quadratic forms in two variables of the <m>GF[2^n]</m> can be
-            transformed linearly into each other. Applying, finally, the transformation
-            <!-- As printed: "ξ'_m = δ^{-1/4} ξ'_m", with a prime on the right-hand ξ_m too -->
+            transformed linearly into each other. Applying, finally, the transformation<fn xml:id="ch13-corrected-2">The original prints <m>\xi'_m</m> in the right side, an apparent misprint.</fn>
             <md>
-                <mrow>\xi'_{m-1} = \delta^{\frac{1}{4}} \xi_{m-1}, \quad \xi'_m = \delta^{-\frac{1}{4}} \xi'_m, \quad \xi'_i = \xi_i \quad (i = 1, \dots, m - 2)</mrow>
+                <mrow>\xi'_{m-1} = \delta^{\frac{1}{4}} \xi_{m-1}, \quad \xi'_m = \delta^{-\frac{1}{4}} \xi_m, \quad \xi'_i = \xi_i \quad (i = 1, \dots, m - 2)</mrow>
             </md>
             <xref ref="ch13-eq-187" text="custom">187)</xref> becomes
             <m>F_{\delta^{\frac{1}{2}}}</m>.
@@ -892,9 +890,8 @@
         <!-- Original: Theorem (§ 207) -->
         <theorem xml:id="ch13-thm-207">
             <statement>
-                <!-- As printed: "hyperabelian".  Errata (p. 312, PDF 328): "Page 209, line 1, for hyperabelian read hypoabelian." -->
                 <p>
-                    The senary second hyperabelian group <m>J_{\lambda'}</m> in the
+                    The senary second hypoabelian group<fn xml:id="ch13-corrected-3">The original prints <q>hyperabelian</q>. The author's own list of errata corrects it.</fn> <m>J_{\lambda'}</m> in the
                     <m>GF[2^n]</m> is a simple group holoedrically isomorphic with
                     <m>HA(4, 2^{2n})</m>.
                 </p>
@@ -1175,7 +1172,7 @@
             </md>
             whereas <m>Q</m> (<xref ref="ch13-art-199" text="custom">§ 199</xref>) is
             irreducible in the field. Since <m>f_1 \neq \alpha_{11} \xi_1</m>, we cannot
-            have <m>\gamma_{12} = \gamma_{13} = \cdots = \gamma_{1\,m-1}</m> together with
+            have <m>\gamma_{12} = \gamma_{13} = \cdots = \gamma_{1\,m-1} = 0</m> together with<fn xml:id="ch13-corrected-4">The original prints no <q>= 0</q>, an apparent typo.</fn>
             <m>\gamma_{1m} = 0</m>, if <m>\lambda = 0</m>. Transforming <m>S</m> by a
             suitable <m>P_{2j}</m> <m>(j \lt m</m>, if <m>\lambda = \lambda')</m>, we reach
             a substitution <m>S'</m> having <m>\gamma_{12} \neq 0</m> and belonging to
@@ -1208,10 +1205,9 @@
             <m>R_{3,2,\varkappa}</m>, it merely multiplies <m>\xi_3</m> by a constant, so
             that its transform by <m>P_{13}</m> gives the required substitution. In fact,
             <m>S_1 R_{3,j,\varkappa}</m> and <m>R_{3,j,\varkappa} S_1</m> replace
-            <m>\eta_j</m> by respectively
-            <!-- As printed: λ (not ϰ) in "η'_j + λ ξ'_3"; confirmed on a 500-dpi zoom -->
+            <m>\eta_j</m> by respectively<fn xml:id="ch13-corrected-5">The original prints <m>\lambda</m>, an apparent misprint.</fn>
             <md>
-                <mrow>\eta'_j + \lambda \xi'_3, \quad \eta'_j + (\quad) \xi_3 + (\quad) \xi_j.</mrow>
+                <mrow>\eta'_j + \varkappa \xi'_3, \quad \eta'_j + (\quad) \xi_3 + (\quad) \xi_j.</mrow>
             </md>
         </p>
         <p>
@@ -1289,9 +1285,8 @@
             which leaves <m>\xi_1</m> and <m>\eta_1</m> fixed.
         </p>
         <p>
-            <!-- As printed: "R_{2,3,λ}" and "R_{m,3,λ}" with λ, then "R_{2,3,ϰ}", "R_{m,3,ϰ}" in the next sentences; confirmed on a 500-dpi zoom -->
             In the contrary case, <m>S_1</m> will be commutative with
-            <m>R_{2,3,\lambda}</m> and <m>R_{m,3,\lambda}</m> and <m>M_3 M_m</m>. Equating
+            <m>R_{2,3,\varkappa}</m> and <m>R_{m,3,\varkappa}</m> and<fn xml:id="ch13-corrected-6">The original prints <m>\lambda</m> twice, an apparent misprint. The next sentence has <m>R_{2,3,\varkappa}</m>.</fn> <m>M_3 M_m</m>. Equating
             the two functions by which <m>S_1 R_{2,3,\varkappa}</m> and
             <m>R_{2,3,\varkappa} S_1</m> replace <m>\eta_2</m>, we find
             <m>\xi'_3 = (\quad) \xi_3 + (\quad) \xi_2</m>. Equating the two functions by

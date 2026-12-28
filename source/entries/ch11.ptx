@@ -190,11 +190,10 @@
             by the substitutions <m>B_{r,s,\lambda}</m> and <m>D_m</m>. The corresponding
             substitutions of the second compound <m>G_{m,2}</m> will therefore generate
             the latter group. To <m>B_{1,2,\lambda}</m> and <m>D_1</m> there correspond
-            the respective substitutions of <m>G_{m,2}</m>:
-            <!-- As printed: no prime on the left-hand Y_{ij} in the line for \overline{D}_1 -->
+            the respective substitutions of <m>G_{m,2}</m>:<fn xml:id="ch11-corrected-1">The original prints <m>Y_{ij}</m> in the left side, an apparent misprint.</fn>
             <md alignment="gather">
                 <mrow>\overline{B}_{1,2,\lambda}\colon \quad \left\{ \begin{array}{ll} Y'_{12} = Y_{12}, \quad Y'_{1i} = Y_{1i} + \lambda Y_{2i} \amp \qquad (i = 3, \dots, m) \\ Y'_{ij} = Y_{ij} \amp \qquad (i, j = 2, \dots, m;\ i \lt j). \end{array} \right.</mrow>
-                <mrow>\overline{D}_1\colon \quad Y'_{1j} = D Y_{1j}\ (j = 2, \dots, m), \quad Y_{ij} = Y_{ij}\ (i, j = 2, \dots, m).</mrow>
+                <mrow>\overline{D}_1\colon \quad Y'_{1j} = D Y_{1j}\ (j = 2, \dots, m), \quad Y'_{ij} = Y_{ij}\ (i, j = 2, \dots, m).</mrow>
             </md>
             But <m>\Delta</m> is unaltered by an interchange of any two subscripts as 1
             with 3; for, the resulting determinant may be derived from <m>\Delta</m> by
@@ -306,8 +305,7 @@
             <md>
                 <mrow>S_{rs} \Sigma\colon \qquad F'_i = \sum_{k=1}^{m} A_{ik} F_k + (-1)^{s+r+1} \lambda A_{is} F_r \quad (i = 1, \dots, m).</mrow>
             </md>
-            <!-- As printed: "R_{r,s,λ}S" for B_{r,s,λ}S -->
-            The matrices of the two products <m>R_{r,s,\lambda} S</m> and
+            The matrices of the two products <m>B_{r,s,\lambda} S</m><fn xml:id="ch11-corrected-2">The original prints <m>R</m>, an apparent misprint.</fn> and
             <m>S_{r,s} \Sigma</m> are
             <md>
                 <mrow>\left( \begin{matrix} \alpha_{11} \amp \alpha_{12} \dots \alpha_{1s} + \lambda \alpha_{1r} \dots \alpha_{1m} \\ \alpha_{21} \amp \alpha_{22} \dots \alpha_{2s} + \lambda \alpha_{2r} \dots \alpha_{2m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ \alpha_{m1} \amp \alpha_{m2} \dots \alpha_{ms} + \lambda \alpha_{mr} \dots \alpha_{mm} \end{matrix} \right), \quad \left( \begin{matrix} A_{11} \amp A_{12} \dots A_{1r} + (-1)^{s+r+1} \lambda A_{1s} \dots A_{1m} \\ A_{21} \amp A_{22} \dots A_{2r} + (-1)^{s+r+1} \lambda A_{2s} \dots A_{2m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ A_{m1} \amp A_{m2} \dots A_{mr} + (-1)^{s+r+1} \lambda A_{ms} \dots A_{mm} \end{matrix} \right)</mrow>
@@ -416,11 +414,10 @@
         <theorem xml:id="ch11-thm-160">
             <statement>
                 <p>
-                    <!-- As printed: C_{m,2} (the group is 2m-ary) -->
                     The general Abelian group <m>GA(2m, p^n)</m> is the largest
                     <m>2m</m>-ary linear homogeneous group in the <m>GF[p^n]</m> whose
                     second compound has as a relative invariant the linear function of its
-                    <m>C_{m,2}</m> variables <m>Y_{ij}</m>,
+                    <m>C_{2m,2}</m> variables<fn xml:id="ch11-corrected-3">The original prints <m>m,2</m>, an apparent misprint.</fn> <m>Y_{ij}</m>,
                     <md>
                         <mrow>Z \equiv \sum_{l=1}^{m} Y_{2l-1\, 2l}.</mrow>
                     </md>
@@ -458,9 +455,8 @@
             <md>
                 <mrow>\sum_{j_1, j_2} \left\{ \sum_{l=1}^{m} \left| \begin{matrix} \alpha_{2l-1\, j_1} \amp \alpha_{2l-1\, j_2} \\ \alpha_{2l\, j_1} \amp \alpha_{2l\, j_2} \end{matrix} \right| \right\} Y_{j_1 j_2} = \mu \sum_{j_1 j_2} \varepsilon_{j_1 j_2} Y_{j_1 j_2} = \mu Z.</mrow>
             </md>
-            <!-- As printed: "139," for "139)"; the errata (p. 312, PDF 328): "152, line 5, read 139) for 139,." -->
             Inversely, if <m>[\alpha]_2</m> transforms <m>Z</m> into <m>\mu Z</m>, the
-            relations <xref ref="ch11-eq-139" text="custom">139,</xref> follow.
+            relations <xref ref="ch11-eq-139" text="custom">139)</xref> follow.<fn xml:id="ch11-corrected-4">The original prints 139,. The author's own list of errata corrects it.</fn>
         </p>
     </section>
 
@@ -527,11 +523,10 @@
             <md>
                 <mrow>\umbral{1\,3}{1\,2} + \umbral{1\,3}{3\,4} \equiv \left| \begin{matrix} \alpha_{11} \amp \alpha_{12} \\ \alpha_{31} \amp \alpha_{32} \end{matrix} \right| + \left| \begin{matrix} \alpha_{13} \amp \alpha_{14} \\ \alpha_{33} \amp \alpha_{34} \end{matrix} \right| = 0.</mrow>
             </md>
-            Similarly, it replaces <m>Y</m> by the function
-            <!-- As printed: the last term has "Z_1 - Y)" with no opening parenthesis -->
+            Similarly, it replaces <m>Y</m> by the function<fn xml:id="ch11-corrected-5">The original prints no opening parenthesis in the last term, an apparent typo.</fn>
             <md>
                 <mrow>\frac{1}{2} \left\{ \umbral{1\,2}{1\,2} - \umbral{3\,4}{1\,2} \right\} (Y + Z_1) + \frac{1}{2} \left\{ \umbral{1\,2}{1\,3} - \umbral{3\,4}{1\,3} \right\} Y_{13} + \cdots</mrow>
-                <mrow>\qquad\qquad\qquad + \frac{1}{2} \left\{ \umbral{1\,2}{3\,4} - \umbral{3\,4}{3\,4} \right\} Z_1 - Y).</mrow>
+                <mrow>\qquad\qquad\qquad + \frac{1}{2} \left\{ \umbral{1\,2}{3\,4} - \umbral{3\,4}{3\,4} \right\} (Z_1 - Y).</mrow>
             </md>
             By means of the Abelian relations
             <md>

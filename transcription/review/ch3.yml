@@ -6,4 +6,68 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Zoomed: the third digit has a diagonal and an upright but no crossbar, so it is a broken 4. 2^3·3·31 = 744 = 6·124, so 124 is right. The reading stays 124; added a comment saying what the page shows, as on PDF 57."
+  - pdf_page: 36
+    where: 'p. 20, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\prod \left(x^{\frac{e}{q^i}} - 1\right) \prod'
+    corrected: '\prod \left(x^{\frac{e}{q_i}} - 1\right) \prod'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 37
+    where: 'p. 21'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'all belong te the same exponent'
+    corrected: 'all belong to the same exponent'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 43
+    where: 'p. 27'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv u^{p^n} - 1/u_j^{p^n}'
+    corrected: '\equiv u_j^{p^n} - 1/u_j^{p^n}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 43
+    where: 'p. 27'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x^2 - 5^{2l} \pmod{7},'
+    corrected: 'x^2 - 5^{2l}) \pmod{7},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 46
+    where: 'p. 30'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'belong to the <m>QF[p^n]</m>'
+    corrected: 'belong to the <m>GF[p^n]</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 46
+    where: 'p. 30'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'be suitable chosen'
+    corrected: 'be suitably chosen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 60
+    where: 'p. 44'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'belong to the <m>GH[p^{nm}]</m>, we'
+    corrected: 'belong to the <m>GF[p^{nm}]</m>, we'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "There was one finding: a broken digit in an exponent on PDF 56. It is a damaged 4, so the reading 124 is kept and a comment now says what the page shows. Nothing is left open."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

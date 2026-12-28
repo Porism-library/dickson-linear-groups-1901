@@ -1,3 +1,40 @@
 entry: ch9
-decisions: []
+decisions:
+  - pdf_page: 135
+    where: 'p. 119, the range'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(i, j = 1, \dots, 2m;\ i \leqq j).'
+    corrected: '(j, k = 1, \dots, 2m;\ j \leqq k).'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 137
+    where: 'p. 121'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'is a subgroup of <m>HA(2m, p^n)</m>'
+    corrected: 'is a subgroup of <m>HA(2m, p^{2n})</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 140
+    where: 'p. 124'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>H(4, p^n)</m> contains exactly'
+    corrected: '<m>H(4, p^{2n})</m> contains exactly'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 141
+    where: 'p. 125, the first bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>GF]p^n]</m>'
+    corrected: '<m>GF[p^n]</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only reviewer (claude) reported no findings for pages 131-142, and there is no checks file, so nothing needed deciding. source/entries/ch9.ptx is unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

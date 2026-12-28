@@ -36,4 +36,50 @@ decisions:
     severity: minor
     verdict: rejected
     note: "The middle glyph is the same italic T as the other two. T is right."
+  - pdf_page: 259
+    where: 'p. 243, the last exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sigma^{1 + p^n + p^{n 2}}</m>'
+    corrected: '\sigma^{1 + p^n + p^{2n}}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 263
+    where: 'p. 247'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>S</m> which have the same multipliers as <m>S</m> are <m>S</m> and <m>S^{p^n}</m>.'
+    corrected: '<m>T</m> which have the same multipliers as <m>T</m> are <m>T</m> and <m>T^{p^n}</m>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 265
+    where: 'p. 249, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varrho'' y + \varrho'''' z,</mrow>'
+    corrected: '\varrho'' y + \varrho'''' x,</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 267
+    where: 'p. 251'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a substitution of the form 230) but'
+    corrected: 'a substitution of the form 240) but'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 268
+    where: 'p. 252'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'substitutions 230) determine'
+    corrected: 'substitutions 240) determine'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two fixes: the misprinted exponent p^{n2} on p. 243 is now kept as printed with a comment, and a missed paragraph break on p. 250 is restored. The four supposed 'I for T' readings are this font's italic T, and the § 226 expression really is a centred display."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

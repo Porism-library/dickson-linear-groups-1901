@@ -36,4 +36,59 @@ decisions:
     severity: minor
     verdict: rejected
     note: "The book renders printed 'N)' labels as PreTeXt's '(N)' numbers (190) and onward use number=\"yes\"). \\tag{c} is the same treatment for a letter label, an '<!-- Original: c) -->' comment records the print, and the cross-reference text keeps 'c)'."
+  - pdf_page: 225
+    where: 'p. 209'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'The senary second hyperabelian group'
+    corrected: 'The senary second hypoabelian group'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 214
+    where: 'p. 198, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'If <m>\alpha \xi_{m-1} + \beta \xi_{m-1} \xi_m'
+    corrected: 'If <m>\alpha \xi_{m-1}^2 + \beta \xi_{m-1} \xi_m'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 215
+    where: 'p. 199, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\delta^{-\frac{1}{4}} \xi''_m, \quad \xi''_i'
+    corrected: '\delta^{-\frac{1}{4}} \xi_m, \quad \xi''_i'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 229
+    where: 'p. 213'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\eta''_j + \lambda \xi''_3'
+    corrected: '\eta''_j + \varkappa \xi''_3'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 229
+    where: 'p. 213'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \gamma_{1\,m-1}</m> together with'
+    corrected: '= \gamma_{1\,m-1} = 0</m> together with'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 230
+    where: 'p. 214'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>R_{2,3,\lambda}</m> and <m>R_{m,3,\lambda}</m> and'
+    corrected: '<m>R_{2,3,\varkappa}</m> and <m>R_{m,3,\varkappa}</m> and'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Codex's six minor findings were checked on the scan; Claude reported none. Two inaccurate source comments were corrected (pp. 213, 215). The other four were rejected: one is a stray dot, not a colon, one misprint is already recorded in a comment, one period is already present, and the c) tag follows the book's equation-label treatment. Nothing remains open."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -24,4 +24,14 @@ decisions:
     severity: minor
     verdict: fixed
     note: "\"Théorie des nombres et algèbre supérieure\" is printed in roman; pubtitle markup removed"
+  - pdf_page: 10
+    where: 'p. iv'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'have all be generalized'
+    corrected: 'have all been generalized'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All four findings were confirmed on PDF page 10: the book titles are set in roman, so their pubtitle markup (which renders in italics) was removed. No other changes were made."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

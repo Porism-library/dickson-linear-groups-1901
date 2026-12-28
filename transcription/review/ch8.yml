@@ -12,4 +12,14 @@ decisions:
     severity: minor
     verdict: rejected
     note: "On the page the glyph has a narrower top bar than the T's in T^{-1}S' on the same line, so it looks like I. The errata (p. 312) do not list it. Either way the sense is the substitution T named above, since I is defined nowhere. The transcription already reads T, with a comment saying that the page looks like I. Following the faint-mark rule, it is kept as is."
+  - pdf_page: 129
+    where: 'p. 113'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'say <m>j \neq j_2</m>'
+    corrected: 'say <m>j_1 \neq j_2</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "One reviewer file (claude) with two findings. The live xref to the placeholder Chapter II (ch7) became the printed words with an XREF comment. The worn T/I glyph on p. 114 keeps the sensible reading T, with its existing comment."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
