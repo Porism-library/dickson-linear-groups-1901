@@ -768,15 +768,15 @@
             </md>
             Since <m>\beta \neq 0</m>, we can (<xref ref="ch4-art-64" text="custom">§ 64</xref>) find marks
             <m>\alpha_1</m> and <m>\alpha_2</m> in the field such that
-            <m>\beta(\alpha_1^2 + \alpha_2^2) = \kappa</m>, where <m>\kappa</m> is an
+            <m>\beta(\alpha_1^2 + \alpha_2^2) = \varkappa</m>, where <m>\varkappa</m> is an
             arbitrary mark <m>\neq 0</m>. Also
             <md>
-                <mrow>\begin{bmatrix} 0 \amp 1 \\ -1 \amp 0 \end{bmatrix}^{-1} \begin{bmatrix} 1 \amp - \kappa \\ 0 \amp 1 \end{bmatrix} \begin{bmatrix} 0 \amp 1 \\ -1 \amp 0 \end{bmatrix} = \begin{bmatrix} 1 \amp 0 \\ \kappa \amp 1 \end{bmatrix}, \quad \begin{bmatrix} 0 \amp 1 \\ -1 \amp 0 \end{bmatrix} \equiv O_{1,3}^{-1,0}.</mrow>
+                <mrow>\begin{bmatrix} 0 \amp 1 \\ -1 \amp 0 \end{bmatrix}^{-1} \begin{bmatrix} 1 \amp - \varkappa \\ 0 \amp 1 \end{bmatrix} \begin{bmatrix} 0 \amp 1 \\ -1 \amp 0 \end{bmatrix} = \begin{bmatrix} 1 \amp 0 \\ \varkappa \amp 1 \end{bmatrix}, \quad \begin{bmatrix} 0 \amp 1 \\ -1 \amp 0 \end{bmatrix} \equiv O_{1,3}^{-1,0}.</mrow>
             </md>
             Hence, if <m>p^n \gt 5</m>, we have reached from the
             <m>O_{i,j}^{\alpha,\beta}</m> the substitutions
             <md>
-                <mrow>\begin{bmatrix} 1 \amp \kappa \\ 0 \amp 1 \end{bmatrix}, \quad \begin{bmatrix} 1 \amp 0 \\ \kappa \amp 1 \end{bmatrix} \qquad (\kappa \text{ arbitrary}).</mrow>
+                <mrow>\begin{bmatrix} 1 \amp \varkappa \\ 0 \amp 1 \end{bmatrix}, \quad \begin{bmatrix} 1 \amp 0 \\ \varkappa \amp 1 \end{bmatrix} \qquad (\varkappa \text{ arbitrary}).</mrow>
             </md>
             By <xref ref="ch6-art-100" text="custom">§§ 100</xref> and <xref ref="ch6-art-108" text="custom">108</xref>, these substitutions
             generate the group <m>LF(2, p^n)</m>. Hence the <m>O_{i,j}^{\alpha,\beta}</m>
@@ -1091,11 +1091,11 @@
         </theorem>
         <p>
             It is only necessary to show that every <m>Q_{i,j}^{a,b}</m> and every
-            <m>O_{i,j}^{\kappa,\sigma} O_{i,k}^{\kappa,\sigma}</m> are of the form
+            <m>O_{i,j}^{\varkappa,\sigma} O_{i,k}^{\varkappa,\sigma}</m> are of the form
             <m>X</m> or, if we prefer, <xref ref="ch12-eq-151" text="custom">151)</xref>.
             We have
             <md>
-                <mrow>O_{1,2}^{\kappa,\sigma} O_{2,3}^{\kappa,\sigma} \equiv \begin{pmatrix} \kappa \amp \sigma \amp 0 \\ - \kappa\sigma \amp \kappa^2 \amp \sigma \\ \sigma^2 \amp - \kappa\sigma \amp \kappa \end{pmatrix} \equiv \begin{bmatrix} \dfrac{\kappa + 1 + i\sigma}{2} \amp - \dfrac{\kappa - 1 + i\sigma}{2} \\ \dfrac{\kappa - 1 - i\sigma}{2} \amp \dfrac{\kappa + 1 - i\sigma}{2} \end{bmatrix},</mrow>
+                <mrow>O_{1,2}^{\varkappa,\sigma} O_{2,3}^{\varkappa,\sigma} \equiv \begin{pmatrix} \varkappa \amp \sigma \amp 0 \\ - \varkappa\sigma \amp \varkappa^2 \amp \sigma \\ \sigma^2 \amp - \varkappa\sigma \amp \varkappa \end{pmatrix} \equiv \begin{bmatrix} \dfrac{\varkappa + 1 + i\sigma}{2} \amp - \dfrac{\varkappa - 1 + i\sigma}{2} \\ \dfrac{\varkappa - 1 - i\sigma}{2} \amp \dfrac{\varkappa + 1 - i\sigma}{2} \end{bmatrix},</mrow>
             </md>
             <md>
                 <mrow>T_{12} T_{13} \equiv \begin{bmatrix} \frac{1}{2}(1 - i) \amp - \frac{1}{2}(1 - i) \\ \frac{1}{2}(1 + i) \amp \frac{1}{2}(1 + i) \end{bmatrix}.</mrow>
@@ -1103,13 +1103,13 @@
             In particular, we reach <m>T_{12} T_{13}</m> and <m>T_{12} T_{23}</m>. These
             suffice to transform
             <!-- As printed: the second factor is "O_2^{kappa,sigma}", with the subscript 2 alone (zoom p187o) -->
-            <m>O_{1,2}^{\kappa,\sigma} O_{2}^{\kappa,\sigma}</m> into
-            <m>O_{2,3}^{\kappa,\sigma} O_{3,1}^{\kappa,\sigma}</m> and
-            <m>O_{3,1}^{\kappa,\sigma} O_{1,2}^{\kappa,\sigma}</m>. Transforming these
+            <m>O_{1,2}^{\varkappa,\sigma} O_{2}^{\varkappa,\sigma}</m> into
+            <m>O_{2,3}^{\varkappa,\sigma} O_{3,1}^{\varkappa,\sigma}</m> and
+            <m>O_{3,1}^{\varkappa,\sigma} O_{1,2}^{\varkappa,\sigma}</m>. Transforming these
             products by <m>C_1 C_2</m>, <m>C_1 C_3</m> and <m>C_2 C_3</m>, we obtain every
-            <m>O_{i,j}^{\kappa,\sigma} O_{k,l}^{\kappa,\sigma}</m>, since <m>C_i</m>
-            transforms <m>O_{i,j}^{\kappa,\sigma}</m> into
-            <m>O_{j,i}^{\kappa,\sigma}</m>. Transforming <m>Q_{2,3}^{a,b}</m> (which is of
+            <m>O_{i,j}^{\varkappa,\sigma} O_{k,l}^{\varkappa,\sigma}</m>, since <m>C_i</m>
+            transforms <m>O_{i,j}^{\varkappa,\sigma}</m> into
+            <m>O_{j,i}^{\varkappa,\sigma}</m>. Transforming <m>Q_{2,3}^{a,b}</m> (which is of
             the form <m>X</m> by <xref ref="ch12-art-178" text="custom">§ 178</xref>) by
             <m>T_{12} T_{13}</m> and <m>T_{12} T_{23}</m>, we obtain every
             <m>Q_{i,j}^{a,b}</m>.
@@ -1137,14 +1137,14 @@
             <m>\nu (\xi_1^2 + \xi_2^2 + \xi_3^2)</m>, it transforms the group
             <m>O_1(3, p^n)</m> of the latter into the group <m>O_{\nu}(3, p^n)</m> of the
             former. But <m>O</m> is commutative with <m>O_{1,2}^{\varrho,\sigma}</m>. Hence
-            if <m>O_{1,2}^{\kappa,\tau}</m> serves to extend the subgroup
+            if <m>O_{1,2}^{\varkappa,\tau}</m> serves to extend the subgroup
             <m>O'_1(3, p^n)</m> to <m>O_1(3, p^n)</m>, there exists a subgroup <m>G</m> of
-            <m>O_{\nu}(3, p^n)</m> which <m>O_{1,2}^{\kappa,\tau}</m> extends to the latter.
+            <m>O_{\nu}(3, p^n)</m> which <m>O_{1,2}^{\varkappa,\tau}</m> extends to the latter.
             We readily prove that <m>G</m> is identical with the <m>O'_{\nu}(3, p^n)</m>
             defined in <xref ref="ch12-art-181" text="custom">§ 181</xref>. For example,
             <m>O</m> transform
-            <m>O_{1,2}^{\kappa,\tau} O_{1,2}^{\varrho,\sigma} C_1 C_3</m> into
-            <m>O_{1,2}^{\kappa,\tau} C_1 C_3</m>, where
+            <m>O_{1,2}^{\varkappa,\tau} O_{1,2}^{\varrho,\sigma} C_1 C_3</m> into
+            <m>O_{1,2}^{\varkappa,\tau} C_1 C_3</m>, where
             <md>
                 <mrow>\varrho \equiv (\alpha^2 - \beta^2)/\nu, \quad \sigma \equiv - 2 \alpha\beta/\nu, \quad \varrho^2 + \sigma^2 = 1.</mrow>
             </md>
@@ -1152,7 +1152,7 @@
             <m>(1 + \varrho)/2 \equiv \alpha^2/\nu</m> is a not-square. But
             <m>C_1 C_3</m> is a <m>Q_{1,3}</m> in <m>O_1(3, p^n)</m>, but not in
             <m>O_{\nu}(3, p^n)</m>. It follows that <m>G</m> contains the product
-            <m>O_{1,2}^{\kappa,\tau} C_1 C_3</m>, neither factor being a <m>Q</m>.
+            <m>O_{1,2}^{\varkappa,\tau} C_1 C_3</m>, neither factor being a <m>Q</m>.
         </p>
     </section>
 
@@ -1919,7 +1919,7 @@
         <p>
             By <xref ref="ch9-art-132" text="custom">§ 132</xref>, we pass from <m>H'</m> to the
             quotient-group <m>HA(4, p^{2n})</m> by making the substitutions
-            <m>T_{\kappa}</m> (106)<!-- XREF: as printed "(106)"; probably formula 106) (ch9, near § 132), possibly page 106 --> correspond to the
+            <m>T_{\varkappa}</m> (106)<!-- XREF: as printed "(106)"; probably formula 106) (ch9, near § 132), possibly page 106 --> correspond to the
             identity. The corresponding substitutions of <m>H_{4,2}</m> are the identity
             <m>I</m> if <m>p^n = 4l + 1</m>, but are <m>I</m> and the substitution
             <m>T</m> changing the signs of the six indices if <m>p^n = 4l + 3</m>. Hence
@@ -2372,33 +2372,33 @@
             of equations<!-- Original: footnote 1) --><fn xml:id="ch12-fn-ruled-surface">They give the two sets of generators on the ruled surface <m>\xi_1 \eta_1 + \xi_2 \eta_2 = 0</m>.</fn>,
             <!-- Original: 179) -->
             <md>
-                <mrow xml:id="ch12-eq-179" number="yes">\xi_1 + \kappa \xi_2 = 0, \quad \eta_2 - \kappa \eta_1 = 0,</mrow>
+                <mrow xml:id="ch12-eq-179" number="yes">\xi_1 + \varkappa \xi_2 = 0, \quad \eta_2 - \varkappa \eta_1 = 0,</mrow>
             </md>
             <!-- Original: 180) -->
             <md>
-                <mrow xml:id="ch12-eq-180" number="yes">\xi_1 + \kappa \eta_2 = 0, \quad \xi_2 - \kappa \eta_1 = 0.</mrow>
+                <mrow xml:id="ch12-eq-180" number="yes">\xi_1 + \varkappa \eta_2 = 0, \quad \xi_2 - \varkappa \eta_1 = 0.</mrow>
             </md>
             The most general quaternary linear homogeneous substitution, leaving invariant
             the pair of equations <xref ref="ch12-eq-179" text="custom">179)</xref>, for
-            every value of <m>\kappa</m> in the field, is readily seen to be
+            every value of <m>\varkappa</m> in the field, is readily seen to be
             <!-- Original: 181) -->
             <md>
                 <mrow xml:id="ch12-eq-181" number="yes">\begin{cases} \xi'_1 = \alpha \xi_1 + \gamma \eta_2, \quad \xi'_2 = - \gamma \eta_1 + \alpha \xi_2, \\ \eta'_1 = \delta \eta_1 - \beta \xi_2, \quad \eta'_2 = \phantom{-} \beta \xi_1 + \delta \eta_2, \end{cases}</mrow>
             </md>
             having the determinant <m>(\alpha\delta - \beta\gamma)^2</m>. For it we have
             <md>
-                <mrow>\xi'_1 + \kappa \xi'_2 \amp = \alpha (\xi_1 + \kappa \xi_2) + \gamma (\eta_2 - \kappa \eta_1),</mrow>
-                <mrow>\eta'_2 - \kappa \eta'_1 \amp = \beta (\xi_1 + \kappa \xi_2) + \delta (\eta_2 - \kappa \eta_1).</mrow>
+                <mrow>\xi'_1 + \varkappa \xi'_2 \amp = \alpha (\xi_1 + \varkappa \xi_2) + \gamma (\eta_2 - \varkappa \eta_1),</mrow>
+                <mrow>\eta'_2 - \varkappa \eta'_1 \amp = \beta (\xi_1 + \varkappa \xi_2) + \delta (\eta_2 - \varkappa \eta_1).</mrow>
             </md>
             The group of the substitutions
             <xref ref="ch12-eq-181" text="custom">181)</xref> is therefore simply
             isomorphic with the binary group on the variables
-            <m>\xi_1 + \kappa \xi_2</m> and <m>\eta_2 - \kappa \eta_1</m>. Since the
+            <m>\xi_1 + \varkappa \xi_2</m> and <m>\eta_2 - \varkappa \eta_1</m>. Since the
             transposition <m>(\xi_2 \eta_2)</m> transforms the pair of equations
             <xref ref="ch12-eq-179" text="custom">179)</xref> into the pair
             <xref ref="ch12-eq-180" text="custom">180)</xref>, we obtain the most general
             linear homogeneous substitution, leaving invariant the pair of equations
-            <xref ref="ch12-eq-180" text="custom">180)</xref>, for every <m>\kappa</m>, if
+            <xref ref="ch12-eq-180" text="custom">180)</xref>, for every <m>\varkappa</m>, if
             we transform the set of substitutions
             <xref ref="ch12-eq-181" text="custom">181)</xref> by <m>(\xi_2 \eta_2)</m>,
             giving the set
@@ -2442,22 +2442,22 @@
             </md>
         </p>
         <p>
-            The substitution <m>T_{2,\kappa}</m>, defined in
+            The substitution <m>T_{2,\varkappa}</m>, defined in
             <xref ref="ch7-art-114" text="custom">§ 114</xref>, will be of the form
             <xref ref="ch12-eq-183" text="custom">183)</xref> only if
             <md>
-                <mrow>\alpha A = \delta D = 1, \quad \alpha D = \kappa, \quad \delta A = \kappa^{-1}, \quad \beta = \gamma = B = C = 0.</mrow>
+                <mrow>\alpha A = \delta D = 1, \quad \alpha D = \varkappa, \quad \delta A = \varkappa^{-1}, \quad \beta = \gamma = B = C = 0.</mrow>
             </md>
-            Therefore <m>A = \alpha^{-1}</m>, <m>D = \kappa \alpha^{-1}</m>,
-            <m>\delta = \kappa^{-1} \alpha</m>, so that
+            Therefore <m>A = \alpha^{-1}</m>, <m>D = \varkappa \alpha^{-1}</m>,
+            <m>\delta = \varkappa^{-1} \alpha</m>, so that
             <!-- As printed: no comma between the two equations -->
             <md>
-                <mrow>\alpha\delta - \beta\gamma = \kappa^{-1} \alpha^2 \quad AD - BC = \kappa \alpha^{-2}.</mrow>
+                <mrow>\alpha\delta - \beta\gamma = \varkappa^{-1} \alpha^2 \quad AD - BC = \varkappa \alpha^{-2}.</mrow>
             </md>
         </p>
         <p>
             It will thus satisfy the relations
-            <xref ref="ch12-eq-185" text="custom">185)</xref> only when <m>\kappa</m> is a
+            <xref ref="ch12-eq-185" text="custom">185)</xref> only when <m>\varkappa</m> is a
             square in the <m>GF[p^n]</m>. Hence there are at least
             <m>\{ (p^{2n} - 1) p^n \}^2</m> substitutions
             <xref ref="ch12-eq-183" text="custom">183)</xref> which satisfy the single
@@ -2476,7 +2476,7 @@
             Those of these<!-- The page shows only a faint grey speck after "these" at the line end, not a printed comma --> substitutions which satisfy
             <xref ref="ch12-eq-185" text="custom">185)</xref> form a subgroup
             <m>L'_{2, p^n}</m> of index two. It is extended to the main group
-            <m>L_{2, p^n}</m> by a substitution <m>T_{2,\kappa}</m>.
+            <m>L_{2, p^n}</m> by a substitution <m>T_{2,\varkappa}</m>.
         </p>
         <p>
             For <m>p = 2</m>, the substitutions
@@ -2644,13 +2644,13 @@
             found to be the substitution
             <!-- page 196 (PDF 212) -->
             <md>
-                <mrow>\begin{array}{r|cccc} \amp \xi_1 \amp \eta_1 \amp \xi_2 \amp \eta_2 \\ \hline \xi'_1 = \amp S \amp R \amp \kappa (\sigma \beta \bar{\alpha} - \bar{\sigma} \bar{\beta} \alpha) \amp \kappa (\bar{\sigma} \gamma \bar{\delta} - \sigma \bar{\gamma} \delta) \\ \eta'_1 = \amp P \amp Q \amp \kappa (\beta \bar{\alpha} - \bar{\beta} \alpha) \amp \kappa (\gamma \bar{\delta} - \delta \bar{\gamma}) \\ \xi'_2 = \amp - \bar{\alpha} \gamma - \alpha \bar{\gamma} \amp \sigma \alpha \bar{\gamma} + \bar{\sigma} \bar{\alpha} \gamma \amp \alpha \bar{\alpha} \amp - \gamma \bar{\gamma} \\ \eta'_2 = \amp \beta \bar{\delta} + \bar{\beta} \delta \amp - \sigma \beta \bar{\delta} - \bar{\sigma} \bar{\beta} \delta \amp - \beta \bar{\beta} \amp \delta \bar{\delta} \end{array}</mrow>
+                <mrow>\begin{array}{r|cccc} \amp \xi_1 \amp \eta_1 \amp \xi_2 \amp \eta_2 \\ \hline \xi'_1 = \amp S \amp R \amp \varkappa (\sigma \beta \bar{\alpha} - \bar{\sigma} \bar{\beta} \alpha) \amp \varkappa (\bar{\sigma} \gamma \bar{\delta} - \sigma \bar{\gamma} \delta) \\ \eta'_1 = \amp P \amp Q \amp \varkappa (\beta \bar{\alpha} - \bar{\beta} \alpha) \amp \varkappa (\gamma \bar{\delta} - \delta \bar{\gamma}) \\ \xi'_2 = \amp - \bar{\alpha} \gamma - \alpha \bar{\gamma} \amp \sigma \alpha \bar{\gamma} + \bar{\sigma} \bar{\alpha} \gamma \amp \alpha \bar{\alpha} \amp - \gamma \bar{\gamma} \\ \eta'_2 = \amp \beta \bar{\delta} + \bar{\beta} \delta \amp - \sigma \beta \bar{\delta} - \bar{\sigma} \bar{\beta} \delta \amp - \beta \bar{\beta} \amp \delta \bar{\delta} \end{array}</mrow>
             </md>
-            where <m>\kappa^{-1} \equiv \bar{\sigma} - \sigma</m> and
+            where <m>\varkappa^{-1} \equiv \bar{\sigma} - \sigma</m> and
             <!-- The first term of Q is printed with one bar over "sigma alpha" (zoom p212q1) -->
             <md>
-                <mrow>S \amp \equiv \kappa (\bar{\sigma} \alpha \bar{\delta} - \sigma \delta \bar{\alpha} + \bar{\sigma} \gamma \bar{\beta} - \sigma \beta \bar{\gamma}), \amp R \amp \equiv \kappa (\lambda^2 \delta \bar{\alpha} - \lambda^2 \alpha \bar{\delta} + \sigma^2 \beta \bar{\gamma} - \bar{\sigma}^2 \bar{\beta} \gamma),</mrow>
-                <mrow>Q \amp \equiv \kappa (\overline{\sigma \alpha} \delta - \sigma \alpha \bar{\delta} - \bar{\sigma} \gamma \bar{\beta} + \sigma \beta \bar{\gamma}), \amp P \amp \equiv \kappa (\alpha \bar{\delta} - \delta \bar{\alpha} + \bar{\beta} \gamma - \beta \bar{\gamma}).</mrow>
+                <mrow>S \amp \equiv \varkappa (\bar{\sigma} \alpha \bar{\delta} - \sigma \delta \bar{\alpha} + \bar{\sigma} \gamma \bar{\beta} - \sigma \beta \bar{\gamma}), \amp R \amp \equiv \varkappa (\lambda^2 \delta \bar{\alpha} - \lambda^2 \alpha \bar{\delta} + \sigma^2 \beta \bar{\gamma} - \bar{\sigma}^2 \bar{\beta} \gamma),</mrow>
+                <mrow>Q \amp \equiv \varkappa (\overline{\sigma \alpha} \delta - \sigma \alpha \bar{\delta} - \bar{\sigma} \gamma \bar{\beta} + \sigma \beta \bar{\gamma}), \amp P \amp \equiv \varkappa (\alpha \bar{\delta} - \delta \bar{\alpha} + \bar{\beta} \gamma - \beta \bar{\gamma}).</mrow>
             </md>
             Since every coefficient of <m>W</m> equals its own conjugate with respect to the
             <m>GF[p^n]</m>, <m>W</m> belongs to that field.
@@ -2691,8 +2691,8 @@
         </p>
         <p>
             According as <m>p \gt 2</m> or <m>p = 2</m>, <m>\{W\}</m> is extended to
-            <m>E_{4, p^n}</m> by <m>T_{2,\kappa}</m> or <m>(\xi_1 \eta_1)</m>, where
-            <m>\kappa</m> is any not-square in the <m>GF[p^n]</m>. It is only necessary to
+            <m>E_{4, p^n}</m> by <m>T_{2,\varkappa}</m> or <m>(\xi_1 \eta_1)</m>, where
+            <m>\varkappa</m> is any not-square in the <m>GF[p^n]</m>. It is only necessary to
             show that these substitutions are not of the form <m>W</m>. If
             <m>(\xi_1 \eta_1)</m> were of the form <m>W</m>, then
             <m>\gamma \bar{\gamma} = \beta \bar{\beta} = 0</m>, <m>S = Q = 0</m>. Hence
@@ -2707,14 +2707,14 @@
             <m>\alpha\delta - \beta\gamma = 0</m>.
         </p>
         <p>
-            If <m>W</m> reduce to the form <m>T_{2,\kappa}</m>, then
-            <m>\alpha \bar{\alpha} = \kappa</m>, <m>\delta \bar{\delta} = \kappa^{-1}</m>,
+            If <m>W</m> reduce to the form <m>T_{2,\varkappa}</m>, then
+            <m>\alpha \bar{\alpha} = \varkappa</m>, <m>\delta \bar{\delta} = \varkappa^{-1}</m>,
             <m>\beta = \gamma = 0</m>, <m>S = Q = 1</m>, <m>R = P = 0</m>. By the latter,
             <!-- As printed: "S = I" (italic capital I; zoom p213i2), after "S = Q = 1" above -->
             <m>\bar{\alpha} \delta = \alpha \bar{\delta}</m>. Then <m>S = I</m> gives
             <m>\delta \bar{\alpha} = 1</m>. But
             <m>\alpha \delta = \alpha\delta - \beta\gamma = 1</m>. Hence
-            <m>\alpha = \bar{\alpha}</m>, so that <m>\kappa = \alpha^2</m>, <m>\alpha</m>
+            <m>\alpha = \bar{\alpha}</m>, so that <m>\varkappa = \alpha^2</m>, <m>\alpha</m>
             belonging to the <m>GF[p^n]</m>.
         </p>
     </section>

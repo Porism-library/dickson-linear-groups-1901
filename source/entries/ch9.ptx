@@ -137,9 +137,9 @@
                     <m>SA(2m, p^n)</m> is given by the extension of the latter by the
                     substitution
                     <md>
-                        <mrow>V_{\rho}\colon \qquad \xi'_{2l-1} = \rho \xi_{2l-1}, \quad \xi'_{2l} = \rho^{-p^n} \xi_{2l} \qquad (l = 1, \dots, m),</mrow>
+                        <mrow>V_{\varrho}\colon \qquad \xi'_{2l-1} = \varrho \xi_{2l-1}, \quad \xi'_{2l} = \varrho^{-p^n} \xi_{2l} \qquad (l = 1, \dots, m),</mrow>
                     </md>
-                    where <m>\rho</m> is a primitive root in the <m>GF[p^{2n}]</m>. The index
+                    where <m>\varrho</m> is a primitive root in the <m>GF[p^{2n}]</m>. The index
                     of <m>SA(2m, p^n)</m> under <m>M</m> is <m>p^n + 1</m>.
                 </p>
             </statement>
@@ -207,7 +207,7 @@
             gives <m>\alpha_{11} \alpha^{p^n}_{22} = 1</m>, whence
             <m>\alpha_{22} = \nu \alpha_{11}</m>. If, however, <m>\alpha_{11} = 0</m>,
             both <m>\alpha_{12}</m> and <m>\alpha_{21}</m> are not zero. Hence
-            <m>\alpha_{22} = \rho \alpha_{12}</m>, <m>\rho</m> in the <m>GF[p^n]</m>. By
+            <m>\alpha_{22} = \varrho \alpha_{12}</m>, <m>\varrho</m> in the <m>GF[p^n]</m>. By
             the hyperabelian condition, <m>- \alpha_{12} \alpha^{p^n}_{21} = 1</m>, whence
             <m>\alpha_{21} = \sigma \alpha_{12}</m>, <m>\sigma</m> in the
             <m>GF[p^n]</m>. In either case, we have reached a substitution of the form
@@ -365,7 +365,7 @@
             substitutions
             <!-- Original: 106) -->
             <md>
-                <mrow xml:id="ch9-eq-106" number="yes">T_{\kappa}\colon \qquad \xi'_i = \kappa \xi_i \quad (i = 1, \dots, 2m) \quad [\kappa^{2m} = 1,\ \kappa^{p^n+1} = 1].</mrow>
+                <mrow xml:id="ch9-eq-106" number="yes">T_{\varkappa}\colon \qquad \xi'_i = \varkappa \xi_i \quad (i = 1, \dots, 2m) \quad [\varkappa^{2m} = 1,\ \varkappa^{p^n+1} = 1].</mrow>
             </md>
         </p>
         <p>
@@ -390,11 +390,11 @@
             <m>p^n = 3</m>; <m>m = 2</m>, <m>p^n = 2</m>
             (<xref ref="ch7-art-119" text="custom">§ 119</xref>). But
             <m>H(2m, p^{2n})</m> contains <m>SA(2m, p^n)</m> as a subgroup. In order that
-            <m>T_{\kappa}</m> shall belong to the latter, the coefficient <m>\kappa</m>
-            must belong to the <m>GF[p^n]</m>. But <m>\kappa^{p^n} = \kappa</m> and
-            <m>\kappa^{p^n+1} = 1</m> require <m>\kappa^2 = 1</m>. Hence
+            <m>T_{\varkappa}</m> shall belong to the latter, the coefficient <m>\varkappa</m>
+            must belong to the <m>GF[p^n]</m>. But <m>\varkappa^{p^n} = \varkappa</m> and
+            <m>\varkappa^{p^n+1} = 1</m> require <m>\varkappa^2 = 1</m>. Hence
             <!-- page 121 (PDF 137) -->
-            would <m>T_{\kappa}</m> be the identity or <m>T_{-1}</m>. It follows that
+            would <m>T_{\varkappa}</m> be the identity or <m>T_{-1}</m>. It follows that
             <!-- As printed: HA(2m, p^n), not p^{2n} (zoom p137ha) -->
             <m>A(2m, p^n)</m> is a subgroup of <m>HA(2m, p^n)</m>. We proceed to determine
             the number of conjugates to the former group within the latter group, using
@@ -425,19 +425,19 @@
             <md>
                 <mrow xml:id="ch9-eq-107" number="yes">\alpha^{-m(p^n-1)} = 1.</mrow>
             </md>
-            Now <m>V_{\alpha}</m> and <m>T_{\kappa} V_{\alpha}</m> correspond in the
+            Now <m>V_{\alpha}</m> and <m>T_{\varkappa} V_{\alpha}</m> correspond in the
             quotient-group <m>HA(2m, p^{2n})</m> to the same operator. We investigate the
-            conditions under which <m>T_{\kappa} V_{\alpha}</m> has its coefficients in the
+            conditions under which <m>T_{\varkappa} V_{\alpha}</m> has its coefficients in the
             <m>GF[p^n]</m>. The necessary and sufficient condition is seen to be
             <md>
-                <mrow>(\kappa \alpha)^{p^n-1} = 1.</mrow>
+                <mrow>(\varkappa \alpha)^{p^n-1} = 1.</mrow>
             </md>
-            Hence must <m>\kappa^2 = \alpha^{p^n-1}</m> and therefore
+            Hence must <m>\varkappa^2 = \alpha^{p^n-1}</m> and therefore
             <md>
-                <mrow>\alpha^{\frac{1}{2} (p^{2n}-1)} = \kappa^{p^n+1} = 1,</mrow>
+                <mrow>\alpha^{\frac{1}{2} (p^{2n}-1)} = \varkappa^{p^n+1} = 1,</mrow>
             </md>
             or <m>\alpha</m> must be a square in the <m>GF[p^{2n}]</m>. The remaining
-            condition <m>\kappa^{2m} = 1</m> becomes an identity in virtue of
+            condition <m>\varkappa^{2m} = 1</m> becomes an identity in virtue of
             <xref ref="ch9-eq-107" text="custom">107)</xref>. Hence, if the solutions of
             <xref ref="ch9-eq-107" text="custom">107)</xref> are all squares in the
             <m>GF[p^{2n}]</m>, the substitution <m>S = U V_{\alpha}</m> will correspond in
@@ -729,10 +729,10 @@
             For <m>p = 2</m>, <m>H'</m> is the simple group <m>HA(4, 2^{2n})</m> and
             <m>G_1</m> is the simple group <m>LF(2, 2^{2n})</m>. For <m>p \gt 2</m>, we
             pass from <m>H'</m> to the simple quotient-group <m>HA(4, p^{2n})</m> by making
-            the substitutions <m>T_{\kappa}</m>
+            the substitutions <m>T_{\varkappa}</m>
             <xref ref="ch9-eq-106" text="custom">106)</xref> correspond to the identity. In
             particular, <m>T_{-1}</m> corresponds to the identity, so that <m>G_1</m>
-            becomes <m>LF(2, p^{2n})</m>. The only <m>T_{\kappa}</m> belonging to
+            becomes <m>LF(2, p^{2n})</m>. The only <m>T_{\varkappa}</m> belonging to
             <m>G_1</m> are <m>T_{-1}</m> and the identity. We have therefore proven the
         </p>
         <!-- Original: Theorem (§ 136), run-in "Theorem. —" -->
@@ -824,11 +824,11 @@
         <p>
             In virtue of the transformation of indices,
             <md>
-                <mrow>\eta_1 \equiv J \xi_1 + \xi_2, \quad \eta_2 \equiv \rho J^{p^n} \xi_1 + \rho \xi_2,</mrow>
+                <mrow>\eta_1 \equiv J \xi_1 + \xi_2, \quad \eta_2 \equiv \varrho J^{p^n} \xi_1 + \varrho \xi_2,</mrow>
             </md>
-            where <m>J</m> and <m>\rho</m> are primitive roots of the respective equations
+            where <m>J</m> and <m>\varrho</m> are primitive roots of the respective equations
             <md>
-                <mrow>J^{p^n+1} = 1, \quad \rho^{p^n+1} = -1,</mrow>
+                <mrow>J^{p^n+1} = 1, \quad \varrho^{p^n+1} = -1,</mrow>
             </md>
             we have the following identity
             <md>

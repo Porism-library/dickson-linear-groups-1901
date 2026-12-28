@@ -59,14 +59,14 @@
         <p>
             It is only necessary to prove that a substitution <m>T</m> with coefficients in
             the field and of determinant unity may be found which will replace two arbitrary
-            distinct elements <m>\rho</m>, <m>\sigma</m> by the elements <m>0</m>,
-            <m>\infty</m>. If both <m>\rho</m> and <m>\sigma</m> are marks of the field, we
+            distinct elements <m>\varrho</m>, <m>\sigma</m> by the elements <m>0</m>,
+            <m>\infty</m>. If both <m>\varrho</m> and <m>\sigma</m> are marks of the field, we
             may take as <m>T</m>
             <md>
-                <mrow>z' = \frac{\kappa (z - \rho)}{z - \sigma}, \quad \kappa \equiv \frac{1}{\rho - \sigma}.</mrow>
+                <mrow>z' = \frac{\varkappa (z - \varrho)}{z - \sigma}, \quad \varkappa \equiv \frac{1}{\varrho - \sigma}.</mrow>
             </md>
-            If <m>\rho</m> is a mark and <m>\sigma = \infty</m>, we may take <m>T</m> to be
-            <m>z' = z - \rho</m>.
+            If <m>\varrho</m> is a mark and <m>\sigma = \infty</m>, we may take <m>T</m> to be
+            <m>z' = z - \varrho</m>.
         </p>
         <p>
             The inverse of <m>S \equiv \left(\frac{\alpha,\ \beta}{\gamma,\ \delta}\right)</m>
@@ -204,13 +204,13 @@
         <p>
             In place of <m>\infty</m> the fixed element may be any one of the <m>p^n</m>
             marks of the <m>GF[p^n]</m>. Since <m>G_{M(s)}</m> permutes the <m>p^n + 1</m>
-            elements <m>\kappa</m> transitively, it contains <m>p^n + 1</m> conjugate
-            commutative groups <m>G_s^{(\kappa)}</m>. This result also follows from the
+            elements <m>\varkappa</m> transitively, it contains <m>p^n + 1</m> conjugate
+            commutative groups <m>G_s^{(\varkappa)}</m>. This result also follows from the
             numerical identity
             <md>
                 <mrow>\frac{s (s^2 - 1)}{2;\, 1} \div \frac{s (s - 1)}{2;\, 1} = s + 1 \equiv p^n + 1.</mrow>
             </md>
-            Each <m>G_s^{(\kappa)}</m> is <em>defined</em> by any one of its substitutions
+            Each <m>G_s^{(\varkappa)}</m> is <em>defined</em> by any one of its substitutions
             not the identity as <em>the</em> group in which that substitution is
             self-conjugate. These <m>p^n + 1</m> groups have therefore no substitution in
             common except the identity and contain in all <m>p^{2 n} - 1</m> distinct
@@ -223,9 +223,9 @@
         <!-- The article opens with an italic run-in heading, set here as its title -->
         <title>Cyclic subgroups of order <m>\frac{s - 1}{2;\, 1}</m></title>
         <p>
-            If <m>\rho</m> be a primitive root of the <m>GF[p^n]</m>, the substitution
+            If <m>\varrho</m> be a primitive root of the <m>GF[p^n]</m>, the substitution
             <md>
-                <mrow>P = \left(\frac{\rho,\ 0}{0,\ \rho^{-1}}\right)</mrow>
+                <mrow>P = \left(\frac{\varrho,\ 0}{0,\ \varrho^{-1}}\right)</mrow>
             </md>
             generates a cyclic group of order <m>\frac{1}{2} (p^n - 1)</m> if
             <m>p \gt 2</m>, but of order <m>p^n - 1</m> if <m>p = 2</m>. It contains all the
@@ -253,9 +253,9 @@
             Since <m>\infty</m>, <m>0</m> form only one of the
             <m>\frac{1}{2} p^n (p^n + 1)</m> pairs of the <m>p^n + 1</m> elements,
             <m>G_{M(s)}</m> contains exactly <m>\frac{1}{2} p^n (p^n + 1)</m> conjugate
-            cyclic groups <m>G_{\frac{s-1}{2;\, 1}}^{(\kappa, \lambda)}</m>, each
+            cyclic groups <m>G_{\frac{s-1}{2;\, 1}}^{(\varkappa, \lambda)}</m>, each
             self-conjugate in exactly a dihedron
-            <m>G_{2 \frac{s-1}{2;\, 1}}^{(\kappa, \lambda)}</m>. Each of these cyclic groups is
+            <m>G_{2 \frac{s-1}{2;\, 1}}^{(\varkappa, \lambda)}</m>. Each of these cyclic groups is
             <em>defined</em> by any one of its substitutions not the identity as <em>the
             largest</em> cyclic group containing that substitution. These
             <m>\frac{1}{2} p^n (p^n + 1)</m> groups have therefore no substitution in common
@@ -647,7 +647,7 @@
     <!-- Original: § 249 -->
     <section xml:id="ch17-art-249">
         <!-- The article opens with an italic run-in heading, set here as its title -->
-        <title>Subgroups of the <m>s + 1</m> commutative <m>G_s^{(\kappa)}</m></title>
+        <title>Subgroups of the <m>s + 1</m> commutative <m>G_s^{(\varkappa)}</m></title>
         <p>
             Since these groups are all conjugate under <m>G_{M(s)}</m>, it suffices to
             determine the subgroups of <m>G_s^{(\infty)}</m> formed of the commutative
@@ -687,9 +687,9 @@
             </md>
             where <m>\beta</m> ranges over the <m>GF[s]</m>, constitute the largest subgroup
             <m>H</m> of <m>G_{M(s)}</m> under which <m>G_{p^m}</m> is self-conjugate. But
-            the multipliers <m>\kappa</m> of the additive-group
+            the multipliers <m>\varkappa</m> of the additive-group
             <m>[\lambda_1, \dots, \lambda_m]</m> are (<xref ref="ch4-art-70" text="custom">§ 70</xref>) the marks
-            <m>\kappa \neq 0</m> of the multiplier <m>GF[p^k]</m>, <m>k</m> being a divisor
+            <m>\varkappa \neq 0</m> of the multiplier <m>GF[p^k]</m>, <m>k</m> being a divisor
             of <m>m</m> and <m>n</m>. It remains to distinguish which of them are squares of
             marks <m>\varepsilon_i</m> of the <m>GF[p^n]</m>. For the respective cases
             <md>
@@ -721,9 +721,9 @@
     <!-- Original: § 250 -->
     <section xml:id="ch17-art-250">
         <!-- The article opens with an italic run-in heading, set here as its title -->
-        <title>Non-commutative subgroups of the <m>s + 1</m> conjugate <m>G_{\frac{s (s-1)}{2;\, 1}}^{(\kappa)}</m></title>
+        <title>Non-commutative subgroups of the <m>s + 1</m> conjugate <m>G_{\frac{s (s-1)}{2;\, 1}}^{(\varkappa)}</m></title>
         <p>
-            It suffices to study the group <m>G</m> given by <m>\kappa = \infty</m>. It is
+            It suffices to study the group <m>G</m> given by <m>\varkappa = \infty</m>. It is
             composed of the substitutions
             <md>
                 <mrow>\left(\frac{\alpha,\ \beta}{0,\ \alpha^{-1}}\right) = \left(\frac{1,\ \mu}{0,\ 1}\right) \left(\frac{\alpha,\ \ 0}{0,\ \ \alpha^{-1}}\right), \qquad \beta \equiv \alpha \mu.</mrow>
@@ -812,8 +812,8 @@
                 <mrow>\frac{(p^n + 1)(p^n - 1) p^{n-m}}{(2, 1; 1)(p^k - 1)}</mrow>
             </md>
             conjugate groups. Finally, if the subgroup <m>G'</m> contains no substitution of
-            period <m>p</m>, it is a cyclic subgroup <m>G_d^{(\infty, \kappa)}</m> of one of
-            the cyclic <m>G_{\frac{s-1}{2;\, 1}}^{(\infty, \kappa)}</m>.
+            period <m>p</m>, it is a cyclic subgroup <m>G_d^{(\infty, \varkappa)}</m> of one of
+            the cyclic <m>G_{\frac{s-1}{2;\, 1}}^{(\infty, \varkappa)}</m>.
         </p>
     </section>
 
@@ -945,7 +945,7 @@
             <m>p^m \lt 2 p^k</m>, so that <m>m = k</m>, <m>m</m> being a divisor of
             <m>k</m>. The additive-group <m>[\lambda_1, \dots, \lambda_m]</m> is therefore its
             own multiplier <m>GF[p^k]</m> and every <m>\lambda</m> is zero or a multiplier
-            <m>\kappa</m>.
+            <m>\varkappa</m>.
         </p>
         <p>
             There are in all two cases:
@@ -1017,9 +1017,9 @@
             <m>(\gamma_j \neq 0, \eta \neq 0)</m>, there exist <em>exactly</em>
             <m>(2;\, 1)</m> marks <m>\lambda</m> of the <m>[\lambda_1, \dots, \lambda_m]</m>
             which satisfy <xref ref="ch17-eq-251" text="custom">251)</xref>. The given
-            <m>\eta</m> may be any one of the multipliers <m>\kappa</m>, since the number
+            <m>\eta</m> may be any one of the multipliers <m>\varkappa</m>, since the number
             <m>(2;\, 1)\, d</m> of <m>\eta</m>'s equals the number <m>p^k - 1</m> of
-            <m>\kappa</m>'s.
+            <m>\varkappa</m>'s.
         </p>
         <p>
             The extender <m>V_j</m> may be replaced by any one of the products
@@ -1029,22 +1029,22 @@
             <!-- page 275 (PDF 291) -->
             of <m>V_j</m>, we may take <m>\alpha_j + \delta_j = 2</m>. With this normalized
             <m>V_j</m>, the condition <xref ref="ch17-eq-251" text="custom">251)</xref>
-            becomes (upon setting <m>\eta = \kappa</m>)
+            becomes (upon setting <m>\eta = \varkappa</m>)
             <!-- Original: 253) -->
             <md>
-                <mrow xml:id="ch17-eq-253" number="yes">\alpha_j (\kappa - \kappa^{-1}) + \gamma_j \kappa \lambda = \pm 2 - 2 \kappa^{-1}.</mrow>
+                <mrow xml:id="ch17-eq-253" number="yes">\alpha_j (\varkappa - \varkappa^{-1}) + \gamma_j \varkappa \lambda = \pm 2 - 2 \varkappa^{-1}.</mrow>
             </md>
-            For any given <m>j</m> and any given mark <m>\kappa \neq 0</m> of the
+            For any given <m>j</m> and any given mark <m>\varkappa \neq 0</m> of the
             <m>GF[p^k]</m> and for each sign <m>\pm</m>, this equation must determine a mark
-            <m>\lambda \equiv \lambda_{j, \kappa, \pm}</m> of the <m>GF[p^k]</m>. If
+            <m>\lambda \equiv \lambda_{j, \varkappa, \pm}</m> of the <m>GF[p^k]</m>. If
             <m>p \gt 2</m>, <xref ref="ch17-eq-253" text="custom">253)</xref> for
-            <m>\kappa = 1</m> gives
+            <m>\varkappa = 1</m> gives
             <md>
                 <mrow>\gamma_j \lambda_{j, 1, -} = -4 \neq 0,</mrow>
             </md>
             so that <m>\gamma_j</m> belongs to the <m>GF[p^k]</m>. For <m>p^k \gt 3</m>,
-            <m>\kappa</m> has a value different from <m>\pm 1</m> and from zero; for such a
-            <m>\kappa</m> <xref ref="ch17-eq-253" text="custom">253)</xref> requires that
+            <m>\varkappa</m> has a value different from <m>\pm 1</m> and from zero; for such a
+            <m>\varkappa</m> <xref ref="ch17-eq-253" text="custom">253)</xref> requires that
             <m>\alpha_j</m> belong to the <m>GF[p^k]</m>. Then
             <m>\delta_j = 2 - \alpha_j</m> belongs to the field. The determinant being unity,
             <m>\beta_j</m> also belongs to the field.
@@ -1076,17 +1076,17 @@
             <m>GF[p^k]</m>.
         </p>
         <p>
-            For <m>p = 2</m>, <m>k \gt 1</m>, there exist marks <m>\kappa</m> different from
-            0 and 1 <m>(+1 = -1)</m>; for such a <m>\kappa</m>,
+            For <m>p = 2</m>, <m>k \gt 1</m>, there exist marks <m>\varkappa</m> different from
+            0 and 1 <m>(+1 = -1)</m>; for such a <m>\varkappa</m>,
             <xref ref="ch17-eq-253" text="custom">253)</xref> shows that
             <m>\alpha_j/\gamma_j</m> is a mark <m>\lambda_j</m> of the <m>GF[2^k]</m>. Since
             <m>p = 2</m>, <m>\alpha_j + \delta_j = 2</m> gives <m>\alpha_j = \delta_j</m>, and
             <!-- As printed: "λ^j" with a raised j (zoom v291lj), where λ_j is meant -->
             <m>\delta_j/\gamma_j = \lambda^j</m>. There are <m>f p^k</m> substitutions
             <m>V_j</m> and <m>f p^k \gt 2</m>. The product <m>V_i V_j</m> <m>(i \neq j)</m>
-            belongs to <m>G_\Omega</m> and is not of the form <m>V_{\kappa, \lambda}</m> since
-            <m>V_i \neq V_j V_{\kappa, \lambda}</m> and since <m>V_j</m> is of period 2. Hence
-            we may set <m>V_i V_j = V_{\kappa, \lambda} V_l</m>. Since <m>i \neq j</m>,
+            belongs to <m>G_\Omega</m> and is not of the form <m>V_{\varkappa, \lambda}</m> since
+            <m>V_i \neq V_j V_{\varkappa, \lambda}</m> and since <m>V_j</m> is of period 2. Hence
+            we may set <m>V_i V_j = V_{\varkappa, \lambda} V_l</m>. Since <m>i \neq j</m>,
             <m>\lambda_i + \lambda_j \neq 0</m> (end of
             <xref ref="ch17-art-251" text="custom">§ 251</xref>). We find that
             <md>
@@ -1153,8 +1153,8 @@
         <p>
             For case <xref ref="ch17-case-b" text="custom">[B]</xref>, <m>p \gt 2</m>,
             <m>n/k</m> is even and <m>p^k - 1 = d</m>. The <m>2d</m> marks <m>\eta</m> are the
-            square roots of the <m>p^k - 1</m> marks <m>\kappa</m> and hence are the distinct
-            powers of <m>\eta_0 = \sqrt{\kappa_0}</m>, where <m>\kappa_0</m> is a primitive
+            square roots of the <m>p^k - 1</m> marks <m>\varkappa</m> and hence are the distinct
+            powers of <m>\eta_0 = \sqrt{\varkappa_0}</m>, where <m>\varkappa_0</m> is a primitive
             root of the <m>GF[p^k]</m>. In particular, there is a mark
             <m>\eta = \sqrt{-1}</m>.
         </p>
@@ -1262,17 +1262,17 @@
                 <mrow>V_j = \left(\frac{\lambda_j \eta_j,\ \ \lambda'_j \eta_j}{\eta_j,\ \ \lambda''_j \eta_j}\right).</mrow>
             </md>
             According as <m>\eta_j</m> is an even or an odd power of
-            <m>\eta_0 \equiv \sqrt{\kappa_0}</m>, <m>V_j</m> or <m>V_{\eta_0, 0} V_j</m> has
+            <m>\eta_0 \equiv \sqrt{\varkappa_0}</m>, <m>V_j</m> or <m>V_{\eta_0, 0} V_j</m> has
             its coefficients in the <m>GF[p^k]</m>. The one having this property is denoted
             by <m>V'_j</m>. These <m>p^k</m> substitutions <m>V'_j</m> serve to extend the
             group <m>G_{\frac{1}{2} p^k (p^k - 1)}^{(\infty)}</m> of the
-            <m>V_{\kappa, \lambda}</m> to the group <m>G_{M(p^k)}</m> of all linear
+            <m>V_{\varkappa, \lambda}</m> to the group <m>G_{M(p^k)}</m> of all linear
             fractional substitutions of determinant unity in the <m>GF[p^k]</m>. It is
             transformed into itself by
             <md>
-                <mrow>P_{\eta_0} = \left(\frac{\eta_0,\ \ 0}{0,\ \ \eta_0^{-1}}\right) \equiv \left(\frac{\kappa_0,\ 0}{0,\ 1}\right)</mrow>
+                <mrow>P_{\eta_0} = \left(\frac{\eta_0,\ \ 0}{0,\ \ \eta_0^{-1}}\right) \equiv \left(\frac{\varkappa_0,\ 0}{0,\ 1}\right)</mrow>
             </md>
-            whose square <m>P_{\eta_0^2} \equiv P_{\kappa_0}</m> belongs to
+            whose square <m>P_{\eta_0^2} \equiv P_{\varkappa_0}</m> belongs to
             <m>G_{M(p^k)}</m>. Hence <m>P_{\eta_0}</m> extends the latter to the group
             <m>G_{2 M(p^k)}</m> of all linear fractional substitutions in the
             <m>GF[p^k]</m>. The latter is a subgroup of <m>G_\Omega</m> and is of order
@@ -1373,7 +1373,7 @@
             <m>\left(\frac{1,\ 0}{\sigma,\ 1}\right)</m> into respectively
             <!-- As printed: "-β^2 ρ" in the second matrix (zoom v295rho), where -β^2 σ is meant -->
             <md>
-                <mrow>\left(\frac{1 - \alpha \gamma \sigma,\ \ \alpha^2 \sigma}{-\gamma^2 \sigma,\ \ 1 + \alpha \gamma \sigma}\right), \quad \left(\frac{1 + \beta \delta \sigma,\ \ -\beta^2 \rho}{\delta^2 \sigma,\ \ 1 - \beta \delta \sigma}\right).</mrow>
+                <mrow>\left(\frac{1 - \alpha \gamma \sigma,\ \ \alpha^2 \sigma}{-\gamma^2 \sigma,\ \ 1 + \alpha \gamma \sigma}\right), \quad \left(\frac{1 + \beta \delta \sigma,\ \ -\beta^2 \varrho}{\delta^2 \sigma,\ \ 1 - \beta \delta \sigma}\right).</mrow>
             </md>
             If <m>\sigma</m> belongs to the <m>GF[p^n]</m>, these substitutions belong to that
             field if, and only if, <m>\alpha</m> and <m>\gamma</m> are each marks <m>\mu</m>
@@ -1569,7 +1569,7 @@
             But for <m>p = 2</m>, the dihedron <m>G_{2(1+2f)}</m> and the
             <m>G_{M(p^k)}</m> are neither of the tetrahedral and neither of the octahedral
             type. There remain for consideration only the subgroups of the
-            <m>G_{s(s-1)}^{(\kappa)}</m> of
+            <m>G_{s(s-1)}^{(\varkappa)}</m> of
             <xref ref="ch17-art-250" text="custom">§ 250</xref>. There is no octahedral
             subgroup of <m>G_{s(s-1)}^{(\infty)}</m> since the substitutions of period
             <m>p = 2</m> in the latter are all commutative. In a tetrahedral group the three
@@ -1672,32 +1672,32 @@
         </p>
         <p>
             (i) Let <m>p^n - 1</m> be divisible by 5 and set
-            <m>\lambda \equiv (p^n - 1)/5</m>. Let <m>\rho</m> be a primitive root of the
-            <m>GF[p^n]</m>, so that <m>\rho^\lambda</m> is of period 5. Setting
+            <m>\lambda \equiv (p^n - 1)/5</m>. Let <m>\varrho</m> be a primitive root of the
+            <m>GF[p^n]</m>, so that <m>\varrho^\lambda</m> is of period 5. Setting
             <!-- Original: 260), the label on the second line only -->
             <md>
-                <mrow>V_5 = \left(\frac{\rho^\lambda,\ \ 0}{0,\ \ \rho^{-\lambda}}\right), \quad V_2 = \left(\frac{\alpha,\ \ \beta}{\gamma,\ \ -\alpha}\right)</mrow>
+                <mrow>V_5 = \left(\frac{\varrho^\lambda,\ \ 0}{0,\ \ \varrho^{-\lambda}}\right), \quad V_2 = \left(\frac{\alpha,\ \ \beta}{\gamma,\ \ -\alpha}\right)</mrow>
                 <mrow xml:id="ch17-eq-260" number="yes">-\alpha^2 - \beta \gamma = 1,</mrow>
             </md>
             we seek the conditions under which the product
             <md>
-                <mrow>V_5 V_2 = \left(\frac{\alpha \rho^\lambda,\ \ \beta \rho^\lambda}{\gamma \rho^{-\lambda},\ \ -\alpha \rho^{-\lambda}}\right)</mrow>
+                <mrow>V_5 V_2 = \left(\frac{\alpha \varrho^\lambda,\ \ \beta \varrho^\lambda}{\gamma \varrho^{-\lambda},\ \ -\alpha \varrho^{-\lambda}}\right)</mrow>
             </md>
             shall be of period 3. The necessary and sufficient condition is
             <md>
-                <mrow>\alpha (\rho^\lambda - \rho^{-\lambda}) = \pm 1.</mrow>
+                <mrow>\alpha (\varrho^\lambda - \varrho^{-\lambda}) = \pm 1.</mrow>
             </md>
             The upper sign may be chosen, changing if necessary the signs of
             <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> in <m>V_2</m>. Hence <m>\alpha</m> is
             determined uniquely. Combining with
             <xref ref="ch17-eq-260" text="custom">260)</xref>,
             <md>
-                <mrow>\beta \gamma = -1 - (\rho^\lambda - \rho^{-\lambda})^{-2} \neq 0.</mrow>
+                <mrow>\beta \gamma = -1 - (\varrho^\lambda - \varrho^{-\lambda})^{-2} \neq 0.</mrow>
             </md>
             Indeed, if the second member vanish,
-            <m>\rho^{4 \lambda} - \rho^{2 \lambda} + 1 = 0</m>, so that
-            <m>\rho^{6 \lambda} + 1 = 0</m> and therefore <m>\rho^{2 \lambda} = +1</m>,
-            whereas <m>\rho^\lambda</m> is of period 5. Hence to each of the
+            <m>\varrho^{4 \lambda} - \varrho^{2 \lambda} + 1 = 0</m>, so that
+            <m>\varrho^{6 \lambda} + 1 = 0</m> and therefore <m>\varrho^{2 \lambda} = +1</m>,
+            whereas <m>\varrho^\lambda</m> is of period 5. Hence to each of the
             <m>p^n - 1</m> values <m>\neq 0</m> of <m>\beta</m> corresponds a single value of
             <m>\gamma</m>. But <m>G_{M(s)}</m> contains
             (<xref ref="ch17-art-242" text="custom">§ 242</xref>) exactly
@@ -1772,14 +1772,14 @@
         <p>
             To determine, for <m>p \gt 2</m>, the distribution of the icosahedral subgroups
             into sets of conjugates within <m>G_{M(s)}</m> and within <m>G_{2 M(s)}</m>,
-            consider first the case (i) and set <m>\varepsilon^2 = \rho</m>, so that only the
+            consider first the case (i) and set <m>\varepsilon^2 = \varrho</m>, so that only the
             even powers of <m>\varepsilon</m> belong to the <m>GF[p^n]</m>. Then will
             <md>
-                <mrow>z' = \varepsilon^e z/\varepsilon^{-e} \equiv \rho^e z</mrow>
+                <mrow>z' = \varepsilon^e z/\varepsilon^{-e} \equiv \varrho^e z</mrow>
             </md>
             transform <m>V_5</m> into itself, but transforms <m>V_2</m> into
             <md>
-                <mrow>\left(\frac{\alpha,\ \ \beta \rho^e}{\gamma \rho^{-e},\ \ -\alpha}\right).</mrow>
+                <mrow>\left(\frac{\alpha,\ \ \beta \varrho^e}{\gamma \varrho^{-e},\ \ -\alpha}\right).</mrow>
             </md>
             Hence the groups <m>G_{60}</m> are all conjugate under <m>G_{2 M(s)}</m> and form
             <em>at most</em> two systems of conjugate subgroups under <m>G_{M(s)}</m>. But if
