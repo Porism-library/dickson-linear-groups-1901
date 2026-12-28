@@ -165,8 +165,7 @@
                 <cell>360</cell>
                 <cell><m>LF(2, 3^2) \sim \frac{1}{2} 6!</m></cell>
                 <cell>7<nbsp/>920</cell>
-                <!-- As printed: "9 letters" (confirmed on a zoom) -->
-                <cell>Group on 9 letters<!-- Original: footnote 2), set at the foot of the page; a table note here, since PreTeXt allows no footnote in a table --><tn>Cole, <pubtitle>Quart. Journ. of Math.</pubtitle>, vol. 27, p. 48, foot-note.</tn></cell>
+                <cell>Group on 11 letters<tn>Corrected (Porism note, not in the original). The original prints <q>9</q>, an apparent typo.</tn><!-- Original: footnote 2), set at the foot of the page; a table note here, since PreTeXt allows no footnote in a table --><tn>Cole, <pubtitle>Quart. Journ. of Math.</pubtitle>, vol. 27, p. 48, foot-note.</tn></cell>
             </row>
             <row>
                 <cell>504</cell>

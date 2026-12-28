@@ -54,4 +54,14 @@ decisions:
     severity: minor
     verdict: fixed
     note: "ch12 is transcribed and has ch12-art-189; the XREF comment was replaced by an xref."
+  - pdf_page: 322
+    where: 'p. 306'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>R_{131}, R_{232}</m>; <m>R_{141}'
+    corrected: '<m>R_{131}, R_{231}</m>; <m>R_{141}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Codex's eight cross-reference findings were right: the references into ch18 and ch12 (and the one to § 284) are now xrefs, while those into the placeholder chapters ch7 and ch9 keep their XREF comments. The faint dot after “subgroups” on p. 307 is a scan blemish. The transcription text needed no other change."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

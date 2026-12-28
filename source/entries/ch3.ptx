@@ -84,11 +84,9 @@
             Let <m>q_1, q_2, \dots, q_s</m> be the distinct prime factors of <m>e</m>.
             Proceeding as in <xref ref="ch2-art-26" text="custom">§ 26</xref>, we rid <m>x^e - 1</m> of those
             of its factors which are irreducible in the <m>GF[p^n]</m> and belong to an
-            exponent <m>\lt e</m>. We obtain the expression
-            <!-- The products are printed with an italic capital Pi; written \prod -->
-            <!-- As printed: "q^i" (the i raised) in the first factor of the denominator. Errata (p. 312, PDF 328): "Page 20, line 21, read q_i for qi." -->
+            exponent <m>\lt e</m>. We obtain the expression<fn xml:id="ch3-corrected-1">The original prints <m>q^i</m> in the denominator. The author's own list of errata corrects it.</fn>
             <md>
-                <mrow>\frac{(x^e - 1) \prod \left(x^{\frac{e}{q_i q_j}} - 1\right) \cdots}{\prod \left(x^{\frac{e}{q^i}} - 1\right) \prod \left(x^{\frac{e}{q_i q_j q_k}} - 1\right) \cdots}</mrow>
+                <mrow>\frac{(x^e - 1) \prod \left(x^{\frac{e}{q_i q_j}} - 1\right) \cdots}{\prod \left(x^{\frac{e}{q_i}} - 1\right) \prod \left(x^{\frac{e}{q_i q_j q_k}} - 1\right) \cdots}</mrow>
             </md>
             which is therefore the product of the irreducible factors of <m>x^e - 1</m>
             belonging to the exponent <m>e</m>. Each of them is an irreducible factor of
@@ -204,8 +202,7 @@
             being relatively prime to <m>e</m>, a divisor of <m>p^{nm} - 1</m>, it follows
             from the corollary of <xref ref="ch3-art-31" text="custom">§ 31</xref> that
             the roots of <m>F(x) = 0</m> in the <m>GF[p^{nm}]</m> all belong
-            <!-- As printed: "te" for "to" -->
-            te the same exponent. This common exponent is therefore <m>e</m>.
+            to the same exponent<fn xml:id="ch3-corrected-2">The original prints <q>te</q>, an apparent typo.</fn>. This common exponent is therefore <m>e</m>.
         </p>
         <p>
             In particular, for <m>e = p^{nm} - 1</m>, the roots of <m>F(x) = 0</m> are
@@ -658,10 +655,9 @@
             </md>
         </p>
         <p>
-            Applying <xref ref="ch2-art-24" text="custom">§ 24</xref>, we have modulo <m>p</m>,
-            <!-- As printed: the first u^{p^n} after the first "≡" has no subscript j -->
+            Applying <xref ref="ch2-art-24" text="custom">§ 24</xref>, we have modulo <m>p</m>,<fn xml:id="ch3-corrected-3">The original prints <m>u</m>, an apparent misprint.</fn>
             <md>
-                <mrow>\xi_j^{p^n} \equiv \left(u_j - \frac{1}{u_j}\right)^{p^n} \equiv u^{p^n} - 1/u_j^{p^n} = -\frac{1}{u_j} + u_j \equiv \xi_j,</mrow>
+                <mrow>\xi_j^{p^n} \equiv \left(u_j - \frac{1}{u_j}\right)^{p^n} \equiv u_j^{p^n} - 1/u_j^{p^n} = -\frac{1}{u_j} + u_j \equiv \xi_j,</mrow>
             </md>
             so that every root<!-- Original: footnote 1) --><fn xml:id="ch3-fn-serret-roots">For another proof see Serret, <pubtitle>Cours d'Algèbre supérieure</pubtitle>, II, pp. 160<mdash/>3. Compare <xref ref="ch5-art-82" text="custom">§ 82</xref> below.</fn>
             of <m>E(\xi) = 0</m> belongs to the <m>GF[p^n]</m>. Hence
@@ -697,13 +693,11 @@
         </p>
         <p>
             Since <m>5^{l \cdot 2^3} \equiv 5^{2l} \pmod{7}</m>, equation
-            <xref ref="ch3-eq-15" text="custom">15)</xref> becomes
-            <!-- As printed: the parenthesis opened before x^4 is not closed -->
+            <xref ref="ch3-eq-15" text="custom">15)</xref> becomes<fn xml:id="ch3-corrected-4">The original prints no closing parenthesis, an apparent typo.</fn>
             <md>
-                <mrow>x^{16} + 5^{2l} \equiv \prod_{j=1}^{4} (x^4 - \xi_j 5^l x^2 - 5^{2l} \pmod{7},</mrow>
+                <mrow>x^{16} + 5^{2l} \equiv \prod_{j=1}^{4} (x^4 - \xi_j 5^l x^2 - 5^{2l}) \pmod{7},</mrow>
             </md>
             holding for <m>l = 4, 2, 3</m>. Taking each in turn, we have modulo 7:
-            <!-- As printed: "≡" in the first line, "=" in the second and third -->
             <md>
                 <mrow>x^{16} + 4 \equiv (x^4 - x^2 - 4)(x^4 + x^2 - 4)(x^4 - 2x^2 - 4)(x^4 + 2x^2 - 4),</mrow>
                 <mrow>x^{16} + 2 = (x^4 - 2x^2 - 2)(x^4 + 2x^2 - 2)(x^4 - 4x^2 - 2)(x^4 + 4x^2 - 2),</mrow>
@@ -946,15 +940,14 @@
             <md>
                 <mrow>f(I) \equiv \sum_{j=0}^{p-1} \alpha_j I^j,</mrow>
             </md>
-            <!-- As printed: "QF[p^n]" for "GF[p^n]" -->
-            where the <m>\alpha_j</m> belong to the <m>QF[p^n]</m>. By
+            where the <m>\alpha_j</m> belong to the <m>GF[p^n]</m><fn xml:id="ch3-corrected-5">The original prints <m>QF</m>, an apparent misprint.</fn>. By
             <xref ref="ch3-art-39" text="custom">§ 39</xref>, <m>f(I)</m> will be a root
             of
             <!-- Original: 27) -->
             <md>
                 <mrow xml:id="ch3-eq-27" number="yes">X_\mu = \sigma,</mrow>
             </md>
-            if <m>\sigma</m> be suitable chosen in the <m>GF[p^n]</m>. But, by
+            if <m>\sigma</m> be suitably chosen<fn xml:id="ch3-corrected-6">The original prints <q>suitable</q>, an apparent typo.</fn> in the <m>GF[p^n]</m>. But, by
             <xref ref="ch3-art-42" text="custom">§ 42</xref>,
             <md>
                 <mrow>I^{p^n} = I + 1.</mrow>
@@ -2112,8 +2105,7 @@
             <title>Mathieu</title>
             <statement>
                 <p>
-                    <!-- As printed: "GH[p^{nm}]" for "GF[p^{nm}]" -->
-                    If <m>H</m> belong to the <m>GH[p^{nm}]</m>, we have the decomposition
+                    If <m>H</m> belong to the <m>GF[p^{nm}]</m>, we<fn xml:id="ch3-corrected-7">The original prints <m>GH</m>, an apparent misprint.</fn> have the decomposition
                     <!-- The product sign is an italic capital Pi; written \prod -->
                     <md>
                         <mrow>H(Z^{p^{nm}} - Z) \amp = \prod \{(HZ)^{p^{n(m-1)}} + (HZ)^{p^{n(m-2)}} + \cdots</mrow>

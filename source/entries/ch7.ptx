@@ -240,15 +240,14 @@
             <!-- page 93 (PDF 109) -->
             to <m>\alpha_{11}</m> in <m>S</m> is not zero. Indeed, according as
             <m>\alpha_{1j} \neq 0</m> or <m>\gamma_{1j} \neq 0</m>, we may take
-            <m>V = P_{1j}</m> or <m>P_{1j} M_j</m>. Let <m>S'</m> replace <m>\xi_1</m> by
+            <m>V = P_{1j}</m> or <m>P_{1j} M_1</m><fn xml:id="ch7-corrected-1">The original prints <m>M_j</m>. The author's own list of errata corrects it.</fn>. Let <m>S'</m> replace <m>\xi_1</m> by
             <md>
                 <mrow>\omega'_1 \equiv \sum_{j=1}^{m} (\alpha'_{1j} \xi_j + \gamma'_{1j} \eta_j) \quad [\alpha'_{11} \neq 0].</mrow>
             </md>
             We can determine a substitution <m>S_1</m> derived from the above types
-            which shall replace <m>\xi_1</m> by <m>\omega'_1</m>, viz.,
-            <!-- The page prints alpha'_{12} and gamma'_{1m} with primes but gamma_{12} and alpha_{1m} without (zoom z109s1); kept as printed -->
+            which shall replace <m>\xi_1</m> by <m>\omega'_1</m>, viz.,<fn xml:id="ch7-corrected-2">The original prints <m>\gamma_{12}</m> and <m>\alpha_{1m}</m>. The author's own list of errata corrects it.</fn>
             <md>
-                <mrow>S_1 = L_{1, \beta} M_1 L_{1, \alpha} Q_{1, 2, \alpha'_{12}} N_{1, 2, \gamma_{12}} \dots Q_{1, m, \alpha_{1m}} N_{1, m, \gamma'_{1m}},</mrow>
+                <mrow>S_1 = L_{1, \beta} M_1 L_{1, \alpha} Q_{1, 2, \alpha'_{12}} N_{1, 2, \gamma'_{12}} \dots Q_{1, m, \alpha'_{1m}} N_{1, m, \gamma'_{1m}},</mrow>
             </md>
             where <m>\alpha</m> and <m>\beta</m> are determined by the conditions
             <md>
@@ -425,17 +424,15 @@
             <md>
                 <mrow>Q_{3, 2, -\alpha_{31}/\alpha_{21}} R_{3, 2, \beta_{31}/\alpha_{21}} \dots Q_{m, 2, -\alpha_{m1}/\alpha_{21}} R_{m, 2, \beta_{m1}/\alpha_{21}} L'_{2, \sigma}</mrow>
             </md>
-            where
-            <!-- The first denominator is printed as a Latin italic a, a_{21}, beside alpha_{21} in the second (zoom z111sig); kept as printed -->
+            where<fn xml:id="ch7-corrected-3">The original prints <m>a_{21}</m> in the first denominator. The author's own list of errata corrects it.</fn>
             <md>
-                <mrow>\sigma \equiv -\sum_{j=2}^{m} \frac{\alpha_{j1}}{a_{21}} \frac{\beta_{j1}}{\alpha_{21}}.</mrow>
+                <mrow>\sigma \equiv -\sum_{j=2}^{m} \frac{\alpha_{j1}}{\alpha_{21}} \frac{\beta_{j1}}{\alpha_{21}}.</mrow>
             </md>
             We obtain the substitution <m>S_2 \equiv T^{-1} S_1 T</m>, leaving fixed
-            <m>2m - 3</m> indices, viz.,
-            <!-- The second line opens with a brace and closes with a bracket, as printed -->
+            <m>2m - 3</m> indices, viz.,<fn xml:id="ch7-corrected-4">The original prints <m>]</m> in the closing bracket, an apparent misprint.</fn>
             <md>
                 <mrow>\overline{\xi}'_i = (\xi_i - \alpha_{i1} \omega) - \frac{\alpha_{i1}}{\alpha_{21}} (\xi_2 - \alpha_{21} \omega) \equiv \overline{\xi}_i, \quad \overline{\eta}'_i = \overline{\eta}_i \quad (i = 3, \dots, m)</mrow>
-                <mrow>\overline{\eta}'_2 = -\frac{1}{\alpha_{21}} \sum_{j=2}^{m} \{ \beta_{j1} (\xi_j - \alpha_{j1} \omega) - \alpha_{j1} (\eta_j - \beta_{j1} \omega) ] \equiv \overline{\eta}_2.</mrow>
+                <mrow>\overline{\eta}'_2 = -\frac{1}{\alpha_{21}} \sum_{j=2}^{m} \{ \beta_{j1} (\xi_j - \alpha_{j1} \omega) - \alpha_{j1} (\eta_j - \beta_{j1} \omega) \} \equiv \overline{\eta}_2.</mrow>
             </md>
             <!-- page 96 (PDF 112) -->
             Writing <m>\xi_i</m>, <m>\eta_i</m> for <m>\overline{\xi}_i</m>,
@@ -519,8 +516,7 @@
             <m>\tau_2</m> can be found in the <m>GF[p^n]</m>, <m>p \gt 2</m>, such that
             <m>\tau_1^2 + \tau_2^2</m> has an arbitrary value <m>\mu</m> in the field.
             Hence <m>J</m> contains <m>L_{2, \mu}</m>.
-            <!-- The page prints "Then I contains" (zoom z113M2), where J is meant; kept as printed -->
-            Then <m>I</m> contains the product
+            Then <m>J</m> contains the product<fn xml:id="ch7-corrected-5">The original prints <m>I</m>, an apparent misprint.</fn>
             <!-- The first index of the middle L is broken in the print (zoom z113M2b); read as 2, as in the outer factors -->
             <md>
                 <mrow>M_2 \equiv L_{2, 1} \cdot M_2^{-1} L_{2, 1} M_2 \cdot L_{2, 1}.</mrow>
@@ -936,10 +932,9 @@
         <p>
             Since the conjugate substitution <m>\Sigma</m> then has
             <m>\alpha_{1m} \neq 0</m>, we may transform it by
-            <!-- Here and in the next sentence the page sets the second subscript of T on the line, "T_m, alpha_{1m}" and "T^{-1}_{m-1}, delta_{1 m-1}" (zoom z118T), where T_{m, alpha_{1m}} is meant; kept as printed -->
-            <m>T_m, \alpha_{1m}</m>. Then if <m>\delta_{1\, m-1} = 0</m>, we have
+            <m>T_{m,\, \alpha_{1m}}</m>. Then<fn xml:id="ch7-corrected-6">The original prints <m>T_m, \alpha_{1m}</m>. The author's own list of errata corrects it.</fn> if <m>\delta_{1\, m-1} = 0</m>, we have
             <m>\Sigma_1</m>. In the contrary case, we transform also by
-            <m>T_{m-1}^{-1}, \delta_{1\, m-1}</m> and get <m>\Sigma_2</m>.
+            <m>T_{m-1,\, \delta_{1\, m-1}}^{-1}</m><fn xml:id="ch7-corrected-7">The original prints <m>T_{m-1}^{-1}, \delta_{1\, m-1}</m>. The author's own list of errata corrects it.</fn> and get <m>\Sigma_2</m>.
         </p>
     </section>
 
@@ -1006,10 +1001,9 @@
                 <mrow>\Sigma_1 = \begin{pmatrix} \alpha_{11} \amp 0 \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp 1 \amp 0 \\ 0 \amp \alpha_{11} \amp 0 \amp 0 \amp \dots \amp 0 \amp 0 \amp 0 \amp \delta \\ 0 \amp 0 \amp \alpha_{22} \amp 0 \amp \dots \amp \alpha_{2\, m-1} \amp \gamma_{2\, m-1} \amp \alpha_{2m} \amp \gamma_{2m} \\ 0 \amp 0 \amp 0 \amp \alpha_{22} \amp \dots \amp \beta_{2\, m-1} \amp \delta_{2\, m-1} \amp \beta_{2m} \amp \delta_{2m} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \delta \amp 0 \amp \delta_{2m} \amp -\gamma_{2m} \amp \dots \amp \delta_{m-1\, m} \amp -\gamma_{m-1\, m} \amp \alpha_{mm} \amp 0 \\ 0 \amp 1 \amp -\beta_{2m} \amp \alpha_{2m} \amp \dots \amp -\beta_{m-1\, m} \amp \alpha_{m-1\, m} \amp 0 \amp \alpha_{mm} \end{pmatrix}.</mrow>
             </md>
             The Abelian conditions <xref ref="ch7-eq-79" text="custom">79)</xref> give
-            at once
-            <!-- The chain is printed without "= 0" at its end (zoom z119cond); kept as printed -->
+            at once<fn xml:id="ch7-corrected-8">The original prints no <q>= 0</q>, an apparent typo.</fn>
             <md>
-                <mrow>\alpha_{im} = \beta_{im} = \gamma_{im} = \delta_{im} \quad (i = 2, \dots, m - 1), \quad \alpha_{11} + \alpha_{mm} = 0.</mrow>
+                <mrow>\alpha_{im} = \beta_{im} = \gamma_{im} = \delta_{im} = 0 \quad (i = 2, \dots, m - 1), \quad \alpha_{11} + \alpha_{mm} = 0.</mrow>
             </md>
             Hence <m>\Sigma_1 \equiv \Sigma'_1 \Sigma''_1</m>, where
             <m>\Sigma''_1</m> affects only the indices
@@ -1221,8 +1215,7 @@
             <m>(i = 2, \dots, m)</m>, then <m>S = S_1 S'</m>, where <m>S_1</m> affects
             only <m>\xi_1</m>, <m>\eta_1</m> and is therefore conjugate with <m>M_1</m>,
             and where
-            <!-- The page prints S'_1 here (zoom z123S), where the factor S' of S = S_1 S' is meant; kept as printed -->
-            <m>S'_1</m> affects only <m>\xi_i</m>, <m>\eta_i</m> <m>(i = 2, \dots, m)</m>
+            <m>S'</m> affects only<fn xml:id="ch7-corrected-9">The original prints <m>S'_1</m>, an apparent misprint. <m>S = S_1S'</m>.</fn> <m>\xi_i</m>, <m>\eta_i</m> <m>(i = 2, \dots, m)</m>
             and is, by assumption, conjugate with <m>M_2 M_3 \dots M_m</m>. Hence
             <m>S</m> is conjugate with <m>M_1 M_2 M_3 \dots M_m</m> within
             <m>SA(2m, p^n)</m>.
@@ -1275,8 +1268,7 @@
             <!-- page 108 (PDF 124) -->
             If <m>\beta = 0</m>, then <m>\delta = 1</m> and the transformed of <m>V</m>
             by
-            <!-- The page sets the last subscript of R on the line, "R_{1,m}, -gamma_11^{-1}", as with T on p. 102; kept as printed -->
-            <m>R_{1, m}, -\gamma_{11}^{-1}</m> gives
+            <m>R_{1, m, -\gamma_{11}^{-1}}</m> gives<fn xml:id="ch7-corrected-10">The original prints <m>R_{1, m}, -\gamma_{11}^{-1}</m>, an apparent misprint.</fn>
             <md>
                 <mrow>W \equiv \begin{pmatrix} 0 \amp \gamma_{11} \amp 0 \amp 0 \\ -\gamma_{11}^{-1} \amp 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \amp -\delta \gamma_{11} \\ 0 \amp 0 \amp \gamma_{11}^{-1} \delta^{-1} \amp 0 \end{pmatrix}.</mrow>
             </md>

@@ -57,9 +57,8 @@
         <!-- Original: Theorem (§ 21) -->
         <theorem xml:id="ch2-thm-21">
             <statement>
-                <!-- As printed: "P[x]" with square brackets -->
                 <p>
-                    If, in the <m>GF[p^n]</m>, <m>P[x]</m> has no factor involving
+                    If, in the <m>GF[p^n]</m>, <m>P(x)</m> has no<fn xml:id="ch2-corrected-1">The original prints <m>P[x]</m>, an apparent misprint.</fn> factor involving
                     <m>x</m> in common with <m>F(x)</m> but divides the product
                     <m>E(x) \cdot F(x)</m>, then <m>P(x)</m> divides <m>E(x)</m> in the
                     <m>GF[p^n]</m>.
@@ -324,10 +323,9 @@
                 <mrow>Q \equiv (x^{p^{nm}} - x)/(x^{p^{nm_1}} - x).</mrow>
             </md>
             It suffices to show that <m>Q</m> and <m>x^{p^{nm_1}} - x</m> have no
-            common factor in the <m>GF[p^n]</m>. Setting
-            <!-- As printed: y ≡ x^{p^{nm_1}} - 1. Errata (p. 312, PDF 328): "17, line 31, read y = x^{p^{nm_1}-1} for y = x^{p^{nm_1}} - 1." The scan has a reader's pen mark over the "-1". -->
+            common factor in the <m>GF[p^n]</m>. Setting<fn xml:id="ch2-corrected-2">The original prints <m>x^{p^{nm_1}} - 1</m>. The author's own list of errata corrects it.</fn>
             <md>
-                <mrow>y \equiv x^{p^{nm_1}} - 1, \quad r \equiv \frac{p^{nm} - 1}{p^{nm_1} - 1},</mrow>
+                <mrow>y \equiv x^{p^{nm_1} - 1}, \quad r \equiv \frac{p^{nm} - 1}{p^{nm_1} - 1},</mrow>
             </md>
             it suffices to prove that <m>y - 1</m> and
             <md>

@@ -36,4 +36,14 @@ decisions:
     severity: minor
     verdict: fixed
     note: "ch2-art-23 now exists, so the XREF comment is replaced by <xref ref=\"ch2-art-23\" text=\"custom\">§ 23</xref>."
+  - pdf_page: 25
+    where: 'p. 9'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>u_i + u_{(0)} = u_{(0)}, \quad'
+    corrected: '<mrow>u_i + u_{(0)} = u_i, \quad'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Five of six findings fixed: the semicolon in the § 5 laws, the period printed after k ≦ n in § 18, a \\tag that would not typeset for display 4₁), and two references to ch2 made live now that ch2 is transcribed. The finding about the scope of the § 7 Note is rejected because PreTeXt cannot nest a theorem in a note and the current layout matches the chapter's pattern."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

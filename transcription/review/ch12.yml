@@ -44,4 +44,86 @@ decisions:
     severity: minor
     verdict: fixed
     note: "At 300 dpi (z209e) the mark after 'these' is a faint grey speck, much paler than the period after 'alone', and not a comma. It was removed, with a comment saying what the page shows."
+  - pdf_page: 188
+    where: 'p. 172'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'that <m>G_{4,2}</m> is a subgroup of index two'
+    corrected: 'that <m>G''_{4,2}</m> is a subgroup of index two'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 191
+    where: 'p. 175'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'the form taken by <m>G_{4,2}</m>'
+    corrected: 'the form taken by <m>G''_{4,2}</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 173
+    where: 'p. 157'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\xi_1^2</m> remains <m>\beta_{11}'
+    corrected: 'of <m>\xi_1^2</m> remains <m>\beta_{11}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 177
+    where: 'p. 161, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\\ \xi_m = - \xi_1 - \xi_2. \end{cases} \qquad V_{12m}^3'
+    corrected: '\\ \xi''_m = - \xi_1 - \xi_2. \end{cases} \qquad V_{12m}^3'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 187
+    where: 'p. 171'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'O_{2}^{\varkappa,\sigma}</m> into'
+    corrected: 'O_{2,3}^{\varkappa,\sigma}</m> into'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 197
+    where: 'p. 181'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Hence <m>G_6</m> is holoedrically isomorphic with <m>O_1(5, p^n)</m>'
+    corrected: 'Hence <m>G</m> is holoedrically isomorphic with <m>O_1(5, p^n)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 207
+    where: 'p. 191'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="ch12-art-172" text="custom">§ 72</xref>'
+    corrected: '<xref ref="ch12-art-172" text="custom">§ 172</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 209
+    where: 'p. 193'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'to extend <m>L_{2, 2^n}</m> to <m>L_{2, 2^n}</m>'
+    corrected: 'to extend <m>L''_{2, 2^n}</m> to <m>L_{2, 2^n}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 213
+    where: 'p. 197'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\bar{\alpha} \delta = \alpha \bar{\delta}</m>. Then <m>S = I</m>'
+    corrected: '<m>\bar{\alpha} \delta = \alpha \bar{\delta}</m>. Then <m>S = 1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four decisions are fixes: a supplied 'of' (kept as the misprint 'that ξ₁²'), Traité marked as a pubtitle, 14 references to ch10/ch11 made into xrefs, and a spurious comma on p. 193. Three findings are rejected: the period on p. 166 and the comma in display 154) are already in the transcription, and the § 181 group heading cannot be expressed as a division in PreTeXt."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

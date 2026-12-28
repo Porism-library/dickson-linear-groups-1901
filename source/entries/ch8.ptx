@@ -191,8 +191,7 @@
             identities. In fact, in each relation
             <xref ref="ch8-eq-89" text="custom">89)</xref>, at least two of the
             <m>j</m>'s are distinct, say
-            <!-- As printed: "j". Errata (p. 312, PDF 328): "113, line 3, read j_1 for j." -->
-            <m>j \neq j_2</m>, and therefore all minors formed from the first, and second
+            <m>j_1 \neq j_2</m><fn xml:id="ch8-corrected-1">The original prints <m>j</m>. The author's own list of errata corrects it.</fn>, and therefore all minors formed from the first, and second
             columns vanish in virtue of <xref ref="ch8-eq-95" text="custom">95)</xref>.
         </p>
         <!-- Original: unnumbered italic statement (§ 126), no heading -->

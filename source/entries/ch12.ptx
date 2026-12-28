@@ -123,7 +123,7 @@
                 <mrow>\xi'_1 = \xi_1 - \frac{\beta_{12}}{\beta_{11}} \xi_2, \quad \xi'_i = \xi_i \qquad (i = 2, \dots, m)</mrow>
             </md>
             we obtain a form in which the coefficient of <m>\xi_1 \xi_2</m> is zero, while
-            that<!-- Misprint kept as printed: "that" for "that of" --> <m>\xi_1^2</m> remains <m>\beta_{11} \neq 0</m>. In a similar manner,
+            that of <m>\xi_1^2</m> remains <m>\beta_{11} \neq 0</m><fn xml:id="ch12-corrected-1">The original prints <q>that</q>, an apparent typo.</fn>. In a similar manner,
             we can make the coefficients of <m>\xi_1 \xi_3, \dots, \xi_1 \xi_m</m> all
             zero. In the resulting form
             <md>
@@ -399,10 +399,9 @@
                 </p>
                 <p>
                     3<degree/>. For <m>p^n = 3</m>, <m>m \geqq 3</m>, <m>\mu = \nu \equiv -1</m>, we
-                    may take as the necessary additional generator
-                    <!-- As printed: the third line has "ξ_m" without a prime on the left -->
+                    may take as the necessary additional generator<fn xml:id="ch12-corrected-2">The original prints <m>\xi_m</m> in the last line, an apparent misprint.</fn>
                     <md>
-                        <mrow>V_{12m}\colon \qquad \begin{cases} \xi'_1 = \phantom{-} \xi_1 - \xi_2 - \xi_m, \\ \xi'_2 = \phantom{-} \xi_1 - \xi_2 + \xi_m, \\ \xi_m = - \xi_1 - \xi_2. \end{cases} \qquad V_{12m}^3 = I.</mrow>
+                        <mrow>V_{12m}\colon \qquad \begin{cases} \xi'_1 = \phantom{-} \xi_1 - \xi_2 - \xi_m, \\ \xi'_2 = \phantom{-} \xi_1 - \xi_2 + \xi_m, \\ \xi'_m = - \xi_1 - \xi_2. \end{cases} \qquad V_{12m}^3 = I.</mrow>
                     </md>
                 </p>
             </statement>
@@ -1102,8 +1101,7 @@
             </md>
             In particular, we reach <m>T_{12} T_{13}</m> and <m>T_{12} T_{23}</m>. These
             suffice to transform
-            <!-- As printed: the second factor is "O_2^{kappa,sigma}", with the subscript 2 alone (zoom p187o) -->
-            <m>O_{1,2}^{\varkappa,\sigma} O_{2}^{\varkappa,\sigma}</m> into
+            <m>O_{1,2}^{\varkappa,\sigma} O_{2,3}^{\varkappa,\sigma}</m> into<fn xml:id="ch12-corrected-3">The original prints <m>2</m>, an apparent misprint.</fn>
             <m>O_{2,3}^{\varkappa,\sigma} O_{3,1}^{\varkappa,\sigma}</m> and
             <m>O_{3,1}^{\varkappa,\sigma} O_{1,2}^{\varkappa,\sigma}</m>. Transforming these
             products by <m>C_1 C_2</m>, <m>C_1 C_3</m> and <m>C_2 C_3</m>, we obtain every
@@ -1196,9 +1194,8 @@
             <md>
                 <mrow xml:id="ch12-eq-153" number="yes">(p^{4n} - 1) p^{3n} (p^{3n} - 1) p^{2n} (p^{2n} - 1) p^n.</mrow>
             </md>
-            <!-- As printed: "G_{4,2}" here without the prime of G'_{4,2} above (zoom p188g) -->
             It will therefore follow from the theorem of <xref ref="ch11-art-163" text="custom">§ 163</xref>
-            that <m>G_{4,2}</m> is a subgroup of index two under the group <m>G_6</m>.
+            that <m>G'_{4,2}</m> is a subgroup of index two<fn xml:id="ch12-corrected-4">The original prints <m>G_{4,2}</m>. The author's own list of errata corrects it.</fn> under the group <m>G_6</m>.
         </p>
     </section>
 
@@ -1369,7 +1366,7 @@
             It is always an <m>O_{5,6}</m>, but is of the form
             <m>Q_{5,6}^{\gamma,\delta}</m> if and only if <m>\tau</m> be a square. It
             follows that <m>O_{-1}(6, p^n)</m> contains a subgroup <m>O'</m> of index 2,
-            which is the form taken by <m>G_{4,2}</m> when expressed in terms of the
+            which is the form taken by <m>G'_{4,2}</m><fn xml:id="ch12-corrected-5">The original prints <m>G_{4,2}</m>. The author's own list of errata corrects it.</fn> when expressed in terms of the
             <m>\xi_i</m>. The subgroup <m>O'</m> may be extended to <m>O_{-1}(6, p^n)</m> by
             the substitution <m>C_5 C_6</m>, the new form of <m>T_{-1}</m>.
         </p>
@@ -1626,10 +1623,9 @@
             <md>
                 <mrow xml:id="ch12-eq-163" number="yes">\begin{aligned} Y \equiv \xi_5, \quad Y_{13} \amp \equiv \xi_1 - \alpha \xi_2 + \beta \xi_4, \amp - Y_{14} \amp \equiv \xi_3 - \beta \xi_2 - \alpha \xi_4, \\ Y_{24} \amp \equiv \xi_1 + \alpha \xi_2 - \beta \xi_4, \amp Y_{23} \amp \equiv \xi_3 + \beta \xi_2 + \alpha \xi_4, \end{aligned}</mrow>
             </md>
-            <!-- As printed: "G_6 is holoedrically isomorphic with O_1(5, p^n)", where the group of the first case is G -->
             where <m>\alpha^2 + \beta^2 = -1</m>. Then <m>\Phi</m> becomes
-            <m>\xi_1^2 + \xi_2^2 + \xi_3^2 + \xi_4^2 + \xi_5^2</m>. Hence <m>G_6</m> is
-            holoedrically isomorphic with <m>O_1(5, p^n)</m>. Reversing equations
+            <m>\xi_1^2 + \xi_2^2 + \xi_3^2 + \xi_4^2 + \xi_5^2</m>. Hence <m>G</m> is
+            holoedrically isomorphic with <m>O_1(5, p^n)</m><fn xml:id="ch12-corrected-6">The original prints <m>G_6</m>, an apparent misprint.</fn>. Reversing equations
             <xref ref="ch12-eq-163" text="custom">163)</xref>, we get
             <!-- Original: 164) -->
             <md>
@@ -2287,8 +2283,7 @@
             subgroup <m>O'_1(m, p^n)</m>, when <m>m</m> is odd, and the quotient-group of
             <m>O'_1(m, p^n)</m> by its maximal self-conjugate subgroup <m>\{I, C\}</m>, when
             <m>m</m> is even and <m>\gt 4</m>. By
-            <!-- As printed: "§ 72" (zoom p207s); the order formula is that of § 172 -->
-            <xref ref="ch4-art-72" text="custom">§ 72</xref><!-- XREF: the order formula cited is that of § 172, ch12-art-172 -->,
+            <xref ref="ch12-art-172" text="custom">§ 172</xref><fn xml:id="ch12-corrected-7">The original prints § 72, an apparent typo. The order is given in § 172.</fn><!-- XREF: the order formula cited is that of § 172, ch12-art-172 -->,
             <m>FO(m, p^n)</m> has the order
             <md>
                 <mrow>FO[m, p^n] \equiv \frac{1}{2} (p^{n(m-1)} - 1) p^{n(m-2)} (p^{n(m-3)} - 1) p^{n(m-4)} \dots (p^{2n} - 1) p^n</mrow>
@@ -2486,15 +2481,13 @@
             <xref ref="ch13-art-204" text="custom">§ 204</xref>, the order of <m>L_{2, 2^n}</m> is
             <m>2(2^{2n} - 1)^2 2^{2n}</m>, which is double the order of
             <m>L'_{2, 2^n}</m>. The transposition <m>(\xi_1 \eta_1)</m> serves to extend
-            <!-- As printed: "extend L_{2,2^n} to L_{2,2^n}", neither with a prime (zoom p209l1) -->
-            <m>L_{2, 2^n}</m> to <m>L_{2, 2^n}</m>; for, if
+            <m>L'_{2, 2^n}</m> to <m>L_{2, 2^n}</m><fn xml:id="ch12-corrected-8">The original prints <m>L_{2, 2^n}</m>, an apparent misprint.</fn>; for, if
             <xref ref="ch12-eq-183" text="custom">183)</xref> reduces to the form
             <m>(\xi_1 \eta_1)</m>, then <m>\alpha A = \alpha C = \alpha B = 0</m>,
             <m>\alpha D = 1</m>, whence <m>A = C = B = 0</m>.
         </p>
         <p>
             For either <m>p \gt 2</m> or <m>p = 2</m>, the group
-            <!-- As printed: "L_{2,p^n}" without a prime (zoom p209l2) -->
             <m>L_{2, p^n}</m> of the substitutions
             <xref ref="ch12-eq-183" text="custom">183)</xref> satisfying
             <xref ref="ch12-eq-185" text="custom">185)</xref> has an invariant subgroup
@@ -2710,8 +2703,7 @@
             If <m>W</m> reduce to the form <m>T_{2,\varkappa}</m>, then
             <m>\alpha \bar{\alpha} = \varkappa</m>, <m>\delta \bar{\delta} = \varkappa^{-1}</m>,
             <m>\beta = \gamma = 0</m>, <m>S = Q = 1</m>, <m>R = P = 0</m>. By the latter,
-            <!-- As printed: "S = I" (italic capital I; zoom p213i2), after "S = Q = 1" above -->
-            <m>\bar{\alpha} \delta = \alpha \bar{\delta}</m>. Then <m>S = I</m> gives
+            <m>\bar{\alpha} \delta = \alpha \bar{\delta}</m>. Then <m>S = 1</m><fn xml:id="ch12-corrected-9">The original prints <m>I</m>, an apparent misprint.</fn> gives
             <m>\delta \bar{\alpha} = 1</m>. But
             <m>\alpha \delta = \alpha\delta - \beta\gamma = 1</m>. Hence
             <m>\alpha = \bar{\alpha}</m>, so that <m>\varkappa = \alpha^2</m>, <m>\alpha</m>

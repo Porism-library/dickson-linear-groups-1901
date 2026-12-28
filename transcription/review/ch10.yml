@@ -54,4 +54,68 @@ decisions:
     severity: minor
     verdict: rejected
     note: "The line already ends in 'T_{4,\\tau^{-1}},' in the file."
+  - pdf_page: 148
+    where: 'p. 132'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\left( \frac{\alpha_{11},}{-D \alpha_{12}^{p^s},} \quad \frac{\alpha_{12}}{D \alpha_{11}^{p^s}} \right)'
+    corrected: '\left( \frac{\alpha_{11}, \quad \alpha_{12}}{-D \alpha_{12}^{p^s}, \quad D \alpha_{11}^{p^s}} \right)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 155
+    where: 'p. 139, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'in which <m>\bar{\alpha}_{11}^{ps+1} \neq 1</m>'
+    corrected: 'in which <m>\bar{\alpha}_{11}^{p^s+1} \neq 1</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 145
+    where: 'p. 129, the second inner sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lambda_i \left( \sum_{i=1}^{m} \alpha_{ij}^{p^s} \xi_j^{p^s}'
+    corrected: '\lambda_i \left( \sum_{j=1}^{m} \alpha_{ij}^{p^s} \xi_j^{p^s}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 151
+    where: 'p. 135'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'T_{2,\alpha_{22}} \dots T_{m,\alpha_{1m}}'
+    corrected: 'T_{2,\alpha_{12}} \dots T_{m,\alpha_{1m}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 154
+    where: 'p. 138'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Unless <m>\alpha_1^{p^s+1} + \alpha_{13}'
+    corrected: 'Unless <m>\alpha_{12}^{p^s+1} + \alpha_{13}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 157
+    where: 'p. 141'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>S_1 T</m> und <m>T S_1</m>'
+    corrected: '<m>S_1 T</m> and <m>T S_1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 160
+    where: 'p. 144'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\quad \xi^{p^s+1} = x_i^2'
+    corrected: '\quad \xi_i^{p^s+1} = x_i^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed five findings: a faint ≡ and the one-bar right-hand array on p. 132, the lemma's coefficient display on p. 137, and two misprints now kept as printed ('ps+1' on p. 139, a semicolon on p. 140). Rejected four: the heading footnote PreTeXt cannot place, two commas already present, and an α12 subscript that the scan confirms."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

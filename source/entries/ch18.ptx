@@ -538,10 +538,9 @@
             <md>
                 <mrow>E_1^{-1} (E_3 B_3 E_3) E_1 = E_1^{-1} (B_3 B_4) E_1,</mrow>
             </md>
-            or
+            or<fn xml:id="ch18-corrected-1">The original prints <m>E^{-1}</m>, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the "E^{-1}" of the right member has no subscript -->
-                <mrow>E_3 E_1 B_3 E_1^2 E_3 = B_2 B_3 \cdot E^{-1} B_4 E_1.</mrow>
+                <mrow>E_3 E_1 B_3 E_1^2 E_3 = B_2 B_3 \cdot E_1^{-1} B_4 E_1.</mrow>
             </md>
             But the left member equals <m>B_2 B_3 B_4</m>. Indeed, by the earlier results,
             <md>
@@ -905,10 +904,10 @@
             order and so holoedrically isomorphic.
         </p>
         <p>
-            Consider the following sets of operators of <m>L</m>
+            Consider the following sets of operators of <m>L</m><fn xml:id="ch18-corrected-2">The original prints <m>S_\alpha^{-1}</m>. The author's own list of errata corrects it.</fn>
             <md>
                 <!-- The "-1" of the first set stands above the subscript alpha, as an exponent of S -->
-                <mrow>S_\sigma T S_\alpha T S_\alpha^{-1}, \quad S_\sigma T S_\alpha T S_\tau T \qquad (\sigma, \alpha, \tau \text{ arbitrary}, \alpha \neq 0).</mrow>
+                <mrow>S_\sigma T S_\alpha T S_{\alpha^{-1}}, \quad S_\sigma T S_\alpha T S_\tau T \qquad (\sigma, \alpha, \tau \text{ arbitrary}, \alpha \neq 0).</mrow>
             </md>
             At most <m>p^n (p^n - 1) + p^{2n} (p^n - 1) \equiv (p^n - 1) p^n (p^n + 1)</m> of
             them are distinct. If it be shown that every operator of <m>L</m> occurs in these

@@ -6,4 +6,50 @@ decisions:
     severity: meaning
     verdict: fixed
     note: "The page prints B: ξ'_k = Σ β_{ki} ξ_i (zoom p91Bdisp); the transcription had silently changed it to the primed form of 65). Restored as printed, with a comment."
+  - pdf_page: 91
+    where: 'p. 75'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>GF[p^u]</m>'
+    corrected: '<m>GF[p^n]</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 95
+    where: 'p. 79, the second factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B_{j,i\,-\lambda^{-1}} B_{i,j,\lambda}\colon'
+    corrected: 'B_{j,i,\, -\lambda^{-1}} B_{i,j,\lambda}\colon'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 95
+    where: 'p. 79'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'deterime'
+    corrected: 'determine'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 84'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the substitution <m>B_{1,3,\lambda\sigma}</m>'
+    corrected: 'the substitution <m>B_{1,3,\lambda\sigma_1}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 101
+    where: 'p. 85'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>B_{k.j,\lambda}</m> by the'
+    corrected: '<m>B_{k,j,\lambda}</m> by the'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was right: the B display on p. 75 had been given the primes of 65), which the page does not print. It is now restored as printed, with a comment."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -49,4 +49,95 @@ decisions:
     severity: minor
     verdict: rejected
     note: "The footnote does display x' = αx, y' = βy, z' = γz, w' = γ(w + z) on its own line. It is transcribed as a <tn> in the table (PreTeXt allows no footnote there), and a tn takes inline content only, so the display can't be expressed. The rest of the page is the table, with no other displayed formulas."
+  - pdf_page: 243
+    where: 'p. 227'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'y''''_s K_i^2 + y_s^{(k-1)}'
+    corrected: 'y''''_s K_i^2 + \cdots + y_s^{(k-1)}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 240
+    where: 'p. 224'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'by <m>K_0, K_0, \dots, K_{k-1}</m>'
+    corrected: 'by <m>K_0, K_1, \dots, K_{k-1}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 240
+    where: 'p. 224, the upper limit of the first sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\xi''_i = \sum\limits_{j=1}^{m} \beta_{ij} \xi_j + \sum'
+    corrected: '\xi''_i = \sum\limits_{j=1}^{m - k} \beta_{ij} \xi_j + \sum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 241
+    where: 'p. 225'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '[F_k(K)^{\alpha-1} [F_l(K)]'
+    corrected: '[F_k(K)]^{\alpha-1} [F_l(K)]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 241
+    where: 'p. 225, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\amp \amp \lambda_i \amp = K_i \lambda_i \amp \amp (i = 0'
+    corrected: '<mrow>\amp \amp \lambda''_i \amp = K_i \lambda_i \amp \amp (i = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 242
+    where: 'p. 226, the closing bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(K_i - L_0) B_{2i}) \lambda_i, \dots'
+    corrected: '(K_i - L_0) B_{2i}] \lambda_i, \dots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 242
+    where: 'p. 226'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Y_{i\,a_1+1} + \Psi(K_i) \cdot \lambda_i'
+    corrected: 'Y_{i\,a_1+1} + \psi(K_i) \cdot \lambda_i'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 244
+    where: 'p. 228'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\zeta''_{ij} = L_i (\zeta_{i1} + \zeta_{i\,j-1})'
+    corrected: '\zeta''_{ij} = L_i (\zeta_{ij} + \zeta_{i\,j-1})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 246
+    where: 'p. 230'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\psi''_{iC} \amp = Q_i \psi_{cC} + Q_i'
+    corrected: '\psi''_{iC} \amp = Q_i \psi_{iC} + Q_i'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 255
+    where: 'p. 239'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>G_3</m> consists is verifying that'
+    corrected: '<m>G_3</m> consists in verifying that'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three findings were real and are fixed: the a)–e) label style on pp. 246 and 253–255, the missing row of continuation dots under the general H_0 array (p. 249), and parentheses instead of braces on the matrix of § 221 (p. 252). The other findings were rejected after zooming: damaged glyphs whose reading is settled by context, an H_0 already in sans-serif, a clipped closing already documented, and a footnote display that a table note cannot hold."
+corrections: "2026-12-28: 10 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

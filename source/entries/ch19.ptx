@@ -173,8 +173,7 @@
             which contain <m>R_1</m> and likewise the triangles which contain
             <m>R_{130}</m>. Hence they must permute the pairs <m>R_{111}, R_{211}</m>;
             <m>R_{121}, R_{221}</m>;
-            <!-- As printed: "R_{131}, R_{232}"; the triangle R_1 R_{131} R_{231} of the notation, and the elements "common to the two sets" named next, call for R_{231} -->
-            <m>R_{131}, R_{232}</m>; <m>R_{141}, R_{241}</m>; and likewise permute the
+            <m>R_{131}, R_{231}</m>; <m>R_{141}, R_{241}</m><fn xml:id="ch19-corrected-1">The original prints <m>R_{232}</m>, an apparent misprint.</fn>; and likewise permute the
             pairs <m>R_{111}, R_{232}</m>; <m>R_{212}, R_{231}</m>;
             <m>R_{122}, R_{141}</m>; <m>R_{121}, R_{142}</m>. Hence the elements
             <m>R_{111}</m>, <m>R_{121}</m>, <m>R_{231}</m>, <m>R_{141}</m> common to the two

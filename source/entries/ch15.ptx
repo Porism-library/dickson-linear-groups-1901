@@ -179,15 +179,14 @@
             <m>\beta, \dots</m> respectively, where <m>\alpha \gt 1</m>.
         </p>
         <p>
-            <!-- As printed: "K_0, K_0, ..., K_{k-1}", the second K_0 where K_1 would be expected; confirmed on a zoom -->
             Corresponding to the distinct roots <m>K_0, K_1, \dots, K_{k-1}</m> of
             <m>F_k(K) = 0</m>, we obtain as above a set of linearly independent conjugate
             functions <m>\lambda_0, \lambda_1, \dots, \lambda_{k-1}</m> which <m>S</m>
-            multiplies by <m>K_0, K_0, \dots, K_{k-1}</m> respectively. We may introduce
+            multiplies by <m>K_0, K_1, \dots, K_{k-1}</m><fn xml:id="ch15-corrected-1">The original prints <m>K_0</m>, an apparent misprint.</fn> respectively. We may introduce
             these in place of an equal number of the original indices, e. g.,
-            <m>\xi_{m-k+1}, \dots, \xi_m</m>. The substitution <m>S</m> then takes the form
+            <m>\xi_{m-k+1}, \dots, \xi_m</m>. The substitution <m>S</m> then takes the form<fn xml:id="ch15-corrected-2">The original prints <m>m</m> in the upper limit of the first sum, an apparent misprint.</fn>
             <md>
-                <mrow>S' \quad \left\{ \begin{array}{ll} \lambda'_i = K_i \lambda_i \amp \qquad (i = 0, 1, \dots, k - 1) \\ \xi'_i = \sum\limits_{j=1}^{m} \beta_{ij} \xi_j + \sum\limits_{j=0}^{k-1} \gamma_{ij} \lambda_j \amp \qquad (i = 1, 2, \dots, m - k). \end{array} \right.</mrow>
+                <mrow>S' \quad \left\{ \begin{array}{ll} \lambda'_i = K_i \lambda_i \amp \qquad (i = 0, 1, \dots, k - 1) \\ \xi'_i = \sum\limits_{j=1}^{m - k} \beta_{ij} \xi_j + \sum\limits_{j=0}^{k-1} \gamma_{ij} \lambda_j \amp \qquad (i = 1, 2, \dots, m - k). \end{array} \right.</mrow>
             </md>
         </p>
         <!-- Original: unnumbered claim set in italics, page 224 -->
@@ -240,18 +239,16 @@
             <md>
                 <mrow>\Delta(K) = \prod_{i=0}^{k-1} (K - K_i) \begin{vmatrix} \beta_{11} - K \amp \beta_{12} \amp \dots \\ \beta_{21} \amp \beta_{22} - K \amp \dots \\ \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \end{vmatrix}.</mrow>
             </md>
-            Hence, the characteristic determinant of <m>S_1</m> is
-            <!-- As printed: "[F_k(K)^{α-1}" with no closing bracket -->
+            Hence, the characteristic determinant of <m>S_1</m> is<fn xml:id="ch15-corrected-3">The original prints no closing bracket, an apparent typo.</fn>
             <md>
-                <mrow>\frac{\Delta(K)}{F_k(K)} \equiv [F_k(K)^{\alpha-1} [F_l(K)]^{\beta} \dots</mrow>
+                <mrow>\frac{\Delta(K)}{F_k(K)} \equiv [F_k(K)]^{\alpha-1} [F_l(K)]^{\beta} \dots</mrow>
             </md>
             Hence, by hypothesis, <m>S_1</m> can be reduced to a canonical form of the above
             type. Applying the same transformation of indices to <m>S'</m>, it takes the form
-            <m>\overline{S}</m>:
-            <!-- As printed: the first line "λ_i = K_i λ_i" has no prime on the left-hand λ_i -->
+            <m>\overline{S}</m>:<fn xml:id="ch15-corrected-4">The original prints <m>\lambda_i</m> in the first line, an apparent misprint.</fn>
             <!-- In the ζ'_{0j} line the last term prints "Σ α'_{ji} λ" followed by a damaged glyph; read as λ_i, as in the other lines -->
             <md>
-                <mrow>\amp \amp \lambda_i \amp = K_i \lambda_i \amp \amp (i = 0, \dots, k - 1)</mrow>
+                <mrow>\amp \amp \lambda'_i \amp = K_i \lambda_i \amp \amp (i = 0, \dots, k - 1)</mrow>
                 <mrow>\eta'_{01} \amp = K_0 \eta_{01} + \sum_{i=0}^{k-1} \alpha_{1i} \lambda_i, \amp \eta'_{0j} \amp = K_0 (\eta_{0j} + \eta_{0\,j-1}) + \sum_{i=0}^{k-1} \alpha_{ji} \lambda_i \amp \amp (j = 2, \dots, a_1)</mrow>
                 <mrow>\eta'_{0\,a_1+1} \amp = K_0 \eta_{0\,a_1+1} + \Sigma \beta_{1i} \lambda_i, \amp \eta'_{0\,a_1+j} \amp = K_0 (\eta_{0\,a_1+j} + \eta_{0\,a_1+j-1}) + \Sigma \beta_{ji} \lambda_i \amp \amp (j = 2, \dots, a_2)</mrow>
                 <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
@@ -285,20 +282,18 @@
             holds for the remaining <m>Y_{0s}</m> <m>(s = 1, \dots, \alpha)</m>.
         </p>
         <p>
-            <m>\overline{S}</m> replaces <m>Z_{01}, Z_{02}, \dots</m> by respectively
-            <!-- As printed: the bracket opened before α'_{2i} closes with a parenthesis after B_{2i} -->
+            <m>\overline{S}</m> replaces <m>Z_{01}, Z_{02}, \dots</m> by respectively<fn xml:id="ch15-corrected-5">The original prints <m>)</m> in the closing bracket, an apparent misprint.</fn>
             <md>
                 <mrow>L_0 Z_{01} + \sum_{i=0}^{k-1} [\alpha'_{1i} + (K_i - L_0) B_{1i}] \lambda_i,</mrow>
-                <mrow>L_0 (Z_{02} + Z_{01}) + \sum_{i=0}^{k-1} [\alpha'_{2i} - L_0 B_{1i} + (K_i - L_0) B_{2i}) \lambda_i, \dots</mrow>
+                <mrow>L_0 (Z_{02} + Z_{01}) + \sum_{i=0}^{k-1} [\alpha'_{2i} - L_0 B_{1i} + (K_i - L_0) B_{2i}] \lambda_i, \dots</mrow>
             </md>
             Since <m>K_i - L_0 \neq 0</m>, the coefficients of <m>\lambda_i</m> may be made to
             vanish by choice of the <m>B_{1i}</m>. Hence, <m>\overline{S}</m> takes the form
-            <m>S_2</m>:
-            <!-- As printed: capital Ψ(K_i) in the second line, where the text below has ψ(K_i) -->
+            <m>S_2</m>:<fn xml:id="ch15-corrected-6">The original prints <m>\Psi</m>, an apparent misprint.</fn>
             <md>
                 <mrow>\amp \amp \lambda'_i \amp = K_i \lambda_i, \amp \amp</mrow>
                 <mrow>Y'_{i1} \amp = K_i Y_{i1} + \varphi(K_i) \cdot \lambda_i, \amp Y'_{ij} \amp = K_i (Y_{ij} + Y_{i\,j-1}) \amp \amp (j = 2, \dots, a_1)</mrow>
-                <mrow>Y'_{i\,a_1+1} \amp = K_i Y_{i\,a_1+1} + \Psi(K_i) \cdot \lambda_i, \amp Y'_{i\,a_1+j} \amp = K_i (Y_{i\,a_1+j} + Y_{i\,a_1+j-1}) \amp \amp</mrow>
+                <mrow>Y'_{i\,a_1+1} \amp = K_i Y_{i\,a_1+1} + \psi(K_i) \cdot \lambda_i, \amp Y'_{i\,a_1+j} \amp = K_i (Y_{i\,a_1+j} + Y_{i\,a_1+j-1}) \amp \amp</mrow>
                 <mrow>\amp \amp \amp \amp \amp (j = 2, \dots, a_2)</mrow>
                 <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \amp \amp \cdot \quad \cdot \quad \cdot</mrow>
                 <mrow>\amp \amp \amp (i = 0, 1, \dots, k - 1) \amp \amp</mrow>
@@ -357,10 +352,9 @@
             canonical form actually reached, <m>S = Y S_1</m>, where <m>Y</m> is the partial
             substitution on the indices <m>Y_{ij}</m>, not altering the indices
             <m>Z_{ij}</m>, etc., while <m>S_1</m> does not involve the indices
-            <m>Y_{ij}</m>, but affects the <m>Z_{ij}</m>, etc. Setting
-            <!-- As printed: the sum has no "+ ... +" before its last term (compare the like sums on page 229) -->
+            <m>Y_{ij}</m>, but affects the <m>Z_{ij}</m>, etc. Setting<fn xml:id="ch15-corrected-7">The original prints no dots. The author's own list of errata corrects it.</fn>
             <md>
-                <mrow>Y_{is} \equiv y_s + y'_s K_i + y''_s K_i^2 + y_s^{(k-1)} K_i^{k-1},</mrow>
+                <mrow>Y_{is} \equiv y_s + y'_s K_i + y''_s K_i^2 + \cdots + y_s^{(k-1)} K_i^{k-1},</mrow>
                 <mrow>(s = 1, \dots, \alpha;\ i = 0, \dots, k - 1)</mrow>
             </md>
             where the <m>y</m>'s are linear functions of the <m>\xi_i</m> with coefficients in
@@ -372,11 +366,10 @@
             possible to give to <m>S_1</m> the form of a substitution in the field and
             affecting only <m>m - k \alpha</m> indices. Its characteristic determinant is
             <m>[F_l(K)]^{\beta} \dots</m> Hence, by the hypothesis made for the induction,
-            <m>S_1</m> can be reduced by a linear transformation <m>T</m> to a canonical form
+            <m>S_1</m> can be reduced by a linear transformation <m>T</m> to a canonical form<fn xml:id="ch15-corrected-8">The original prints <m>\zeta_{i1}</m>, an apparent misprint.</fn>
             <!-- page 228 (PDF 244) -->
-            <!-- As printed: "ζ'_{ij} = L_i(ζ_{i1} + ζ_{i j-1})", with ζ_{i1} where ζ_{ij} would be expected; confirmed on a zoom -->
             <md>
-                <mrow>\zeta'_{i1} = L_i \zeta_{i1}, \quad \zeta'_{ij} = L_i (\zeta_{i1} + \zeta_{i\,j-1}), \qquad (j = 2, \dots, b_1)</mrow>
+                <mrow>\zeta'_{i1} = L_i \zeta_{i1}, \quad \zeta'_{ij} = L_i (\zeta_{ij} + \zeta_{i\,j-1}), \qquad (j = 2, \dots, b_1)</mrow>
                 <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
             </md>
             where the <m>\zeta_{ij}</m> are linear functions of the <m>\xi_i</m> with
@@ -537,12 +530,11 @@
             Also let <m>A</m> denote any integer <m>\leqq \alpha</m> not an <m>a</m>,
             <m>B</m> any integer <m>\leqq \beta</m> not a <m>b</m>, <m>C</m> any integer
             <m>\leqq \gamma</m> not a <m>c</m>. The canonical form <m>S_1</m> may now be
-            written as follows:
-            <!-- As printed: "ψ'_{iC} = Q_i ψ_{cC} + ...", with ψ_{cC} where ψ_{iC} would be expected; confirmed on a zoom -->
+            written as follows:<fn xml:id="ch15-corrected-9">The original prints <m>\psi_{cC}</m>, an apparent misprint.</fn>
             <md>
                 <mrow>\eta'_{ia} \amp = K_i \eta_{ia}, \amp \eta'_{iA} \amp = K_i \eta_{iA} + K_i \eta_{i\,A-1} \amp \amp (i = 0, 1, \dots, k - 1)</mrow>
                 <mrow>\zeta'_{ib} \amp = L_i \zeta_{ib}, \amp \zeta'_{iB} \amp = L_i \zeta_{iB} + L_i \zeta_{i\,B-1} \amp \amp (i = 0, 1, \dots, l - 1)</mrow>
-                <mrow>\psi'_{ic} \amp = Q_i \psi_{ic}, \amp \psi'_{iC} \amp = Q_i \psi_{cC} + Q_i \psi_{i\,C-1} \amp \amp (i = 0, 1, \dots, q - 1).</mrow>
+                <mrow>\psi'_{ic} \amp = Q_i \psi_{ic}, \amp \psi'_{iC} \amp = Q_i \psi_{iC} + Q_i \psi_{i\,C-1} \amp \amp (i = 0, 1, \dots, q - 1).</mrow>
             </md>
         </p>
         <p>
@@ -1114,9 +1106,8 @@
             </md>
         </p>
         <p>
-            <!-- As printed: "consists is verifying"; confirmed on a zoom -->
-            A check on the above enumeration of the substitutions of <m>G_3</m> consists is
-            verifying that the sum of the numbers
+            A check on the above enumeration of the substitutions of <m>G_3</m> consists in
+            verifying that<fn xml:id="ch15-corrected-10">The original prints <q>is</q>, an apparent typo.</fn> the sum of the numbers
             <xref ref="ch15-count-a" text="custom">a)</xref>,
             <xref ref="ch15-count-b" text="custom">b)</xref>,
             <xref ref="ch15-count-c" text="custom">c)</xref>,
