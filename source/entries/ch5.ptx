@@ -175,7 +175,7 @@
                 <mrow>16\{5(5\lambda^4 + 3\alpha\lambda^2 + 10\lambda^2\mu^2 + \alpha\mu^2 + \mu^4) + \alpha^2\}</mrow>
                 <mrow>\equiv \{(20\lambda^2 + \alpha) + 5(4\mu^2 + \alpha)\}^2 - 5\{2(4\mu^2 + \alpha)\}^2.</mrow>
             </md>
-            But<!-- Original: footnote 2) --><fn xml:id="ch5-fn-gauss">Gauss, <pubtitle>Disquisitiones Arithmeticae</pubtitle>, Art. 121.</fn>
+            But<!-- Original: footnote 2) --><fn xml:id="ch5-fn-gauss">Gauss, <url href="https://porism-library.org/gauss-disquisitiones-1801/sectio4-art-121.html" visual=""><pubtitle>Disquisitiones Arithmeticae</pubtitle>, Art. 121</url>.</fn>
             <m>+5</m> is a quadratic residue of <em>no</em> odd number of the form
             <m>5m + 2</m> or <m>5m - 2</m>. Hence (<xref ref="ch4-art-62" text="custom">§ 62</xref>)
             <!-- As printed: "GF[5^n]" (zoom p72gf); the argument concerns the GF[p^n] -->
