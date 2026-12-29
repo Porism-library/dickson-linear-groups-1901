@@ -39,10 +39,10 @@ identities", 75), 4 corollaries (§ 63, § 70 I and II, § 74); 8 numbered displ
 
 ## Judgments for the reviewer
 
-- **ν or v** (PDF 61, § 62 and § 63): the letter in `ϱ^v ≡ σ^{uv} (v = 1, ..., p^n − 1)`,
-  "uv is odd", and "some mark ν of the field" has the same shape as the ν of § 64
-  ("If ν = +1 or −1", zoom p62nu, compared with p61v1, p61v2). Written `\nu` everywhere.
-  In § 62 the pairing with u might suggest a Latin v; the shape does not settle it.
+- **ν and v** (PDF 61, 62): on the full-size photograph the letter of § 62, in
+  `ϱ^v ≡ σ^{uv} (v = 1, ..., p^n − 1)`, "v is odd" and "uv is odd", is an italic v, round at
+  the foot like the v of "even" in the theorem above it. The letter of § 63 ("some mark ν")
+  and § 64 ("If ν = +1 or −1") is pointed: ν. (Until December 2026 § 62 was written with `\nu`.)
 - **ϰ**: the curly kappa throughout §§ 64-67, 70 is written `\varkappa` (glyph shape).
   ϱ is `\varrho`, φ in § 64 is `\varphi`.
 - **≡ vs =** read on zooms: PDF 60 display after "would require" begins with ≡ (zoom

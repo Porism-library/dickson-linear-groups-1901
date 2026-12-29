@@ -58,13 +58,13 @@
             <m>\varrho \equiv \sigma^u</m>, where <m>u \equiv (p^{nm} - 1)/(p^n - 1)</m>, is a
             primitive root of the <m>GF[p^n]</m>. Hence the marks <m>\neq 0</m> of the
             <m>GF[p^n]</m> are given by the formula
-            <!-- The letter here (and in "uv" below) has the same shape as the nu of § 64; written \nu -->
+            <!-- The letter is an italic v, round at the foot like the v of "even" above; the nu of § 63 and § 64 is pointed (PDF 61, 62). -->
             <md>
-                <mrow>\varrho^{\nu} \equiv \sigma^{u \nu} \quad (\nu = 1, 2, \dots, p^n - 1).</mrow>
+                <mrow>\varrho^v \equiv \sigma^{uv} \quad (v = 1, 2, \dots, p^n - 1).</mrow>
             </md>
-            Let <m>\varrho^{\nu}</m> be a not-square in the <m>GF[p^n]</m>, so that
-            <m>\nu</m> is odd. It will be a not-square or a square in the
-            <m>GF[p^{nm}]</m> according as <m>u \nu</m> is odd or even, i. e., according
+            Let <m>\varrho^v</m> be a not-square in the <m>GF[p^n]</m>, so that
+            <m>v</m> is odd. It will be a not-square or a square in the
+            <m>GF[p^{nm}]</m> according as <m>uv</m> is odd or even, i. e., according
             as <m>u</m> is odd or even. But
             <md>
                 <mrow>u \equiv (p^{nm} - 1)/(p^n - 1) = \sum_{i=0}^{m-1} p^{ni} = \text{sum of } m \text{ odd terms.}</mrow>
