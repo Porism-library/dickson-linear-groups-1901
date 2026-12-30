@@ -182,9 +182,9 @@
             Corresponding to the distinct roots <m>K_0, K_1, \dots, K_{k-1}</m> of
             <m>F_k(K) = 0</m>, we obtain as above a set of linearly independent conjugate
             functions <m>\lambda_0, \lambda_1, \dots, \lambda_{k-1}</m> which <m>S</m>
-            multiplies by <m>K_0, K_1, \dots, K_{k-1}</m><fn xml:id="ch15-corrected-1">The original prints <m>K_0</m>, an apparent misprint.</fn> respectively. We may introduce
+            multiplies by <m>K_0, K_1, \dots, K_{k-1}</m><fn xml:id="ch15-corrected-1">The original prints <m>K_0</m>, an apparent misprint for <m>K_1</m>.</fn> respectively. We may introduce
             these in place of an equal number of the original indices, e. g.,
-            <m>\xi_{m-k+1}, \dots, \xi_m</m>. The substitution <m>S</m> then takes the form<fn xml:id="ch15-corrected-2">The original prints <m>m</m> in the upper limit of the first sum, an apparent misprint.</fn>
+            <m>\xi_{m-k+1}, \dots, \xi_m</m>. The substitution <m>S</m> then takes the form<fn xml:id="ch15-corrected-2">The original prints <m>m</m> in the upper limit of the first sum, an apparent misprint for <m>m - k</m>.</fn>
             <md>
                 <mrow>S' \quad \left\{ \begin{array}{ll} \lambda'_i = K_i \lambda_i \amp \qquad (i = 0, 1, \dots, k - 1) \\ \xi'_i = \sum\limits_{j=1}^{m - k} \beta_{ij} \xi_j + \sum\limits_{j=0}^{k-1} \gamma_{ij} \lambda_j \amp \qquad (i = 1, 2, \dots, m - k). \end{array} \right.</mrow>
             </md>
@@ -245,7 +245,7 @@
             </md>
             Hence, by hypothesis, <m>S_1</m> can be reduced to a canonical form of the above
             type. Applying the same transformation of indices to <m>S'</m>, it takes the form
-            <m>\overline{S}</m>:<fn xml:id="ch15-corrected-4">The original prints <m>\lambda_i</m> in the first line, an apparent misprint.</fn>
+            <m>\overline{S}</m>:<fn xml:id="ch15-corrected-4">The original prints <m>\lambda_i</m> in the first line, an apparent misprint for <m>\lambda'_i</m>.</fn>
             <!-- In the ζ'_{0j} line the last term prints "Σ α'_{ji} λ" followed by a damaged glyph; read as λ_i, as in the other lines -->
             <md>
                 <mrow>\amp \amp \lambda'_i \amp = K_i \lambda_i \amp \amp (i = 0, \dots, k - 1)</mrow>
@@ -282,14 +282,14 @@
             holds for the remaining <m>Y_{0s}</m> <m>(s = 1, \dots, \alpha)</m>.
         </p>
         <p>
-            <m>\overline{S}</m> replaces <m>Z_{01}, Z_{02}, \dots</m> by respectively<fn xml:id="ch15-corrected-5">The original prints <m>)</m> in the closing bracket, an apparent misprint.</fn>
+            <m>\overline{S}</m> replaces <m>Z_{01}, Z_{02}, \dots</m> by respectively<fn xml:id="ch15-corrected-5">The original prints <m>)</m> in the closing bracket, an apparent misprint for <m>]</m>.</fn>
             <md>
                 <mrow>L_0 Z_{01} + \sum_{i=0}^{k-1} [\alpha'_{1i} + (K_i - L_0) B_{1i}] \lambda_i,</mrow>
                 <mrow>L_0 (Z_{02} + Z_{01}) + \sum_{i=0}^{k-1} [\alpha'_{2i} - L_0 B_{1i} + (K_i - L_0) B_{2i}] \lambda_i, \dots</mrow>
             </md>
             Since <m>K_i - L_0 \neq 0</m>, the coefficients of <m>\lambda_i</m> may be made to
             vanish by choice of the <m>B_{1i}</m>. Hence, <m>\overline{S}</m> takes the form
-            <m>S_2</m>:<fn xml:id="ch15-corrected-6">The original prints <m>\Psi</m>, an apparent misprint.</fn>
+            <m>S_2</m>:<fn xml:id="ch15-corrected-6">The original prints <m>\Psi</m>, an apparent misprint for <m>\psi</m>.</fn>
             <md>
                 <mrow>\amp \amp \lambda'_i \amp = K_i \lambda_i, \amp \amp</mrow>
                 <mrow>Y'_{i1} \amp = K_i Y_{i1} + \varphi(K_i) \cdot \lambda_i, \amp Y'_{ij} \amp = K_i (Y_{ij} + Y_{i\,j-1}) \amp \amp (j = 2, \dots, a_1)</mrow>
@@ -366,7 +366,7 @@
             possible to give to <m>S_1</m> the form of a substitution in the field and
             affecting only <m>m - k \alpha</m> indices. Its characteristic determinant is
             <m>[F_l(K)]^{\beta} \dots</m> Hence, by the hypothesis made for the induction,
-            <m>S_1</m> can be reduced by a linear transformation <m>T</m> to a canonical form<fn xml:id="ch15-corrected-8">The original prints <m>\zeta_{i1}</m>, an apparent misprint.</fn>
+            <m>S_1</m> can be reduced by a linear transformation <m>T</m> to a canonical form<fn xml:id="ch15-corrected-8">The original prints <m>\zeta_{i1}</m>, an apparent misprint for <m>\zeta_{ij}</m>.</fn>
             <!-- page 228 (PDF 244) -->
             <md>
                 <mrow>\zeta'_{i1} = L_i \zeta_{i1}, \quad \zeta'_{ij} = L_i (\zeta_{ij} + \zeta_{i\,j-1}), \qquad (j = 2, \dots, b_1)</mrow>
@@ -530,7 +530,7 @@
             Also let <m>A</m> denote any integer <m>\leqq \alpha</m> not an <m>a</m>,
             <m>B</m> any integer <m>\leqq \beta</m> not a <m>b</m>, <m>C</m> any integer
             <m>\leqq \gamma</m> not a <m>c</m>. The canonical form <m>S_1</m> may now be
-            written as follows:<fn xml:id="ch15-corrected-9">The original prints <m>\psi_{cC}</m>, an apparent misprint.</fn>
+            written as follows:<fn xml:id="ch15-corrected-9">The original prints <m>\psi_{cC}</m>, an apparent misprint for <m>\psi_{iC}</m>.</fn>
             <md>
                 <mrow>\eta'_{ia} \amp = K_i \eta_{ia}, \amp \eta'_{iA} \amp = K_i \eta_{iA} + K_i \eta_{i\,A-1} \amp \amp (i = 0, 1, \dots, k - 1)</mrow>
                 <mrow>\zeta'_{ib} \amp = L_i \zeta_{ib}, \amp \zeta'_{iB} \amp = L_i \zeta_{iB} + L_i \zeta_{i\,B-1} \amp \amp (i = 0, 1, \dots, l - 1)</mrow>
@@ -1107,7 +1107,7 @@
         </p>
         <p>
             A check on the above enumeration of the substitutions of <m>G_3</m> consists in
-            verifying that<fn xml:id="ch15-corrected-10">The original prints <q>is</q>, an apparent typo.</fn> the sum of the numbers
+            verifying that<fn xml:id="ch15-corrected-10">The original prints <q>is</q>, an apparent typo for <q>that</q>.</fn> the sum of the numbers
             <xref ref="ch15-count-a" text="custom">a)</xref>,
             <xref ref="ch15-count-b" text="custom">b)</xref>,
             <xref ref="ch15-count-c" text="custom">c)</xref>,

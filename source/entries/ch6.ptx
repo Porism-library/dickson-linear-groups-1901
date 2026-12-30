@@ -38,7 +38,7 @@
         </p>
         <p>
             Let <m>B</m> denote a second substitution with coefficients in the
-            <m>GF[p^n]</m><fn xml:id="ch6-corrected-1">The original prints <m>p^u</m>, an apparent misprint.</fn>,
+            <m>GF[p^n]</m><fn xml:id="ch6-corrected-1">The original prints <m>p^u</m>, an apparent misprint for <m>p^n</m>.</fn>,
             <md>
                 <mrow>B\colon \qquad \xi'_k = \sum_{i=1}^{m} \beta_{ki} \xi_i \quad (k = 1, 2, \dots, m)</mrow>
             </md>
@@ -274,7 +274,7 @@
             <md>
                 <mrow>J\colon \qquad \xi'_1 = \xi_j, \quad \xi'_j = -\xi_1.</mrow>
             </md>
-            We determine<fn xml:id="ch6-corrected-3">The original prints <q>deterime</q>, an apparent typo.</fn> a substitution <m>K</m> derived from the <m>B_{i,j,\lambda}</m> such
+            We determine<fn xml:id="ch6-corrected-3">The original prints <q>deterime</q>, an apparent typo for <q>determine</q>.</fn> a substitution <m>K</m> derived from the <m>B_{i,j,\lambda}</m> such
             that the product <m>A' \equiv KA</m> will have the coefficient
             <m>\alpha'_{21} \neq 0</m>. If <m>\alpha_{21} \neq 0</m>, we take
             <m>K = I</m>, the identity; if <m>\alpha_{21} = 0</m>, but
@@ -648,7 +648,7 @@
             </md>
             where <m>\lambda</m> is an arbitrary mark <m>\neq 0</m> of the
             <m>GF[p^n]</m>, we reach in <m>J</m> the substitution
-            <m>B_{1,3,\lambda\sigma_1}</m><fn xml:id="ch6-corrected-4">The original prints <m>\sigma</m>, an apparent misprint.</fn>, and therefore every <m>B_{1,3,\lambda}</m>. The
+            <m>B_{1,3,\lambda\sigma_1}</m><fn xml:id="ch6-corrected-4">The original prints <m>\sigma</m>, an apparent misprint for <m>\sigma_1</m>.</fn>, and therefore every <m>B_{1,3,\lambda}</m>. The
             latter is transformed into <m>B_{k,3,\lambda} (k \neq 1, 3)</m> by the following
             substitution of <m>\Gamma</m>:
             <md>
@@ -656,7 +656,7 @@
             </md>
             <!-- page 85 (PDF 101) -->
             Finally, for <m>j \neq k</m>, <m>B_{k,3,\lambda}</m> is transformed into
-            <m>B_{k,j,\lambda}</m> by the<fn xml:id="ch6-corrected-5">The original prints <m>k.j</m>, an apparent misprint.</fn> substitution
+            <m>B_{k,j,\lambda}</m> by the<fn xml:id="ch6-corrected-5">The original prints <m>k.j</m>, an apparent misprint for <m>k,j</m>.</fn> substitution
             <md>
                 <mrow>\xi'_3 = -\xi_j, \quad \xi'_j = \xi_3, \quad \xi'_i = \xi_i \quad (i = 1, \dots, m;\ i \neq 3,\ i \neq j).</mrow>
             </md>

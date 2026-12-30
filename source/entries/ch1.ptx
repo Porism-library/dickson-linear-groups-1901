@@ -485,7 +485,7 @@
             <m>s \gt 1</m> of elements or <em>marks</em> <m>u_0, u_1, \dots, u_{s-1}</m>.
             Having every difference <m>u_i - u_i</m>, the field contains a mark, denoted
             by <m>u_{(0)}</m>, which has the properties of zero viz., for every
-            <m>u_i</m>,<fn xml:id="ch1-corrected-1">The original prints <m>u_{(0)}</m>, an apparent misprint. This is the property of zero.</fn>
+            <m>u_i</m>,<fn xml:id="ch1-corrected-1">The original prints <m>u_{(0)}</m>, an apparent misprint for <m>u_i</m>. This is the property of zero.</fn>
             <md>
                 <mrow>u_i + u_{(0)} = u_i, \quad u_{(0)} u_i = u_i u_{(0)} = u_{(0)}.</mrow>
             </md>

@@ -383,7 +383,7 @@
                     If <m>S</m> denote the number of
                     squares<!-- Original: footnote 1) --><fn xml:id="ch4-fn-zero-square">The mark zero is not reckoned as a square.</fn>
                     <m>\sigma^2</m> in the <m>GF[p^n]</m> for which <m>\sigma^2 + 1</m> is a
-                    square and <m>N</m> the number of squares <m>\tau^2</m><fn xml:id="ch4-corrected-5">The original prints <q>square</q>. The author's own list of errata corrects it.</fn> for which
+                    square and <m>N</m> the number of squares <m>\tau^2</m><fn xml:id="ch4-corrected-5">The original prints <q>square</q>. The author's own list of errata corrects it to <q>squares</q>.</fn> for which
                     <m>\tau^2 + 1</m> is a not-square, we have
                     <md>
                         <mrow>S = \frac{1}{4}(p^n - 5), \quad N = \frac{1}{4}(p^n - 1), \quad \text{if } -1 = \text{square};</mrow>
@@ -468,7 +468,7 @@
             <md>
                 <mrow>\gamma_1 \lambda_1 + \gamma_2 \lambda_2 + \cdots + \gamma_m \lambda_m</mrow>
             </md>
-            by letting the <m>\gamma_i</m>'s<fn xml:id="ch4-corrected-6">The original prints <q>th</q>, an apparent typo.</fn> run independently through the series of the
+            by letting the <m>\gamma_i</m>'s<fn xml:id="ch4-corrected-6">The original prints <q>th</q>, an apparent typo for <q>the</q>.</fn> run independently through the series of the
             marks of the <m>GF[p^r]</m>. These <m>p^{rm}</m> marks are said to form an
             <em>additive-group</em> <m>[\lambda_1, \lambda_2, \dots, \lambda_m]</m>
             <em>of rank</em> <m>m</m> <em>with respect to the</em> <m>GF[p^r]</m>, the
@@ -795,7 +795,7 @@
             </md>
             Multiplying <xref ref="ch4-eq-41" text="custom">41)</xref> by
             <m>x - \alpha_{m+1}</m> and adding <m>f(x)</m> to the left member and
-            <m>x^m + \cdots + a_m</m> to the right member<fn xml:id="ch4-corrected-7">The original prints <q>te</q>, an apparent typo.</fn>, we find
+            <m>x^m + \cdots + a_m</m> to the right member<fn xml:id="ch4-corrected-7">The original prints <q>te</q>, an apparent typo for <q>the</q>.</fn>, we find
             <md>
                 <mrow>\sum_{i=1}^{m} \frac{F(x)}{x - \alpha_i} + \frac{F(x)}{x - \alpha_{m+1}} = (m + 1) x^m + m(a_1 - \alpha_{m+1}) x^{m-1}</mrow>
                 <mrow>\qquad + (m - 1)(a_2 - a_1 \alpha_{m+1}) x^{m-2} + \cdots + 2(a_{m-1} - a_{m-2} \alpha_{m+1}) x</mrow>

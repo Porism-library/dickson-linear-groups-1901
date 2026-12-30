@@ -178,7 +178,7 @@
             But<!-- Original: footnote 2) --><fn xml:id="ch5-fn-gauss">Gauss, <url href="https://porism-library.org/gauss-disquisitiones-1801/sectio4-art-121.html" visual=""><pubtitle>Disquisitiones Arithmeticae</pubtitle>, Art. 121</url>.</fn>
             <m>+5</m> is a quadratic residue of <em>no</em> odd number of the form
             <m>5m + 2</m> or <m>5m - 2</m>. Hence (<xref ref="ch4-art-62" text="custom">§ 62</xref>)
-            5 is a not-square in the <m>GF[p^n]</m>, <m>n</m> being<fn xml:id="ch5-corrected-1">The original prints <m>5^n</m>, an apparent misprint.</fn> odd and
+            5 is a not-square in the <m>GF[p^n]</m>, <m>n</m> being<fn xml:id="ch5-corrected-1">The original prints <m>5^n</m>, an apparent misprint for <m>p^n</m>.</fn> odd and
             <!-- The sign is + with a bar beneath, ± (zoom p72pm) -->
             <m>p = 5m \pm 2</m>. Hence, if the above expression vanishes, we must have
             <md>
@@ -448,7 +448,7 @@
                 <mrow>[\Phi(\xi)]^t \equiv \sum_{i=0}^{p^n-1} \alpha_i^{(t)} \xi^i.</mrow>
             </md>
             Put for <m>\xi</m> the <m>p^n</m> marks <m>\mu_j</m> of the <m>GF[p^n]</m> and add
-            the resulting identities<fn xml:id="ch5-corrected-2">The original prints <q>indentities</q>, an apparent typo.</fn>. We find, on applying
+            the resulting identities<fn xml:id="ch5-corrected-2">The original prints <q>indentities</q>, an apparent typo for <q>identities</q>.</fn>. We find, on applying
             <xref ref="ch4-art-75" text="custom">§ 75</xref>,
             <md>
                 <mrow>\sum_{j=0}^{p^n-1} [\Phi(\mu_j)]^t = p^n \alpha_0^{(t)} + \alpha_1^{(t)} \sum_{j=0}^{p^n-1} \mu_j + \cdots + \alpha_{p^n-1}^{(t)} \sum_{j=0}^{p^n-1} \mu_j^{p^n-1} = -\alpha_{p^n-1}^{(t)}.</mrow>
@@ -1137,7 +1137,7 @@
             <md>
                 <mrow>\xi_i^{p^n} = \xi_i, \quad \xi_i'^{p^n} = \xi_i',</mrow>
             </md>
-            we evidently reach a set of <m>m</m> equations of the form<fn xml:id="ch5-corrected-3">The original prints <m>i=0</m> in the index of the sum, an apparent misprint.</fn>
+            we evidently reach a set of <m>m</m> equations of the form<fn xml:id="ch5-corrected-3">The original prints <m>i=0</m> in the index of the sum, an apparent misprint for <m>j=0</m>.</fn>
             <!-- Original: 63). -->
             <md>
                 <mrow xml:id="ch5-eq-63" number="yes">\xi_i' = \sum_{j=0}^{m-1} \alpha_{ij} \xi_j \quad (i = 0, 1, \dots, m - 1),</mrow>
@@ -1268,7 +1268,7 @@
                     coefficients. Apply the method of
                     <xref ref="ch5-art-84" text="custom">§ 84</xref> and show that, on raising each
                     <m>\Phi_i</m> to the powers <m>1, 2, \dots, p - 2</m> and reducing by means of
-                    <m>z_i^p \equiv z_i \pmod{p}</m><fn xml:id="ch5-corrected-4">The original prints <m>2_i</m>, an apparent misprint.</fn>, the coefficient of
+                    <m>z_i^p \equiv z_i \pmod{p}</m><fn xml:id="ch5-corrected-4">The original prints <m>2_i</m>, an apparent misprint for <m>z_i</m>.</fn>, the coefficient of
                     <m>z_1^{p-1} z_2^{p-1} \dots z_n^{p-1}</m> in each power must be congruent to
                     zero.
                 </p>
@@ -1331,7 +1331,7 @@
                     <md>
                         <mrow>[\lambda_i^{-1}\lambda_1, \dots, \lambda_i^{-1}\lambda_m] \quad (i = 1, \dots, m)</mrow>
                     </md>
-                    and is contained in the <m>p^m - 1</m> additive-groups<fn xml:id="ch5-corrected-5">The original prints <m>\lambda^{-1}\lambda</m>. The author's own list of errata corrects it.</fn>
+                    and is contained in the <m>p^m - 1</m> additive-groups<fn xml:id="ch5-corrected-5">The original prints <m>\lambda^{-1}\lambda</m>. The author's own list of errata corrects it to <m>\lambda^{-1}\lambda_1</m>.</fn>
                     <md>
                         <mrow>[\lambda^{-1}\lambda_1, \dots, \lambda^{-1}\lambda_m] \quad (\lambda \neq 0 \text{ of } [\lambda_1, \dots, \lambda_m]).</mrow>
                     </md>

@@ -276,7 +276,7 @@
         </p>
         <p>
             The conditions that <xref ref="ch9-eq-103" text="custom">103)</xref> shall be
-            hyperabelian are<fn xml:id="ch9-corrected-1">The original prints <m>i</m>, <m>j</m> in the range, an apparent misprint. The relation is in <m>j</m> and <m>k</m>.</fn>
+            hyperabelian are<fn xml:id="ch9-corrected-1">The original prints <m>i</m>, <m>j</m> in the range, an apparent misprint for <m>j</m>, <m>k</m>. The relation is in <m>j</m> and <m>k</m>.</fn>
             <!-- Original: 104) -->
             <md>
                 <mrow xml:id="ch9-eq-104" number="yes">\sum_{l=1}^{m} \begin{vmatrix} \lambda_{2l-1\,j} \amp \lambda_{2l\,j} \\ \lambda_{2l-1\,k} \amp \lambda_{2l\,k} \end{vmatrix} = \begin{cases} \alpha^{-p^n-1} \amp (\text{if } k = j + 1 = \text{even}) \\ 0 \amp (\text{unless } k = j + 1 = \text{even}) \end{cases}</mrow>
@@ -394,7 +394,7 @@
             <m>\varkappa^{p^n+1} = 1</m> require <m>\varkappa^2 = 1</m>. Hence
             <!-- page 121 (PDF 137) -->
             would <m>T_{\varkappa}</m> be the identity or <m>T_{-1}</m>. It follows that
-            <m>A(2m, p^n)</m> is a subgroup of <m>HA(2m, p^{2n})</m><fn xml:id="ch9-corrected-2">The original prints <m>p^n</m>, an apparent misprint.</fn>. We proceed to determine
+            <m>A(2m, p^n)</m> is a subgroup of <m>HA(2m, p^{2n})</m><fn xml:id="ch9-corrected-2">The original prints <m>p^n</m>, an apparent misprint for <m>p^{2n}</m>.</fn>. We proceed to determine
             the number of conjugates to the former group within the latter group, using
             the result of <xref ref="ch9-art-131" text="custom">§ 131</xref>.
         </p>
@@ -666,7 +666,7 @@
                     with <m>GLH(2, p^{2n})</m>. The only substitutions of
                     <m>H(4, p^{2n})</m> which transform the subgroup <m>G</m> into itself are
                     of the form <m>T</m> or <m>VT</m>.
-                    <m>H(4, p^{2n})</m> contains exactly<fn xml:id="ch9-corrected-3">The original prints <m>p^n</m>, an apparent misprint.</fn>
+                    <m>H(4, p^{2n})</m> contains exactly<fn xml:id="ch9-corrected-3">The original prints <m>p^n</m>, an apparent misprint for <m>p^{2n}</m>.</fn>
                     <!-- The sign after N is faint; three bars show at 900 dpi (zoom p140N) -->
                     <m>N \equiv \frac{1}{2} (p^{3n} + 1) p^{3n} (p^n + 1) p^n</m> subgroups
                     conjugate with <m>G</m>.
@@ -700,7 +700,7 @@
                     the group of binary
                     <!-- page 125 (PDF 141) -->
                     linear substitutions in the <m>GF[p^{2n}]</m> with determinant in the
-                    <m>GF[p^n]</m><fn xml:id="ch9-corrected-4">The original prints <m>]</m>, an apparent misprint.</fn>. The only substitutions of <m>H'</m> which transform
+                    <m>GF[p^n]</m><fn xml:id="ch9-corrected-4">The original prints <m>]</m>, an apparent misprint for <m>[</m>.</fn>. The only substitutions of <m>H'</m> which transform
                     <m>G'</m> into itself are the substitutions <m>g'</m> of <m>G'</m> and the
                     products <m>Vg'</m>.
                 </p>

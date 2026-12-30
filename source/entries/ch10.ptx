@@ -180,7 +180,7 @@
             <m>\Phi_r</m> invariant may be derived as special cases of
             <xref ref="ch10-eq-115" text="custom">115)</xref> and
             <xref ref="ch10-eq-116" text="custom">116)</xref>, but are given by inspection
-            from the identity,<fn xml:id="ch10-corrected-1">The original prints <m>i=1</m> in the second inner sum, an apparent misprint.</fn>
+            from the identity,<fn xml:id="ch10-corrected-1">The original prints <m>i=1</m> in the second inner sum, an apparent misprint for <m>j=1</m>.</fn>
             <md>
                 <mrow>\sum_{i=1}^{m} \lambda_i \left( \sum_{j=1}^{m} \alpha_{ij} \xi_j \right)^{p^s+1} \equiv \sum_{i=1}^{m} \lambda_i \left( \sum_{j=1}^{m} \alpha_{ij}^{p^s} \xi_j^{p^s} \right) \left( \sum_{k=1}^{m} \alpha_{ik} \xi_k \right) = \sum_{i=1}^{m} \lambda_i \xi_i^{p^s+1}.</mrow>
             </md>
@@ -622,7 +622,7 @@
                 <mrow>\alpha_{1i}^{p^s+1} = 1 \qquad (i = 1, 2, \dots, m).</mrow>
             </md>
             If the group contains a substitution <m>S_1</m> replacing <m>\xi_1</m> by
-            <m>\xi_1 + \xi_2 + \cdots + \xi_m</m>, the product<fn xml:id="ch10-corrected-3">The original prints <m>\alpha_{22}</m>, an apparent misprint.</fn>
+            <m>\xi_1 + \xi_2 + \cdots + \xi_m</m>, the product<fn xml:id="ch10-corrected-3">The original prints <m>\alpha_{22}</m>, an apparent misprint for <m>\alpha_{12}</m>.</fn>
             <md>
                 <mrow>S \equiv T_{1,\alpha_{11}} T_{2,\alpha_{12}} \dots T_{m,\alpha_{1m}} S_1</mrow>
             </md>
@@ -830,7 +830,7 @@
             <md>
                 <mrow>\mu^{p^s+1} (\alpha_{12}^{p^s+1} + \alpha_{13}^{p^s+1}) = \alpha_{13}^{p^s+1}.</mrow>
             </md>
-            Unless <m>\alpha_{12}^{p^s+1} + \alpha_{13}^{p^s+1} = 0</m><fn xml:id="ch10-corrected-4">The original prints <m>\alpha_1</m>, an apparent misprint.</fn>, there exists a
+            Unless <m>\alpha_{12}^{p^s+1} + \alpha_{13}^{p^s+1} = 0</m><fn xml:id="ch10-corrected-4">The original prints <m>\alpha_1</m>, an apparent misprint for <m>\alpha_{12}</m>.</fn>, there exists a
             solution <m>\mu</m> in the <m>GF[p^{2s}]</m> of this relation; indeed, the
             value of <m>\mu^{p^s+1}</m> belongs to the <m>GF[p^s]</m> and is therefore the
             <m>(p^s + 1)^{\text{st}}</m> power of a quantity <m>\mu</m> in the
@@ -884,7 +884,7 @@
             </md>
             which <m>\neq 1</m> since <m>\alpha_{11}^{p^s+1} + \alpha_{12}^{p^s+1}</m> is
             neither zero nor 1. Applying the above process to <m>\bar{S}</m> in which
-            <m>\bar{\alpha}_{11}^{p^s+1} \neq 1</m><fn xml:id="ch10-corrected-5">The original prints <m>ps+1</m>. The author's own list of errata corrects it.</fn>, we reach a substitution in the group
+            <m>\bar{\alpha}_{11}^{p^s+1} \neq 1</m><fn xml:id="ch10-corrected-5">The original prints <m>ps+1</m>. The author's own list of errata corrects it to <m>p^s+1</m>.</fn>, we reach a substitution in the group
             <m>I</m> in which all but one of the <m>\alpha_{1j}</m>
             <m>(j = 2, \dots, m)</m> are zero.
         </p>
@@ -1022,7 +1022,7 @@
             since <m>T</m> and <m>O_{1,2}^{\varkappa,\sigma}</m> are commutative. Since
             <m>S'</m> leaves <m>\xi_1</m> fixed, our theorem is proven unless <m>S'</m>
             reduces to the identity. In the latter case, we find by comparing the values by
-            which <m>S_1 T</m> and <m>T S_1</m><fn xml:id="ch10-corrected-6">The original prints <q>und</q>, an apparent typo.</fn> replace <m>\xi_2</m> that
+            which <m>S_1 T</m> and <m>T S_1</m><fn xml:id="ch10-corrected-6">The original prints <q>und</q>, an apparent typo for <q>and</q>.</fn> replace <m>\xi_2</m> that
             <md>
                 <mrow>\alpha'_{2j} = 0 \quad (j = 3, \dots, m;\ j \neq i), \quad \tau \alpha'_{2i} = \tau^{-2} \alpha'_{2i}.</mrow>
             </md>
@@ -1288,7 +1288,7 @@
             <md>
                 <mrow>\xi_i \equiv x_i + I y_i, \quad \alpha_{ij} = a_{ij} + I c_{ij} \qquad (i, j = 1, \dots, m).</mrow>
             </md>
-            Then<fn xml:id="ch10-corrected-7">The original prints <m>\xi</m>, an apparent misprint.</fn>
+            Then<fn xml:id="ch10-corrected-7">The original prints <m>\xi</m>, an apparent misprint for <m>\xi_i</m>.</fn>
             <md>
                 <mrow>\xi_i^{p^s} = x_i + I^{-1} y_i, \quad \xi_i^{p^s+1} = x_i^2 + y_i^2 + \Theta x_i y_i.</mrow>
             </md>
