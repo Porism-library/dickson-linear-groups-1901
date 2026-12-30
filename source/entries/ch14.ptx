@@ -221,7 +221,7 @@
             self-conjugate subgroup <m>R</m> formed by the direct product of <m>r</m> symmetric
             groups, the general one being on the <m>q</m> letters
             <m>\xi_{i1}, \xi_{i2}, \dots, \xi_{iq}</m>; the quotient-group
-            <m>\{B\}/R</m><fn xml:id="ch14-corrected-1">The original prints <m>\{L\}</m>. The author's own list of errata corrects it.</fn> is a symmetric group on <m>r</m> letters, viz., the <m>r</m> sets
+            <m>\{B\}/R</m><fn xml:id="ch14-corrected-1">The original prints <m>\{L\}</m>. The author's own list of errata corrects it to <m>\{B\}</m>.</fn> is a symmetric group on <m>r</m> letters, viz., the <m>r</m> sets
             <xref ref="ch14-eq-232" text="custom">232)</xref>. The structure of the group
             <m>G_q</m>, <m>q \gt 2</m>, is therefore completely determined. The result is
             essentially different from that for the case <m>q = 2</m> (see

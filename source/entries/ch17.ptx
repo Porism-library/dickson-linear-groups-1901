@@ -11,7 +11,7 @@
     <section xml:id="ch17-art-239">
         <title/>
         <p>
-            In<!-- Original: footnote 2) on the chapter heading --><fn xml:id="ch17-fn-heading">Moore, <pubtitle>Mathematical Papers Chicago Congress of 1893</pubtitle>, pp. 208<mdash/>242, <pubtitle>Math. Ann.</pubtitle>, vol. 55 (56?); Wiman, <pubtitle>Swedish Acad.</pubtitle>, vol. 25 (1899), pp. 1<mdash/>47; Burnside, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 25 (1894), p. 132. The work of Galois, Mathieu and Gierster is cited in the exposition for <m>n = 1</m> in Klein-Fricke, <pubtitle>Modulfunctionen</pubtitle> I, p. 411 and pp. 419<mdash/>491.</fn><fn xml:id="ch17-corrected-1">The original prints <q>Sweedish</q>, an apparent typo.</fn>
+            In<!-- Original: footnote 2) on the chapter heading --><fn xml:id="ch17-fn-heading">Moore, <pubtitle>Mathematical Papers Chicago Congress of 1893</pubtitle>, pp. 208<mdash/>242, <pubtitle>Math. Ann.</pubtitle>, vol. 55 (56?); Wiman, <pubtitle>Swedish Acad.</pubtitle>, vol. 25 (1899), pp. 1<mdash/>47; Burnside, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, vol. 25 (1894), p. 132. The work of Galois, Mathieu and Gierster is cited in the exposition for <m>n = 1</m> in Klein-Fricke, <pubtitle>Modulfunctionen</pubtitle> I, p. 411 and pp. 419<mdash/>491.</fn><fn xml:id="ch17-corrected-1">The original prints <q>Sweedish</q>, an apparent typo for <q>Swedish</q>.</fn>
             <xref ref="ch6-art-108" text="custom">§ 108</xref> was defined the group of linear fractional
             substitutions
             <md>
@@ -464,7 +464,7 @@
             Let <m>d_\mp</m> be any divisor of <m>\frac{s \mp 1}{2;\, 1}</m> and denote the
             quotient by <m>\delta_\mp</m>. <m>G_{M(s)}</m> contains
             <m>\frac{1}{2} s (s \pm 1)</m> conjugate cyclic groups <m>G_{d_\mp}</m>,
-            each<fn xml:id="ch17-corrected-2">The original prints <m>G_{\delta_\mp}</m>. The author's own list of errata corrects it.</fn> of which is (<xref ref="ch17-art-245" text="custom">§ 245</xref>) the cyclic
+            each<fn xml:id="ch17-corrected-2">The original prints <m>G_{\delta_\mp}</m>. The author's own list of errata corrects it to <m>G_{d_\mp}</m>.</fn> of which is (<xref ref="ch17-art-245" text="custom">§ 245</xref>) the cyclic
             base for <m>\delta_\mp</m> dihedron subgroups <m>G_{2 d_\mp}</m>. Under
             <m>G_{2 \frac{s \mp 1}{2;\, 1}}</m> they form one system or two systems of
             conjugate subgroups according as <m>\delta_\mp</m> is odd or even.
@@ -858,7 +858,7 @@
             Consider the group <m>G_\Omega</m> with <m>f \geqq 1</m>, <m>m \gt 0</m>. It
             contains <m>1 + f p^m</m> groups conjugate with a certain
             <m>G_{p^m}^{(\infty)}</m> formed of the substitutions <m>S_\lambda</m>, where
-            <m>\lambda</m> ranges over the additive-group<fn xml:id="ch17-corrected-3">The original prints <q>the an</q>. The author's own list of errata corrects it.</fn>
+            <m>\lambda</m> ranges over the additive-group<fn xml:id="ch17-corrected-3">The original prints <q>the an</q>. The author's own list of errata corrects it to <q>the</q>.</fn>
             <m>[\lambda_1, \dots, \lambda_m]</m>. The <m>G_{p^m}^{(\infty)}</m> is
             (<xref ref="ch17-art-250" text="custom">§ 250</xref>) self-conjugate within
             <m>G_\Omega</m> under a certain largest subgroup
@@ -1081,7 +1081,7 @@
             <xref ref="ch17-eq-253" text="custom">253)</xref> shows that
             <m>\alpha_j/\gamma_j</m> is a mark <m>\lambda_j</m> of the <m>GF[2^k]</m>. Since
             <m>p = 2</m>, <m>\alpha_j + \delta_j = 2</m> gives <m>\alpha_j = \delta_j</m>, and
-            <m>\delta_j/\gamma_j = \lambda_j</m><fn xml:id="ch17-corrected-4">The original prints <m>\lambda^j</m>, an apparent misprint.</fn>. There are <m>f p^k</m> substitutions
+            <m>\delta_j/\gamma_j = \lambda_j</m><fn xml:id="ch17-corrected-4">The original prints <m>\lambda^j</m>, an apparent misprint for <m>\lambda_j</m>.</fn>. There are <m>f p^k</m> substitutions
             <m>V_j</m> and <m>f p^k \gt 2</m>. The product <m>V_i V_j</m> <m>(i \neq j)</m>
             belongs to <m>G_\Omega</m> and is not of the form <m>V_{\varkappa, \lambda}</m> since
             <m>V_i \neq V_j V_{\varkappa, \lambda}</m> and since <m>V_j</m> is of period 2. Hence
@@ -1203,7 +1203,7 @@
                 <mrow>\alpha_j (\eta - \eta^{-1}) + \gamma_j \eta \lambda = 0 \qquad (\eta \neq 0)</mrow>
             </md>
             will be satisfied by a pair <m>\eta, \lambda \neq \pm 1, 0</m>, such that
-            <m>\eta^2</m> and <m>\lambda</m> belong to the <m>GF[p^k]</m>. Hence will<fn xml:id="ch17-corrected-5">The original prints <m>\eta_j</m>, an apparent misprint.</fn>
+            <m>\eta^2</m> and <m>\lambda</m> belong to the <m>GF[p^k]</m>. Hence will<fn xml:id="ch17-corrected-5">The original prints <m>\eta_j</m>, an apparent misprint for <m>\gamma_j</m>.</fn>
             <md>
                 <mrow>\alpha_j/\gamma_j = \eta^2 \lambda/(1 - \eta^2)</mrow>
             </md>
@@ -1246,7 +1246,7 @@
             <!-- page 278 (PDF 294) -->
             Letting <m>\lambda</m> run through the series of marks of the <m>GF[p^k]</m>, the
             ratio <m>\alpha/\gamma \equiv \lambda \tau/\tau \equiv \lambda</m> takes
-            <m>p^k</m> distinct values<fn xml:id="ch17-corrected-6">The original prints <m>p^n</m>, an apparent misprint.</fn>. By the
+            <m>p^k</m> distinct values<fn xml:id="ch17-corrected-6">The original prints <m>p^n</m>, an apparent misprint for <m>p^k</m>.</fn>. By the
             <xref ref="ch17-lemma-251" text="custom">lemma at the end of § 251</xref>, the
             <m>T'_\lambda</m> may be chosen as the <m>p^k \equiv f p^k</m> extenders
             <m>V_j</m>. For each <m>V_j</m> the ratios <m>\alpha_j/\gamma_j</m>,
@@ -1367,7 +1367,7 @@
             <m>V = \left(\frac{\alpha,\ \beta}{\gamma,\ \delta}\right)</m> of
             <m>G_{M(s)}</m> transforms (<xref ref="ch17-art-240" text="custom">§ 240</xref>)
             the substitutions <m>\left(\frac{1,\ \sigma}{0,\ 1}\right)</m> and
-            <m>\left(\frac{1,\ 0}{\sigma,\ 1}\right)</m> into respectively<fn xml:id="ch17-corrected-7">The original prints <m>\varrho</m> in the second matrix, an apparent misprint.</fn>
+            <m>\left(\frac{1,\ 0}{\sigma,\ 1}\right)</m> into respectively<fn xml:id="ch17-corrected-7">The original prints <m>\varrho</m> in the second matrix, an apparent misprint for <m>\sigma</m>.</fn>
             <md>
                 <mrow>\left(\frac{1 - \alpha \gamma \sigma,\ \ \alpha^2 \sigma}{-\gamma^2 \sigma,\ \ 1 + \alpha \gamma \sigma}\right), \quad \left(\frac{1 + \beta \delta \sigma,\ \ -\beta^2 \sigma}{\delta^2 \sigma,\ \ 1 - \beta \delta \sigma}\right).</mrow>
             </md>
@@ -1415,7 +1415,7 @@
             subgroups <m>G_{M(p^k)}</m> of <m>G_{M(s)}</m>. For <m>p \gt 2</m>, <m>n/k</m>
             even, all the marks of <m>[\lambda_1, \dots, \lambda_k]</m> are squares or all are
             not-squares in the <m>GF[p^n]</m>; indeed, they are all obtained from a single one
-            by multiplication by the <m>p^k</m> marks of the multiplier<fn xml:id="ch17-corrected-8">The original prints <m>p^n</m>, an apparent misprint.</fn> <m>GF[p^k]</m> and the
+            by multiplication by the <m>p^k</m> marks of the multiplier<fn xml:id="ch17-corrected-8">The original prints <m>p^n</m>, an apparent misprint for <m>p^k</m>.</fn> <m>GF[p^k]</m> and the
             latter are all squares in the <m>GF[p^n]</m>. In this case there are consequently
             two systems of conjugate subgroups <m>G_{M(p^k)}</m> and two systems of conjugate
             <m>G_{2 M(p^k)}</m>, the systems of each type being interchanged upon
@@ -1495,7 +1495,7 @@
                 <mrow>\frac{2}{\Omega} = \frac{1}{d_1} + \frac{1}{d_2}, \quad \frac{2}{\Omega} \leqq \frac{1}{d_1} \qquad [\text{by } 257)].</mrow>
             </md>
             Hence these two cases are to be excluded. The case <m>f_1 = 2</m>,
-            <m>f_2 = 1</m> differs only in notation<fn xml:id="ch17-corrected-9">The original prints <m>f_1</m>, an apparent misprint.</fn> from the case <m>f_1 = 1</m>,
+            <m>f_2 = 1</m> differs only in notation<fn xml:id="ch17-corrected-9">The original prints <m>f_1</m>, an apparent misprint for <m>f_2</m>.</fn> from the case <m>f_1 = 1</m>,
             <m>f_2 = 2</m>. In the latter case,
             <md>
                 <mrow>\frac{1}{\Omega} = \frac{1}{d_1} + \frac{1}{2 d_2} - \frac{1}{2} \leqq \frac{1}{d_1} - \frac{1}{4},</mrow>

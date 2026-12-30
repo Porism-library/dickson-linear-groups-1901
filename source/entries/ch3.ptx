@@ -84,7 +84,7 @@
             Let <m>q_1, q_2, \dots, q_s</m> be the distinct prime factors of <m>e</m>.
             Proceeding as in <xref ref="ch2-art-26" text="custom">§ 26</xref>, we rid <m>x^e - 1</m> of those
             of its factors which are irreducible in the <m>GF[p^n]</m> and belong to an
-            exponent <m>\lt e</m>. We obtain the expression<fn xml:id="ch3-corrected-1">The original prints <m>q^i</m> in the denominator. The author's own list of errata corrects it.</fn>
+            exponent <m>\lt e</m>. We obtain the expression<fn xml:id="ch3-corrected-1">The original prints <m>q^i</m> in the denominator. The author's own list of errata corrects it to <m>q_i</m>.</fn>
             <md>
                 <mrow>\frac{(x^e - 1) \prod \left(x^{\frac{e}{q_i q_j}} - 1\right) \cdots}{\prod \left(x^{\frac{e}{q_i}} - 1\right) \prod \left(x^{\frac{e}{q_i q_j q_k}} - 1\right) \cdots}</mrow>
             </md>
@@ -202,7 +202,7 @@
             being relatively prime to <m>e</m>, a divisor of <m>p^{nm} - 1</m>, it follows
             from the corollary of <xref ref="ch3-art-31" text="custom">§ 31</xref> that
             the roots of <m>F(x) = 0</m> in the <m>GF[p^{nm}]</m> all belong
-            to the same exponent<fn xml:id="ch3-corrected-2">The original prints <q>te</q>, an apparent typo.</fn>. This common exponent is therefore <m>e</m>.
+            to the same exponent<fn xml:id="ch3-corrected-2">The original prints <q>te</q>, an apparent typo for <q>the</q>.</fn>. This common exponent is therefore <m>e</m>.
         </p>
         <p>
             In particular, for <m>e = p^{nm} - 1</m>, the roots of <m>F(x) = 0</m> are
@@ -655,7 +655,7 @@
             </md>
         </p>
         <p>
-            Applying <xref ref="ch2-art-24" text="custom">§ 24</xref>, we have modulo <m>p</m>,<fn xml:id="ch3-corrected-3">The original prints <m>u</m>, an apparent misprint.</fn>
+            Applying <xref ref="ch2-art-24" text="custom">§ 24</xref>, we have modulo <m>p</m>,<fn xml:id="ch3-corrected-3">The original prints <m>u</m>, an apparent misprint for <m>u_j</m>.</fn>
             <md>
                 <mrow>\xi_j^{p^n} \equiv \left(u_j - \frac{1}{u_j}\right)^{p^n} \equiv u_j^{p^n} - 1/u_j^{p^n} = -\frac{1}{u_j} + u_j \equiv \xi_j,</mrow>
             </md>
@@ -940,14 +940,14 @@
             <md>
                 <mrow>f(I) \equiv \sum_{j=0}^{p-1} \alpha_j I^j,</mrow>
             </md>
-            where the <m>\alpha_j</m> belong to the <m>GF[p^n]</m><fn xml:id="ch3-corrected-5">The original prints <m>QF</m>, an apparent misprint.</fn>. By
+            where the <m>\alpha_j</m> belong to the <m>GF[p^n]</m><fn xml:id="ch3-corrected-5">The original prints <m>QF</m>, an apparent misprint for <m>GF</m>.</fn>. By
             <xref ref="ch3-art-39" text="custom">§ 39</xref>, <m>f(I)</m> will be a root
             of
             <!-- Original: 27) -->
             <md>
                 <mrow xml:id="ch3-eq-27" number="yes">X_\mu = \sigma,</mrow>
             </md>
-            if <m>\sigma</m> be suitably chosen<fn xml:id="ch3-corrected-6">The original prints <q>suitable</q>, an apparent typo.</fn> in the <m>GF[p^n]</m>. But, by
+            if <m>\sigma</m> be suitably chosen<fn xml:id="ch3-corrected-6">The original prints <q>suitable</q>, an apparent typo for <q>suitably</q>.</fn> in the <m>GF[p^n]</m>. But, by
             <xref ref="ch3-art-42" text="custom">§ 42</xref>,
             <md>
                 <mrow>I^{p^n} = I + 1.</mrow>
@@ -2105,7 +2105,7 @@
             <title>Mathieu</title>
             <statement>
                 <p>
-                    If <m>H</m> belong to the <m>GF[p^{nm}]</m>, we<fn xml:id="ch3-corrected-7">The original prints <m>GH</m>, an apparent misprint.</fn> have the decomposition
+                    If <m>H</m> belong to the <m>GF[p^{nm}]</m>, we<fn xml:id="ch3-corrected-7">The original prints <m>GH</m>, an apparent misprint for <m>GF</m>.</fn> have the decomposition
                     <!-- The product sign is an italic capital Pi; written \prod -->
                     <md>
                         <mrow>H(Z^{p^{nm}} - Z) \amp = \prod \{(HZ)^{p^{n(m-1)}} + (HZ)^{p^{n(m-2)}} + \cdots</mrow>

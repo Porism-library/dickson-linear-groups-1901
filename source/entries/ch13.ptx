@@ -109,7 +109,7 @@
             <md>
                 <mrow>\Theta \equiv \xi_1 \xi_2 + \xi_3 \xi_4 + \cdots + \xi_{m-3} \xi_{m-2} + \alpha \xi_{m-1}^2 + \beta \xi_{m-1} \xi_m + \gamma \xi_m^2.</mrow>
             </md>
-            If <m>\alpha \xi_{m-1}^2 + \beta \xi_{m-1} \xi_m + \gamma \xi_m^2</m><fn xml:id="ch13-corrected-1">The original prints <m>\xi_{m-1}</m>, an apparent misprint.</fn> be reducible
+            If <m>\alpha \xi_{m-1}^2 + \beta \xi_{m-1} \xi_m + \gamma \xi_m^2</m><fn xml:id="ch13-corrected-1">The original prints <m>\xi_{m-1}</m>, an apparent misprint for <m>\xi_{m-1}^2</m>.</fn> be reducible
             in the <m>GF[2^n]</m>, i. e., be the product of two linear homogeneous
             functions of <m>\xi_{m-1}</m> and <m>\xi_m</m>, an evident substitution will
             reduce <m>\Theta</m> to <m>F_0</m>. In the contrary case, <m>\alpha</m>,
@@ -166,7 +166,7 @@
             </md>
             we must have <m>\lambda_1 = \lambda</m> or <m>\lambda + 1</m>. Hence all
             irreducible quadratic forms in two variables of the <m>GF[2^n]</m> can be
-            transformed linearly into each other. Applying, finally, the transformation<fn xml:id="ch13-corrected-2">The original prints <m>\xi'_m</m> in the right side, an apparent misprint.</fn>
+            transformed linearly into each other. Applying, finally, the transformation<fn xml:id="ch13-corrected-2">The original prints <m>\xi'_m</m> in the right side, an apparent misprint for <m>\xi_m</m>.</fn>
             <md>
                 <mrow>\xi'_{m-1} = \delta^{\frac{1}{4}} \xi_{m-1}, \quad \xi'_m = \delta^{-\frac{1}{4}} \xi_m, \quad \xi'_i = \xi_i \quad (i = 1, \dots, m - 2)</mrow>
             </md>
@@ -891,7 +891,7 @@
         <theorem xml:id="ch13-thm-207">
             <statement>
                 <p>
-                    The senary second hypoabelian group<fn xml:id="ch13-corrected-3">The original prints <q>hyperabelian</q>. The author's own list of errata corrects it.</fn> <m>J_{\lambda'}</m> in the
+                    The senary second hypoabelian group<fn xml:id="ch13-corrected-3">The original prints <q>hyperabelian</q>. The author's own list of errata corrects it to <q>hypoabelian</q>.</fn> <m>J_{\lambda'}</m> in the
                     <m>GF[2^n]</m> is a simple group holoedrically isomorphic with
                     <m>HA(4, 2^{2n})</m>.
                 </p>
@@ -1205,7 +1205,7 @@
             <m>R_{3,2,\varkappa}</m>, it merely multiplies <m>\xi_3</m> by a constant, so
             that its transform by <m>P_{13}</m> gives the required substitution. In fact,
             <m>S_1 R_{3,j,\varkappa}</m> and <m>R_{3,j,\varkappa} S_1</m> replace
-            <m>\eta_j</m> by respectively<fn xml:id="ch13-corrected-5">The original prints <m>\lambda</m>, an apparent misprint.</fn>
+            <m>\eta_j</m> by respectively<fn xml:id="ch13-corrected-5">The original prints <m>\lambda</m>, an apparent misprint for <m>\varkappa</m>.</fn>
             <md>
                 <mrow>\eta'_j + \varkappa \xi'_3, \quad \eta'_j + (\quad) \xi_3 + (\quad) \xi_j.</mrow>
             </md>
@@ -1286,7 +1286,7 @@
         </p>
         <p>
             In the contrary case, <m>S_1</m> will be commutative with
-            <m>R_{2,3,\varkappa}</m> and <m>R_{m,3,\varkappa}</m> and<fn xml:id="ch13-corrected-6">The original prints <m>\lambda</m> twice, an apparent misprint. The next sentence has <m>R_{2,3,\varkappa}</m>.</fn> <m>M_3 M_m</m>. Equating
+            <m>R_{2,3,\varkappa}</m> and <m>R_{m,3,\varkappa}</m> and<fn xml:id="ch13-corrected-6">The original prints <m>\lambda</m> twice, an apparent misprint for <m>\varkappa</m>. The next sentence has <m>R_{2,3,\varkappa}</m>.</fn> <m>M_3 M_m</m>. Equating
             the two functions by which <m>S_1 R_{2,3,\varkappa}</m> and
             <m>R_{2,3,\varkappa} S_1</m> replace <m>\eta_2</m>, we find
             <m>\xi'_3 = (\quad) \xi_3 + (\quad) \xi_2</m>. Equating the two functions by

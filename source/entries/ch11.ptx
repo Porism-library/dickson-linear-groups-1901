@@ -190,7 +190,7 @@
             by the substitutions <m>B_{r,s,\lambda}</m> and <m>D_m</m>. The corresponding
             substitutions of the second compound <m>G_{m,2}</m> will therefore generate
             the latter group. To <m>B_{1,2,\lambda}</m> and <m>D_1</m> there correspond
-            the respective substitutions of <m>G_{m,2}</m>:<fn xml:id="ch11-corrected-1">The original prints <m>Y_{ij}</m> in the left side, an apparent misprint.</fn>
+            the respective substitutions of <m>G_{m,2}</m>:<fn xml:id="ch11-corrected-1">The original prints <m>Y_{ij}</m> in the left side, an apparent misprint for <m>Y'_{ij}</m>.</fn>
             <md alignment="gather">
                 <mrow>\overline{B}_{1,2,\lambda}\colon \quad \left\{ \begin{array}{ll} Y'_{12} = Y_{12}, \quad Y'_{1i} = Y_{1i} + \lambda Y_{2i} \amp \qquad (i = 3, \dots, m) \\ Y'_{ij} = Y_{ij} \amp \qquad (i, j = 2, \dots, m;\ i \lt j). \end{array} \right.</mrow>
                 <mrow>\overline{D}_1\colon \quad Y'_{1j} = D Y_{1j}\ (j = 2, \dots, m), \quad Y'_{ij} = Y_{ij}\ (i, j = 2, \dots, m).</mrow>
@@ -305,7 +305,7 @@
             <md>
                 <mrow>S_{rs} \Sigma\colon \qquad F'_i = \sum_{k=1}^{m} A_{ik} F_k + (-1)^{s+r+1} \lambda A_{is} F_r \quad (i = 1, \dots, m).</mrow>
             </md>
-            The matrices of the two products <m>B_{r,s,\lambda} S</m><fn xml:id="ch11-corrected-2">The original prints <m>R</m>, an apparent misprint.</fn> and
+            The matrices of the two products <m>B_{r,s,\lambda} S</m><fn xml:id="ch11-corrected-2">The original prints <m>R</m>, an apparent misprint for <m>B</m>.</fn> and
             <m>S_{r,s} \Sigma</m> are
             <md>
                 <mrow>\left( \begin{matrix} \alpha_{11} \amp \alpha_{12} \dots \alpha_{1s} + \lambda \alpha_{1r} \dots \alpha_{1m} \\ \alpha_{21} \amp \alpha_{22} \dots \alpha_{2s} + \lambda \alpha_{2r} \dots \alpha_{2m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ \alpha_{m1} \amp \alpha_{m2} \dots \alpha_{ms} + \lambda \alpha_{mr} \dots \alpha_{mm} \end{matrix} \right), \quad \left( \begin{matrix} A_{11} \amp A_{12} \dots A_{1r} + (-1)^{s+r+1} \lambda A_{1s} \dots A_{1m} \\ A_{21} \amp A_{22} \dots A_{2r} + (-1)^{s+r+1} \lambda A_{2s} \dots A_{2m} \\ \cdot \quad \cdot \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ A_{m1} \amp A_{m2} \dots A_{mr} + (-1)^{s+r+1} \lambda A_{ms} \dots A_{mm} \end{matrix} \right)</mrow>
@@ -417,7 +417,7 @@
                     The general Abelian group <m>GA(2m, p^n)</m> is the largest
                     <m>2m</m>-ary linear homogeneous group in the <m>GF[p^n]</m> whose
                     second compound has as a relative invariant the linear function of its
-                    <m>C_{2m,2}</m> variables<fn xml:id="ch11-corrected-3">The original prints <m>m,2</m>, an apparent misprint.</fn> <m>Y_{ij}</m>,
+                    <m>C_{2m,2}</m> variables<fn xml:id="ch11-corrected-3">The original prints <m>m,2</m>, an apparent misprint for <m>2m,2</m>.</fn> <m>Y_{ij}</m>,
                     <md>
                         <mrow>Z \equiv \sum_{l=1}^{m} Y_{2l-1\, 2l}.</mrow>
                     </md>
@@ -456,7 +456,7 @@
                 <mrow>\sum_{j_1, j_2} \left\{ \sum_{l=1}^{m} \left| \begin{matrix} \alpha_{2l-1\, j_1} \amp \alpha_{2l-1\, j_2} \\ \alpha_{2l\, j_1} \amp \alpha_{2l\, j_2} \end{matrix} \right| \right\} Y_{j_1 j_2} = \mu \sum_{j_1 j_2} \varepsilon_{j_1 j_2} Y_{j_1 j_2} = \mu Z.</mrow>
             </md>
             Inversely, if <m>[\alpha]_2</m> transforms <m>Z</m> into <m>\mu Z</m>, the
-            relations <xref ref="ch11-eq-139" text="custom">139)</xref> follow.<fn xml:id="ch11-corrected-4">The original prints 139,. The author's own list of errata corrects it.</fn>
+            relations <xref ref="ch11-eq-139" text="custom">139)</xref> follow.<fn xml:id="ch11-corrected-4">The original prints 139,. The author's own list of errata corrects it to 139).</fn>
         </p>
     </section>
 
